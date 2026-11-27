@@ -1,0 +1,132 @@
+/*
+VOICE: confident Indian auto desk — straight numbers, friendly Hinglish-ready copy.
+IDEA: a showroom price sticker / spec sheet; every car card reads like a window sticker.
+PICTURE: original side-profile car illustrations, recoloured live by the colour swatches.
+COLOUR and TYPE: MCO red #d7262f, graphite #14161b, white ground, teal #0f8b8d for savings & good news. Archivo 800 headlines, Inter body.
+LAYOUT: red-and-graphite hero band, white content bands up to 1240px, dense sticker-style cards.
+*/
+@import 'tailwindcss';
+
+@theme {
+  --color-brand: #d7262f;
+  --color-brand-dark: #a8161e;
+  --color-brand-soft: #fdecec;
+  --color-ink: #14161b;
+  --color-ink-2: #2a2e36;
+  --color-muted: #646b77;
+  --color-line: #e6e7ea;
+  --color-paper: #f6f6f4;
+  --color-good: #0f8b8d;
+  --color-good-soft: #e3f4f4;
+  --color-warn: #c47a0b;
+  --font-display: 'Archivo', 'Noto Sans Devanagari', system-ui, sans-serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+}
+
+html {
+  scroll-padding-top: 84px;
+}
+body {
+  @apply bg-white text-ink font-sans antialiased;
+  font-size: 16px;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3,
+.display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+*:focus-visible {
+  outline: 3px solid #d7262f66;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@utility wrap {
+  @apply mx-auto w-full max-w-[1240px] px-4 sm:px-6;
+}
+@utility band {
+  @apply py-10 sm:py-14;
+}
+@utility h-sec {
+  @apply text-2xl sm:text-[32px] font-extrabold leading-tight;
+}
+@utility card {
+  @apply rounded-2xl border border-line bg-white;
+}
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 font-semibold transition-colors disabled:opacity-50 cursor-pointer;
+}
+@utility btn-primary {
+  @apply btn bg-brand text-white hover:bg-brand-dark;
+}
+@utility btn-dark {
+  @apply btn bg-ink text-white hover:bg-ink-2;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-white text-ink hover:border-ink;
+}
+@utility btn-wa {
+  @apply btn bg-[#1f9d55] text-white hover:bg-[#178246];
+}
+@utility chip {
+  @apply inline-flex min-h-9 items-center gap-1 rounded-full border border-line bg-white px-3 text-sm font-medium text-ink-2 hover:border-ink cursor-pointer select-none;
+}
+@utility chip-on {
+  @apply border-ink bg-ink text-white hover:border-ink;
+}
+@utility tag {
+  @apply inline-flex items-center rounded-md border border-line bg-white px-2 py-0.5 text-xs font-semibold text-ink-2;
+}
+@utility input {
+  @apply min-h-11 w-full rounded-xl border border-line bg-white px-3 text-base outline-none focus:border-ink;
+}
+@utility label {
+  @apply mb-1 block text-sm font-semibold text-ink-2;
+}
+@utility link {
+  @apply font-semibold text-brand hover:underline;
+}
+@utility scroll-x {
+  @apply flex gap-4 overflow-x-auto pb-2;
+    scroll-snap-type: x mandatory;
+  & > * { scroll-snap-align: start;
+    flex: none; }
+}
+@utility tbl {
+  @apply w-full border-collapse text-sm;
+  & th { @apply border-b border-line bg-paper px-3 py-2 text-left font-semibold text-ink-2; }
+  & td { @apply border-b border-line px-3 py-2.5 align-top; }
+}
+@utility num {
+  @apply text-right tabular-nums whitespace-nowrap;
+}
+
+input[type='range'] {
+  accent-color: #d7262f;
+  width: 100%;
+}
+input[type='checkbox'],
+input[type='radio'] {
+  accent-color: #d7262f;
+  width: 18px;
+  height: 18px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+.rise {
+  animation: rise 0.5s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}

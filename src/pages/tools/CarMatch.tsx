@@ -1,0 +1,283 @@
+import { useMemo, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { brandBySlug } from '../../data/brands'
+import { BODY_LABEL, FUEL_UNIT, type CarModel, type Fuel } from '../../data/cars'
+import CarArt from '../../components/CarArt'
+import { Breadcrumb, WishButton } from '../../components/ui'
+import { LeadModal } from '../../components/widgets'
+import { lakh, priceRange } from '../../lib/format'
+import { variants, useCars, useTitle } from '../../lib/hooks'
+import { effScore, safetyScore, spaceScore } from '../../lib/score'
+
+type Priority = 'safety' | 'mileage' | 'features' | 'space' | 'performance' | 'resale' | 'style'
+interface Answers {
+  budget: number
+  people: number
+  daily: number
+  roads: 'city' | 'mixed' | 'highway' | 'rough'
+  fuel: Fuel | 'any'
+  gearbox: 'any' | 'auto' | 'manual'
+  priorities: Priority[]
+}
+
+const PRIORITIES: [Priority, string][] = [
+  ['safety', 'Safety'],
+  ['mileage', 'Low running cost'],
+  ['features', 'Features & tech'],
+  ['space', 'Space & comfort'],
+  ['performance', 'Performance'],
+  ['resale', 'Reliability & resale'],
+  ['style', 'Looks & road presence'],
+]
+
+const RESALE_BRANDS = ['maruti-suzuki', 'toyota', 'hyundai', 'mahindra', 'honda', 'tata']
+const power = (c: CarModel) => Math.max(...(c.power.match(/\d+/g) ?? ['80']).map(Number).filter((n) => n < 1200))
+
+function score(c: CarModel, a: Answers) {
+  const reasons: [number, string][] = []
+  const mid = (c.price[0] + Math.min(c.price[1], a.budget)) / 2
+  const budgetFit = Math.max(0, 1 - Math.abs(a.budget * 0.85 - mid) / a.budget)
+  reasons.push([budgetFit * 0.6, `Starts at ${lakh(c.price[0])}, so ${c.price[1] <= a.budget ? 'even the top variant fits' : 'well-equipped mid variants fit'} your ${lakh(a.budget)} budget`])
+  let s = budgetFit * 1.2
+  const eff = effScore(c)
+  const runWeight = a.daily >= 50 ? 1.4 : a.daily >= 20 ? 0.8 : 0.4
+  s += eff * runWeight
+  if (runWeight >= 0.8) reasons.push([eff * runWeight, `${c.fuels.includes('Electric') ? `${c.mileage.Electric} km claimed range keeps` : 'Efficient powertrain keeps'} costs low for ${a.daily}+ km a day`])
+  if (c.fuels.includes('Electric') && a.daily >= 100 && (c.mileage.Electric ?? 0) < 400) s -= 0.8
+  if (a.roads === 'rough') {
+    const g = Math.min(1, Math.max(0, (c.gc - 165) / 50))
+    s += g * 1.2
+    reasons.push([g * 1.2, `${c.gc} mm ground clearance handles broken roads`])
+  }
+  if (a.roads === 'highway') {
+    const p = Math.min(1, power(c) / 160)
+    s += p * 0.9 + (c.fuels.includes('Diesel') ? 0.3 : 0)
+    reasons.push([p * 0.9, `${c.power} is relaxed for highway overtakes`])
+  }
+  if (a.roads === 'city') {
+    const compact = c.dims[0] <= 4000 ? 1 : 0.4
+    const auto = c.trans.some((t) => t !== 'Manual') ? 0.5 : 0
+    s += compact * 0.7 + auto
+    if (compact === 1) reasons.push([0.7, 'Under 4 metres, easy to park in the city'])
+  }
+  for (const p of a.priorities) {
+    let v = 0
+    let r = ''
+    if (p === 'safety') { v = safetyScore(c); r = c.ncap ? `${c.ncap}-star crash rating, up to ${c.airbags} airbags` : `Up to ${c.airbags} airbags` }
+    if (p === 'mileage') { v = eff; r = `Claimed ${c.fuels.map((f) => `${c.mileage[f]} ${FUEL_UNIT[f]}`).join(' / ')}` }
+    if (p === 'features') { v = Math.min(1, (Math.min(c.price[1], a.budget) - c.price[0]) / Math.max(1, c.price[1] - c.price[0])) * 0.6 + (c.price[1] > 12 ? 0.4 : 0.2); r = 'Feature-rich variants within your budget' }
+    if (p === 'space') { v = spaceScore(c); r = `${c.dims[3]} mm wheelbase${c.boot ? `, ${c.boot} L boot` : ''}` }
+    if (p === 'performance') { v = Math.min(1, power(c) / 180); r = `${c.power}, ${c.torque}` }
+    if (p === 'resale') { v = (RESALE_BRANDS.includes(c.brand) ? 0.6 : 0.2) + Math.min(0.4, (c.owner?.reports ?? 0) / 800); r = `${brandBySlug(c.brand)?.name}'s wide network and strong resale` }
+    if (p === 'style') { v = (c.status === 'new' ? 0.4 : 0.1) + (c.body === 'suv' || c.body === 'coupe' ? 0.5 : c.body === 'compact-suv' ? 0.35 : 0.1); r = c.status === 'new' ? 'Freshly launched design' : `${BODY_LABEL[c.body]} stance` }
+    s += v * 1.6
+    reasons.push([v * 1.6, r])
+  }
+  if (c.owner && c.owner.reports > 100) {
+    s += 0.2
+    reasons.push([0.3, `${c.owner.reports} owners report ${c.owner.city} ${FUEL_UNIT[c.fuels[0]]} in the city`])
+  }
+  return { s, reasons: reasons.sort((x, y) => y[0] - x[0]).slice(0, 3).map(([, r]) => r) }
+}
+
+const STEPS = ['Budget', 'Who rides', 'Daily running', 'Roads', 'Fuel & gearbox', 'Priorities']
+
+export default function CarMatch() {
+  useTitle('Car Match: find your best car in 1 minute')
+  const cars = useCars()
+  const [step, setStep] = useState(0)
+  const [a, setA] = useState<Answers>({ budget: 12, people: 5, daily: 30, roads: 'mixed', fuel: 'any', gearbox: 'any', priorities: ['safety', 'mileage'] })
+  const [lead, setLead] = useState<CarModel | null>(null)
+  const done = step >= STEPS.length
+
+  const results = useMemo(() => {
+    if (!done) return []
+    const pool = cars.filter((c) => {
+      if (c.status === 'upcoming') return false
+      if (c.price[0] > a.budget * 1.03) return false
+      if (c.seats < Math.min(a.people, 7)) return false
+      if (a.fuel !== 'any' && !c.fuels.includes(a.fuel)) return false
+      if (a.gearbox === 'auto' && !c.trans.some((t) => t !== 'Manual')) return false
+      if (a.gearbox === 'manual' && !c.trans.includes('Manual')) return false
+      return true
+    })
+    const scored = pool.map((c) => ({ c, ...score(c, a) })).sort((x, y) => y.s - x.s)
+    const top = scored[0]?.s ?? 1
+    return scored.slice(0, 5).map((r) => ({ ...r, pct: Math.round(70 + (r.s / top) * 28) }))
+  }, [done, cars, a])
+
+  const Opt = ({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) => (
+    <button type="button" onClick={onClick} aria-pressed={on} className={`card min-h-14 p-4 text-left font-semibold transition ${on ? '!border-brand bg-brand-soft' : 'hover:border-ink'}`}>
+      {children}
+    </button>
+  )
+
+  return (
+    <div className="wrap py-8">
+      <Breadcrumb items={[['Home', '/'], ['Tools'], ['Car Match']]} />
+      <div className="mx-auto max-w-3xl">
+        <h1 className="text-3xl font-black sm:text-4xl">Car Match</h1>
+        <p className="mt-1 text-muted">Six quick questions. We score every car in our catalogue against your answers and explain each pick.</p>
+
+        {!done && (
+          <div className="mt-6">
+            <ol className="flex gap-1.5" aria-label="Progress">
+              {STEPS.map((s, i) => (
+                <li key={s} className={`h-1.5 flex-1 rounded-full ${i <= step ? 'bg-brand' : 'bg-line'}`} title={s} />
+              ))}
+            </ol>
+            <p className="mt-3 text-sm font-semibold text-muted">Step {step + 1} of {STEPS.length}: {STEPS[step]}</p>
+            <div className="mt-4 card p-5 sm:p-6">
+              {step === 0 && (
+                <div>
+                  <h2 className="text-2xl font-extrabold">What is your budget (ex-showroom)?</h2>
+                  <p className="mt-4 font-display text-4xl font-extrabold tabular-nums text-brand">up to {lakh(a.budget)}</p>
+                  <input className="mt-3" type="range" min={4} max={100} step={0.5} value={a.budget} onChange={(e) => setA({ ...a, budget: +e.target.value })} aria-label="Budget in lakh" />
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {[6, 8, 10, 12, 15, 20, 30, 50].map((b) => (
+                      <button key={b} className={`chip ${a.budget === b ? 'chip-on' : ''}`} onClick={() => setA({ ...a, budget: b })}>₹{b} L</button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {step === 1 && (
+                <div>
+                  <h2 className="text-2xl font-extrabold">How many people usually ride?</h2>
+                  <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                    {[[2, 'Just me or two of us'], [4, 'Small family of 3–4'], [5, 'Five, often full'], [7, 'Six or seven: need a third row']].map(([n, l]) => (
+                      <Opt key={n} on={a.people === n} onClick={() => setA({ ...a, people: n as number })}>{l}</Opt>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {step === 2 && (
+                <div>
+                  <h2 className="text-2xl font-extrabold">How much will you drive each day?</h2>
+                  <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                    {[[10, 'Under 20 km'], [30, '20–50 km'], [70, '50–100 km'], [120, 'More than 100 km']].map(([n, l]) => (
+                      <Opt key={n} on={a.daily === n} onClick={() => setA({ ...a, daily: n as number })}>{l}</Opt>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {step === 3 && (
+                <div>
+                  <h2 className="text-2xl font-extrabold">Where will you drive most?</h2>
+                  <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                    {([['city', 'City traffic'], ['mixed', 'City and highway mix'], ['highway', 'Mostly highways'], ['rough', 'Rough or rural roads']] as const).map(([k, l]) => (
+                      <Opt key={k} on={a.roads === k} onClick={() => setA({ ...a, roads: k })}>{l}</Opt>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {step === 4 && (
+                <div>
+                  <h2 className="text-2xl font-extrabold">Any fuel or gearbox preference?</h2>
+                  <p className="label mt-4">Fuel</p>
+                  <div className="flex flex-wrap gap-2">
+                    {(['any', 'Petrol', 'Diesel', 'CNG', 'Electric', 'Hybrid'] as const).map((f) => (
+                      <button key={f} className={`chip ${a.fuel === f ? 'chip-on' : ''}`} onClick={() => setA({ ...a, fuel: f })}>{f === 'any' ? 'No preference' : f}</button>
+                    ))}
+                  </div>
+                  <p className="label mt-4">Gearbox</p>
+                  <div className="flex flex-wrap gap-2">
+                    {([['any', 'No preference'], ['auto', 'Automatic only'], ['manual', 'Manual']] as const).map(([k, l]) => (
+                      <button key={k} className={`chip ${a.gearbox === k ? 'chip-on' : ''}`} onClick={() => setA({ ...a, gearbox: k })}>{l}</button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {step === 5 && (
+                <div>
+                  <h2 className="text-2xl font-extrabold">What matters most? Pick up to 3</h2>
+                  <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                    {PRIORITIES.map(([k, l]) => {
+                      const on = a.priorities.includes(k)
+                      return (
+                        <Opt key={k} on={on} onClick={() => setA({ ...a, priorities: on ? a.priorities.filter((x) => x !== k) : [...a.priorities, k].slice(-3) })}>{l}</Opt>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+              <div className="mt-6 flex justify-between gap-3">
+                <button className="btn-ghost" disabled={step === 0} onClick={() => setStep(step - 1)}>Back</button>
+                <button className="btn-primary" onClick={() => setStep(step + 1)}>{step === STEPS.length - 1 ? 'Show my matches' : 'Next'}</button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {done && (
+          <div className="mt-6">
+            <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-paper p-4 text-sm">
+              <span className="font-semibold">Your answers:</span>
+              <span className="tag">up to {lakh(a.budget)}</span>
+              <span className="tag">{a.people}+ seats</span>
+              <span className="tag">{a.daily} km/day</span>
+              <span className="tag">{a.roads}</span>
+              {a.fuel !== 'any' && <span className="tag">{a.fuel}</span>}
+              {a.gearbox !== 'any' && <span className="tag">{a.gearbox === 'auto' ? 'Automatic' : 'Manual'}</span>}
+              {a.priorities.map((p) => <span key={p} className="tag">{PRIORITIES.find((x) => x[0] === p)?.[1]}</span>)}
+              <button className="link ml-auto" onClick={() => setStep(0)}>Edit answers</button>
+            </div>
+            {results.length === 0 ? (
+              <div className="card mt-4 p-6 text-center">
+                <p className="text-lg font-bold">No cars match all your must-haves</p>
+                <p className="mt-1 text-muted">Try a slightly higher budget, fewer seats or "no preference" for fuel and gearbox.</p>
+                <button className="btn-primary mt-4" onClick={() => setStep(0)}>Change answers</button>
+              </div>
+            ) : (
+              <>
+                <h2 className="mt-6 text-2xl font-extrabold">Your top {results.length} matches</h2>
+                <ol className="mt-4 grid gap-4">
+                  {results.map(({ c, reasons, pct }, i) => {
+                    const v = variants(c).filter((x) => x.price <= a.budget && (a.fuel === 'any' || x.fuel === a.fuel) && (a.gearbox !== 'auto' || x.trans !== 'Manual')).pop()
+                    return (
+                      <li key={c.slug} className={`card overflow-hidden ${i === 0 ? '!border-brand' : ''}`}>
+                        <div className="grid gap-4 p-4 sm:grid-cols-[180px_minmax(0,1fr)] sm:p-5">
+                          <div className="relative rounded-2xl bg-paper p-2">
+                            <span className="absolute left-2 top-2 rounded-md bg-ink px-2 py-0.5 text-xs font-bold text-white">#{i + 1}</span>
+                            <CarArt body={c.body} color={c.colours[0][1]} className="mt-4 w-full" />
+                          </div>
+                          <div>
+                            <div className="flex flex-wrap items-start justify-between gap-3">
+                              <div>
+                                <p className="text-xs font-semibold uppercase text-muted">{brandBySlug(c.brand)?.name}</p>
+                                <Link to={`/car/${c.slug}`} className="text-xl font-extrabold hover:text-brand">{c.name}</Link>
+                                <p className="text-sm text-muted tabular-nums">{priceRange(c.price)}</p>
+                              </div>
+                              <div className="flex items-center gap-2">
+                                <span className="rounded-full bg-good-soft px-3 py-1 text-sm font-bold text-good">{pct}% match</span>
+                                <WishButton slug={c.slug} />
+                              </div>
+                            </div>
+                            <ul className="mt-3 grid gap-1 text-sm">
+                              {reasons.map((r) => <li key={r} className="flex gap-2"><span className="text-good">✓</span>{r}</li>)}
+                            </ul>
+                            {v && <p className="mt-2 text-sm">Suggested variant: <Link to={`/car/${c.slug}?v=${v.id}`} className="link">{v.name}</Link> at {lakh(v.price)}</p>}
+                            <div className="mt-3 flex flex-wrap gap-2">
+                              <Link to={`/car/${c.slug}`} className="btn-ghost !min-h-10 text-sm">View details</Link>
+                              <button className="btn-dark !min-h-10 text-sm" onClick={() => setLead(c)}>Book test drive</button>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                    )
+                  })}
+                </ol>
+                {results.length >= 2 && (
+                  <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-3xl bg-ink p-5 text-white">
+                    <p className="font-bold">Compare your top {Math.min(3, results.length)} side by side</p>
+                    <Link className="btn-primary" to={`/compare?v=${results.slice(0, 3).map((r) => variants(r.c)[Math.floor((variants(r.c).length - 1) / 2)].id).join(',')}`}>Compare now</Link>
+                  </div>
+                )}
+              </>
+            )}
+          </div>
+        )}
+      </div>
+      {lead && <LeadModal open onClose={() => setLead(null)} type="test-drive" car={lead} />}
+    </div>
+  )
+}
