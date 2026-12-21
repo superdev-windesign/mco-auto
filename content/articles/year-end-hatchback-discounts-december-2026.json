@@ -1,0 +1,50 @@
+{
+  "slug": "year-end-hatchback-discounts-december-2026",
+  "title": "Year-end hatchback offers: which December 2026 discount is worth taking?",
+  "date": "2026-12-21",
+  "cat": "Tips",
+  "author": "MCO Desk",
+  "summary": "Discounts run from about ₹25,000 to well over ₹1 lakh this month. We explain what you will really get, and when a 2027 car is the better buy.",
+  "cars": ["hyundai-grand-i10-nios", "tata-altroz", "maruti-wagon-r", "maruti-swift", "tata-tiago-ev"],
+  "tags": ["discounts", "hatchbacks", "year-end"],
+  "hero": {
+    "src": "articles/year-end-hatchback-discounts-december-2026/hero.webp",
+    "alt": "Bar chart of maximum December 2026 discounts reported on seven hatchbacks",
+    "credit": "Graphic: MCO Auto"
+  },
+  "body": [
+    { "type": "p", "text": "Dealers want to clear 2026 stock before the new year, and hatchbacks have some of the widest offers. With several brands raising prices in January, a small-car buyer can save twice by closing the deal this month." },
+    { "type": "h2", "text": "The offers, side by side" },
+    { "type": "p", "text": "Two leading car sites have published different maximums for the same cars, which shows how much these offers vary by city, variant and dealer. We list both ends." },
+    { "type": "table", "head": ["Car", "Maximum benefit reported", "Good to know"], "rows": [
+      ["Tata Tiago EV", "₹1.45 to 1.75 lakh", "Leftover stock of the pre-facelift car"],
+      ["Tata Altroz", "₹58,000 to 95,000", "Amount changes by fuel type"],
+      ["Hyundai Grand i10 Nios", "₹83,000 to 85,000", "Base Era variant gets far less, about ₹23,000"],
+      ["Maruti Wagon R", "₹54,500 to 64,500", "Petrol; CNG gets about ₹25,000"],
+      ["Maruti Swift", "₹40,000 to 50,000", "Petrol; CNG gets about ₹30,000"],
+      ["Renault Kwid", "₹40,000", "Not offered in several states"],
+      ["Maruti Baleno", "₹25,000", "Automatic gets about ₹15,000"]
+    ] },
+    { "type": "h2", "text": "Why you may not get the full amount" },
+    { "type": "p", "text": "The headline figure adds up several offers. Only the cash discount is open to everyone. The exchange or scrappage bonus needs an old car, and you can usually claim only one of the two. The corporate offer needs an eligible employer." },
+    { "type": "p", "text": "Take the Swift petrol: of a ₹40,000 maximum, up to ₹20,000 is cash. If you have no old car and no corporate ID, that ₹20,000 is your real discount." },
+    { "type": "h2", "text": "The catch: a 2026 car" },
+    { "type": "p", "text": "A car registered on 30 December counts as a 2026 car, and used-car buyers look at the year first. It matters if you sell in three or four years, and much less if you keep the car for eight." },
+    { "type": "h2", "text": "Ask the dealer these four things" },
+    { "type": "list", "items": [
+      "What is the cash discount alone, without exchange or corporate offers?",
+      "Which month was this car built? The VIN can tell you.",
+      "Is it the current version or pre-facelift stock?",
+      "Can I see the on-road quote without accessories, and can I bring my own insurance?"
+    ] },
+    { "type": "verdict", "text": "Keeping the car for six years or more? Take the December deal. Of the cars here, the Grand i10 Nios has the most consistent large offer on current stock. If you change cars every three years, compare the cash discount with a 2027-registered car before you sign." },
+    { "type": "faq", "items": [
+      { "q": "Is the big Tiago EV discount a good deal?", "a": "It can be, if you are happy with the older version. Check the build month and battery warranty start date, and compare it with the price of the updated car." },
+      { "q": "How long do these offers last?", "a": "They are December offers and depend on stock. Popular colours and variants can go earlier." }
+    ] }
+  ],
+  "sources": [
+    { "name": "Autocar India", "url": "https://www.autocarindia.com/car-news/best-year-end-discounts-on-hatchbacks-441620" },
+    { "name": "CarDekho", "url": "https://www.cardekho.com/news/general/tata-tiago-ev-gets-rs-145-lakh-in-benefits-8-more-hatchbacks-with-yearend-offers-37157.htm" }
+  ]
+}
