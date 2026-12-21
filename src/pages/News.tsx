@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { brandBySlug, BRANDS } from '../data/brands'
 import type { NewsCat } from '../data/news'
+import ArticleBody from '../components/ArticleBody'
 import CarArt from '../components/CarArt'
 import { Breadcrumb, CarCard, Empty } from '../components/ui'
 import { fmtDate, lakh, monthLabel } from '../lib/format'
@@ -57,7 +58,8 @@ export function NewsList() {
       {lead && (
         <Link to={`/news/${lead.slug}`} className="card group mt-6 grid overflow-hidden md:grid-cols-2">
           <div className="relative min-h-52 bg-paper">
-            {(() => {
+            {lead.hero && <img src={lead.hero.src} alt="" className="absolute inset-0 h-full w-full object-cover" />}
+            {!lead.hero && (() => {
               const c = cars.find((x) => x.slug === lead.cars[0])
               return c ? <CarArt body={c.body} color={c.colours[0][1]} className="absolute inset-x-6 bottom-2 h-[85%]" /> : null
             })()}
@@ -77,7 +79,8 @@ export function NewsList() {
           return (
             <Link key={n.slug} to={`/news/${n.slug}`} className="card group overflow-hidden">
               <div className="relative h-32 bg-paper">
-                {c && <CarArt body={c.body} color={c.colours[1]?.[1] ?? c.colours[0][1]} className="absolute inset-x-4 bottom-0 h-28" />}
+                {n.hero && <img src={n.hero.src} alt="" loading="lazy" className="h-full w-full object-cover" />}
+                {!n.hero && c && <CarArt body={c.body} color={c.colours[1]?.[1] ?? c.colours[0][1]} className="absolute inset-x-4 bottom-0 h-28" />}
                 <span className="absolute left-3 top-3 rounded-md bg-ink px-2 py-0.5 text-[11px] font-bold text-white">{n.cat}</span>
               </div>
               <div className="p-4">
@@ -138,16 +141,19 @@ export function NewsArticle() {
             {copied ? 'Copied' : 'Copy link'}
           </button>
         </div>
-        {lead && (
+        {n.hero && (
+          <figure className="mt-6">
+            <img src={n.hero.src} alt={n.hero.alt} className="aspect-video w-full rounded-3xl border border-line object-cover" />
+            <figcaption className="mt-2 text-sm text-muted">{n.hero.credit}</figcaption>
+          </figure>
+        )}
+        {!n.hero && lead && (
           <div className="mt-6 rounded-3xl bg-paper p-6">
             <CarArt body={lead.body} color={lead.colours[0][1]} className="mx-auto w-full max-w-[520px]" label={lead.name} />
           </div>
         )}
         <p className="mt-6 text-lg font-semibold leading-relaxed text-ink-2">{n.summary}</p>
-        <div className="mt-4 grid gap-4 text-[17px] leading-relaxed">
-          {n.body.map((p, i) => <p key={i}>{p}</p>)}
-        </div>
-        <p className="mt-6 rounded-xl bg-paper p-3 text-xs text-muted">Sample article written for the MCO Auto demo. Editors can replace it from Admin › News.</p>
+        <ArticleBody article={n} />
       </div>
       {related.length > 0 && (
         <section className="mt-12">
