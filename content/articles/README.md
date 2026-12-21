@@ -33,7 +33,7 @@ Each week: see what MotorOctane, CarDekho and Autocar India published, pick topi
 
 ## Format
 
-`content/articles/<slug>.json`, with images in `public/articles/<slug>/`. `hero.webp` is 1600x900 and under 250 KB.
+`content/articles/<slug>.json`, with images in `public/articles/<slug>/`. `hero.webp` is 1600x900 and under 250 KB. Keep the top and bottom 100 px free of text, because list cards crop the image.
 
 Fields: `slug`, `title`, `date`, `cat`, `author`, `summary`, `cars` (slugs from `src/data/cars.ts`), `hero` {src, alt, credit}, `sources` [{name, url}], `body`, and optional `tags` and `video` {url, title}.
 

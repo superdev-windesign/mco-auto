@@ -35,7 +35,7 @@ def page(spec):
             f'<div><em>{e(d)}</em><u></u><b>{e(n)}</b><strong>{e(p)}</strong><span>{e(s)}</span></div>'
             for d, n, p, s in spec["rows"]) + "</div>"
     return f"""<!doctype html><meta charset="utf-8"><style>
-*{{box-sizing:border-box;margin:0}}body{{width:1600px;height:900px;background:#fff;color:{INK};font-family:Inter,sans-serif;padding:72px 96px 60px;display:flex;flex-direction:column}}
+*{{box-sizing:border-box;margin:0}}body{{width:1600px;height:900px;background:#fff;color:{INK};font-family:Inter,sans-serif;padding:110px 96px 104px;display:flex;flex-direction:column}}
 h1{{font-size:68px;letter-spacing:-.03em;line-height:1.1}}p{{font-size:30px;color:{MUTED};margin-top:12px}}
 main{{flex:1;display:flex;flex-direction:column;justify-content:center}}footer{{font-size:25px;color:{MUTED}}}
 .bars{{display:grid;grid-template-columns:auto 1fr;gap:16px 32px;align-items:center;font-size:31px}}
