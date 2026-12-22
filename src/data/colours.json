@@ -913,5 +913,16 @@
       {"file": "gaming-grey", "name": "Gaming Grey", "hex": "#808080"},
       {"file": "enticing-silver", "name": "Enticing Silver", "hex": "#c0c0c0"}
     ]
+  },
+  "toyota-fortuner": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "avant-garde-bronze", "name": "Avant-Garde Bronze", "hex": "#756f6a"},
+      {"file": "platinum-white-pearl", "name": "Platinum White Pearl", "hex": "#d2d4d8"},
+      {"file": "sparkling-black-crystal-shine", "name": "Sparkling Black Crystal Shine", "hex": "#27272a"},
+      {"file": "super-white", "name": "Super White", "hex": "#dbdde2"},
+      {"file": "attitude-black", "name": "Attitude Black", "hex": "#28282c"}
+    ]
   }
 }
