@@ -1,0 +1,72 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.nexaexperience.com/xl6",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nexa-blue-celestial.webp",
+   "name": "NEXA Blue (Celestial)",
+   "swatch": "#163472",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/blue/XL6_Blue_PathTracer_0005.png"
+  },
+  {
+   "file": "opulent-red.webp",
+   "name": "Opulent Red",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/red/XL6_Red_PathTracer_0005.png"
+  },
+  {
+   "file": "brave-khaki.webp",
+   "name": "Brave Khaki",
+   "swatch": "#57490a",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/khaki/XL6_Khaki_PathTracer_0005.png"
+  },
+  {
+   "file": "grandeur-grey.webp",
+   "name": "Grandeur Grey",
+   "swatch": "#464848",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/grey/XL6_Grey_PathTracer_0005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/silver/XL6_Silver_PathTracer_0005.png"
+  },
+  {
+   "file": "arctic-white.webp",
+   "name": "Arctic White",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/white/XL6_White_PathTracer_0005.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#040720",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/black/XL6_Black_PathTracer_0005.png"
+  },
+  {
+   "file": "opulent-red-with-midnight-black.webp",
+   "name": "Opulent Red",
+   "roof": "Midnight Black",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/red-with-black/XL6_RedBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "brave-khaki-with-midnight-black.webp",
+   "name": "Brave Khaki",
+   "roof": "Midnight Black",
+   "swatch": "#57490a",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/khaki-with-black/XL6_KhakiBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "splendid-silver-with-midnight-black.webp",
+   "name": "Splendid Silver",
+   "roof": "Midnight Black",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/xl6/360_view_images/silver-with-black/XL6_SilverBlack_PathTracer_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath on prod-nexa.marutisuzuki.com); full-size PNG with alpha from the spinset folder on prod-nexa.marutisuzuki.com, frame 05 (the page's default 360 frame) for every colour. Page nexaexperience.com/xl6 (the 360 block is loaded from /fragments/xl6/xl6-360-view). Dual tones read '<colour> With Midnight Black Roof'. The feed hex for Bluish Black had a trailing space; trimmed."
+}

@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.marutisuzuki.com/arena/s-presso",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "pearl-starry-blue.webp",
+   "name": "Pearl Starry Blue",
+   "swatch": "#114887",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/images/spinset360/pearl-starry-blue-v1/Blue_00005.png"
+  },
+  {
+   "file": "solid-white.webp",
+   "name": "Solid White",
+   "swatch": "#b7b7b7",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/images/spinset360/solid-white_v1/White_00005.png"
+  },
+  {
+   "file": "solid-sizzle-orange.webp",
+   "name": "Solid Sizzle Orange",
+   "swatch": "#a83c0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/images/spinset360/solid-sizzle-orange-v1/Orange_00005.png"
+  },
+  {
+   "file": "solid-fire-red.webp",
+   "name": "Solid Fire Red",
+   "swatch": "#8e0d0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/images/spinset360/solid-fire-red-v2/2025.05.12_14.37.35_Spresso_360_Red_PathTracer_00005.png"
+  },
+  {
+   "file": "metallic-granite-grey.webp",
+   "name": "Metallic Granite Grey",
+   "swatch": "#222526",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/images/spinset360/metallic-granite-grey-v1/Grey_00005.png"
+  },
+  {
+   "file": "metallic-silky-silver.webp",
+   "name": "Metallic Silky Silver",
+   "swatch": "#737373",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/images/spinset360/metallic-silky-silver-v1/Silver_00005.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#141414",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/s-presso/images/spinset360/bluish-black-v1/BluishBlack_00005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath on prod-nexa.marutisuzuki.com); full-size PNG with alpha from the spinset folder on prod-nexa.marutisuzuki.com, frame 05 (the page's default 360 frame) for every colour. The antenna tip reaches the top edge of the site's 1920x1080 frame; car body fully in frame. Solid Fire Red comes from a newer render folder (v2) with different file naming, same pose."
+}

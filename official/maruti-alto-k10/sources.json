@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.marutisuzuki.com/arena/alto-k10",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "metallic-sizzling-red.webp",
+   "name": "Metallic Sizzling Red",
+   "swatch": "#a10000",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/images/spinset360/metallic_sizzling_red_v1/2025.05.30_13.53.22_Alto_360_Red_PathTracer_0005.png"
+  },
+  {
+   "file": "metallic-silky-silver.webp",
+   "name": "Metallic Silky Silver",
+   "swatch": "#737373",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/images/spinset360/metallic-silky-silver-v1/2025.05.30_16.01.25_Alto_360_Silver_PathTracer_0005.png"
+  },
+  {
+   "file": "metallic-granite-grey.webp",
+   "name": "Metallic Granite Grey",
+   "swatch": "#222526",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/images/spinset360/metallic-granite-grey/2025.03.25_12.42.26_Alto_360_Grey_PathTracer_0005.png"
+  },
+  {
+   "file": "premium-earth-gold.webp",
+   "name": "Premium Earth Gold",
+   "swatch": "#976c2d",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/images/spinset360/Premium-earth-gold-v1/2025.05.30_14.55.09_Alto_360_Gold_PathTracer_0005.png"
+  },
+  {
+   "file": "metallic-speedy-blue.webp",
+   "name": "Metallic Speedy Blue",
+   "swatch": "#1f47c2",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/images/spinset360/metallic-speedy-blue-v1/2025.05.30_14.24.28_Alto_360_Blue_PathTracer_0005.png"
+  },
+  {
+   "file": "solid-white.webp",
+   "name": "Solid White",
+   "swatch": "#b7b7b7",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/images/spinset360/solid-white_v1/2025.05.30_15.33.16_Alto_360_White_PathTracer_0005.png"
+  },
+  {
+   "file": "pearl-bluish-black.webp",
+   "name": "Pearl Bluish Black",
+   "swatch": "#141414",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/images/spinset360/Pearl-bluish-black_v1/2025.05.30_14.38.18_Alto_360_BluishBlack_PathTracer_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath on prod-nexa.marutisuzuki.com); full-size PNG with alpha from the spinset folder on prod-nexa.marutisuzuki.com, frame 05 (the page's default 360 frame) for every colour. The site's own render is framed tight: the antenna tip reaches the top edge and the bottom of the front tyre touches the bottom edge of the 1920x1080 frame (same on the Scene7 copy). Body is otherwise fully in frame."
+}

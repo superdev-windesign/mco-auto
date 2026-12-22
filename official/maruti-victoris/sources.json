@@ -1,0 +1,72 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.marutisuzuki.com/arena/victoris",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "eternal-blue-with-bluish-black.webp",
+   "name": "Eternal Blue",
+   "roof": "Bluish Black",
+   "swatch": "#24475b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/blue-with-black/saber_360_V4_blue_dt_00005.png"
+  },
+  {
+   "file": "splendid-silver-with-bluish-black.webp",
+   "name": "Splendid Silver",
+   "roof": "Bluish Black",
+   "swatch": "#ededf2",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/silver-with-black/saber_360_V4_silver_dt_00005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#737373",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/silver/saber_360_V4_silver_00005.png"
+  },
+  {
+   "file": "sizzling-red-with-bluish-black.webp",
+   "name": "Sizzling Red",
+   "roof": "Bluish Black",
+   "swatch": "#a10000",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/red-with-black/saber_360_V4_red_dt_00005.png"
+  },
+  {
+   "file": "sizzling-red.webp",
+   "name": "Sizzling Red",
+   "swatch": "#a10000",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/red/saber_360_V4_red_00005.png"
+  },
+  {
+   "file": "mystic-green.webp",
+   "name": "Mystic Green",
+   "swatch": "#233b47",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/green/saber_360_V4_green_00005.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#141414",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/black/saber_360_V4_black_00005.png"
+  },
+  {
+   "file": "pearl-arctic-white.webp",
+   "name": "Pearl Arctic White",
+   "swatch": "#f3f3f3",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/white/saber_360_V4_white_00005.png"
+  },
+  {
+   "file": "magma-grey.webp",
+   "name": "Magma Grey",
+   "swatch": "#2b2c31",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/grey/saber_360_V4_grey_00005.png"
+  },
+  {
+   "file": "eternal-blue.webp",
+   "name": "Eternal Blue",
+   "swatch": "#24475b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/saber/images/spinset/blue/saber_360_V4_blue_00005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath on prod-nexa.marutisuzuki.com); full-size PNG with alpha from the spinset folder on prod-nexa.marutisuzuki.com, frame 05 (the page's default 360 frame) for every colour. Dual-tone names on the site read '<colour> With Bluish Black Roof'; the roof hex order in the feed is inconsistent, so swatch = the lighter (body) hex. Renders are 1280x720, the size the site serves."
+}

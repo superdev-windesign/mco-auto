@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://ev.tata.cars/harrier/ev/overview.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nainital-nocturne-with-black.webp",
+   "name": "Nainital Nocturne",
+   "roof": "Black",
+   "swatch": "#0f222d",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/nainitalnocturn-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#808484",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/puregrey-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#ffffff",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/prestinewhite-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "empowered-oxide-with-black.webp",
+   "name": "Empowered Oxide",
+   "roof": "Black",
+   "swatch": "#a5a8aa",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/empoweredoxide-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "seaweed-green-with-black.webp",
+   "name": "Seaweed Green",
+   "roof": "Black",
+   "swatch": "#4f5634",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/SeaweedGreen-0-1?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Harrier.ev colour picker / 360 viewer, frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648 PNG with alpha). All site labels end in 'with Dual Tone'; roof = the site's second swatch hex (#000000, Black). Swatch = the site's body hex."
+}

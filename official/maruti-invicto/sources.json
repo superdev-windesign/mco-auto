@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.nexaexperience.com/invicto",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "magnificent-black.webp",
+   "name": "Magnificent Black",
+   "swatch": "#000000",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/invicto/360_view_images/magnificent-black/2025.03.13_06.19.29_Invicto_360_Black_PathTracer_0005.png"
+  },
+  {
+   "file": "nexa-blue-celestial.webp",
+   "name": "NEXA Blue (Celestial)",
+   "swatch": "#163472",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/invicto/360_view_images/nexa-blue-celestial/2025.03.13_06.28.14_Invicto_360_Blue_PathTracer_0005.png"
+  },
+  {
+   "file": "stellar-bronze.webp",
+   "name": "Stellar Bronze",
+   "swatch": "#beb2a6",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/invicto/360_view_images/stellar-bronze/2025.03.13_06.36.56_Invicto_360_Bronze_PathTracer_0005.png"
+  },
+  {
+   "file": "majestic-silver.webp",
+   "name": "Majestic Silver",
+   "swatch": "#cdd3e0",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/invicto/360_view_images/majestic-silver/2025.03.13_06.45.42_Invicto_360_Silver_PathTracer_0005.png"
+  },
+  {
+   "file": "mystic-white.webp",
+   "name": "Mystic White",
+   "swatch": "#e5e4e2",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/invicto/360_view_images/mystic-white/2025.03.13_06.54.28_Invicto_360_White_PathTracer_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath on prod-nexa.marutisuzuki.com); full-size PNG with alpha from the spinset folder on prod-nexa.marutisuzuki.com, frame 05 (the page's default 360 frame) for every colour. Page nexaexperience.com/invicto (360 block from /fragments/invicto/invicto-360-view). All 5 site colours have renders."
+}

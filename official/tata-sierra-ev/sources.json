@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://ev.tata.cars/sierra/ev.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "rishikesh-rapids.webp",
+   "name": "Rishikesh Rapids",
+   "swatch": "#637576",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/RishikeshRapid-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "andaman-adventure.webp",
+   "name": "Andaman Adventure",
+   "swatch": "#ed9f01",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/AndamanAdventure-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white.webp",
+   "name": "Pristine White",
+   "swatch": "#e8eae2",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PrestineWhite-0-6?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey.webp",
+   "name": "Pure Grey",
+   "swatch": "#818585",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PureGrey-0-4?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "bengal-rouge.webp",
+   "name": "Bengal Rouge",
+   "swatch": "#6b0000",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/BengalRouge-0-1?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "coorg-clouds.webp",
+   "name": "Coorg Clouds",
+   "swatch": "#9ea1a1",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/CoorgCloud-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "nainital-nocturne.webp",
+   "name": "Nainital Nocturne",
+   "swatch": "#0f222d",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/NainitalNoctum-0?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Sierra.ev colour picker / 360 viewer, frame 0 for every colour, Scene7 native size (918x648 PNG with alpha). Site labels have no roof colour, so all are treated as single-tone, though the renders show a contrast roof."
+}

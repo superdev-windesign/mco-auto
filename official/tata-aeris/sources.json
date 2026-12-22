@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/aeris/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "dandeli-drizzle-with-black.webp",
+   "name": "Dandeli Drizzle",
+   "roof": "Black",
+   "swatch": "#6f7182",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/DandeliDrizzle-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "nitro-crimson-with-black.webp",
+   "name": "Nitro Crimson",
+   "roof": "Black",
+   "swatch": "#5c121e",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/NitroCrimson-0-6?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#dcdddf",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PristineWhite-0-5?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "dune-glow-with-black.webp",
+   "name": "Dune Glow",
+   "roof": "Black",
+   "swatch": "#d8caba",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/DuneGlow-0-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "daytona-grey-with-black.webp",
+   "name": "Daytona Grey",
+   "roof": "Black",
+   "swatch": "#38393b",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/DaytonaGrey-0-25?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#808484",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PureGrey-0-9?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Aeris colour picker / 360 viewer on tata.cars/aeris/ice.html, frame 0 for every colour, Scene7 native size (918x648 PNG with alpha). All site labels end in 'with Dual Tone'; roof = second swatch hex (#000000, Black). The render file for Pure Grey looks blue-grey; it is the site's own image."
+}
