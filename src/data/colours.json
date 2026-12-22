@@ -771,7 +771,6 @@
       {"file": "everest-white", "name": "Everest White", "hex": "#f0f0f0"},
       {"file": "stealth-black", "name": "Stealth Black", "hex": "#2a2827"},
       {"file": "deep-forest", "name": "Deep Forest", "hex": "#53574d"},
-      {"file": "desert-myst", "name": "Desert Myst", "hex": "#d3ccc3"},
       {"file": "ruby-velvet", "name": "Ruby Velvet", "hex": "#431c1e"},
       {"file": "oceanic-blue", "name": "Oceanic Blue", "hex": "#2e3e4e"},
       {"file": "blu-velluto", "name": "Blu Velluto", "hex": "#3a4c5f"},
@@ -807,7 +806,6 @@
     "colours": [
       {"file": "firestorm-orange", "name": "Firestorm Orange", "hex": "#ed6a53"},
       {"file": "stealth-black", "name": "Stealth Black", "hex": "#2a2827"},
-      {"file": "desert-myst", "name": "Desert Myst", "hex": "#c6c0ba"},
       {"file": "deep-forest", "name": "Deep Forest", "hex": "#68695c"},
       {"file": "tango-red", "name": "Tango Red", "hex": "#cf293a"},
       {"file": "ruby-velvet", "name": "Ruby Velvet", "hex": "#763e40"},
@@ -923,6 +921,426 @@
       {"file": "sparkling-black-crystal-shine", "name": "Sparkling Black Crystal Shine", "hex": "#27272a"},
       {"file": "super-white", "name": "Super White", "hex": "#dbdde2"},
       {"file": "attitude-black", "name": "Attitude Black", "hex": "#28282c"}
+    ]
+  },
+  "maruti-alto-k10": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "metallic-sizzling-red", "name": "Metallic Sizzling Red", "hex": "#a10000"},
+      {"file": "metallic-silky-silver", "name": "Metallic Silky Silver", "hex": "#737373"},
+      {"file": "metallic-granite-grey", "name": "Metallic Granite Grey", "hex": "#222526"},
+      {"file": "premium-earth-gold", "name": "Premium Earth Gold", "hex": "#976c2d"},
+      {"file": "metallic-speedy-blue", "name": "Metallic Speedy Blue", "hex": "#1f47c2"},
+      {"file": "solid-white", "name": "Solid White", "hex": "#b7b7b7"},
+      {"file": "pearl-bluish-black", "name": "Pearl Bluish Black", "hex": "#141414"}
+    ]
+  },
+  "maruti-celerio": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "metallic-speedy-blue", "name": "Metallic Speedy Blue", "hex": "#1f47c2"},
+      {"file": "metallic-glistening-grey", "name": "Metallic Glistening Grey", "hex": "#4a4a4a"},
+      {"file": "pearl-arctic-white", "name": "Pearl Arctic White", "hex": "#f3f3f3"},
+      {"file": "metallic-silky-silver", "name": "Metallic Silky Silver", "hex": "#737373"},
+      {"file": "solid-fire-red", "name": "Solid Fire Red", "hex": "#8e0d0f"},
+      {"file": "pearl-caffeine-brown", "name": "Pearl Caffeine Brown", "hex": "#28201d"},
+      {"file": "pearl-bluish-black", "name": "Pearl Bluish Black", "hex": "#141414"}
+    ]
+  },
+  "maruti-eeco": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "metallic-brisk-blue", "name": "Metallic Brisk Blue", "hex": "#0d6dc3"},
+      {"file": "bluish-black", "name": "Bluish Black", "hex": "#141414"},
+      {"file": "metallic-glistening-grey", "name": "Metallic Glistening Grey", "hex": "#4a4a4a"},
+      {"file": "solid-white", "name": "Solid White", "hex": "#b7b7b7"},
+      {"file": "metallic-silky-silver", "name": "Metallic Silky Silver", "hex": "#737373"}
+    ]
+  },
+  "maruti-invicto": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "nexa-blue", "name": "NEXA Blue", "hex": "#163472"},
+      {"file": "magnificent-black", "name": "Magnificent Black", "hex": "#000000"},
+      {"file": "stellar-bronze", "name": "Stellar Bronze", "hex": "#beb2a6"},
+      {"file": "majestic-silver", "name": "Majestic Silver", "hex": "#cdd3e0"},
+      {"file": "mystic-white", "name": "Mystic White", "hex": "#e5e4e2"}
+    ]
+  },
+  "maruti-s-presso": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "solid-sizzle-orange", "name": "Solid Sizzle Orange", "hex": "#a83c0f"},
+      {"file": "pearl-starry-blue", "name": "Pearl Starry Blue", "hex": "#114887"},
+      {"file": "solid-white", "name": "Solid White", "hex": "#b7b7b7"},
+      {"file": "solid-fire-red", "name": "Solid Fire Red", "hex": "#8e0d0f"},
+      {"file": "metallic-granite-grey", "name": "Metallic Granite Grey", "hex": "#222526"},
+      {"file": "metallic-silky-silver", "name": "Metallic Silky Silver", "hex": "#737373"},
+      {"file": "bluish-black", "name": "Bluish Black", "hex": "#141414"}
+    ]
+  },
+  "maruti-victoris": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "eternal-blue-with-bluish-black-roof", "name": "Eternal Blue with bluish black roof", "hex": "#24475b", "roof": "#17191d"},
+      {"file": "splendid-silver", "name": "Splendid Silver", "hex": "#737373"},
+      {"file": "sizzling-red", "name": "Sizzling Red", "hex": "#a10000"},
+      {"file": "mystic-green", "name": "Mystic Green", "hex": "#233b47"},
+      {"file": "bluish-black", "name": "Bluish Black", "hex": "#141414"},
+      {"file": "pearl-arctic-white", "name": "Pearl Arctic White", "hex": "#f3f3f3"},
+      {"file": "magma-grey", "name": "Magma Grey", "hex": "#2b2c31"},
+      {"file": "eternal-blue", "name": "Eternal Blue", "hex": "#24475b"},
+      {"file": "splendid-silver-with-bluish-black-roof", "name": "Splendid Silver with bluish black roof", "hex": "#737373", "roof": "#17191d"},
+      {"file": "sizzling-red-with-bluish-black-roof", "name": "Sizzling Red with bluish black roof", "hex": "#a10000", "roof": "#17191d"}
+    ]
+  },
+  "maruti-xl6": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "opulent-red", "name": "Opulent Red", "hex": "#ac0f0f"},
+      {"file": "nexa-blue", "name": "NEXA Blue", "hex": "#163472"},
+      {"file": "brave-khaki", "name": "Brave Khaki", "hex": "#57490a"},
+      {"file": "grandeur-grey", "name": "Grandeur Grey", "hex": "#464848"},
+      {"file": "splendid-silver", "name": "Splendid Silver", "hex": "#b6babd"},
+      {"file": "arctic-white", "name": "Arctic White", "hex": "#f9f9f9"},
+      {"file": "bluish-black", "name": "Bluish Black", "hex": "#040720"},
+      {"file": "opulent-red-with-midnight-black-roof", "name": "Opulent Red with midnight black roof", "hex": "#ac0f0f", "roof": "#17191d"},
+      {"file": "brave-khaki-with-midnight-black-roof", "name": "Brave Khaki with midnight black roof", "hex": "#57490a", "roof": "#17191d"},
+      {"file": "splendid-silver-with-midnight-black-roof", "name": "Splendid Silver with midnight black roof", "hex": "#b6babd", "roof": "#17191d"}
+    ]
+  },
+  "tata-aeris": {
+    "credit": "Image: Tata Motors",
+    "licence": "Manufacturer image, rights with Tata Motors",
+    "colours": [
+      {"file": "dandeli-drizzle-with-black-roof", "name": "Dandeli Drizzle with black roof", "hex": "#6f7182", "roof": "#17191d"},
+      {"file": "nitro-crimson-with-black-roof", "name": "Nitro Crimson with black roof", "hex": "#5c121e", "roof": "#17191d"},
+      {"file": "pristine-white-with-black-roof", "name": "Pristine White with black roof", "hex": "#dcdddf", "roof": "#17191d"},
+      {"file": "dune-glow-with-black-roof", "name": "Dune Glow with black roof", "hex": "#d8caba", "roof": "#17191d"},
+      {"file": "daytona-grey-with-black-roof", "name": "Daytona Grey with black roof", "hex": "#38393b", "roof": "#17191d"},
+      {"file": "pure-grey-with-black-roof", "name": "Pure Grey with black roof", "hex": "#808484", "roof": "#17191d"}
+    ]
+  },
+  "tata-harrier-ev": {
+    "credit": "Image: Tata Motors",
+    "licence": "Manufacturer image, rights with Tata Motors",
+    "colours": [
+      {"file": "empowered-oxide-with-black-roof", "name": "Empowered Oxide with black roof", "hex": "#a5a8aa", "roof": "#17191d"},
+      {"file": "nainital-nocturne-with-black-roof", "name": "Nainital Nocturne with black roof", "hex": "#0f222d", "roof": "#17191d"},
+      {"file": "pure-grey-with-black-roof", "name": "Pure Grey with black roof", "hex": "#808484", "roof": "#17191d"},
+      {"file": "pristine-white-with-black-roof", "name": "Pristine White with black roof", "hex": "#ffffff", "roof": "#17191d"},
+      {"file": "seaweed-green-with-black-roof", "name": "Seaweed Green with black roof", "hex": "#4f5634", "roof": "#17191d"}
+    ]
+  },
+  "tata-sierra-ev": {
+    "credit": "Image: Tata Motors",
+    "licence": "Manufacturer image, rights with Tata Motors",
+    "colours": [
+      {"file": "bengal-rouge", "name": "Bengal Rouge", "hex": "#6b0000"},
+      {"file": "rishikesh-rapids", "name": "Rishikesh Rapids", "hex": "#637576"},
+      {"file": "andaman-adventure", "name": "Andaman Adventure", "hex": "#ed9f01"},
+      {"file": "pristine-white", "name": "Pristine White", "hex": "#e8eae2"},
+      {"file": "pure-grey", "name": "Pure Grey", "hex": "#818585"},
+      {"file": "coorg-clouds", "name": "Coorg Clouds", "hex": "#9ea1a1"},
+      {"file": "nainital-nocturne", "name": "Nainital Nocturne", "hex": "#0f222d"}
+    ]
+  },
+  "mahindra-xev-9s": {
+    "credit": "Image: Mahindra",
+    "licence": "Manufacturer image, rights with Mahindra",
+    "colours": [
+      {"file": "everest-white", "name": "Everest White", "hex": "#eceeef"},
+      {"file": "ruby-velvet", "name": "Ruby Velvet", "hex": "#2d0406"},
+      {"file": "nebula-blue", "name": "Nebula Blue", "hex": "#07132a"},
+      {"file": "midnight-black", "name": "Midnight Black", "hex": "#171f3c"},
+      {"file": "stealth-black", "name": "Stealth Black", "hex": "#060505"}
+    ]
+  },
+  "mahindra-scorpio-classic": {
+    "credit": "Image: Mahindra",
+    "licence": "Manufacturer image, rights with Mahindra",
+    "colours": [
+      {"file": "galaxy-grey", "name": "Galaxy Grey", "hex": "#575a63"},
+      {"file": "everest-white", "name": "Everest White", "hex": "#eceeef"},
+      {"file": "stealth-black", "name": "Stealth Black", "hex": "#060505"}
+    ]
+  },
+  "mahindra-bolero-neo": {
+    "credit": "Image: Mahindra",
+    "licence": "Manufacturer image, rights with Mahindra",
+    "colours": [
+      {"file": "jeans-blue", "name": "Jeans Blue", "hex": "#071f35"},
+      {"file": "stealth-black", "name": "Stealth Black", "hex": "#060505"},
+      {"file": "diamond-white", "name": "Diamond White", "hex": "#e3dfd0"},
+      {"file": "jeans-blue-with-stealth-black-roof", "name": "Jeans Blue with stealth black roof", "hex": "#071f35", "roof": "#17191d"},
+      {"file": "everest-white-with-black-roof", "name": "Everest White with black roof", "hex": "#e3e5e5", "roof": "#17191d"}
+    ]
+  },
+  "mahindra-bolero-neo-plus": {
+    "credit": "Image: Mahindra",
+    "licence": "Manufacturer image, rights with Mahindra",
+    "colours": [
+      {"file": "dsat-silver", "name": "DSAT Silver", "hex": "#4e4e51"},
+      {"file": "diamond-white", "name": "Diamond White", "hex": "#e3dfd0"},
+      {"file": "napoli-black", "name": "Napoli Black", "hex": "#242424"}
+    ]
+  },
+  "mahindra-xuv-3xo-ev": {
+    "credit": "Image: Mahindra",
+    "licence": "Manufacturer image, rights with Mahindra",
+    "colours": [
+      {"file": "tango-red", "name": "Tango Red", "hex": "#970211"},
+      {"file": "deep-forest", "name": "Deep Forest", "hex": "#282d22"},
+      {"file": "galaxy-grey", "name": "Galaxy Grey", "hex": "#575a63"},
+      {"file": "nebula-blue", "name": "Nebula Blue", "hex": "#07132a"},
+      {"file": "everest-white", "name": "Everest White", "hex": "#eceeef"},
+      {"file": "stealth-black", "name": "Stealth Black", "hex": "#060505"}
+    ]
+  },
+  "mahindra-xuv400": {
+    "credit": "Image: Mahindra",
+    "licence": "Manufacturer image, rights with Mahindra",
+    "colours": [
+      {"file": "arctic-blue-with-copper-roof", "name": "Arctic Blue with copper roof", "hex": "#9cb4c4", "roof": "#8a5a41"},
+      {"file": "everest-white", "name": "Everest White", "hex": "#e0e0e0"},
+      {"file": "galaxy-grey", "name": "Galaxy Grey", "hex": "#6c6b6f"},
+      {"file": "arctic-blue", "name": "Arctic Blue", "hex": "#9cb4c4"},
+      {"file": "stealth-black", "name": "Stealth Black", "hex": "#2a2a29"},
+      {"file": "nebula-blue", "name": "Nebula Blue", "hex": "#305b75"},
+      {"file": "everest-white-with-copper-roof", "name": "Everest White with copper roof", "hex": "#e0e0e0", "roof": "#8a5a41"},
+      {"file": "galaxy-grey-with-copper-roof", "name": "Galaxy Grey with copper roof", "hex": "#6c6b6f", "roof": "#8a5a41"},
+      {"file": "stealth-black-with-copper-roof", "name": "Stealth Black with copper roof", "hex": "#2a2a29", "roof": "#8a5a41"},
+      {"file": "nebula-blue-with-copper-roof", "name": "Nebula Blue with copper roof", "hex": "#305b75", "roof": "#8a5a41"}
+    ]
+  },
+  "mg-hector-tomahawk-ev": {
+    "credit": "Image: MG",
+    "licence": "Manufacturer image, rights with MG",
+    "colours": [
+      {"file": "celadon-blue", "name": "Celadon Blue", "hex": "#042343"},
+      {"file": "khaki-green", "name": "Khaki Green", "hex": "#7f927f"},
+      {"file": "aurora-silver", "name": "Aurora Silver", "hex": "#d1d1db"},
+      {"file": "pearl-white", "name": "Pearl White", "hex": "#e3e8e5"},
+      {"file": "shadow-gold", "name": "Shadow Gold", "hex": "#aca7a0"},
+      {"file": "starry-black", "name": "Starry Black", "hex": "#242020"},
+      {"file": "khaki-green-with-starry-black-roof", "name": "Khaki Green with starry black roof", "hex": "#7f927f", "roof": "#17191d"},
+      {"file": "shadow-gold-with-starry-black-roof", "name": "Shadow Gold with starry black roof", "hex": "#aca7a0", "roof": "#17191d"}
+    ]
+  },
+  "mg-hector-tomahawk-phev": {
+    "credit": "Image: MG",
+    "licence": "Manufacturer image, rights with MG",
+    "colours": [
+      {"file": "turquoise-green", "name": "Turquoise Green", "hex": "#2f444d"},
+      {"file": "aurora-silver", "name": "Aurora Silver", "hex": "#d1d1db"},
+      {"file": "celadon-blue", "name": "Celadon Blue", "hex": "#042343"},
+      {"file": "pearl-white", "name": "Pearl White", "hex": "#e3e8e5"},
+      {"file": "shadow-gold", "name": "Shadow Gold", "hex": "#aca7a0"},
+      {"file": "starry-black", "name": "Starry Black", "hex": "#242020"},
+      {"file": "turquoise-green-with-pearl-white-roof", "name": "Turquoise Green with pearl white roof", "hex": "#2f444d", "roof": "#eef0f2"}
+    ]
+  },
+  "mg-astor": {
+    "credit": "Image: MG",
+    "licence": "Manufacturer image, rights with MG",
+    "colours": [
+      {"file": "glaze-red", "name": "Glaze Red", "hex": "#b82a3c"},
+      {"file": "havana-grey", "name": "Havana Grey", "hex": "#6f6f6f"},
+      {"file": "aurora-silver", "name": "Aurora Silver", "hex": "#919299"},
+      {"file": "candy-white", "name": "Candy White", "hex": "#eceeef"},
+      {"file": "starry-black", "name": "Starry Black", "hex": "#343434"},
+      {"file": "candy-white-with-black-roof", "name": "Candy White with black roof", "hex": "#eceeef", "roof": "#17191d"}
+    ]
+  },
+  "mg-m9": {
+    "credit": "Image: MG",
+    "licence": "Manufacturer image, rights with MG",
+    "colours": [
+      {"file": "metal-black", "name": "Metal Black", "hex": "#121212"},
+      {"file": "pearl-white-with-black-roof", "name": "Pearl White with black roof", "hex": "#e8e8e8", "roof": "#17191d"},
+      {"file": "concrete-grey-with-black-roof", "name": "Concrete Grey with black roof", "hex": "#b2b1b4", "roof": "#17191d"}
+    ]
+  },
+  "mg-cyberster": {
+    "credit": "Image: MG",
+    "licence": "Manufacturer image, rights with MG",
+    "colours": [
+      {"file": "nuclear-yellow-with-black-roof", "name": "Nuclear Yellow with black roof", "hex": "#f8c55d", "roof": "#17191d"},
+      {"file": "flare-red-with-black-roof", "name": "Flare Red with black roof", "hex": "#cf392f", "roof": "#17191d"},
+      {"file": "andes-grey-with-red-roof", "name": "Andes Grey with red roof", "hex": "#8c9599", "roof": "#a5122f"},
+      {"file": "modern-beige-with-red-roof", "name": "Modern Beige with red roof", "hex": "#ddd6c8", "roof": "#a5122f"}
+    ]
+  },
+  "toyota-taisor": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "lucent-orange", "name": "Lucent Orange", "hex": "#de5133"},
+      {"file": "cafe-white", "name": "Cafe White", "hex": "#eceeef"},
+      {"file": "enticing-silver", "name": "Enticing Silver", "hex": "#bbbbbb"},
+      {"file": "gaming-grey", "name": "Gaming Grey", "hex": "#787574"},
+      {"file": "sportin-red", "name": "Sportin Red", "hex": "#c9566d"},
+      {"file": "bluish-black", "name": "Bluish Black", "hex": "#1f232a"},
+      {"file": "sportin-red-with-midnight-black-roof", "name": "Sportin Red with midnight black roof", "hex": "#c9566d", "roof": "#17191d"},
+      {"file": "enticing-silver-with-midnight-black-roof", "name": "Enticing Silver with midnight black roof", "hex": "#bbbbbb", "roof": "#17191d"},
+      {"file": "cafe-white-with-midnight-black-roof", "name": "Cafe White with midnight black roof", "hex": "#eceeef", "roof": "#17191d"}
+    ]
+  },
+  "toyota-rumion": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "spunky-blue", "name": "Spunky Blue", "hex": "#2a3380"},
+      {"file": "rustic-brown", "name": "Rustic Brown", "hex": "#4a3423"},
+      {"file": "iconic-grey", "name": "Iconic Grey", "hex": "#2d2d30"},
+      {"file": "cafe-white", "name": "Cafe White", "hex": "#eceeef"},
+      {"file": "enticing-silver", "name": "Enticing Silver", "hex": "#646569"}
+    ]
+  },
+  "toyota-urban-cruiser-ebella": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "land-breeze-green-with-black-roof", "name": "Land Breeze Green with black roof", "hex": "#494c3d", "roof": "#17191d"},
+      {"file": "cafe-white", "name": "Cafe White", "hex": "#eceeef"},
+      {"file": "bluish-black", "name": "Bluish Black", "hex": "#262930"},
+      {"file": "gaming-grey", "name": "Gaming Grey", "hex": "#4f4f4f"},
+      {"file": "enticing-silver", "name": "Enticing Silver", "hex": "#85878b"},
+      {"file": "sportin-red", "name": "Sportin Red", "hex": "#9c2b3d"},
+      {"file": "cafe-white-with-black-roof", "name": "Cafe White with black roof", "hex": "#eceeef", "roof": "#17191d"},
+      {"file": "sportin-red-with-black-roof", "name": "Sportin Red with black roof", "hex": "#9c2b3d", "roof": "#17191d"},
+      {"file": "enticing-silver-with-black-roof", "name": "Enticing Silver with black roof", "hex": "#85878b", "roof": "#17191d"}
+    ]
+  },
+  "toyota-innova-crysta": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "avant-garde-bronze-metallic", "name": "Avant-Garde Bronze Metallic", "hex": "#67645b"},
+      {"file": "platinum-white-pearl", "name": "Platinum White Pearl", "hex": "#eceeef"},
+      {"file": "super-white", "name": "Super White", "hex": "#eceeef"},
+      {"file": "attitude-black-mica", "name": "Attitude Black Mica", "hex": "#29282a"}
+    ]
+  },
+  "toyota-camry": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "emotional-red", "name": "Emotional Red", "hex": "#a95757"},
+      {"file": "attitude-black", "name": "Attitude Black", "hex": "#2a2a2a"},
+      {"file": "cement-grey", "name": "Cement Grey", "hex": "#535758"},
+      {"file": "dark-blue", "name": "Dark Blue", "hex": "#4c515d"},
+      {"file": "platinum-white", "name": "Platinum White", "hex": "#eceeef"},
+      {"file": "precious-metal", "name": "Precious Metal", "hex": "#444a4b"}
+    ]
+  },
+  "toyota-vellfire": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "platinum-white-pearl", "name": "Platinum White Pearl", "hex": "#eceeef"},
+      {"file": "black", "name": "Black", "hex": "#303030"},
+      {"file": "precious-metal", "name": "Precious Metal", "hex": "#a4a5aa"}
+    ]
+  },
+  "toyota-land-cruiser-300": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "attitude-black", "name": "Attitude Black", "hex": "#282a2a"},
+      {"file": "precious-white-pearl", "name": "Precious White Pearl", "hex": "#dadee0"}
+    ]
+  },
+  "toyota-hilux": {
+    "credit": "Image: Toyota",
+    "licence": "Manufacturer image, rights with Toyota",
+    "colours": [
+      {"file": "sulphur-metallic", "name": "Sulphur Metallic", "hex": "#ddb614"},
+      {"file": "emotional-red", "name": "Emotional Red", "hex": "#952025"},
+      {"file": "platinum-pearl-white-metallic", "name": "Platinum Pearl White Metallic", "hex": "#eceeef"},
+      {"file": "ash", "name": "Ash", "hex": "#97989a"},
+      {"file": "super-white", "name": "Super White", "hex": "#ffffff"},
+      {"file": "attitude-black", "name": "Attitude Black", "hex": "#000000"}
+    ]
+  },
+  "honda-zr-v": {
+    "credit": "Image: Honda Cars India",
+    "licence": "Manufacturer image, rights with Honda",
+    "colours": [
+      {"file": "platinum-white-pearl", "name": "Platinum White Pearl", "hex": "#eceeef"},
+      {"file": "twilight-mist-black-pearl", "name": "Twilight Mist Black Pearl", "hex": "#171721"},
+      {"file": "crystal-black-pearl", "name": "Crystal Black Pearl", "hex": "#16181b"},
+      {"file": "meteoroid-grey-metallic", "name": "Meteoroid Grey Metallic", "hex": "#363b3f"}
+    ]
+  },
+  "honda-amaze-2nd-gen": {
+    "credit": "Image: Honda Cars India",
+    "licence": "Manufacturer image, rights with Honda",
+    "colours": [
+      {"file": "radiant-red-metallic", "name": "Radiant Red Metallic", "hex": "#cb173e"},
+      {"file": "platinum-white-pearl", "name": "Platinum White Pearl", "hex": "#eceeef"},
+      {"file": "lunar-silver-metallic", "name": "Lunar Silver Metallic", "hex": "#b3bdc4"},
+      {"file": "meteoroid-grey-metallic", "name": "Meteoroid Grey Metallic", "hex": "#606b75"},
+      {"file": "golden-brown-metallic", "name": "Golden Brown Metallic", "hex": "#635f5b"}
+    ]
+  },
+  "byd-emax-7": {
+    "credit": "Image: BYD",
+    "licence": "Manufacturer image, rights with BYD",
+    "colours": [
+      {"file": "quartz-blue", "name": "Quartz Blue", "hex": "#273651"},
+      {"file": "cosmos-black", "name": "Cosmos Black", "hex": "#1c1f22"},
+      {"file": "crystal-white", "name": "Crystal White", "hex": "#eceeef"},
+      {"file": "harbour-grey", "name": "Harbour Grey", "hex": "#57595b"}
+    ]
+  },
+  "byd-seal": {
+    "credit": "Image: BYD",
+    "licence": "Manufacturer image, rights with BYD",
+    "colours": [
+      {"file": "atlantis-gray", "name": "Atlantis Gray", "hex": "#273651"},
+      {"file": "cosmos-black", "name": "Cosmos Black", "hex": "#1c1f22"},
+      {"file": "aurora-white", "name": "Aurora White", "hex": "#eceeef"},
+      {"file": "shark-gray", "name": "Shark Gray", "hex": "#57595b"}
+    ]
+  },
+  "byd-sealion-7": {
+    "credit": "Image: BYD",
+    "licence": "Manufacturer image, rights with BYD",
+    "colours": [
+      {"file": "atlantis-gray", "name": "Atlantis Gray", "hex": "#273651"},
+      {"file": "cosmos-black", "name": "Cosmos Black", "hex": "#1c1f22"},
+      {"file": "aurora-white", "name": "Aurora White", "hex": "#eceeef"},
+      {"file": "shark-gray", "name": "Shark Gray", "hex": "#57595b"}
+    ]
+  },
+  "jeep-wrangler": {
+    "credit": "Image: Jeep",
+    "licence": "Manufacturer image, rights with Jeep",
+    "colours": [
+      {"file": "firecracker-red", "name": "Firecracker Red", "hex": "#9a1c1d"},
+      {"file": "black", "name": "Black", "hex": "#282828"},
+      {"file": "bright-white", "name": "Bright White", "hex": "#eceeef"},
+      {"file": "anvil-clear-coat", "name": "Anvil Clear Coat", "hex": "#686e70"},
+      {"file": "41", "name": "'41", "hex": "#746225"},
+      {"file": "mojito", "name": "Mojito", "hex": "#6eba1e"}
+    ]
+  },
+  "jeep-grand-cherokee": {
+    "credit": "Image: Jeep",
+    "licence": "Manufacturer image, rights with Jeep",
+    "colours": [
+      {"file": "velvet-red", "name": "Velvet Red", "hex": "#7a2738"},
+      {"file": "bright-white", "name": "Bright White", "hex": "#eceeef"},
+      {"file": "diamond-black-crystal", "name": "Diamond Black Crystal", "hex": "#2a2a2a"},
+      {"file": "rocky-mountain", "name": "Rocky Mountain", "hex": "#42403b"}
     ]
   }
 }
