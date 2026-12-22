@@ -1,0 +1,33 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/bolero/BOL.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "swatch": "#060505",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/BOL/hires/B8_Stealth_Black_1366x443.png"
+  },
+  {
+   "file": "diamond-white.webp",
+   "name": "Diamond White",
+   "swatch": "#e3dfd0",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/BOL/hires/B8_Diamond_White_1366x443.png"
+  },
+  {
+   "file": "dsat-silver.webp",
+   "name": "DSAT Silver",
+   "swatch": "#4e4e51",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/BOL/hires/B8_Dsat_Silver_1366x443.png"
+  },
+  {
+   "file": "rockey-beige.webp",
+   "name": "Rockey Beige",
+   "swatch": "#242612",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/BOL/hires/B8_Rockey_Beige_1366x443.png"
+  }
+ ],
+ "notes": "Colour picker renders of the B8 variant from auto.mahindra.com's own CDN, original size, PNG with alpha. Colour names exactly as the site labels them ('DSAT SILVER', 'ROCKEY BEIGE'; Rockey Beige renders as an olive/khaki green). Car faces right (only pose offered)."
+}

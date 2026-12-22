@@ -1,0 +1,54 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://www.mahindraelectricsuv.com/esuv/MXV9.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_EverestWhite_1366x600.png"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_StealthBlack_1366x600.png"
+  },
+  {
+   "file": "deep-forest.webp",
+   "name": "Deep Forest",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_DeepForest_1366x600.png"
+  },
+  {
+   "file": "tango-red.webp",
+   "name": "Tango Red",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_TangoRed_1366x600.png"
+  },
+  {
+   "file": "desert-myst.webp",
+   "name": "Desert Myst",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_DesertMyst_1366x600.png"
+  },
+  {
+   "file": "ruby-velvet.webp",
+   "name": "Ruby Velvet",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_RubyVelvet_1366x600.png"
+  },
+  {
+   "file": "oceanic-blue.webp",
+   "name": "Oceanic Blue",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_OceanicBlue_1366x600.png"
+  },
+  {
+   "file": "blu-velluto.webp",
+   "name": "Blu Velluto",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_OceanicBlue_Matte_1366x600.png"
+  },
+  {
+   "file": "graphite-storm-satin.webp",
+   "name": "Graphite Storm Satin",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9E/hires/Pack4/Pack4_GraphiteStorm_1366x600.png"
+  }
+ ],
+ "notes": "XEV 9e (site now calls it XEV 9e STILUXE) colour renders of Pack Four from mahindraelectricsuv.com's own CDN, original size (1366x600), PNG with alpha, car faces left. The site's variation data only listed the Pack4 large (588x330) image per colour; the 1366x600 hires file with the same name was on the same CDN for every colour. Blu Velluto = file Pack4_OceanicBlue_Matte; Graphite Storm-Satin = file Pack4_GraphiteStorm."
+}

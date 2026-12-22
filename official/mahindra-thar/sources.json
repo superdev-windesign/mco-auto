@@ -1,0 +1,57 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/thar/THRN.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "artemis-silver.webp",
+   "name": "Artemis Silver",
+   "swatch": "#30363f",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_ArtemisSilver_1366x443.png"
+  },
+  {
+   "file": "jeans-blue.webp",
+   "name": "Jeans Blue",
+   "swatch": "#071f35",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_JeansBlue_1366x443.png"
+  },
+  {
+   "file": "tango-red.webp",
+   "name": "Tango Red",
+   "swatch": "#970211",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_TangoRed_1366x443.png"
+  },
+  {
+   "file": "galaxy-grey.webp",
+   "name": "Galaxy Grey",
+   "swatch": "#575a63",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_GalaxyGrey_1366x443.png"
+  },
+  {
+   "file": "battleship-grey.webp",
+   "name": "Battleship Grey",
+   "swatch": "#768390",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_BattleshipGrey_1366x443.png"
+  },
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "swatch": "#cfcdcd",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_EverestWhite_1366x443.png"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "swatch": "#060505",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_StealthBlack_1366x443.png"
+  },
+  {
+   "file": "deep-forest.webp",
+   "name": "Deep Forest",
+   "swatch": "#282d22",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/THRN/hires/ZXT_DeepForest_1366x443.png"
+  }
+ ],
+ "notes": "Thar (3-door, Thar OG on site), colour picker renders of the ZXT variant from auto.mahindra.com's own Salesforce Commerce CDN, original size, PNG with alpha. Car faces right (the only pose offered). Colour list and hex from the site's own colour swatches."
+}

@@ -1,0 +1,69 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://www.mahindraelectricsuv.com/esuv/MBE6.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/Pack_Four/Pack_Four_StealthBlack_1366x600.png"
+  },
+  {
+   "file": "desert-myst.webp",
+   "name": "Desert Myst",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/Pack_Four/Pack_Four_DesertMyst_1366x600.png"
+  },
+  {
+   "file": "deep-forest.webp",
+   "name": "Deep Forest",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/Pack_Four/Pack_Four_DeepForest_1366x600.png"
+  },
+  {
+   "file": "tango-red.webp",
+   "name": "Tango Red",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/Pack_Four/Pack_Four_TangoRed_1366x600.png"
+  },
+  {
+   "file": "ruby-velvet.webp",
+   "name": "Ruby Velvet",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/Pack_Four/Pack_Four_RubyVelvet_1366x600.png"
+  },
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/Pack_Four/Pack_Four_EverestWhite_1366x600.png"
+  },
+  {
+   "file": "firestorm-orange.webp",
+   "name": "Firestorm Orange",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/Pack_Four/Pack_Four_FirestromeOrange_1366x600.png"
+  },
+  {
+   "file": "everest-white-satin.webp",
+   "name": "Everest White Satin",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/FE_Four/FE_Four_EverestWhite_Satin_1366x600.png"
+  },
+  {
+   "file": "stealth-black-satin.webp",
+   "name": "Stealth Black Satin",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/FE_Four/FE_Four_StealthBlack_Satin_1366x600.png"
+  },
+  {
+   "file": "firestorm-orange-satin.webp",
+   "name": "Firestorm Orange Satin",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/FE_Four/FE_Four_FirestromeOrange_Satin_1366x600.png"
+  },
+  {
+   "file": "rosso-impulso.webp",
+   "name": "Rosso Impulso",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/FE_Four/FE_Four_RussoImpulso_Satin_1366x600.png"
+  },
+  {
+   "file": "graphite-storm.webp",
+   "name": "Graphite Storm",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/BE6/hires/LE/LE_GalaxyGrey_1366x600.png"
+  }
+ ],
+ "notes": "BE 6 colour picker renders from mahindraelectricsuv.com's own Salesforce Commerce CDN, original size (1366x600), PNG with alpha, car faces left. Regular colours are the Pack Four render; the satin colours (Everest White Satin, Stealth Black Satin, Firestorm Orange Satin, Rosso Impulso) are the BE 6 Formula E (FE Four) render with darker wheels and FE badging; Graphite Storm is the Launch Edition render (file named LE_GalaxyGrey, site label GRAPHITE STORM) and its variants were not selectable on the site on 2026-12-22. The site's satin label reads 'FIRESTORM ORANGE-SAT'."
+}

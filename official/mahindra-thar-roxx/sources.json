@@ -1,0 +1,57 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "deep-forest.webp",
+   "name": "Deep Forest",
+   "swatch": "#282d22",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7L_DeepForest_1366x443.png"
+  },
+  {
+   "file": "burnt-sienna.webp",
+   "name": "Burnt Sienna",
+   "swatch": "#45241a",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7L_BurntSienna_1366x443.png"
+  },
+  {
+   "file": "nebula-blue.webp",
+   "name": "Nebula Blue",
+   "swatch": "#07132a",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7L_NebulaBlue_1366x443.png"
+  },
+  {
+   "file": "battleship-grey.webp",
+   "name": "Battleship Grey",
+   "swatch": "#768390",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7L_BattleshipGrey_1366x443.png"
+  },
+  {
+   "file": "tango-red.webp",
+   "name": "Tango Red",
+   "swatch": "#c20d0e",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7L_TangoRed_1366x443.png"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "swatch": "#060505",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7L_StealthBlack_1366x443.png"
+  },
+  {
+   "file": "citrine-yellow.webp",
+   "name": "Citrine Yellow",
+   "swatch": "#baa21b",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7_StarEdn_1366x443_CitrineYellow.png"
+  },
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "swatch": "#cfcdcd",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/TH5D/hires/AX7L_EverestWhite_1366x443.png"
+  }
+ ],
+ "notes": "Colour picker renders (AX7L; Citrine Yellow only exists as the Star Edition render) from auto.mahindra.com's own CDN, original size, PNG with alpha. Every colour comes with the black roof the site shows (site codes end in MBK), so names are kept single like the site. Stealth Black appears twice in the site's list (two codes) with one render; saved once. Car faces right (only pose offered)."
+}

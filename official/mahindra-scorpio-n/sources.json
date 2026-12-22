@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/scorpio-n/SCN.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "oceanic.webp",
+   "name": "Oceanic",
+   "swatch": "#062943",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCN/hires/Z8L/Z8L_Oceanic_1366x443.png"
+  },
+  {
+   "file": "deep-forest.webp",
+   "name": "Deep Forest",
+   "swatch": "#282d22",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCN/hires/Z8L/Z8L_DeepForest_1366x443.png"
+  },
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "swatch": "#bab9b9",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCN/hires/Z8L/Z8L_EverestWhite_1366x443.png"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "swatch": "#060505",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCN/hires/Z8L/Z8L_StealthBlack_1366x443.png"
+  },
+  {
+   "file": "galaxy-grey.webp",
+   "name": "Galaxy Grey",
+   "swatch": "#575a63",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCN/hires/Z8L/Z8L_GalaxyGrey_1366x443.png"
+  }
+ ],
+ "notes": "Colour picker renders of the Z8L variant from auto.mahindra.com's own CDN, original size, PNG with alpha. The site's own swatch list has 5 colours. Car faces right (only pose offered)."
+}

@@ -1,0 +1,111 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "dune-beige.webp",
+   "name": "Dune Beige",
+   "swatch": "#907b61",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX5L_DuneBeige_1366x443.png"
+  },
+  {
+   "file": "deep-forest.webp",
+   "name": "Deep Forest",
+   "swatch": "#282d22",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX5L_DeepForest_1366x443.png"
+  },
+  {
+   "file": "citrine-yellow.webp",
+   "name": "Citrine Yellow",
+   "swatch": "#baa21b",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX5L_CitrineYellow_1366x443.png"
+  },
+  {
+   "file": "galaxy-grey.webp",
+   "name": "Galaxy Grey",
+   "swatch": "#575a63",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX5L_GalaxyGrey_1366x443.png"
+  },
+  {
+   "file": "nebula-blue.webp",
+   "name": "Nebula Blue",
+   "swatch": "#07132a",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX5L_NebulaBlue_1366x443.png"
+  },
+  {
+   "file": "tango-red.webp",
+   "name": "Tango Red",
+   "swatch": "#970211",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX5L_TangoRed_1366x443.png"
+  },
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "swatch": "#cfcdcd",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX5L_EverestWhite_1366x443.png"
+  },
+  {
+   "file": "jeans-blue.webp",
+   "name": "Jeans Blue",
+   "swatch": "#071f35",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/CNG/MX-Edge/MX-Edge_JeansBlue_1366x443.png"
+  },
+  {
+   "file": "deep-forest-with-galaxy-grey.webp",
+   "name": "Deep Forest",
+   "roof": "Galaxy Grey",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_DeepForest_GG_1366x443.png"
+  },
+  {
+   "file": "dune-beige-with-stealth-black.webp",
+   "name": "Dune Beige",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_DuneBeige_SB_1366x443.png"
+  },
+  {
+   "file": "citrine-yellow-with-stealth-black.webp",
+   "name": "Citrine Yellow",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_CitrineYellow_SB_1366x443.png"
+  },
+  {
+   "file": "galaxy-grey-with-stealth-black.webp",
+   "name": "Galaxy Grey",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_GalaxyGrey_SB_1366x443.png"
+  },
+  {
+   "file": "stealth-black-with-galaxy-grey.webp",
+   "name": "Stealth Black",
+   "roof": "Galaxy Grey",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_StealthBlack_GG_1366x443.png"
+  },
+  {
+   "file": "tango-red-with-stealth-black.webp",
+   "name": "Tango Red",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_TangoRed_SB_1366x443.png"
+  },
+  {
+   "file": "nebula-blue-with-galaxy-grey.webp",
+   "name": "Nebula Blue",
+   "roof": "Galaxy Grey",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_NebulaBlue_GG_1366x443.png"
+  },
+  {
+   "file": "everest-white-with-stealth-black.webp",
+   "name": "Everest White",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/AX7L_EverestWhite_SB_1366x443.png"
+  },
+  {
+   "file": "jeans-blue-with-stealth-black.webp",
+   "name": "Jeans Blue",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X3XO/hires/CNG/REVX-EO/REVX-EO_JeansBlue_1366x443.png"
+  }
+ ],
+ "notes": "Colour picker renders from auto.mahindra.com's own CDN, original size, PNG with alpha: single tones are the AX5L render, two-tones are AX7L (site names like 'DUNE BEIGE BLACK' = Stealth Black roof, 'DEEP FOREST GREY' = Galaxy Grey roof). Jeans Blue and Jeans Blue Black have no AX renders: the site serves the MX-Edge render (single tone) and the REVX-EO render (two-tone), so their wheels/trim differ slightly; same pose. The single-tone Stealth Black has no own render (the site shows the Stealth Black with Galaxy Grey roof image), so only the two-tone is saved. Car faces right (only pose offered)."
+}
