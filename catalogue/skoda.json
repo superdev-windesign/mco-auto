@@ -145,91 +145,104 @@
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 7.59,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.31
    },
    {
     "name": "Classic Plus",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 8.29,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.31
    },
    {
     "name": "Classic Plus AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 9.29,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.05
    },
    {
     "name": "Signature",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 9.49,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.31
    },
    {
     "name": "Signature AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 10.49,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.05
    },
    {
     "name": "Signature Plus",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 10.79,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.31
    },
    {
     "name": "Sportline",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 11.35,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.31
    },
    {
     "name": "Signature Plus AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 11.79,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.05
    },
    {
     "name": "Prestige",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 11.85,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.31
    },
    {
     "name": "Prestige Plus",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 12.09,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.31
    },
    {
     "name": "Sportline AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 12.35,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.05
    },
    {
     "name": "Prestige AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 12.85,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.05
    },
    {
     "name": "Prestige Plus AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 13.09,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.05
    }
   ],
   "colours": [
@@ -407,84 +420,96 @@
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 10.0,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.76
    },
    {
     "name": "Classic Plus",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 10.99,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.76
    },
    {
     "name": "Classic Plus AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 12.49,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.5
    },
    {
     "name": "Signature",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 13.94,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.76
    },
    {
     "name": "Sportline",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 14.34,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.76
    },
    {
     "name": "Signature AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 14.94,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.5
    },
    {
     "name": "Sportline AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 15.34,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.5
    },
    {
     "name": "Prestige",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 15.89,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.76
    },
    {
     "name": "Prestige AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 16.89,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.5
    },
    {
     "name": "Monte Carlo AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 17.29,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.5
    },
    {
     "name": "Prestige DSG",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 18.59,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.79
    },
    {
     "name": "Monte Carlo DSG",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 18.84,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.79
    }
   ],
   "colours": [
@@ -666,77 +691,88 @@
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 10.69,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.66
    },
    {
     "name": "1.0L Classic Plus AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 13.04,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.09
    },
    {
     "name": "1.0L Signature",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 14.69,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.66
    },
    {
     "name": "1.0L Sportline",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 14.89,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.66
    },
    {
     "name": "1.0L Signature AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 15.69,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.09
    },
    {
     "name": "1.0L Sportline AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 15.89,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.09
    },
    {
     "name": "1.0L Prestige",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 16.94,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.66
    },
    {
     "name": "1.0L Prestige AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 17.79,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.09
    },
    {
     "name": "1.0L Monte Carlo AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 18.09,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.09
    },
    {
     "name": "1.5L Prestige DSG",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 18.99,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.72
    },
    {
     "name": "1.5L Monte Carlo DSG",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 19.19,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.72
    }
   ],
   "colours": [
@@ -917,7 +953,8 @@
     "seats": [
      5,
      7
-    ]
+    ],
+    "mileage": 14.86
    },
    {
     "name": "Sportline",
@@ -927,7 +964,8 @@
     "seats": [
      5,
      7
-    ]
+    ],
+    "mileage": 14.86
    },
    {
     "name": "Selection L&K",
@@ -937,7 +975,8 @@
     "seats": [
      5,
      7
-    ]
+    ],
+    "mileage": 14.86
    }
   ],
   "colours": [

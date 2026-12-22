@@ -1,0 +1,166 @@
+[
+ {
+  "slug": "denza-d9",
+  "brand": "denza",
+  "brand_name": "Denza",
+  "name": "D9",
+  "status": "new",
+  "launched": "2026-11",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   90.0,
+   90.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Electric": 730
+  },
+  "engine": "115.07 kWh battery",
+  "power": "455.9 bhp",
+  "torque": "365 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 15.6,
+  "ncap": null,
+  "boot": 689,
+  "dims": [
+   5250,
+   1960,
+   1900,
+   3110
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "D9",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 90.0,
+    "seats": 7
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mg-m9",
+   "toyota-vellfire",
+   "kia-carnival"
+  ],
+  "pros": [
+   "730 km claimed range from a 115 kWh Blade battery",
+   "Single fully loaded trim"
+  ],
+  "cons": [
+   "Fully imported, six cities only"
+  ],
+  "sources": [
+   "https://www.cardekho.com/denza/d9",
+   "https://www.autocarindia.com/car-news/denza-d9-launched-in-india-at-rs-90-lakh-441320"
+  ],
+  "note": "BYD's premium brand, launched 13 Nov 2026 with the Z9 GT. Z9 GT not added (no CarDekho data found). Check whether Denza belongs with the luxury brands."
+ }
+]

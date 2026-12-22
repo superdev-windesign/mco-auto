@@ -1,0 +1,793 @@
+[
+ {
+  "slug": "byd-atto-3",
+  "brand": "byd",
+  "brand_name": "BYD",
+  "name": "Atto 3",
+  "status": "live",
+  "launched": "2022-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   24.99,
+   34.49
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 521
+  },
+  "engine": "49.92 kWh battery / 60.48 kWh battery",
+  "power": "201 bhp",
+  "torque": "310 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.8,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": null
+  },
+  "boot": 440,
+  "dims": [
+   4455,
+   1875,
+   1615,
+   2720
+  ],
+  "gc": 175,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "Superior"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Superior"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Dynamic",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.99,
+    "seats": 5,
+    "battery": 49.92,
+    "range": 468
+   },
+   {
+    "name": "Premium",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 30.35,
+    "seats": 5,
+    "battery": 60.48,
+    "range": 521
+   },
+   {
+    "name": "Superior",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 34.49,
+    "seats": 5,
+    "battery": 60.48,
+    "range": 521
+   }
+  ],
+  "colours": [
+   "Harbour Grey",
+   "Atlantis Gray",
+   "Ski White",
+   "Cosmos Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mg-zs-ev",
+   "hyundai-creta-electric",
+   "mahindra-be-6",
+   "tata-curvv-ev"
+  ],
+  "pros": [
+   "Two battery sizes, up to 521 km",
+   "Panoramic sunroof and 360 camera on all",
+   "7 airbags"
+  ],
+  "cons": [
+   "ADAS only on Superior",
+   "Quirky interior design not for all"
+  ],
+  "sources": [
+   "https://www.cardekho.com/byd/atto-3"
+  ]
+ },
+ {
+  "slug": "byd-seal",
+  "brand": "byd",
+  "brand_name": "BYD",
+  "name": "Seal",
+  "status": "live",
+  "launched": "2024-03",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   41.5,
+   53.65
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 650
+  },
+  "engine": "61.44 kWh battery / 82.56 kWh battery",
+  "power": "201.2 bhp / 308.4 bhp / 523 bhp",
+  "torque": "310 Nm / 360 Nm / 670 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 15.6,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 400,
+  "dims": [
+   4800,
+   1875,
+   1460,
+   2920
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "Premium Range"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Performance"
+   }
+  },
+  "variants": [
+   {
+    "name": "Dynamic Range",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 41.5,
+    "seats": 5,
+    "battery": 61.44,
+    "range": 510
+   },
+   {
+    "name": "Premium Range",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 46.2,
+    "seats": 5,
+    "battery": 82.56,
+    "range": 650
+   },
+   {
+    "name": "Performance",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 53.65,
+    "seats": 5,
+    "battery": 82.56,
+    "range": 580
+   }
+  ],
+  "colours": [
+   "Aurora White",
+   "Atlantis Gray",
+   "Cosmos Black",
+   "Shark Gray"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-ioniq-5",
+   "kia-ev6",
+   "bmw-i4"
+  ],
+  "pros": [
+   "Up to 650 km claimed range",
+   "523 bhp AWD Performance",
+   "5-star Global NCAP (listed by CarDekho)"
+  ],
+  "cons": [
+   "Low-slung, harder to get in",
+   "Pricey top trim"
+  ],
+  "sources": [
+   "https://www.cardekho.com/byd/seal"
+  ]
+ },
+ {
+  "slug": "byd-sealion-7",
+  "brand": "byd",
+  "brand_name": "BYD",
+  "name": "Sealion 7",
+  "status": "live",
+  "launched": "2025-02",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   41.9,
+   55.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 567
+  },
+  "engine": "71.8 kWh battery / 82.56 kWh battery",
+  "power": "228 bhp / 308 bhp / 523 bhp",
+  "torque": "380 Nm / 690 Nm",
+  "airbags_std": 11,
+  "airbags_max": 11,
+  "touchscreen_inch": 15.6,
+  "ncap": {
+   "agency": "Euro NCAP",
+   "adult": 5,
+   "child": null
+  },
+  "boot": 500,
+  "dims": [
+   4830,
+   1925,
+   1620,
+   2930
+  ],
+  "gc": 163,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "Premium"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Performance"
+   }
+  },
+  "variants": [
+   {
+    "name": "Dynamic",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 41.9,
+    "seats": 5,
+    "battery": 71.8,
+    "range": 520
+   },
+   {
+    "name": "Premium",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 49.9,
+    "seats": 5,
+    "battery": 82.56,
+    "range": 567
+   },
+   {
+    "name": "Premium Festive Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 50.6,
+    "seats": 5,
+    "battery": 82.56,
+    "range": 567
+   },
+   {
+    "name": "Performance",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 55.9,
+    "seats": 5,
+    "battery": 82.56,
+    "range": 542
+   }
+  ],
+  "colours": [
+   "Aurora White",
+   "Atlantis Gray",
+   "Cosmos Black",
+   "Shark Gray"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-ioniq-5",
+   "kia-ev6",
+   "mahindra-xev-9e"
+  ],
+  "pros": [
+   "11 airbags",
+   "AWD Performance with 523 bhp",
+   "HUD from Premium"
+  ],
+  "cons": [
+   "Dynamic price rises up to 5% from 1 Jan 2027",
+   "Expensive"
+  ],
+  "sources": [
+   "https://www.cardekho.com/byd/sealion-7"
+  ]
+ },
+ {
+  "slug": "byd-emax-7",
+  "brand": "byd",
+  "brand_name": "BYD",
+  "name": "eMAX 7",
+  "status": "live",
+  "launched": "2024-10",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   27.9,
+   29.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": {
+   "Electric": 530
+  },
+  "engine": "71.8 kWh battery",
+  "power": "161 bhp / 201 bhp",
+  "torque": "310 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.8,
+  "ncap": null,
+  "boot": 180,
+  "dims": [
+   4710,
+   1810,
+   1690,
+   2800
+  ],
+  "gc": 170,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Superior 6-Seater"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Superior 6-Seater"
+   },
+   "adas": {
+    "has": true,
+    "from": "Superior 6-Seater"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Superior 6-Seater"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Superior 6-Seater"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Superior 6-Seater"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Comfort 6-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 27.9,
+    "seats": [
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Comfort 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 28.3,
+    "seats": [
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Superior 6-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 29.3,
+    "seats": [
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Superior 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 29.9,
+    "seats": [
+     6,
+     7
+    ]
+   }
+  ],
+  "colours": [
+   "Harbour Grey",
+   "Crystal White",
+   "Quartz Blue",
+   "Cosmos Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-innova-hycross",
+   "kia-carens",
+   "mahindra-xuv700"
+  ],
+  "pros": [
+   "Electric 6/7-seat MPV with up to 530 km range",
+   "360 camera standard"
+  ],
+  "cons": [
+   "Small boot with all rows up",
+   "ADAS only on Superior"
+  ],
+  "sources": [
+   "https://www.cardekho.com/byd/emax-7"
+  ]
+ }
+]

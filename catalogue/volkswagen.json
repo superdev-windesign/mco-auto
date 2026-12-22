@@ -146,84 +146,96 @@
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 10.71,
-    "seats": 5
+    "seats": 5,
+    "mileage": 20.19
    },
    {
     "name": "Highline",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 13.51,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.7
    },
    {
     "name": "Highline Plus",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 13.91,
-    "seats": 5
+    "seats": 5,
+    "mileage": 20.19
    },
    {
     "name": "GT Line",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 14.35,
-    "seats": 5
+    "seats": 5,
+    "mileage": 20.19
    },
    {
     "name": "Highline AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 14.71,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.12
    },
    {
     "name": "Highline Plus AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 15.0,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.7
    },
    {
     "name": "Topline ES",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 15.16,
-    "seats": 5
+    "seats": 5,
+    "mileage": 20.19
    },
    {
     "name": "GT Line AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 15.25,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.7
    },
    {
     "name": "Topline AT ES",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 16.35,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.7
    },
    {
     "name": "GT Plus DSG ES",
     "fuel": "Petrol",
     "trans": "DCT",
     "price": 18.85,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.62
    },
    {
     "name": "Anniversary Edition",
     "fuel": "Petrol",
     "trans": "DCT",
     "price": 19.2,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.62
    },
    {
     "name": "GT Plus Sport DSG",
     "fuel": "Petrol",
     "trans": "DCT",
     "price": 19.2,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.62
    }
   ],
   "colours": [
@@ -403,35 +415,40 @@
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 11.0,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.98
    },
    {
     "name": "Highline",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 13.0,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.98
    },
    {
     "name": "Highline AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 14.1,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.54
    },
    {
     "name": "Highline Plus",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 14.42,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.98
    },
    {
     "name": "GT Line",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 14.72,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.98
    },
    {
     "name": "Highline Plus AT",
@@ -445,35 +462,40 @@
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 15.87,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.54
    },
    {
     "name": "Topline",
     "fuel": "Petrol",
     "trans": "Manual",
     "price": 16.22,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.98
    },
    {
     "name": "Topline AT",
     "fuel": "Petrol",
     "trans": "Automatic",
     "price": 17.38,
-    "seats": 5
+    "seats": 5,
+    "mileage": 19.54
    },
    {
     "name": "GT Plus Chrome DSG",
     "fuel": "Petrol",
     "trans": "DCT",
     "price": 19.17,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.85
    },
    {
     "name": "GT Plus Sport DSG",
     "fuel": "Petrol",
     "trans": "DCT",
     "price": 19.47,
-    "seats": 5
+    "seats": 5,
+    "mileage": 18.85
    }
   ],
   "colours": [

@@ -1,0 +1,1252 @@
+[
+ {
+  "slug": "citroen-c3",
+  "brand": "citroen",
+  "brand_name": "Citroen",
+  "name": "C3 X",
+  "status": "live",
+  "launched": "2022-07",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "CNG",
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   4.99,
+   10.21
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.3,
+   "CNG": 28.1
+  },
+  "engine": "1198 cc 3 cyl / 1199 cc 3 cyl",
+  "power": "80.5 bhp / 108 bhp / 108.6 bhp",
+  "torque": "115 Nm / 190 Nm / 205 Nm",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 4
+  },
+  "boot": 315,
+  "dims": [
+   3981,
+   1733,
+   1586,
+   2540
+  ],
+  "gc": 180,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Shine Dual Tone"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "Shine Dual Tone"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Shine Turbo AT"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "Turbo Feel"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Turbo Feel"
+   },
+   "isofix": {
+    "has": true,
+    "from": "Feel Optional"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Shine Dual Tone"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Shine Turbo"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Live",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 4.99,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Live Optional",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.69,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Live CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 5.73,
+    "seats": 5,
+    "mileage": 28.1
+   },
+   {
+    "name": "Feel",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.0,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Feel Optional",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.13,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Feel Optional CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.58,
+    "seats": 5,
+    "mileage": 28.1
+   },
+   {
+    "name": "Turbo Feel",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.58,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Shine Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.93,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Shine",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.96,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Shine CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.16,
+    "seats": 5,
+    "mileage": 28.1
+   },
+   {
+    "name": "Shine Dual Tone CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.31,
+    "seats": 5,
+    "mileage": 28.1
+   },
+   {
+    "name": "Feel CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.45,
+    "seats": 5,
+    "mileage": 28.1
+   },
+   {
+    "name": "Shine Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.07,
+    "seats": 5,
+    "mileage": 19.3
+   },
+   {
+    "name": "Shine Turbo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 9.68,
+    "seats": 5,
+    "mileage": 18.3
+   },
+   {
+    "name": "Turbo Shine DT AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 10.15,
+    "seats": 5,
+    "mileage": 18.3
+   },
+   {
+    "name": "Turbo Shine Sport Edition AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 10.21,
+    "seats": 5,
+    "mileage": 18.3
+   }
+  ],
+  "colours": [
+   "Polar White",
+   "Perla Nera Black",
+   "Steel Grey",
+   "Garnet Red",
+   "Cosmo Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-punch",
+   "maruti-swift",
+   "hyundai-exter",
+   "tata-tiago"
+  ],
+  "pros": [
+   "Very low starting price",
+   "Turbo-petrol and CNG options",
+   "5-star Bharat NCAP"
+  ],
+  "cons": [
+   "6 airbags not on base",
+   "Basic cabin on lower trims"
+  ],
+  "sources": [
+   "https://www.cardekho.com/citroen/c3"
+  ],
+  "note": "Sold as C3 X (X top trim added Aug 2025)."
+ },
+ {
+  "slug": "citroen-basalt",
+  "brand": "citroen",
+  "brand_name": "Citroen",
+  "name": "Basalt X",
+  "status": "live",
+  "launched": "2024-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   8.55,
+   14.11
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.5
+  },
+  "engine": "1199 cc 3 cyl",
+  "power": "80 bhp / 109 bhp",
+  "torque": "115 Nm / 190 Nm / 205 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 4,
+   "child": 4
+  },
+  "boot": 470,
+  "dims": [
+   4352,
+   1765,
+   1593,
+   2651
+  ],
+  "gc": 180,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "You Comfort Edition"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "You Comfort Edition"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Plus"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Plus"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Plus"
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Max Turbo AT"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Plus"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Plus"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "You",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.55,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "You Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.75,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Plus Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "You Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 5,
+    "mileage": 19.5
+   },
+   {
+    "name": "Max",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.34,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.72,
+    "seats": 5,
+    "mileage": 19.5
+   },
+   {
+    "name": "Plus Turbo Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.72,
+    "seats": 5,
+    "mileage": 19.5
+   },
+   {
+    "name": "Max Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.62,
+    "seats": 5,
+    "mileage": 19.5
+   },
+   {
+    "name": "Max Turbo DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.84,
+    "seats": 5,
+    "mileage": 19.5
+   },
+   {
+    "name": "Plus Turbo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 12.97,
+    "seats": 5,
+    "mileage": 18.7
+   },
+   {
+    "name": "Plus Turbo AT Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 12.97,
+    "seats": 5,
+    "mileage": 18.7
+   },
+   {
+    "name": "Max Turbo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 13.89,
+    "seats": 5,
+    "mileage": 18.7
+   },
+   {
+    "name": "Max Turbo AT DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.11,
+    "seats": 5,
+    "mileage": 18.7
+   }
+  ],
+  "colours": [
+   "Galaxy Blue",
+   "Perla Nera Black",
+   "Polar White",
+   "Steel Grey",
+   "Garnet Red",
+   "GARNET RED WITH PERLA NERA BLACK ROOF",
+   "POLAR WHITE WITH PERLA NERA BLACK ROOF"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-curvv",
+   "hyundai-creta",
+   "kia-seltos"
+  ],
+  "pros": [
+   "Coupe-SUV style with a 470 L boot",
+   "6 airbags standard",
+   "Low price for the size"
+  ],
+  "cons": [
+   "No sunroof",
+   "4-star Bharat NCAP"
+  ],
+  "sources": [
+   "https://www.cardekho.com/citroen/basalt"
+  ],
+  "note": "SUV-coupe body; X range from Sep 2025."
+ },
+ {
+  "slug": "citroen-aircross",
+  "brand": "citroen",
+  "brand_name": "Citroen",
+  "name": "Aircross X",
+  "status": "live",
+  "launched": "2023-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   8.89,
+   14.72
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5,
+   7
+  ],
+  "mileage": {
+   "Petrol": 18.5
+  },
+  "engine": "1199 cc 3 cyl",
+  "power": "81 bhp / 108.6 bhp",
+  "torque": "115 Nm / 190 Nm / 205 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.23,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 4
+  },
+  "boot": 444,
+  "dims": [
+   4323,
+   1796,
+   1665,
+   2671
+  ],
+  "gc": 200,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Max"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Max"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Max"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Max"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Max"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Plus Comfort Edition"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Turbo Max AT"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Plus Comfort Edition"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Turbo Max AT"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Plus Comfort Edition"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Max"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "You",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.89,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "You Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.09,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "Plus Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "Turbo YOU Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.7,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "Max",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.62,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "Turbo Plus 7 Seater Comfort Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.99,
+    "seats": 7,
+    "mileage": 18.5
+   },
+   {
+    "name": "Turbo Plus 7 Seater",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.99,
+    "seats": 7,
+    "mileage": 18.5
+   },
+   {
+    "name": "Turbo Max",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.97,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 18.5
+   },
+   {
+    "name": "Turbo Max 7 Seater",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.35,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 18.5
+   },
+   {
+    "name": "Turbo Max 7 Seater DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.55,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 18.5
+   },
+   {
+    "name": "Turbo Max AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.14,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 17.6
+   },
+   {
+    "name": "Turbo Max AT 7 Seater",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.52,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 17.6
+   },
+   {
+    "name": "Turbo Max AT 7 Seater DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.72,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 17.6
+   }
+  ],
+  "colours": [
+   "Galaxy Blue",
+   "Deep Forest Green With Perla Nera Black",
+   "GALAXY BLUE WITH POLAR WHITE ROOF",
+   "Polar White With Perlanera Black",
+   "Polar White",
+   "Perla Nera Black",
+   "Steel Grey",
+   "Garnet Red With Perlanera Black",
+   "Garnet Red",
+   "Deep Forest Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "maruti-grand-vitara",
+   "hyundai-creta",
+   "kia-seltos",
+   "kia-carens"
+  ],
+  "pros": [
+   "5 or 7 seats",
+   "200 mm ground clearance",
+   "5-star Bharat NCAP"
+  ],
+  "cons": [
+   "No sunroof",
+   "Third row is tight"
+  ],
+  "sources": [
+   "https://www.cardekho.com/citroen/aircross"
+  ],
+  "note": "Aircross X range from Oct 2025."
+ },
+ {
+  "slug": "citroen-ec3",
+  "brand": "citroen",
+  "brand_name": "Citroen",
+  "name": "e-C3 X",
+  "status": "live",
+  "launched": "2023-02",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   12.09,
+   13.36
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 330
+  },
+  "engine": "29.2 kWh battery",
+  "power": "56.2 bhp",
+  "torque": "143 Nm",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.23,
+  "ncap": null,
+  "boot": 315,
+  "dims": [
+   3981,
+   1733,
+   1586,
+   2540
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Live (O)"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Shine"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Shine"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Live",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 12.09,
+    "seats": 5
+   },
+   {
+    "name": "Live (O)",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 12.45,
+    "seats": 5
+   },
+   {
+    "name": "Shine",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 13.36,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Galaxy Blue",
+   "Polar White",
+   "Perla Nera Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-tiago-ev",
+   "tata-punch-ev",
+   "mg-comet-ev"
+  ],
+  "pros": [
+   "Roomy small EV",
+   "330 km claimed range"
+  ],
+  "cons": [
+   "Slow 56 bhp motor",
+   "Base gets 2 airbags"
+  ],
+  "sources": [
+   "https://www.cardekho.com/citroen/ec3"
+  ]
+ },
+ {
+  "slug": "citroen-c5-aircross",
+  "brand": "citroen",
+  "brand_name": "Citroen",
+  "name": "C5 Aircross",
+  "status": "live",
+  "launched": "2022-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   37.32,
+   37.32
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Diesel": 17.5
+  },
+  "engine": "1997 cc 4 cyl",
+  "power": "174.3 bhp",
+  "torque": "400 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.0,
+  "ncap": null,
+  "boot": 580,
+  "dims": [
+   4500,
+   1969,
+   1710,
+   2730
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Shine",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 37.32,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "Shine Dual Tone",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 37.32,
+    "seats": 5,
+    "mileage": 17.5
+   }
+  ],
+  "colours": [
+   "Pearl White With Black Roof",
+   "Eclipse Blue With Black Roof",
+   "Pearl White",
+   "Cumulus Grey With Black Roof",
+   "Cumulus Gray",
+   "Pearl Nera Black",
+   "Eclipse Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "jeep-compass",
+   "volkswagen-tiguan",
+   "hyundai-tucson"
+  ],
+  "pros": [
+   "Very comfortable ride",
+   "Panoramic sunroof"
+  ],
+  "cons": [
+   "Diesel only, one trim",
+   "No ADAS"
+  ],
+  "sources": [
+   "https://www.cardekho.com/citroen/c5-aircross"
+  ]
+ }
+]
