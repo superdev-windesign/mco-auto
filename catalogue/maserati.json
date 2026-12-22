@@ -1,0 +1,1845 @@
+[
+  {
+    "slug": "maserati-grecale",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "Grecale",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      114.0,
+      200.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": null,
+    "mileage": null,
+    "engine": "1995 cc / 3000 cc 4-cyl",
+    "power": "326-523 bhp",
+    "torque": "450-620 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": 535,
+    "dims": [
+      4847,
+      1979,
+      1667,
+      2901
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "GT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 114.0,
+        "seats": null
+      },
+      {
+        "name": "Modena",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 129.0,
+        "seats": null
+      },
+      {
+        "name": "Modena V6",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 139.0,
+        "seats": null
+      },
+      {
+        "name": "Trofeo V6",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 200.0,
+        "seats": null
+      }
+    ],
+    "colours": [
+      "Blu Intenso",
+      "Bianco",
+      "Night Interaction",
+      "Nero Tempesta",
+      "Devil Orange",
+      "Grigio Lava",
+      "Blu Pastello Fuoriserie",
+      "Rame Folgore",
+      "Bianco Astro",
+      "Verde Royale",
+      "Grigio Lava Opaco"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-macan",
+      "land-rover-range-rover-velar",
+      "mercedes-benz-glc"
+    ],
+    "pros": [
+      "Updated for 2026 with a new V6 on the Modena",
+      "Wide price spread from GT to Trofeo"
+    ],
+    "cons": [
+      "Trofeo costs nearly double the GT",
+      "Few dealers in India"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maserati/grecale",
+      "https://www.carwale.com/maserati-cars/grecale/",
+      "https://www.autocarindia.com/cars/maserati/grecale"
+    ]
+  },
+  {
+    "slug": "maserati-grecale-folgore",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "Grecale Folgore",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      190.0,
+      190.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": null,
+    "mileage": {
+      "Electric": 501.0
+    },
+    "engine": "105 kWh battery",
+    "power": "550 bhp",
+    "torque": "820 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": 535,
+    "dims": [
+      4865,
+      1948,
+      1651,
+      2903
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "EV",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 190.0,
+        "seats": null
+      }
+    ],
+    "colours": [
+      "Bianco",
+      "Giallo Modenese",
+      "Verde Royale",
+      "Night Interaction",
+      "Bianco Astro",
+      "Devil Orange",
+      "Grigio Lava",
+      "Nero Tempesta",
+      "Blu Intenso",
+      "Grigio Lava Opaco ",
+      "Rame Folgore"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-macan-ev",
+      "bmw-ix"
+    ],
+    "pros": [
+      "Electric version of the Grecale",
+      "Big 105 kWh battery"
+    ],
+    "cons": [
+      "Single variant",
+      "Priced close to the Trofeo"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maserati/grecale-electric",
+      "https://www.carwale.com/maserati-cars/grecale-folgore-ev/",
+      "https://www.autocarindia.com/cars/maserati/grecale-folgore"
+    ]
+  },
+  {
+    "slug": "maserati-granturismo",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "GranTurismo",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      262.0,
+      280.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": null,
+    "engine": "2992 cc 6-cyl",
+    "power": "483-542 bhp",
+    "torque": "600-650 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 310,
+    "dims": [
+      4959,
+      1957,
+      1353,
+      2929
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Modena",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 262.0,
+        "seats": 4
+      },
+      {
+        "name": "Trofeo",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 280.0,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Giallo Modenese",
+      "Bianco Astro",
+      " Blu Modena",
+      "Verde Giada",
+      "Night interaction",
+      "Devil Orange",
+      " Nero Assoluto",
+      "Grigio Maratea",
+      "Blu Emozione",
+      "Rame Folgore",
+      "Maratea Opaco"
+    ],
+    "warranty": "3 Years / Unlimited",
+    "rivals": [
+      "aston-martin-db12",
+      "porsche-911",
+      "bentley-continental"
+    ],
+    "pros": [
+      "Four-seat GT with the Nettuno twin-turbo V6",
+      "2026 facelift"
+    ],
+    "cons": [
+      "No V8 any more",
+      "Rear seats tight for adults"
+    ],
+    "sources": [
+      "https://www.carwale.com/maserati-cars/granturismo/",
+      "https://www.autocarindia.com/cars/maserati/granturismo"
+    ]
+  },
+  {
+    "slug": "maserati-granturismo-folgore",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "GranTurismo Folgore",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      314.0,
+      314.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": {
+      "Electric": 441.0
+    },
+    "engine": null,
+    "power": "751 bhp",
+    "torque": "1350 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4966,
+      2113,
+      1365,
+      2929
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "EV",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 314.0,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Giallo Modenese",
+      "Bianco Astro",
+      "Blu Modena",
+      "Verde Giada",
+      "Night Interaction",
+      "Devil Orange",
+      "Nero Assoluto",
+      "Grigio Maratea",
+      "Blu Emozione",
+      "Rame Folgore",
+      "Grigio Maratea Opaco"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-taycan",
+      "lotus-emeya"
+    ],
+    "pros": [
+      "Electric four-seat GT"
+    ],
+    "cons": [
+      "Single variant"
+    ],
+    "sources": [
+      "https://www.carwale.com/maserati-cars/granturismo-folgore-ev/",
+      "https://www.autocarindia.com/cars/maserati/granturismo-folgore"
+    ]
+  },
+  {
+    "slug": "maserati-grancabrio",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "GranCabrio",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      291.0,
+      310.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": null,
+    "engine": "2992 cc 6-cyl",
+    "power": "483-542 bhp",
+    "torque": "600-650 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": 131,
+    "dims": [
+      4969,
+      2113,
+      1363,
+      2929
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": false,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Modena",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 291.0,
+        "seats": 4
+      },
+      {
+        "name": "Trofeo",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 310.0,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Giallo Modenese",
+      "Bianco Astro",
+      "Blu Modena",
+      "Verde Giada",
+      "Night Interaction",
+      "Devil Orange",
+      "Nero Assoluto",
+      "Grigio Maratea",
+      "Blu Emozione",
+      "Rame Folgore",
+      "Grigio Maratea Opaco"
+    ],
+    "warranty": "3 Years / Unlimited",
+    "rivals": [
+      "bentley-continental",
+      "aston-martin-db12",
+      "ferrari-amalfi-spider"
+    ],
+    "pros": [
+      "Four-seat convertible",
+      "2026 facelift"
+    ],
+    "cons": [
+      "Pricier than the coupe",
+      "Rear seats are small"
+    ],
+    "sources": [
+      "https://www.carwale.com/maserati-cars/grancabrio/",
+      "https://www.autocarindia.com/cars/maserati/grancabrio"
+    ]
+  },
+  {
+    "slug": "maserati-grancabrio-folgore",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "GranCabrio Folgore",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      330.0,
+      330.0
+    ],
+    "price_source": "carwale (avg ex-showroom), 2026-12",
+    "seats": null,
+    "mileage": null,
+    "engine": null,
+    "power": "750 bhp",
+    "torque": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": 270,
+    "dims": [
+      4969,
+      1957,
+      1358,
+      2929
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Base 92.5 kWh",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 330.0,
+        "seats": null
+      }
+    ],
+    "colours": [
+      "Giallo Modenese",
+      "Bianco Astro",
+      "Blu Modena",
+      " Verde Giada",
+      "Night interaction",
+      "Devil Orange",
+      "Nero Assoluto",
+      "Grigio Maratea",
+      "Blu Emozione",
+      "Rame Folgore",
+      "Grigio Maratea Opaco"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maserati-granturismo-folgore"
+    ],
+    "pros": [
+      "Electric four-seat convertible"
+    ],
+    "cons": [
+      "Price only from CarWale; not on CarDekho or Autocar India"
+    ],
+    "sources": [
+      "https://www.carwale.com/maserati-cars/grancabrio-folgore-ev/"
+    ]
+  },
+  {
+    "slug": "maserati-mcpura",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "MCPura",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      435.0,
+      520.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "3000 cc 6-cyl",
+    "power": "621 bhp",
+    "torque": "720 Nm",
+    "airbags_std": null,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 100,
+    "dims": [
+      4667,
+      1965,
+      1226,
+      2700
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Coupe",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 435.0,
+        "seats": 2
+      },
+      {
+        "name": "Cielo",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 520.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Nero Essenza",
+      "Grigio Incognito",
+      "Verde Royale",
+      "Night Interaction",
+      "Devil Orange",
+      "Grigio Mistero",
+      "Rosso Vincente",
+      "Giallo Genio",
+      "Blu Infinito",
+      "Bianco Audace"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-296-gtb",
+      "mclaren-750s",
+      "lamborghini-temerario"
+    ],
+    "pros": [
+      "Mid-engine V6 supercar, replaces the MC20",
+      "Coupe and Cielo (roof-opening) versions"
+    ],
+    "cons": [
+      "Two seats only",
+      "Small dealer network"
+    ],
+    "sources": [
+      "https://www.carwale.com/maserati-cars/mcpura/",
+      "https://www.autocarindia.com/cars/maserati/mcpura"
+    ]
+  },
+  {
+    "slug": "maserati-gt2-stradale",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "GT2 Stradale",
+    "status": "live",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      572.0,
+      572.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "3000 cc 6-cyl",
+    "power": "631 bhp",
+    "torque": "720 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 100,
+    "dims": [
+      4669,
+      1965,
+      1222,
+      2700
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "V6",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 572.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Blu Infinito",
+      "Grigio Mistero",
+      "Bianco Audace",
+      "Rosso Vincente",
+      "Night Interaction",
+      "Devil Orange",
+      "Nero Essenza",
+      "Giallo Genio",
+      "Grigio Lamiera Matte",
+      "Grigio Incognito"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-911",
+      "mclaren-750s"
+    ],
+    "pros": [
+      "Track-focused road car based on the racing GT2"
+    ],
+    "cons": [
+      "Expensive for a V6",
+      "Hard ride"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maserati/gt2-stradale",
+      "https://www.carwale.com/maserati-cars/gt2-stradale/",
+      "https://www.autocarindia.com/cars/maserati/gt2-stradale"
+    ]
+  },
+  {
+    "slug": "maserati-levante",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "Levante",
+    "status": "unsure",
+    "unsure_reason": "CarDekho and CarWale still list it, but Autocar India redirects the Levante page to the Grecale, and Maserati has ended Levante production.",
+    "launched": "2021-12",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      149.36,
+      164.16
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Diesel": 12.0,
+      "Petrol": 12.0
+    },
+    "engine": "2979 cc 6-cyl / 2987 cc",
+    "power": "349-430 bhp",
+    "torque": "500-580 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 580,
+    "dims": [
+      5005,
+      1981,
+      1693,
+      3004
+    ],
+    "gc": null,
+    "touchscreen_inch": 8.4,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "350 GranSport",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 149.36,
+        "seats": 5,
+        "mileage": 12.0
+      },
+      {
+        "name": "GranSport Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 150.97,
+        "seats": 5,
+        "mileage": 12.0
+      },
+      {
+        "name": "350 GranLusso",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 152.69,
+        "seats": 5,
+        "mileage": 12.0
+      },
+      {
+        "name": "GranLusso Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 154.29,
+        "seats": 5,
+        "mileage": 12.0
+      },
+      {
+        "name": "430 GranSport",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 160.29,
+        "seats": 5,
+        "mileage": 12.0
+      },
+      {
+        "name": "430 GranLusso",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 164.16,
+        "seats": 5,
+        "mileage": 12.0
+      }
+    ],
+    "colours": [
+      "Gray",
+      "White",
+      "Black",
+      "Bianco Alpi"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "porsche-cayenne",
+      "maserati-grecale"
+    ],
+    "pros": [
+      "Petrol and diesel V6 choices"
+    ],
+    "cons": [
+      "Production has ended"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maserati/levante",
+      "https://www.carwale.com/maserati-cars/levante/"
+    ]
+  },
+  {
+    "slug": "maserati-quattroporte",
+    "brand": "maserati",
+    "brand_name": "Maserati",
+    "name": "Quattroporte",
+    "status": "unsure",
+    "unsure_reason": "CarDekho still lists it, but CarWale lists it as discontinued and Autocar India has no page; Maserati ended Quattroporte production.",
+    "launched": null,
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      171.31,
+      185.78
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Diesel": 11.76,
+      "Petrol": 11.76
+    },
+    "engine": "2979 cc 8-cyl / 2999 cc",
+    "power": "430 bhp",
+    "torque": "580 Nm",
+    "airbags_std": null,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 530,
+    "dims": [
+      5262,
+      2128,
+      1481,
+      3171
+    ],
+    "gc": 100,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "350 GranLusso",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 171.31,
+        "seats": 5,
+        "mileage": 11.76
+      },
+      {
+        "name": "GranLusso Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 171.86,
+        "seats": 5,
+        "mileage": 11.76
+      },
+      {
+        "name": "350 GranSport",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 177.31,
+        "seats": 5,
+        "mileage": 11.76
+      },
+      {
+        "name": "GranSport Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 177.85,
+        "seats": 5,
+        "mileage": 11.76
+      },
+      {
+        "name": "430 GranLusso",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 179.79,
+        "seats": 5,
+        "mileage": 11.76
+      },
+      {
+        "name": "430 GranSport",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 185.78,
+        "seats": 5,
+        "mileage": 11.76
+      }
+    ],
+    "colours": [
+      "White",
+      "Rebel Blue",
+      "Black",
+      "Noble Blue",
+      "Emotion Blue",
+      "Grey"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-panamera",
+      "mercedes-benz-s-class"
+    ],
+    "pros": [
+      "Large four-door luxury sedan"
+    ],
+    "cons": [
+      "Production has ended"
+    ],
+    "sources": [
+      "https://www.cardekho.com/carmodels/Maserati/Maserati_Quattroporte"
+    ]
+  }
+]

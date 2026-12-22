@@ -1,0 +1,696 @@
+[
+  {
+    "slug": "mclaren-750s",
+    "brand": "mclaren",
+    "brand_name": "McLaren",
+    "name": "750S",
+    "status": "live",
+    "launched": "2024-01",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      794.0,
+      878.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": {
+      "Petrol": 6.1
+    },
+    "engine": "3994 cc 8-cyl",
+    "power": "740 bhp",
+    "torque": "800 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": 210,
+    "dims": [
+      4569,
+      2161,
+      1196,
+      2670
+    ],
+    "gc": 107,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": "all"
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "4.0 Petrol Coupe",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 794.0,
+        "seats": 2
+      },
+      {
+        "name": "4.0 Petrol Spider",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 878.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Silica White",
+      "Onyx Black",
+      "Aurora Blue",
+      "Anthracite",
+      "Orange"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "ferrari-296-gtb",
+      "lamborghini-temerario",
+      "porsche-911"
+    ],
+    "pros": [
+      "Coupe and Spider",
+      "Very light, very fast V8"
+    ],
+    "cons": [
+      "McLaren says production ends in 2027",
+      "Two seats only"
+    ],
+    "sources": [
+      "https://www.cardekho.com/mclaren/750s",
+      "https://www.carwale.com/mclaren-cars/750s/",
+      "https://www.autocarindia.com/cars/mclaren/750s"
+    ]
+  },
+  {
+    "slug": "mclaren-artura",
+    "brand": "mclaren",
+    "brand_name": "McLaren",
+    "name": "Artura",
+    "status": "live",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      510.0,
+      510.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": null,
+    "mileage": null,
+    "engine": "2993 cc",
+    "power": "585 hp",
+    "torque": null,
+    "airbags_std": 5,
+    "airbags_max": 5,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4539,
+      2080,
+      1193,
+      2640
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "3.0 PHEV Coupe",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 510.0,
+        "seats": null
+      }
+    ],
+    "colours": [],
+    "warranty": null,
+    "rivals": [
+      "ferrari-296-gtb",
+      "lamborghini-temerario"
+    ],
+    "pros": [
+      "Plug-in hybrid V6",
+      "Cheapest McLaren in India"
+    ],
+    "cons": [
+      "McLaren plans to stop it by 2028",
+      "Two seats only"
+    ],
+    "sources": [
+      "https://www.autocarindia.com/cars/mclaren/artura"
+    ]
+  },
+  {
+    "slug": "mclaren-gts",
+    "brand": "mclaren",
+    "brand_name": "McLaren",
+    "name": "GTS",
+    "status": "live",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      615.0,
+      615.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": null,
+    "mileage": null,
+    "engine": "3994 cc",
+    "power": "635 hp",
+    "torque": "630 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4683,
+      2095,
+      1213,
+      2675
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "V8",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 615.0,
+        "seats": null
+      }
+    ],
+    "colours": [],
+    "warranty": null,
+    "rivals": [
+      "aston-martin-vantage",
+      "ferrari-amalfi",
+      "porsche-911"
+    ],
+    "pros": [
+      "Grand tourer with more luggage room than other McLarens"
+    ],
+    "cons": [
+      "McLaren plans to stop it by 2028",
+      "Two seats only"
+    ],
+    "sources": [
+      "https://www.autocarindia.com/cars/mclaren/gts"
+    ]
+  },
+  {
+    "slug": "mclaren-gt",
+    "brand": "mclaren",
+    "brand_name": "McLaren",
+    "name": "GT",
+    "status": "unsure",
+    "unsure_reason": "CarDekho and CarWale still list the GT, but Autocar India redirects it to the GTS, which replaced it.",
+    "launched": "2021-06",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      450.0,
+      450.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": {
+      "Petrol": 5.1
+    },
+    "engine": "3994 cc 8-cyl",
+    "power": "612 bhp",
+    "torque": "630 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": 420,
+    "dims": [
+      4683,
+      2045,
+      1213,
+      2675
+    ],
+    "gc": 124,
+    "touchscreen_inch": 7.0,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "V8",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 450.0,
+        "seats": 2,
+        "mileage": 5.1
+      }
+    ],
+    "colours": [
+      "Amethyst Black",
+      "Onyx Black",
+      "Blade Silver",
+      "Orange",
+      "Flux Green",
+      "Cosmos Black",
+      "Vega Blue",
+      "Sarthe Grey",
+      "Ventura Orange",
+      "Borealis",
+      "Saros",
+      "Ceramic Grey",
+      "Helios Orange",
+      "Plateaux",
+      "Volcano Yellow",
+      "Volcano Blue",
+      "Tokyo Cyan",
+      "Supernova Silver",
+      "Ice Silver",
+      "Papaya Spark",
+      "Glacier White",
+      "Silica White",
+      "Ludus Blue",
+      "Namaka Blue",
+      "Ember Orange",
+      "Serpentine",
+      "Anthracite",
+      "Viridian",
+      "Cirrus Grey",
+      "Amaranth Red Metallic",
+      "Vermilion Red",
+      "Belize Blue",
+      "Lantana Purple",
+      "Burton Blue",
+      "Aurora Blue",
+      "Paris Blue",
+      "Abyss Black"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "mclaren-gts"
+    ],
+    "pros": [
+      "V8 grand tourer"
+    ],
+    "cons": [
+      "Replaced by the GTS"
+    ],
+    "sources": [
+      "https://www.cardekho.com/mclaren/gt",
+      "https://www.carwale.com/mclaren-cars/gt/"
+    ]
+  }
+]

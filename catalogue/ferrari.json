@@ -1,0 +1,2105 @@
+[
+  {
+    "slug": "ferrari-296-gtb",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "296 GTB",
+    "status": "live",
+    "launched": "2022-08",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      540.0,
+      540.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "2992 cc 6-cyl / 7.45 kWh battery",
+    "power": "645 bhp",
+    "torque": "740 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": 198,
+    "dims": [
+      4565,
+      1958,
+      1187,
+      2600
+    ],
+    "gc": 120,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "3.0 PHEV Coupe",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 540.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Avorio",
+      "Rosso Ferrari F1-75",
+      "Blu Pozzi",
+      "Bianco Avus",
+      "Azzurro California",
+      "Blu Mirabeau",
+      "Grigio Titanio-Metall",
+      "Grigio Silverstone",
+      "Verde British",
+      "Grigio Alloy",
+      "Bianco Cervino",
+      "Blu Swaters",
+      "Blu Abu Dhabi",
+      "Blu Scozia",
+      "Grigio Ingrid",
+      "Argento Nurburgring",
+      "Rosso Dino",
+      "Canna Difucile",
+      "Nero",
+      "Nero Daytona",
+      "Rosso Fiorano",
+      "Giallo Modena",
+      "Rosso Corsa",
+      "Rosso Mugello",
+      "Rosso Imola",
+      "Blu Tour De France",
+      "Rosso Scuderia",
+      "Grigio Scuro"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "mclaren-artura",
+      "lamborghini-temerario",
+      "porsche-911"
+    ],
+    "pros": [
+      "Plug-in hybrid V6 with short electric-only range",
+      "Compact and agile"
+    ],
+    "cons": [
+      "Two seats only",
+      "Small luggage space"
+    ],
+    "sources": [
+      "https://www.cardekho.com/ferrari/296-gtb",
+      "https://www.carwale.com/ferrari-cars/296-gtb/",
+      "https://www.autocarindia.com/cars/ferrari/296-gtb"
+    ]
+  },
+  {
+    "slug": "ferrari-296-gts",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "296 GTS",
+    "status": "live",
+    "launched": "2023-05",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      590.27,
+      590.27
+    ],
+    "price_source": "carwale (avg ex-showroom), 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "2992 cc 6-cyl / 7.45 kWh battery",
+    "power": "663 bhp",
+    "torque": "740 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4565,
+      1958,
+      1191,
+      2600
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "3.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 590.27,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Giallo Modena",
+      "Rosso Scuderia",
+      "Rosso Corsa",
+      "Rosso Mugello",
+      "Bianco Avus",
+      "Nero",
+      "Blu Pozzi",
+      "Grigio Alloy",
+      "Argento Nurburgring",
+      "Grigio Titanio",
+      "Grigio Silverstone",
+      "Nero Daytona",
+      "Blu Corsa",
+      "Blu Tour De France"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "mclaren-750s",
+      "ferrari-amalfi-spider"
+    ],
+    "pros": [
+      "Open-top version of the 296 GTB",
+      "Same plug-in hybrid V6"
+    ],
+    "cons": [
+      "Only CarWale lists a price; not on CarDekho or Autocar India",
+      "Two seats only"
+    ],
+    "sources": [
+      "https://www.carwale.com/ferrari-cars/296-gts/",
+      "https://www.carwale.com/ferrari-cars/296-gts/"
+    ]
+  },
+  {
+    "slug": "ferrari-12cilindri",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "12Cilindri",
+    "status": "live",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      589.0,
+      638.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": null,
+    "mileage": null,
+    "engine": "6496 cc",
+    "power": "830 hp",
+    "torque": "678 Nm",
+    "airbags_std": null,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4733,
+      2176,
+      1292,
+      2700
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Coupe",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 589.0,
+        "seats": null
+      },
+      {
+        "name": "Spider",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 638.0,
+        "seats": null
+      }
+    ],
+    "colours": [],
+    "warranty": null,
+    "rivals": [
+      "lamborghini-revuelto",
+      "aston-martin-vanquish",
+      "rolls-royce-spectre"
+    ],
+    "pros": [
+      "Naturally aspirated V12 with no hybrid help",
+      "Coupe and Spider versions"
+    ],
+    "cons": [
+      "Two seats only",
+      "Touch controls on the steering wheel"
+    ],
+    "sources": [
+      "https://www.autocarindia.com/cars/ferrari/12cilindri"
+    ]
+  },
+  {
+    "slug": "ferrari-amalfi",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "Amalfi",
+    "status": "live",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      408.0,
+      408.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": null,
+    "engine": "3855 cc / 3902 cc 8-cyl",
+    "power": "631.24 bhp",
+    "torque": "760 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4660,
+      1974,
+      1301,
+      2670
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "V8",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 408.0,
+        "seats": 4
+      }
+    ],
+    "colours": [],
+    "warranty": null,
+    "rivals": [
+      "aston-martin-vantage",
+      "porsche-911",
+      "mclaren-gts"
+    ],
+    "pros": [
+      "Cheapest Ferrari in India",
+      "Small rear seats make it a 2+2"
+    ],
+    "cons": [
+      "Rear seats only for kids",
+      "Price differs a lot between sources"
+    ],
+    "sources": [
+      "https://www.cardekho.com/ferrari/amalfi",
+      "https://www.autocarindia.com/cars/ferrari/amalfi"
+    ]
+  },
+  {
+    "slug": "ferrari-amalfi-spider",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "Amalfi Spider",
+    "status": "live",
+    "launched": "2026-07",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      460.0,
+      460.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": null,
+    "engine": "3855 cc 8-cyl",
+    "power": "640 bhp",
+    "torque": "760 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": 255,
+    "dims": [
+      4660,
+      1974,
+      1305,
+      2670
+    ],
+    "gc": null,
+    "touchscreen_inch": 10.25,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "V8",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 460.0,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Rosso Tramonto",
+      "Azzurro La Plata",
+      "Blu Elettrico",
+      "Giallo Montecarlo",
+      "Grigio Silverstone",
+      "Verde Costiera",
+      "Verde Nurburgring",
+      "Rosso Corsa"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-296-gts",
+      "aston-martin-db12",
+      "porsche-911"
+    ],
+    "pros": [
+      "Fabric roof with the Amalfi V8",
+      "2+2 seating"
+    ],
+    "cons": [
+      "Smaller boot with the roof down",
+      "Costs more than the coupe"
+    ],
+    "sources": [
+      "https://www.carwale.com/ferrari-cars/amalfi-spider/",
+      "https://www.autocarindia.com/cars/ferrari/amalfi-spider"
+    ]
+  },
+  {
+    "slug": "ferrari-purosangue",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "Purosangue",
+    "status": "live",
+    "launched": "2024-04",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      759.0,
+      759.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": null,
+    "engine": "6496 cc 12-cyl",
+    "power": "715 bhp",
+    "torque": "716 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": 473,
+    "dims": [
+      4973,
+      2028,
+      1589,
+      3018
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "6.5 Petrol V12",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 759.0,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Rosso Corsa",
+      "Blu Pozzi",
+      "Bianco Avus",
+      "Giallo Modena",
+      "Nero",
+      "Rosso Scuderia",
+      "Rosso Mugello",
+      "Grigio Scuro"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "lamborghini-urus",
+      "aston-martin-dbx",
+      "rolls-royce-cullinan"
+    ],
+    "pros": [
+      "V12 engine with four real seats",
+      "Rear-hinged back doors"
+    ],
+    "cons": [
+      "Very expensive",
+      "Low economy"
+    ],
+    "sources": [
+      "https://www.carwale.com/ferrari-cars/purosangue-suv/",
+      "https://www.autocarindia.com/cars/ferrari/purosangue"
+    ]
+  },
+  {
+    "slug": "ferrari-849-testarossa",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "849 Testarossa",
+    "status": "live",
+    "launched": "2026-03",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      1037.0,
+      1037.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "3990 cc 8-cyl / 7.45 kWh battery",
+    "power": "1035 bhp",
+    "torque": "842 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4718,
+      1999,
+      1225,
+      2650
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "V8",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 1037.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Nero Ds",
+      "Rosso Mugello",
+      "W.B.Bianco Avus",
+      "W.B.Blu Pozzi",
+      "Rosso Corsa Ds",
+      "Rosso Scuderia",
+      "Grigio Scuro",
+      "Giallo Modena Ds"
+    ],
+    "warranty": null,
+    "rivals": [
+      "lamborghini-revuelto",
+      "mclaren-750s"
+    ],
+    "pros": [
+      "Most powerful Ferrari on sale here, about 1,050 hp",
+      "Plug-in hybrid with three electric motors"
+    ],
+    "cons": [
+      "Price above Rs 10 crore",
+      "Little storage space"
+    ],
+    "sources": [
+      "https://www.cardekho.com/ferrari/849-testarossa",
+      "https://www.carwale.com/ferrari-cars/849-testarossa/",
+      "https://www.autocarindia.com/cars/ferrari/849-testarossa"
+    ]
+  },
+  {
+    "slug": "ferrari-sf90-stradale",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "SF90 Stradale",
+    "status": "unsure",
+    "unsure_reason": "Still on CarDekho, but CarWale does not list it, Autocar India redirects it to the 849 Testarossa, and May 2026 reports say the 849 Testarossa replaced it in India.",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      750.0,
+      750.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "3990 cc 8-cyl",
+    "power": "769.31 bhp",
+    "torque": "800 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 74,
+    "dims": [
+      4710,
+      1972,
+      1186,
+      2650
+    ],
+    "gc": 180,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Coupe V8",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 750.0,
+        "seats": 2,
+        "mileage": 18.0
+      }
+    ],
+    "colours": [
+      "Avorio",
+      "Rosso Ferrari F1-75",
+      "Blu Pozzi",
+      "Grigio Ferro",
+      "Bianco Avus",
+      "Grigio Titanio-Metall",
+      "Grigio Silverstone",
+      "Verde British",
+      "Grigio Alloy",
+      "Blu Swaters",
+      "Blu Abu Dhabi",
+      "Blu Scozia",
+      "Grigio Ingrid",
+      "Argento Nurburgring",
+      "Rosso Dino",
+      "Canna Difucile",
+      "Nero",
+      "Nero Daytona",
+      "Rosso Fiorano",
+      "Giallo Modena",
+      "Rosso Corsa",
+      "Rosso Mugello",
+      "Blu Tour De France",
+      "Rosso Scuderia",
+      "Grigio Scuro"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-849-testarossa",
+      "lamborghini-revuelto"
+    ],
+    "pros": [
+      "Plug-in hybrid V8 with about 1,000 PS"
+    ],
+    "cons": [
+      "Replaced by the 849 Testarossa"
+    ],
+    "sources": [
+      "https://www.cardekho.com/ferrari/sf90-stradale"
+    ]
+  },
+  {
+    "slug": "ferrari-f8-tributo",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "F8 Tributo",
+    "status": "unsure",
+    "unsure_reason": "Still on CarDekho, but CarWale lists it as discontinued, Autocar India redirects it to the 296 GTB, and Ferrari has replaced it with the 296 range.",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      402.0,
+      402.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": {
+      "Petrol": 5.8
+    },
+    "engine": "3902 cc 8-cyl",
+    "power": "710.74 bhp",
+    "torque": "770 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": 200,
+    "dims": [
+      4611,
+      1979,
+      1206,
+      2650
+    ],
+    "gc": 205,
+    "touchscreen_inch": 7.0,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "V8 Turbo",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 402.0,
+        "seats": 2,
+        "mileage": 5.8
+      }
+    ],
+    "colours": [
+      "Avorio",
+      "Rosso Ferrari F1-75",
+      "Blu Corsa",
+      "Blu Pozzi",
+      "Grigio Ferro",
+      "Bianco Avus",
+      "Grigio Titanio-Metall",
+      "Grigio Silverstone",
+      "Verde British",
+      "Grigio Alloy",
+      "Bianco Cervino",
+      "Blu Swaters",
+      "Blu Abu Dhabi",
+      "Blu Scozia",
+      "Grigio Ingrid",
+      "Argento Nurburgring",
+      "Rosso Dino",
+      "Canna Difucile",
+      "Nero",
+      "Nero Daytona",
+      "Rosso Fiorano",
+      "Giallo Modena",
+      "Rosso Corsa",
+      "Rosso Mugello",
+      "Blu Tour De France",
+      "Rosso Scuderia",
+      "Grigio Scuro"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-296-gtb",
+      "mclaren-750s"
+    ],
+    "pros": [
+      "Twin-turbo V8 mid-engine"
+    ],
+    "cons": [
+      "Replaced by the 296 GTB"
+    ],
+    "sources": [
+      "https://www.cardekho.com/ferrari/f8-tributo"
+    ]
+  },
+  {
+    "slug": "ferrari-roma",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "Roma",
+    "status": "unsure",
+    "unsure_reason": "Still on CarDekho, but CarWale lists it as discontinued and Autocar India redirects it to the Amalfi, its successor.",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      376.0,
+      376.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": {
+      "Petrol": 6.0
+    },
+    "engine": "3855 cc 8-cyl",
+    "power": "611.50 bhp",
+    "torque": "760 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 272,
+    "dims": [
+      4656,
+      1974,
+      1301,
+      2670
+    ],
+    "gc": 113,
+    "touchscreen_inch": 8.4,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Coupe V8",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 376.0,
+        "seats": 2,
+        "mileage": 6.0
+      }
+    ],
+    "colours": [
+      "Avorio",
+      "Rosso Ferrari F1-75",
+      "Blu Pozzi",
+      "Grigio Ferro",
+      "Bianco Avus",
+      "Grigio Titanio-Metall",
+      "Grigio Silverstone",
+      "Verde British",
+      "Grigio Alloy",
+      "Blu Roma",
+      "Blu Swaters",
+      "Blu Abu Dhabi",
+      "Blu Scozia",
+      "Grigio Ingrid",
+      "Argento Nurburgring",
+      "Rosso Dino",
+      "Canna Difucile",
+      "Nero",
+      "Nero Daytona",
+      "Rosso Fiorano",
+      "Giallo Modena",
+      "Rosso Corsa",
+      "Rosso Mugello",
+      "Blu Tour De France",
+      "Rosso Scuderia",
+      "Grigio Scuro"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-amalfi",
+      "aston-martin-db12"
+    ],
+    "pros": [
+      "2+2 front-engined V8 GT"
+    ],
+    "cons": [
+      "Replaced by the Amalfi"
+    ],
+    "sources": [
+      "https://www.cardekho.com/ferrari/roma"
+    ]
+  },
+  {
+    "slug": "ferrari-812",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "812",
+    "status": "unsure",
+    "unsure_reason": "Still on CarDekho, but CarWale lists it as discontinued and Autocar India redirects it to the 12Cilindri, its successor.",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      575.0,
+      575.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": {
+      "Petrol": 5.5
+    },
+    "engine": "6496 cc 12-cyl",
+    "power": "788.52 bhp",
+    "torque": "718 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 320,
+    "dims": [
+      4693,
+      1971,
+      1276,
+      2720
+    ],
+    "gc": 110,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "GTS",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 575.0,
+        "seats": 2,
+        "mileage": 5.5
+      }
+    ],
+    "colours": [
+      "Avorio",
+      "Rosso Ferrari F1-75",
+      "Blu Pozzi",
+      "Grigio Ferro",
+      "Bianco Avus",
+      "Grigio Titanio-Metall",
+      "Grigio Silverstone",
+      "Verde British",
+      "Grigio Alloy",
+      "Bianco Cervino",
+      "Grigio Gts",
+      "Blu Swaters",
+      "Blu Abu Dhabi",
+      "Blu Scozia",
+      "Grigio Ingrid",
+      "Argento Nurburgring",
+      "Canna Difucile",
+      "Rosso 70 Anni",
+      "Nero",
+      "Nero Daytona",
+      "Giallo Modena",
+      "Rosso Corsa",
+      "Rosso Mugello",
+      "Blu Tour De France",
+      "Rosso Scuderia",
+      "Grigio Scuro"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-12cilindri",
+      "lamborghini-revuelto"
+    ],
+    "pros": [
+      "Naturally aspirated V12"
+    ],
+    "cons": [
+      "Replaced by the 12Cilindri"
+    ],
+    "sources": [
+      "https://www.cardekho.com/ferrari/812"
+    ]
+  },
+  {
+    "slug": "ferrari-luce",
+    "brand": "ferrari",
+    "brand_name": "Ferrari",
+    "name": "Luce",
+    "status": "upcoming",
+    "launched": null,
+    "expected": "2027",
+    "body": "sedan",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": null,
+    "price_source": null,
+    "seats": null,
+    "mileage": null,
+    "engine": null,
+    "power": null,
+    "torque": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [],
+    "colours": [],
+    "warranty": null,
+    "rivals": [
+      "porsche-taycan",
+      "lotus-emeya"
+    ],
+    "pros": [
+      "First all-electric Ferrari"
+    ],
+    "cons": [
+      "India price not announced"
+    ],
+    "sources": [
+      "https://www.autocarindia.com/cars/ferrari/luce"
+    ]
+  }
+]

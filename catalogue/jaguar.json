@@ -1,0 +1,334 @@
+[
+  {
+    "slug": "jaguar-f-pace",
+    "brand": "jaguar",
+    "brand_name": "Jaguar",
+    "name": "F-Pace",
+    "status": "unsure",
+    "unsure_reason": "CarDekho and CarWale still list it, but Autocar India shows no Jaguar on sale (only the upcoming Type 01) and Jaguar has stopped its petrol/diesel range ahead of going electric-only; no dated 2026 source confirms sales.",
+    "launched": "2023-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      72.9,
+      72.9
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Diesel": 10.2,
+      "Petrol": 8.1
+    },
+    "engine": "1997 cc 4-cyl",
+    "power": "201 bhp",
+    "torque": "430 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 613,
+    "dims": [
+      4747,
+      2071,
+      1664,
+      2874
+    ],
+    "gc": null,
+    "touchscreen_inch": 11.4,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "2.0 R-Dynamic S",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 72.9,
+        "seats": 5,
+        "mileage": 8.1
+      },
+      {
+        "name": "2.0 R-Dynamic S Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 72.9,
+        "seats": 5,
+        "mileage": 10.2
+      }
+    ],
+    "colours": [
+      "Portimao Blue",
+      "Eiger Grey",
+      "Santorini Black",
+      "Fuji White"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "porsche-macan",
+      "land-rover-range-rover-velar",
+      "bmw-x3"
+    ],
+    "pros": [
+      "Petrol and diesel at the same price",
+      "Single well-equipped R-Dynamic S trim"
+    ],
+    "cons": [
+      "Jaguar is winding down this model",
+      "Only one trim on offer"
+    ],
+    "sources": [
+      "https://www.cardekho.com/jaguar/f-pace",
+      "https://www.carwale.com/jaguar-cars/f-pace/"
+    ]
+  },
+  {
+    "slug": "jaguar-type-01",
+    "brand": "jaguar",
+    "brand_name": "Jaguar",
+    "name": "Type 01",
+    "status": "upcoming",
+    "launched": null,
+    "expected": "2027 mid",
+    "body": "sedan",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": null,
+    "price_source": null,
+    "seats": [
+      5
+    ],
+    "mileage": null,
+    "engine": "118 kWh battery",
+    "power": null,
+    "torque": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [],
+    "colours": [
+      "Grey",
+      "Dramatic White",
+      "Visionary Silver",
+      "Iconic Black",
+      "Compelling Blue",
+      "Mesmerising Copper",
+      "Modernist Blue"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-taycan",
+      "lotus-emeya"
+    ],
+    "pros": [
+      "First car of the new electric-only Jaguar"
+    ],
+    "cons": [
+      "India price and date not confirmed by Jaguar"
+    ],
+    "sources": [
+      "https://www.carwale.com/jaguar-cars/type-01/",
+      "https://www.autocarindia.com/cars/jaguar/type-01"
+    ]
+  }
+]

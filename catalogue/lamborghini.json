@@ -1,0 +1,743 @@
+[
+  {
+    "slug": "lamborghini-urus",
+    "brand": "lamborghini",
+    "brand_name": "Lamborghini",
+    "name": "Urus SE",
+    "status": "live",
+    "launched": "2024-08",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      457.0,
+      457.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": null,
+    "engine": "25.9 kWh battery / 3996 cc 8-cyl",
+    "power": "789 bhp",
+    "torque": "800 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 616,
+    "dims": [
+      5123,
+      2022,
+      1638,
+      3003
+    ],
+    "gc": 248,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "SE 4.0 Petrol-Hybrid",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 457.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Giallo Inti",
+      "Blu Astraeus",
+      "Grigio Nimbus",
+      "Verde Mantis",
+      "Giallo Auge",
+      "Verde Lares",
+      "Grigio-Keres",
+      "Bianco Monocerus",
+      "Bianco Icarus",
+      "Arancio Borealis",
+      "Rosso-Anteros",
+      "Marrone Alcestis",
+      "Nero Helene",
+      "Rosso Mars",
+      "Nero Noctis",
+      "Blu Eleos"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "ferrari-purosangue",
+      "aston-martin-dbx",
+      "bentley-bentayga"
+    ],
+    "pros": [
+      "Plug-in hybrid V8 with supercar pace",
+      "Five seats and a usable boot"
+    ],
+    "cons": [
+      "Very expensive to run and insure",
+      "Low ground clearance for an SUV in sport modes"
+    ],
+    "sources": [
+      "https://www.cardekho.com/lamborghini/urus",
+      "https://www.carwale.com/lamborghini-cars/urus-se/",
+      "https://www.autocarindia.com/cars/lamborghini/urus"
+    ]
+  },
+  {
+    "slug": "lamborghini-revuelto",
+    "brand": "lamborghini",
+    "brand_name": "Lamborghini",
+    "name": "Revuelto",
+    "status": "live",
+    "launched": "2023-12",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      889.0,
+      889.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "6498 cc 12-cyl",
+    "power": "1001 bhp",
+    "torque": "725 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 158,
+    "dims": [
+      4947,
+      2266,
+      1160,
+      2779
+    ],
+    "gc": 107,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "6.5 PHEV Coupe",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 889.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Verde Selvans",
+      "Blu Astraeus",
+      "Blu Mehit",
+      "Bianco Monocerus",
+      "Arancio Borealis",
+      "Viola Pasifae",
+      "Giallo",
+      "Nero Noctis",
+      "Blu Eleos",
+      "Bronzo Zenas",
+      "Verde Turbine",
+      "Arancio Dac Lucido",
+      "Viola Rubus"
+    ],
+    "warranty": "8 Year / 75,000 Km",
+    "rivals": [
+      "ferrari-849-testarossa",
+      "ferrari-12cilindri",
+      "mclaren-750s"
+    ],
+    "pros": [
+      "V12 plug-in hybrid flagship",
+      "Over 1,000 hp combined"
+    ],
+    "cons": [
+      "Two seats and tiny luggage space",
+      "Price close to Rs 9 crore"
+    ],
+    "sources": [
+      "https://www.cardekho.com/lamborghini/revuelto",
+      "https://www.carwale.com/lamborghini-cars/revuelto/",
+      "https://www.autocarindia.com/cars/lamborghini/revuelto"
+    ]
+  },
+  {
+    "slug": "lamborghini-temerario",
+    "brand": "lamborghini",
+    "brand_name": "Lamborghini",
+    "name": "Temerario",
+    "status": "live",
+    "launched": "2025-04",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      600.0,
+      600.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "3.8 kWh battery / 3995 cc 8-cyl",
+    "power": "907 bhp",
+    "torque": "730 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4706,
+      1996,
+      1201,
+      2658
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "V8 PHEV",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 600.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Giallo Inti",
+      "Blu Astraeus",
+      "Grigio Nimbus",
+      "Verde Mantis",
+      "Giallo Auge",
+      "Verde Lares",
+      "Bianco Monocerus",
+      "Bianco Icarus",
+      "Arancio Borealis",
+      "Marrone Alcestis",
+      "Nero Helene",
+      "Rosso Mars",
+      "Nero Noctis",
+      "Blu Eleos"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-296-gtb",
+      "mclaren-750s",
+      "porsche-911"
+    ],
+    "pros": [
+      "Replaces the Huracan with a hybrid twin-turbo V8",
+      "Very high-revving engine"
+    ],
+    "cons": [
+      "Two seats only",
+      "Hard to use on bad roads"
+    ],
+    "sources": [
+      "https://www.cardekho.com/lamborghini/temerario",
+      "https://www.carwale.com/lamborghini-cars/temerario/",
+      "https://www.autocarindia.com/cars/lamborghini/temerario"
+    ]
+  },
+  {
+    "slug": "lamborghini-huracan-evo",
+    "brand": "lamborghini",
+    "brand_name": "Lamborghini",
+    "name": "Huracan EVO",
+    "status": "unsure",
+    "unsure_reason": "Still listed on CarDekho, but CarWale lists all Huracan versions as discontinued, Autocar India redirects Huracan to the Temerario, and Lamborghini ended Huracan production in 2024.",
+    "launched": null,
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      400.0,
+      499.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": {
+      "Petrol": 5.9
+    },
+    "engine": "5204 cc 10-cyl",
+    "power": "630.28 bhp",
+    "torque": "565 Nm",
+    "airbags_std": null,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 150,
+    "dims": [
+      4549,
+      2236,
+      1220,
+      2445
+    ],
+    "gc": 135,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Spyder",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 400.0,
+        "seats": 2,
+        "mileage": 5.9
+      },
+      {
+        "name": "Tecnica",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 404.0,
+        "seats": 2,
+        "mileage": 5.9
+      },
+      {
+        "name": "Sterrato",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 461.0,
+        "seats": 2,
+        "mileage": 7.3
+      },
+      {
+        "name": "STO",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 499.0,
+        "seats": 2,
+        "mileage": 5.9
+      }
+    ],
+    "colours": [
+      "Blu Cepheus",
+      "Blu Astraeus",
+      "Arancio Argos",
+      "Verde Mantis",
+      "Bianco Monocerus",
+      "Blu Grifo",
+      "Bianco Icarus",
+      "Arancio Borealis",
+      "Rosso Cadens Matt",
+      "Marrone Alcestis",
+      "Marrone Apus",
+      "Rosso Mars",
+      "Verde Citrea",
+      "Blu Seiler",
+      "Grigio Artis Lucido",
+      "Blu Eleos",
+      "Bronzo Zenas",
+      "Blu Aegeus",
+      "Verde-Scandal"
+    ],
+    "warranty": null,
+    "rivals": [
+      "lamborghini-temerario",
+      "ferrari-296-gtb"
+    ],
+    "pros": [
+      "Naturally aspirated V10"
+    ],
+    "cons": [
+      "Replaced by the Temerario"
+    ],
+    "sources": [
+      "https://www.cardekho.com/lamborghini/huracan-evo"
+    ]
+  }
+]
