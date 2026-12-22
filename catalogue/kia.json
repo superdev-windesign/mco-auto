@@ -1,0 +1,3328 @@
+[
+ {
+  "slug": "kia-sonet",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Sonet",
+  "status": "live",
+  "launched": "2024-01",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   7.45,
+   14.36
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 18.4,
+   "Diesel": 24.1
+  },
+  "engine": "1197 cc 4-cyl petrol / 1493 cc 4-cyl diesel turbo / 998 cc 3-cyl petrol turbo",
+  "power": "81.8bhp / 114bhp / 118bhp",
+  "torque": "115Nm / 250Nm / 172Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 385,
+  "dims": [
+   3995,
+   1790,
+   1642,
+   2500
+  ],
+  "gc": 205,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HTE (O)"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "GTX Plus Turbo DCT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "GTX Plus Turbo DCT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HTK (O)"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HTX Turbo DCT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "GTX Plus Turbo DCT"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "HTK (O)"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HTK Plus"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HTK (O)"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HTK Plus"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HTX Diesel"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "GTX Plus Turbo DCT"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "GTX Plus Turbo DCT"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "HTK Plus (O)"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HTK Plus"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HTE",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.45,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTE (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.88,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTK (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.89,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTK Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.28,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTE (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.29,
+    "seats": 5,
+    "mileage": 24.1
+   },
+   {
+    "name": "HTK (O) Turbo iMT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.34,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTK Plus (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.76,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTE (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 10.0,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HTK (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5,
+    "mileage": 24.1
+   },
+   {
+    "name": "HTK (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 10.0,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTK Plus (O) Turbo iMT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.29,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTK Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.65,
+    "seats": 5,
+    "mileage": 24.1
+   },
+   {
+    "name": "HTK (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 11.09,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HTK Plus (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.09,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTK Plus (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.15,
+    "seats": 5,
+    "mileage": 24.1
+   },
+   {
+    "name": "HTK Plus Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 11.45,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HTX Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.6,
+    "seats": 5,
+    "mileage": 24.1
+   },
+   {
+    "name": "HTX Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.84,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "HTK Plus (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 11.95,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HTX Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 12.39,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "GTX Plus Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.75,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "X-line Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.89,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "GTX Plus Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 14.36,
+    "seats": 5,
+    "mileage": 18.6
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Magma Red WithAurora Black Pearl",
+   "Clear White",
+   "Pewter Olive",
+   "Aurora Black Pearl",
+   "Matte Graphite",
+   "Imperial Blue",
+   "Magma Red",
+   "Glacier White Pearl With Aurora Black Pearl",
+   "Gravity Gray"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "hyundai-venue",
+   "maruti-brezza",
+   "kia-seltos",
+   "tata-nexon",
+   "maruti-fronx"
+  ],
+  "pros": [
+   "Petrol, turbo petrol and diesel with many gearbox choices",
+   "Feature-rich top trims including ADAS",
+   "Diesel automatic is rare in this size"
+  ],
+  "cons": [
+   "Rear seat is tighter than some rivals",
+   "Second-generation model expected in 2027"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/sonet",
+   "https://www.cardekho.com/kia/sonet/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-syros",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Syros",
+  "status": "live",
+  "launched": "2025-02",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   8.42,
+   15.82
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "998 cc 3-cyl petrol turbo / 1493 cc 4-cyl diesel turbo",
+  "power": "118bhp / 114bhp",
+  "torque": "172Nm / 250Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 465,
+  "dims": [
+   3995,
+   1805,
+   1680,
+   2550
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HTE Opt Turbo"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "HTK Plus Turbo"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HTK EX Turbo"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HTX Turbo DCT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HTX Turbo DCT"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HTX Turbo DCT"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HTX Opt Turbo DCT"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HTK Plus Turbo DCT"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HTK Plus Turbo"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "HTX Opt Turbo DCT"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "HTX Turbo DCT"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "HTE Opt Turbo"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "HTK EX Turbo"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HTE Opt Turbo"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HTE Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.42,
+    "seats": 5
+   },
+   {
+    "name": "HTE Opt Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.22,
+    "seats": 5
+   },
+   {
+    "name": "HTK EX Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.82,
+    "seats": 5
+   },
+   {
+    "name": "HTE Opt Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5
+   },
+   {
+    "name": "HTK EX Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.62,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.76,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.56,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 11.96,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Opt Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.02,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 12.76,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Opt Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.82,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Opt Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 13.22,
+    "seats": 5
+   },
+   {
+    "name": "HTX Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.02,
+    "seats": 5
+   },
+   {
+    "name": "HTK Plus Opt Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 14.02,
+    "seats": 5
+   },
+   {
+    "name": "HTX Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 14.82,
+    "seats": 5
+   },
+   {
+    "name": "HTX Opt Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.0,
+    "seats": 5
+   },
+   {
+    "name": "HTX Opt Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 15.82,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Ivory Silver Gloss",
+   "Pewter Olive",
+   "Frost Blue",
+   "Aurora Black Pearl",
+   "Magma Red",
+   "Imperial Blue",
+   "Ivory Silver Matte",
+   "Gravity Gray"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "kia-sonet",
+   "tata-sierra",
+   "maruti-brezza",
+   "hyundai-venue",
+   "mahindra-xuv-3xo"
+  ],
+  "pros": [
+   "Tall, boxy body gives a spacious rear seat",
+   "5-star Bharat NCAP rating",
+   "Turbo petrol and diesel options"
+  ],
+  "cons": [
+   "Boxy design will not suit every taste",
+   "2026 update removed ADAS and 360 camera from some versions"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/syros",
+   "https://www.cardekho.com/kia/syros/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-syros-ev",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Syros EV",
+  "status": "live",
+  "launched": "2026-07",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   13.5,
+   20.0
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 526
+  },
+  "engine": "42 kWh battery / 51.4 kWh battery",
+  "power": "133bhp / 169bhp",
+  "torque": "255Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   3995,
+   1805,
+   1670,
+   2550
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HTX"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "HTX"
+   },
+   "adas": {
+    "has": true,
+    "from": "X-Line ER"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "X-Line ER"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HTK Plus"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HTX Plus ER"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HTX Plus ER"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HTX Plus ER"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HTK Plus"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "HTX ER"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HTK",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 13.5,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 443.0
+   },
+   {
+    "name": "HTK Plus",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 15.0,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 443.0
+   },
+   {
+    "name": "HTX",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 16.0,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 443.0
+   },
+   {
+    "name": "HTK Plus ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.0,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 526.0
+   },
+   {
+    "name": "HTX ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 18.0,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 526.0
+   },
+   {
+    "name": "HTX Plus ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.5,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 526.0
+   },
+   {
+    "name": "X-Line ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 526.0
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Ivory Silver Gloss",
+   "Pewter Olive",
+   "Frost Blue",
+   "Aurora Black Pearl",
+   "Matte Graphite",
+   "Magma Red",
+   "Gravity Grey",
+   "Ivory Silver Matte"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "tata-punch-ev",
+   "tata-curvv-ev",
+   "tata-nexon-ev",
+   "maruti-e-vitara",
+   "vinfast-vf6"
+  ],
+  "pros": [
+   "Two battery sizes with up to 526 km claimed range",
+   "Battery-as-a-Service plan lowers the entry price",
+   "Roomy cabin of the Syros"
+  ],
+  "cons": [
+   "Costs a lot more than the petrol Syros",
+   "New model with limited ownership track record"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/syros-ev",
+   "https://www.cardekho.com/kia/syros-ev/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-seltos",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Seltos",
+  "status": "live",
+  "launched": "2026-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "CVT",
+   "Automatic"
+  ],
+  "price": [
+   11.25,
+   21.82
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 17.5,
+   "Diesel": 19.4
+  },
+  "engine": "1497 cc 4-cyl petrol / 1493 cc 4-cyl diesel turbo / 1482 cc 4-cyl petrol turbo",
+  "power": "113bhp / 114bhp / 158bhp",
+  "torque": "144Nm / 250Nm / 253Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 447,
+  "dims": [
+   4460,
+   1830,
+   1635,
+   2690
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HTK (O)"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "HTK (O)"
+   },
+   "adas": {
+    "has": true,
+    "from": "HTX A"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "HTX A"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HTK (O) iVT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HTK (O) iVT"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HTK (O)"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HTX"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HTK"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HTK iVT"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HTE",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.25,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTE (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.42,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTE Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.94,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "HTK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.42,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTE (O) iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 13.72,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTE (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.04,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "HTK (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.52,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTK iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 14.72,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTK Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.04,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "HTE (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 15.32,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "HTK (O) iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 15.82,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTX",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.92,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTK (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.14,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "HTK Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 16.34,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "HTK (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 16.62,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "HTX A",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.02,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTX iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 17.22,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTK (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.44,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "HTX Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.54,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "HTX Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.02,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "HTX A iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.32,
+    "seats": 5,
+    "mileage": 16.5
+   },
+   {
+    "name": "HTX A Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.64,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "GTX iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.72,
+    "seats": 5
+   },
+   {
+    "name": "HTX Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.84,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "HTX A Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.12,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "GTX Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.52,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "GTX A iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 19.82,
+    "seats": 5
+   },
+   {
+    "name": "X-Line A iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 19.82,
+    "seats": 5
+   },
+   {
+    "name": "HTX A Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.94,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "GTX A Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "GTX Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "X-Line A Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "GTX A Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.32,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "X-Line A Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.32,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "GTX (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 21.57,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "X-Line (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 21.57,
+    "seats": 5,
+    "mileage": 17.5
+   },
+   {
+    "name": "GTX (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.82,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "X-Line (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.82,
+    "seats": 5,
+    "mileage": 17.8
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Magma Red With Aurora Black",
+   "Ivory Silver Gloss",
+   "Pewter Olive",
+   "Frost Blue",
+   "Morning Haze",
+   "Aurora Black Pearl",
+   "Matte Graphite",
+   "Magma Red",
+   "Imperial Blue",
+   "Glacier White Pearl With Aurora Black",
+   "Gravity Grey"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "hyundai-creta",
+   "tata-sierra",
+   "kia-sonet",
+   "maruti-grand-vitara",
+   "maruti-e-vitara"
+  ],
+  "pros": [
+   "New-generation model, bigger than before",
+   "Twin 12.3-inch screens, ADAS and 360 camera",
+   "Three engines including diesel",
+   "5-star Bharat NCAP rating"
+  ],
+  "cons": [
+   "Top variants cost over Rs 20 lakh",
+   "Strong hybrid only due in 2027"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/seltos",
+   "https://www.cardekho.com/kia/seltos/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-carens",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Carens",
+  "status": "live",
+  "launched": "2022-02",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Petrol",
+   "Diesel",
+   "CNG"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   11.12,
+   12.98
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": null,
+  "engine": "1497 cc 4-cyl petrol / 1497 cc 4-cyl cng / 1493 cc 4-cyl diesel turbo",
+  "power": "113bhp / 94.76bhp / 114bhp",
+  "torque": "143.8Nm / 123.2Nm / 250Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 3,
+   "child": 5
+  },
+  "boot": 216,
+  "dims": [
+   4540,
+   1800,
+   1708,
+   2780
+  ],
+  "gc": 195,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": false,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": false,
+    "from": null
+   },
+   "cruise": {
+    "has": false,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": false,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": false,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Premium Opt",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.12,
+    "seats": 7
+   },
+   {
+    "name": "Premium Opt CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 12.12,
+    "seats": 7
+   },
+   {
+    "name": "Premium Opt Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.98,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Sparkling Silver",
+   "Clear White",
+   "Pewter Olive",
+   "Aurora Black Pearl",
+   "Imperial Blue",
+   "Gravity Gray"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "maruti-ertiga",
+   "maruti-xl6",
+   "toyota-rumion",
+   "maruti-victoris",
+   "mahindra-scorpio-n"
+  ],
+  "pros": [
+   "Low-cost way into a Kia seven-seater",
+   "Petrol, diesel and CNG choices"
+  ],
+  "cons": [
+   "Now sold in a single basic trim with manual only",
+   "Global NCAP 3-star score"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/carens",
+   "https://www.cardekho.com/kia/carens/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-carens-clavis",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Carens Clavis",
+  "status": "live",
+  "launched": "2025-05",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Petrol",
+   "Diesel",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   11.39,
+   21.79
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": {
+   "Petrol": 16.66,
+   "Diesel": 19.54
+  },
+  "engine": "1497 cc 4-cyl petrol / 1497 cc 4-cyl cng / 1493 cc 4-cyl diesel turbo / 1482 cc 4-cyl petrol turbo",
+  "power": "113bhp / 94.67bhp / 114bhp / 157.57bhp",
+  "torque": "143.8Nm / 123.2Nm / 250Nm / 253Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4550,
+   1800,
+   1708,
+   2780
+  ],
+  "gc": 195,
+  "touchscreen_inch": 12.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HTE EX"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "HTK Plus (O) Turbo"
+   },
+   "adas": {
+    "has": true,
+    "from": "X-Line Turbo 6Str DCT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "X-Line Turbo 6Str DCT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HTE (O)"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "X-Line Turbo 6Str DCT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HTK Plus Turbo"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "HTE (O)"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HTK Plus (O) Turbo"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HTE EX"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HTE (O) Turbo DCT"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HTK Plus Turbo"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "X-Line Turbo 6Str DCT"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "X-Line Turbo 6Str DCT"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "HTK Plus (O) Turbo"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HTE"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HTE",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.39,
+    "seats": 7,
+    "mileage": 15.34
+   },
+   {
+    "name": "HTE (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.35,
+    "seats": 7,
+    "mileage": 15.34
+   },
+   {
+    "name": "HTE CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 12.39,
+    "seats": 7
+   },
+   {
+    "name": "HTE EX",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.86,
+    "seats": 7,
+    "mileage": 15.34
+   },
+   {
+    "name": "HTE Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.14,
+    "seats": 7,
+    "mileage": 19.54
+   },
+   {
+    "name": "HTE (O) Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.22,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTE (O) CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 13.35,
+    "seats": 7
+   },
+   {
+    "name": "HTE EX Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.77,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTE (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.37,
+    "seats": 7,
+    "mileage": 19.54
+   },
+   {
+    "name": "HTE (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.67,
+    "seats": 7
+   },
+   {
+    "name": "HTE EX Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.88,
+    "seats": 7,
+    "mileage": 19.54
+   },
+   {
+    "name": "HTK Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.2,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTE EX Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.22,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTE (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 15.82,
+    "seats": 7
+   },
+   {
+    "name": "HTK Plus (O) Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.42,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTK Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.44,
+    "seats": 7,
+    "mileage": 19.54
+   },
+   {
+    "name": "HTK Plus Turbo 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 16.73,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTK Plus Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 16.85,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTK Plus (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.22,
+    "seats": 7,
+    "mileage": 19.54
+   },
+   {
+    "name": "X-Line Turbo 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 17.28,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTK Plus Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.37,
+    "seats": 7,
+    "mileage": 17.5
+   },
+   {
+    "name": "HTK Plus 6Str Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.57,
+    "seats": 7,
+    "mileage": 17.5
+   },
+   {
+    "name": "HTK Plus (O) Turbo 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 17.74,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTK Plus (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 17.86,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTX Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.96,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTX Turbo iMT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 18.17,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTX Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.01,
+    "seats": 7,
+    "mileage": 19.54
+   },
+   {
+    "name": "HTX Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.04,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTX Plus Turbo 6Str",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.04,
+    "seats": 6,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTX Plus Turbo iMT 6Str",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.13,
+    "seats": 6,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTX Plus Turbo iMT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.33,
+    "seats": 7,
+    "mileage": 15.95
+   },
+   {
+    "name": "HTX (O) Turbo 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.5,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTX (O) Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.62,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTX (O) A Turbo 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.88,
+    "seats": 6,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTX (O) A Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.88,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "GTX Turbo 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.91,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "GTX Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.0,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTX Plus Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.07,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "HTX Plus Turbo DCT 6Str",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.07,
+    "seats": 6,
+    "mileage": 16.66
+   },
+   {
+    "name": "GTX Plus Turbo 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.67,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "GTX Plus Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.79,
+    "seats": 7,
+    "mileage": 16.66
+   },
+   {
+    "name": "X-Line Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.79,
+    "seats": 7,
+    "mileage": 16.66
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Ivory Silver Gloss",
+   "Clear White",
+   "Pewter Olive",
+   "Dark Gun Metal",
+   "Aurora Black Pearl",
+   "Imperial Blue",
+   "Gravity Gray"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "kia-carens",
+   "toyota-innova-hycross",
+   "maruti-ertiga",
+   "maruti-xl6",
+   "kia-seltos"
+  ],
+  "pros": [
+   "Six- or seven-seat layouts with a usable third row",
+   "Petrol, turbo petrol, diesel and CNG options",
+   "Panoramic sunroof and ADAS on top trims"
+  ],
+  "cons": [
+   "Many variants make choosing confusing",
+   "Top trims get expensive"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/carens-clavis",
+   "https://www.cardekho.com/kia/carens-clavis/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-carens-clavis-ev",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Carens Clavis EV",
+  "status": "live",
+  "launched": "2025-07",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   18.04,
+   25.0
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": {
+   "Electric": 490
+  },
+  "engine": "42 kWh battery / 51.4 kWh battery",
+  "power": "133bhp / 169bhp",
+  "torque": "255Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4550,
+   1800,
+   1708,
+   2780
+  ],
+  "gc": 200,
+  "touchscreen_inch": 12.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HTX E"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "HTX E"
+   },
+   "adas": {
+    "has": true,
+    "from": "HTX"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "HTX"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HTX Plus ER"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HTX Plus ER"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HTX E"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "HTX Plus ER"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HTK Plus"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HTK Plus",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 18.04,
+    "seats": 7,
+    "battery": 42.0,
+    "range": 404.0
+   },
+   {
+    "name": "HTX E",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 7,
+    "battery": 42.0,
+    "range": 404.0
+   },
+   {
+    "name": "HTX E 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 6,
+    "battery": 42.0,
+    "range": 404.0
+   },
+   {
+    "name": "HTX",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.54,
+    "seats": 7,
+    "battery": 42.0,
+    "range": 404.0
+   },
+   {
+    "name": "HTX 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.54,
+    "seats": 6,
+    "battery": 42.0,
+    "range": 404.0
+   },
+   {
+    "name": "HTX E ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.04,
+    "seats": 7,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "HTX E ER 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.04,
+    "seats": 6,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "HTX ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.54,
+    "seats": 7,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "HTX ER 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.54,
+    "seats": 6,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "GTX ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.04,
+    "seats": 7,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "GTX ER 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.04,
+    "seats": 6,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "HTX Plus ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.54,
+    "seats": 7,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "HTX Plus ER 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.54,
+    "seats": 6,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "GTX Plus ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.0,
+    "seats": 7,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "GTX Plus ER 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.0,
+    "seats": 6,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "X-Line ER",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.0,
+    "seats": 7,
+    "battery": 51.4,
+    "range": 490.0
+   },
+   {
+    "name": "X-Line ER 6Str",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.0,
+    "seats": 6,
+    "battery": 51.4,
+    "range": 490.0
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Pewter Olive",
+   "Dark Gun Metal",
+   "Aurora Black Pearl",
+   "Imperial Blue",
+   "Gravity Grey",
+   "Ivory Silver Matte"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "mg-windsor-ev",
+   "mg-hector-tomahawk-ev",
+   "tata-harrier-ev",
+   "byd-emax-7",
+   "vinfast-vf-mpv-7"
+  ],
+  "pros": [
+   "Electric six/seven-seater with up to 490 km claimed range",
+   "Two battery options",
+   "Practical three-row cabin"
+  ],
+  "cons": [
+   "Priced well above the petrol Clavis",
+   "Range drops with full load of passengers"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/carens-clavis-ev",
+   "https://www.cardekho.com/kia/carens-clavis-ev/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-carnival",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Carnival",
+  "status": "live",
+  "launched": "2024-10",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   59.65,
+   59.65
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Diesel": 14.85
+  },
+  "engine": "2151 cc 4-cyl diesel",
+  "power": "190bhp",
+  "torque": "441Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5155,
+   1995,
+   1775,
+   3090
+  ],
+  "gc": 180,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Limousine Plus",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 59.65,
+    "seats": 7,
+    "mileage": 14.85
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Fusion Black"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "toyota-camry",
+   "bmw-x1",
+   "bmw-x3",
+   "kia-ev6"
+  ],
+  "pros": [
+   "Huge cabin on a 3,090 mm wheelbase",
+   "Eight airbags as standard",
+   "Strong 2.2 diesel with automatic"
+  ],
+  "cons": [
+   "Imported, so very expensive",
+   "Long body is hard to park in the city"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/carnival",
+   "https://www.cardekho.com/kia/carnival/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-ev6",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "EV6",
+  "status": "live",
+  "launched": "2025-03",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   65.98,
+   65.98
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 663
+  },
+  "engine": "84 kWh battery",
+  "power": "321bhp",
+  "torque": "605Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "ncap": null,
+  "boot": 520,
+  "dims": [
+   4695,
+   1890,
+   1570,
+   2900
+  ],
+  "gc": 178,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "GT Line",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 65.98,
+    "seats": 5,
+    "battery": 84.0,
+    "range": 663.0
+   }
+  ],
+  "colours": [
+   "Wolf Grey",
+   "Aurora Black Pearl",
+   "Runway Red",
+   "Snow White Pearl",
+   "Yatch Blue Matt"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard)",
+  "rivals": [
+   "bmw-ix1",
+   "tesla-model-y",
+   "audi-q5",
+   "bmw-x1",
+   "kia-carnival"
+  ],
+  "pros": [
+   "AWD with 321 bhp and quick acceleration",
+   "84 kWh battery with 663 km claimed range",
+   "Very fast DC charging"
+  ],
+  "cons": [
+   "Single expensive variant",
+   "Less rear headroom than boxier SUVs"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/ev6",
+   "https://www.cardekho.com/kia/ev6/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ },
+ {
+  "slug": "kia-ev9",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "EV9",
+  "status": "live",
+  "launched": "2024-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   129.9,
+   129.9
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   6
+  ],
+  "mileage": {
+   "Electric": 561
+  },
+  "engine": "99.8 kWh battery",
+  "power": "379bhp",
+  "torque": "700Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "ncap": null,
+  "boot": 333,
+  "dims": [
+   5015,
+   1980,
+   1780,
+   3100
+  ],
+  "gc": 198,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "GT Line",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 129.9,
+    "seats": 6,
+    "battery": 99.8,
+    "range": 561.0
+   }
+  ],
+  "colours": [
+   "Panthera Metal",
+   "Pebble Gray",
+   "Aurora Black Pearl",
+   "Snow White Pearl",
+   "Ocean-Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "land-rover-defender",
+   "toyota-vellfire",
+   "bmw-x7",
+   "bmw-m2",
+   "land-rover-range-rover-sport"
+  ],
+  "pros": [
+   "Large three-row electric SUV with AWD",
+   "99.8 kWh battery and 561 km claimed range",
+   "Loaded with luxury and safety features"
+  ],
+  "cons": [
+   "Price over Rs 1.3 crore",
+   "Fully imported, single variant"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/ev9",
+   "https://www.cardekho.com/kia/ev9/specs"
+  ]
+ },
+ {
+  "slug": "kia-sorento",
+  "brand": "kia",
+  "brand_name": "Kia",
+  "name": "Sorento",
+  "status": "live",
+  "launched": "2026-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel",
+   "Hybrid"
+  ],
+  "trans": [
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   27.99,
+   40.39
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": {
+   "Hybrid": 19.6
+  },
+  "engine": "2151 cc 4-cyl diesel turbo / 1598 cc 4-cyl hybrid turbo",
+  "power": "190bhp / 178bhp",
+  "torque": "442Nm / 265Nm",
+  "airbags_std": 7,
+  "airbags_max": 10,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 179,
+  "dims": [
+   4815,
+   1900,
+   1785,
+   2815
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HTE(O) 7-Seater Diesel"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "HTE(O) 7-Seater Diesel"
+   },
+   "adas": {
+    "has": true,
+    "from": "HTK(A) 7-Seater Diesel"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "HTK 7-Seater Diesel"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HTK 7-Seater Diesel"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HTE(O) 7-Seater Diesel"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "HTK 7-Seater Diesel"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "HTX 7-Seater Diesel AWD"
+   }
+  },
+  "variants": [
+   {
+    "name": "HTE 7-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 27.99,
+    "seats": 7
+   },
+   {
+    "name": "HTE Hybrid 7-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 29.49,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "HTE(O) 7-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 29.49,
+    "seats": 7
+   },
+   {
+    "name": "HTE(O) Hybrid 7-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 30.99,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "HTK 7-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 32.49,
+    "seats": 7
+   },
+   {
+    "name": "HTK 6-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 32.69,
+    "seats": 6
+   },
+   {
+    "name": "HTK(A) 7-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 33.49,
+    "seats": 7
+   },
+   {
+    "name": "HTK(A) 6-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 33.69,
+    "seats": 6
+   },
+   {
+    "name": "HTK(A) Black Line 7-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 33.69,
+    "seats": 7
+   },
+   {
+    "name": "HTK(A) Black Line 6-Seater Diesel",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 33.89,
+    "seats": 6
+   },
+   {
+    "name": "HTK Hybrid 7-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 33.99,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "HTK Hybrid 6-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 34.19,
+    "seats": 6
+   },
+   {
+    "name": "HTK(A) Hybrid 7-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 34.99,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "HTK(A) Black Line Hybrid 7-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 35.19,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "HTK(A) Hybrid 6-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 35.19,
+    "seats": 6,
+    "mileage": 19.6
+   },
+   {
+    "name": "HTK(A) Black Line Hybrid 6-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 35.39,
+    "seats": 6,
+    "mileage": 19.6
+   },
+   {
+    "name": "HTX 7-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 37.49,
+    "seats": 7
+   },
+   {
+    "name": "HTX 6-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 37.69,
+    "seats": 6
+   },
+   {
+    "name": "HTX Black Line 7-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 37.69,
+    "seats": 7
+   },
+   {
+    "name": "HTX Black Line 6-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 37.89,
+    "seats": 6
+   },
+   {
+    "name": "HTX(A) 7-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 38.49,
+    "seats": 7
+   },
+   {
+    "name": "HTX(A) 6-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 38.69,
+    "seats": 6
+   },
+   {
+    "name": "HTX(A) Black Line 7-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 38.69,
+    "seats": 7
+   },
+   {
+    "name": "HTX(A) Black Line 6-Seater Diesel AWD",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 38.89,
+    "seats": 6
+   },
+   {
+    "name": "HTX Hybrid 7-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 38.99,
+    "seats": 7
+   },
+   {
+    "name": "HTX Black Line Hybrid 7-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 39.19,
+    "seats": 7
+   },
+   {
+    "name": "HTX Hybrid 6-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 39.19,
+    "seats": 6
+   },
+   {
+    "name": "HTX Black Line Hybrid 6-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 39.39,
+    "seats": 6
+   },
+   {
+    "name": "HTX(A) Hybrid 7-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 39.99,
+    "seats": 7
+   },
+   {
+    "name": "HTX(A) Black Line Hybrid 7-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 40.19,
+    "seats": 7
+   },
+   {
+    "name": "HTX(A) Hybrid 6-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 40.19,
+    "seats": 6
+   },
+   {
+    "name": "HTX(A) Black Line Hybrid 6-Seater AWD",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 40.39,
+    "seats": 6
+   }
+  ],
+  "colours": [
+   "Glacier White Pearl",
+   "Ivory Silver Gloss",
+   "Pewter Olive",
+   "Dark Gun Metal",
+   "Aurora Black Pearl",
+   "Magma Red",
+   "Imperial Blue",
+   "Gravity Gray"
+  ],
+  "warranty": "3 yr / unlimited km (Kia standard); hybrid battery 8 yr / 160,000 km",
+  "rivals": [
+   "toyota-innova-hycross",
+   "toyota-fortuner",
+   "skoda-kodiaq",
+   "mg-majestor",
+   "kia-carens-clavis"
+  ],
+  "pros": [
+   "Choice of strong hybrid or 2.2 diesel",
+   "AWD available on top versions",
+   "Six- or seven-seat layouts",
+   "5-star Bharat NCAP rating"
+  ],
+  "cons": [
+   "Expensive in top trims",
+   "Small boot with all three rows in use"
+  ],
+  "sources": [
+   "https://www.cardekho.com/kia/sorento",
+   "https://www.cardekho.com/kia/sorento/specs",
+   "https://www.kia.com/in/service/service-and-maintenance/warranty.html"
+  ]
+ }
+]

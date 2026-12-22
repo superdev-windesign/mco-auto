@@ -1,0 +1,4607 @@
+[
+ {
+  "slug": "hyundai-grand-i10-nios",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Grand i10 Nios",
+  "status": "live",
+  "launched": "2023-01",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   5.6,
+   8.11
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 18,
+   "CNG": 27
+  },
+  "engine": "1197 cc 4-cyl petrol / 1197 cc 4-cyl cng",
+  "power": "82bhp / 68bhp",
+  "torque": "113.8Nm / 95.2Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 260,
+  "dims": [
+   3815,
+   1680,
+   1520,
+   2450
+  ],
+  "gc": 165,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": false,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Asta"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Magna"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Sportz Opt"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Magna"
+   },
+   "isofix": {
+    "has": true,
+    "from": "Asta"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Sportz Opt"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Era",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.6,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Magna",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.39,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Corporate",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.62,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Sportz",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.94,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Sportz VIBE Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.17,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Sportz Opt",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.19,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Corporate AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.23,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Magna CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.35,
+    "seats": 5,
+    "mileage": 27.0
+   },
+   {
+    "name": "Sportz AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.46,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Asta",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.59,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "Sportz VIBE Edition AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.69,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz Opt AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.73,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz Opt VIBE Edition AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.81,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz Duo CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.85,
+    "seats": 5,
+    "mileage": 27.0
+   },
+   {
+    "name": "Asta AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.11,
+    "seats": 5,
+    "mileage": 16.0
+   }
+  ],
+  "colours": [
+   "Fiery Red",
+   "Typhoon Silver",
+   "Titan Grey Matte",
+   "Atlas White",
+   "Titan Grey",
+   "Aqua Teal",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / 100,000 km (Hyundai standard for this model)",
+  "rivals": [
+   "tata-tiago",
+   "tata-altroz",
+   "hyundai-aura",
+   "blinq-ryde",
+   "honda-amaze"
+  ],
+  "pros": [
+   "Light controls and easy to drive in city traffic",
+   "Factory CNG option for low running cost",
+   "Long equipment list for a small hatchback"
+  ],
+  "cons": [
+   "Only one 1.2-litre petrol engine, modest power",
+   "Rear seat is tight for three adults"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/grand-i10-nios",
+   "https://www.cardekho.com/hyundai/grand-i10-nios/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-i20",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "i20",
+  "status": "live",
+  "launched": "2023-09",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "CVT"
+  ],
+  "price": [
+   6.0,
+   10.7
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 20
+  },
+  "engine": "1197 cc 4-cyl petrol",
+  "power": "82bhp / 87bhp",
+  "torque": "114.7Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 3,
+   "child": 3
+  },
+  "boot": 311,
+  "dims": [
+   3995,
+   1775,
+   1505,
+   2580
+  ],
+  "gc": 170,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Magna"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Asta"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Magna"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Sportz"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Asta Opt"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Magna Executive"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Asta"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Asta"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Era",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.0,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Magna Executive",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.76,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Magna",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.06,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.87,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz Opt",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.4,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz Opt Knight",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.49,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Asta",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.73,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz IVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 8.88,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Asta Opt",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.26,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Sportz Opt IVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 9.32,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Asta Opt DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.41,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Asta Opt IVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.45,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Asta Opt iVT Knight",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.55,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Asta Opt IVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.6,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Asta Opt iVT Knight DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.7,
+    "seats": 5,
+    "mileage": 20.0
+   }
+  ],
+  "colours": [
+   "Fierce Red",
+   "Titan Grey Matte",
+   "Starry Night",
+   "Atlas White",
+   "Titan Grey",
+   "Atlas White With Black Roof",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / 100,000 km (Hyundai standard for this model)",
+  "rivals": [
+   "maruti-baleno",
+   "maruti-swift",
+   "tata-altroz",
+   "maruti-fronx",
+   "hyundai-exter"
+  ],
+  "pros": [
+   "Roomy cabin with good rear-seat space for the class",
+   "Smooth 1.2 petrol with manual or IVT automatic",
+   "Plush, well-finished interior"
+  ],
+  "cons": [
+   "No turbo petrol in the regular i20",
+   "Global NCAP score of 3 stars is behind newer rivals",
+   "Next generation expected around 2027"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/i20",
+   "https://www.cardekho.com/hyundai/i20/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-i20-n-line",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "i20 N Line",
+  "status": "live",
+  "launched": "2023-10",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "DCT"
+  ],
+  "price": [
+   9.32,
+   11.84
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 20
+  },
+  "engine": "998 cc 3-cyl petrol turbo",
+  "power": "118bhp",
+  "torque": "172Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 311,
+  "dims": [
+   3995,
+   1775,
+   1505,
+   2580
+  ],
+  "gc": 170,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Hyundai i20 N-Line N8"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Hyundai i20 N-Line N8"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Hyundai i20 N-Line N8"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Hyundai i20 N-Line N6 Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.32,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Hyundai i20 N-Line N6",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.37,
+    "seats": 5,
+    "mileage": 16.0
+   },
+   {
+    "name": "Hyundai i20 N-Line N6 DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 10.23,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Hyundai i20 N-Line N6 DCT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 10.37,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Hyundai i20 N-Line N8",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.68,
+    "seats": 5,
+    "mileage": 11.8
+   },
+   {
+    "name": "Hyundai i20 N-Line N8 Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.83,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Hyundai i20 N-Line N8 DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.69,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "Hyundai i20 N-Line N8 DCT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.84,
+    "seats": 5,
+    "mileage": 20.0
+   }
+  ],
+  "colours": [
+   "Starry Night",
+   "Atlas White",
+   "Thunder Blue With Black Roof",
+   "Titan Grey",
+   "Atlas White With Black Roof",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / 100,000 km (Hyundai standard for this model)",
+  "rivals": [
+   "maruti-wagon-r",
+   "maruti-baleno",
+   "hyundai-exter",
+   "kia-syros",
+   "citroen-c3-x"
+  ],
+  "pros": [
+   "1.0 turbo petrol with 118 bhp is quick for a hatchback",
+   "Sporty styling and stiffer set-up",
+   "DCT automatic available"
+  ],
+  "cons": [
+   "Costs much more than the regular i20",
+   "Firmer ride on bad roads"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/i20-n-line",
+   "https://www.cardekho.com/hyundai/i20-n-line/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-aura",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Aura",
+  "status": "live",
+  "launched": "2023-01",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   6.0,
+   8.69
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 17,
+   "CNG": 22
+  },
+  "engine": "1197 cc 4-cyl petrol / 1197 cc 4-cyl cng",
+  "power": "82bhp / 68bhp",
+  "torque": "113.8Nm / 95.2Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   3995,
+   1680,
+   1520,
+   2450
+  ],
+  "gc": 165,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "SX"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "SX Option"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "SX Option"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "SX"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "S Corporate"
+   },
+   "push_start": {
+    "has": true,
+    "from": "SX"
+   },
+   "cruise": {
+    "has": true,
+    "from": "SX"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "SX"
+   },
+   "tpms": {
+    "has": true,
+    "from": "S Corporate"
+   },
+   "isofix": {
+    "has": true,
+    "from": "SX Option"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "SX"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "E",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.0,
+    "seats": 5,
+    "mileage": 17.0
+   },
+   {
+    "name": "S Corporate",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.84,
+    "seats": 5,
+    "mileage": 17.0
+   },
+   {
+    "name": "E CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 6.9,
+    "seats": 5,
+    "mileage": 22.0
+   },
+   {
+    "name": "S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.0,
+    "seats": 5,
+    "mileage": 17.0
+   },
+   {
+    "name": "S AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.39,
+    "seats": 5,
+    "mileage": 17.0
+   },
+   {
+    "name": "SX",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.79,
+    "seats": 5,
+    "mileage": 17.0
+   },
+   {
+    "name": "S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.91,
+    "seats": 5,
+    "mileage": 22.0
+   },
+   {
+    "name": "S Corporate CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.0,
+    "seats": 5,
+    "mileage": 22.0
+   },
+   {
+    "name": "SX Option",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.25,
+    "seats": 5,
+    "mileage": 17.0
+   },
+   {
+    "name": "SX Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.44,
+    "seats": 5,
+    "mileage": 17.0
+   },
+   {
+    "name": "SX CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.69,
+    "seats": 5,
+    "mileage": 22.0
+   }
+  ],
+  "colours": [
+   "Typhoon Silver",
+   "Starry Night",
+   "Atlas White",
+   "Titan Grey"
+  ],
+  "warranty": "3 yr / 100,000 km (Hyundai standard for this model)",
+  "rivals": [
+   "maruti-dzire",
+   "maruti-brezza",
+   "maruti-baleno",
+   "hyundai-exter"
+  ],
+  "pros": [
+   "Affordable compact sedan with a usable boot",
+   "CNG option for low running cost",
+   "Easy to drive in town"
+  ],
+  "cons": [
+   "No diesel or turbo petrol any more",
+   "Design and cabin are older than newer rivals"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/aura",
+   "https://www.cardekho.com/hyundai/aura/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-exter",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Exter",
+  "status": "live",
+  "launched": "2026-03",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   5.81,
+   9.68
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1197 cc 4-cyl petrol / 1197 cc 4-cyl cng",
+  "power": "82bhp / 68bhp",
+  "torque": "113.8Nm / 95.2Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 391,
+  "dims": [
+   3830,
+   1723,
+   1643,
+   2450
+  ],
+  "gc": null,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HX6"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HX3"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "HX3"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HX8"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HX6"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "HX4"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HX6"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HX6"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "HX10 AMT"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "HX4"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HX8"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HX2",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.81,
+    "seats": 5
+   },
+   {
+    "name": "HX3",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.37,
+    "seats": 5
+   },
+   {
+    "name": "HX3 AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.0,
+    "seats": 5
+   },
+   {
+    "name": "HX2 CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.04,
+    "seats": 5
+   },
+   {
+    "name": "HX4",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.35,
+    "seats": 5
+   },
+   {
+    "name": "HX3 CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.54,
+    "seats": 5
+   },
+   {
+    "name": "HX6",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.06,
+    "seats": 5
+   },
+   {
+    "name": "HX4 Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.17,
+    "seats": 5
+   },
+   {
+    "name": "HX6 Knight",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.21,
+    "seats": 5
+   },
+   {
+    "name": "HX6 DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.21,
+    "seats": 5
+   },
+   {
+    "name": "HX4 CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.37,
+    "seats": 5
+   },
+   {
+    "name": "HX8",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.47,
+    "seats": 5
+   },
+   {
+    "name": "HX6 AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.66,
+    "seats": 5
+   },
+   {
+    "name": "HX6 Knight AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.8,
+    "seats": 5
+   },
+   {
+    "name": "HX6 AMT DT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.81,
+    "seats": 5
+   },
+   {
+    "name": "HX6 CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.04,
+    "seats": 5
+   },
+   {
+    "name": "HX8 AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.19,
+    "seats": 5
+   },
+   {
+    "name": "HX6 Knight CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.19,
+    "seats": 5
+   },
+   {
+    "name": "HX6 CNG DT",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.19,
+    "seats": 5
+   },
+   {
+    "name": "HX8 CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.51,
+    "seats": 5
+   },
+   {
+    "name": "HX10 AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.53,
+    "seats": 5
+   },
+   {
+    "name": "HX10 Knight AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.68,
+    "seats": 5
+   },
+   {
+    "name": "HX10 AMT DT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.68,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Titanium Black Matte",
+   "Starry Night",
+   "Atlas White",
+   "Ranger Khaki",
+   "Ecotronic Grey",
+   "Golden Bronze",
+   "Ecotronic-Grey Matte",
+   "Titanium Black",
+   "Ranger Khaki With Black Roof"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "tata-punch",
+   "maruti-fronx",
+   "maruti-baleno",
+   "maruti-brezza",
+   "maruti-wagon-r"
+  ],
+  "pros": [
+   "SUV looks and tall seating at hatchback prices",
+   "Six airbags standard and a sunroof option",
+   "Petrol and CNG with manual or AMT"
+  ],
+  "cons": [
+   "Only one 83 PS-class petrol engine",
+   "Narrow cabin for three in the back"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/exter",
+   "https://www.cardekho.com/hyundai/exter/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-venue",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Venue",
+  "status": "live",
+  "launched": "2025-11",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   8.0,
+   15.91
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 20,
+   "Diesel": 20.99
+  },
+  "engine": "1197 cc 4-cyl petrol / 998 cc 3-cyl petrol turbo / 1493 cc 4-cyl diesel turbo",
+  "power": "82bhp / 118bhp / 114bhp",
+  "torque": "114.7Nm / 172Nm / 250Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 375,
+  "dims": [
+   3995,
+   1800,
+   1665,
+   2520
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HX 5"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "HX 10 Turbo DCT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "HX 10 Turbo DCT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HX 4"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HX 8 Turbo"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HX 8 Turbo"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HX 5 Plus"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HX 6"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HX 5"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HX 5 Turbo"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "HX 5 Turbo"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "HX 10 Turbo DCT"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "HX 4"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "HX 5 Plus"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HX 5 Knight Diesel"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HX 2",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.0,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 2 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.96,
+    "seats": 5,
+    "mileage": 18.74
+   },
+   {
+    "name": "HX 4",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.03,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 5",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.58,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 5 Knight",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.73,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 5 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.96,
+    "seats": 5,
+    "mileage": 18.74
+   },
+   {
+    "name": "HX 2 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5,
+    "mileage": 20.99
+   },
+   {
+    "name": "HX 5 Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 5 Plus Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.2,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 6",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.43,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 6 Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.61,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 6T",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.91,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 5 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 10.97,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 6T Knight",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.06,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 5 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.08,
+    "seats": 5,
+    "mileage": 20.99
+   },
+   {
+    "name": "HX 6T Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.1,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 6T Knight DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.24,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "HX 5 Knight Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.27,
+    "seats": 5,
+    "mileage": 20.99
+   },
+   {
+    "name": "HX 8 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.97,
+    "seats": 5,
+    "mileage": 18.74
+   },
+   {
+    "name": "HX 5 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 12.02,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "HX 8 Turbo Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.15,
+    "seats": 5,
+    "mileage": 18.74
+   },
+   {
+    "name": "HX 6 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 12.23,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 6 Turbo DCT DT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 12.41,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 7 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.9,
+    "seats": 5,
+    "mileage": 20.99
+   },
+   {
+    "name": "HX 8 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.05,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 7 Diesel Dual Tone",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.08,
+    "seats": 5,
+    "mileage": 20.99
+   },
+   {
+    "name": "HX 8 Turbo DCT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.23,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 8 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 13.85,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "HX 8 Knight Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 13.99,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "HX 8 Diesel AT Dual Tone",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 14.03,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "HX 8 Knight Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 14.18,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "HX 10 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.7,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 10 Knight Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.84,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 10 Turbo DCT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.88,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 10 Knight Turbo DCT DT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.02,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "HX 10 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 15.73,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "HX 10 Diesel AT Dual Tone",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 15.91,
+    "seats": 5,
+    "mileage": 17.9
+   }
+  ],
+  "colours": [
+   "Dragon Red",
+   "Atlas White",
+   "Titan Grey",
+   "Hazel Blue",
+   "Hazel Blue Matte",
+   "Atlas White With Black Roof",
+   "Mystic Sapphire",
+   "Hazel Blue With Black Roof",
+   "Titanium Black Knight",
+   "Titanium Black",
+   "Mystic Sapphire Matte"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "maruti-brezza",
+   "kia-sonet",
+   "hyundai-creta",
+   "hyundai-bayon",
+   "tata-nexon"
+  ],
+  "pros": [
+   "5-star Bharat NCAP rating for adults and children",
+   "Wide engine choice: 1.2 petrol, 1.0 turbo and 1.5 diesel",
+   "Top trims get Level 2 ADAS and a 360-degree camera"
+  ],
+  "cons": [
+   "Rear seat space is average for the price",
+   "Top diesel automatic gets expensive"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/venue",
+   "https://www.cardekho.com/hyundai/venue/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-venue-n-line",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Venue N Line",
+  "status": "live",
+  "launched": "2025-11",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "DCT"
+  ],
+  "price": [
+   10.69,
+   15.69
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 20
+  },
+  "engine": "998 cc 3-cyl petrol turbo",
+  "power": "118.41bhp",
+  "torque": "172Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 375,
+  "dims": [
+   3995,
+   1800,
+   1665,
+   2520
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "N10 DCT"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "N6",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.69,
+    "seats": 5,
+    "mileage": 18.74
+   },
+   {
+    "name": "N6 Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.87,
+    "seats": 5,
+    "mileage": 18.74
+   },
+   {
+    "name": "N6 DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.59,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "N6 DCT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.77,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "N10 DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.51,
+    "seats": 5,
+    "mileage": 20.0
+   },
+   {
+    "name": "N10 DCT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.69,
+    "seats": 5,
+    "mileage": 20.0
+   }
+  ],
+  "colours": [
+   "Hazel Blue With Titanium Black Roof",
+   "Dragon Red",
+   "Dragon Red With Titanium Black Roof",
+   "Atlas White With Titanium Black Roof",
+   "Atlas White",
+   "Titan Grey",
+   "Hazel Blue",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "hyundai-venue",
+   "tata-sierra",
+   "skoda-kylaq",
+   "hyundai-i20",
+   "tata-nexon"
+  ],
+  "pros": [
+   "Sporty look with the 118 bhp 1.0 turbo petrol",
+   "DCT automatic option",
+   "Shares the Venue's strong safety kit"
+  ],
+  "cons": [
+   "Costs more than an equivalent Venue",
+   "Only one engine choice"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/venue-n-line",
+   "https://www.cardekho.com/hyundai/venue-n-line/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-creta",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Creta",
+  "status": "live",
+  "launched": "2024-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "CVT",
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   10.96,
+   20.48
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 18.4,
+   "Diesel": 21.8
+  },
+  "engine": "1497 cc 4-cyl petrol / 1493 cc 4-cyl diesel turbo / 1482 cc 4-cyl petrol turbo",
+  "power": "113.18bhp / 114bhp / 157.57bhp",
+  "torque": "143.8Nm / 250Nm / 253Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4330,
+   1790,
+   1635,
+   2610
+  ],
+  "gc": null,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "EX (O)"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "EX (O)"
+   },
+   "adas": {
+    "has": true,
+    "from": "King"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "SX Premium"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "EX (O)"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "SX Premium"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "SX Premium"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "EX"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "SX"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "S (O)"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "EX"
+   },
+   "cruise": {
+    "has": true,
+    "from": "S (O)"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "SX"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "SX"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "SX Premium"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "EX (O)"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "S (O)"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "E",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.96,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "EX",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.12,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "E Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.69,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "EX (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.19,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "EX Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.81,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "S (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.26,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "S (O) Knight",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.39,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "EX(O) iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 14.55,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "EX (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.88,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "SX",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.09,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "SX DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.24,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "S (O) iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 15.71,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "S (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.0,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "S (O) Knight Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.18,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "EX (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 16.23,
+    "seats": 5,
+    "mileage": 19.1
+   },
+   {
+    "name": "SX Premium",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.39,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "SX Premium DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.54,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "King",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.28,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "King DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.43,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "S (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.45,
+    "seats": 5,
+    "mileage": 19.1
+   },
+   {
+    "name": "SX Premium iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 17.84,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "SX Premium iVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 17.99,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "SX Premium Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.08,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "SX Premium DT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.23,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "King iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.69,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "King Knight iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.83,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "King iVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.84,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "King Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.95,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "King Knight iVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.97,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "King Diesel DT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.1,
+    "seats": 5,
+    "mileage": 21.8
+   },
+   {
+    "name": "King Lounge Edition iVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 19.22,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "King Lounge Edition iVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 19.37,
+    "seats": 5,
+    "mileage": 17.7
+   },
+   {
+    "name": "King Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.83,
+    "seats": 5,
+    "mileage": 19.1
+   },
+   {
+    "name": "King Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.91,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "King Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.98,
+    "seats": 5,
+    "mileage": 19.1
+   },
+   {
+    "name": "King Turbo DCT DT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.06,
+    "seats": 5,
+    "mileage": 18.4
+   },
+   {
+    "name": "King Lounge Edition Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.33,
+    "seats": 5,
+    "mileage": 19.1
+   },
+   {
+    "name": "King Lounge Edition Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.48,
+    "seats": 5,
+    "mileage": 19.1
+   }
+  ],
+  "colours": [
+   "Robust Emerald Pearl",
+   "Titanium Black Matte",
+   "Atlas White With Titanium Black Roof",
+   "Ecotronic Grey Matte",
+   "Starry Night",
+   "Atlas White",
+   "Ecotronic Grey",
+   "Golden Bronze",
+   "Titanium Black",
+   "King Limited Edition Titanium Black Matte"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "kia-seltos",
+   "hyundai-bayon",
+   "maruti-e-vitara",
+   "hyundai-venue",
+   "maruti-grand-vitara"
+  ],
+  "pros": [
+   "Three engines: 1.5 petrol, 1.5 turbo petrol and 1.5 diesel",
+   "Feature-rich top trims with ADAS and panoramic sunroof",
+   "Strong resale and a wide service network"
+  ],
+  "cons": [
+   "Top variants are pricey",
+   "Next-generation model is due in 2027"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/creta",
+   "https://www.cardekho.com/hyundai/creta/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-creta-n-line",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Creta N Line",
+  "status": "live",
+  "launched": "2024-03",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "DCT"
+  ],
+  "price": [
+   19.03,
+   20.1
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 18.2
+  },
+  "engine": "1482 cc 4-cyl petrol turbo",
+  "power": "158bhp",
+  "torque": "253Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4330,
+   1790,
+   1635,
+   2610
+  ],
+  "gc": 190,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "N10",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.03,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "N10 Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.18,
+    "seats": 5,
+    "mileage": 18.0
+   },
+   {
+    "name": "N10 DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.95,
+    "seats": 5,
+    "mileage": 18.2
+   },
+   {
+    "name": "N10 DCT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.1,
+    "seats": 5,
+    "mileage": 18.2
+   }
+  ],
+  "colours": [
+   "Titanium Black Matte",
+   "Atlas White",
+   "Thunder Blue With Black Roof",
+   "Atlas White With Black Roof",
+   "Ecotronic-Grey Matte",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "volkswagen-virtus",
+   "toyota-hyryder",
+   "toyota-innova-hycross",
+   "honda-alpha",
+   "maruti-e-vitara"
+  ],
+  "pros": [
+   "158 bhp turbo petrol with manual or DCT",
+   "Sportier styling and tuning than the regular Creta",
+   "Well-equipped, including ADAS"
+  ],
+  "cons": [
+   "Only a few variants, all near the top of the Creta price range",
+   "Firmer ride than the standard Creta"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/creta-n-line",
+   "https://www.cardekho.com/hyundai/creta-n-line/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-creta-electric",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Creta Electric",
+  "status": "live",
+  "launched": "2025-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   18.03,
+   25.22
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 510
+  },
+  "engine": "42 kWh battery / 51.4 kWh battery",
+  "power": "133bhp / 169bhp",
+  "torque": "255Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 433,
+  "dims": [
+   4340,
+   1790,
+   1655,
+   2610
+  ],
+  "gc": 190,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Executive Tech"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Executive Tech"
+   },
+   "adas": {
+    "has": true,
+    "from": "Excellence"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Excellence"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Executive Tech"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Premium"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Premium"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Executive"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Executive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 18.03,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Executive Tech",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.0,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Executive (O) LR",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Premium",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Premium DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.16,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Premium HC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.73,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Premium HC DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.89,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Excellence",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.3,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Excellence Knight",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.45,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Excellence DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.45,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Excellence Knight DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.6,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Smart (O) LR",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.94,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence HC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.04,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Excellence HC Knight",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.18,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Excellence HC DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.18,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Smart (O) LR HC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.27,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence HC Knight DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.33,
+    "seats": 5,
+    "battery": 42.0,
+    "range": 420.0
+   },
+   {
+    "name": "Excellence LR Knight",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.82,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR Knight DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.97,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.07,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.22,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR Lounge Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.34,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR HC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.4,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR Lounge Edition DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.49,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR HC Knight",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.55,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR HC DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.55,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR HC Knight DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.7,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR HC Lounge Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.07,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   },
+   {
+    "name": "Excellence LR HC Lounge Edition DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.22,
+    "seats": 5,
+    "battery": 51.4,
+    "range": 510.0
+   }
+  ],
+  "colours": [
+   "Fiery Red",
+   "Titanium Black Matte Knight",
+   "Starry Night",
+   "Ecotronic Grey",
+   "Atlas White",
+   "Atlas White With Black Roof",
+   "Golden Bronze",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "honda-alpha",
+   "maruti-e-vitara",
+   "tata-sierra-ev",
+   "tata-harrier-ev",
+   "mahindra-be-6"
+  ],
+  "pros": [
+   "Two battery sizes with up to 510 km claimed range",
+   "Familiar Creta practicality with a 433-litre boot",
+   "Well-equipped top trims with ADAS and 360 camera"
+  ],
+  "cons": [
+   "Priced well above the petrol Creta",
+   "No all-wheel-drive version"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/creta-electric",
+   "https://www.cardekho.com/hyundai/creta-electric/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-alcazar",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Alcazar",
+  "status": "live",
+  "launched": "2024-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   14.53,
+   21.98
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5,
+   6,
+   7
+  ],
+  "mileage": {
+   "Petrol": 18.1,
+   "Diesel": 20.4
+  },
+  "engine": "1482 cc 4-cyl petrol turbo / 1493 cc 4-cyl diesel turbo",
+  "power": "158bhp / 114bhp",
+  "torque": "253Nm / 250Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4560,
+   1800,
+   1710,
+   2760
+  ],
+  "gc": 200,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Prestige"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Prestige"
+   },
+   "adas": {
+    "has": true,
+    "from": "Platinum"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Platinum"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Signature DCT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Platinum"
+   },
+   "wireless_aa_cp": {
+    "has": false,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Prestige Diesel"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Executive"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Executive",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.53,
+    "seats": 7,
+    "mileage": 17.5
+   },
+   {
+    "name": "Executive Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.52,
+    "seats": 7,
+    "mileage": 20.4
+   },
+   {
+    "name": "Prestige Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.62,
+    "seats": 7,
+    "mileage": 20.4
+   },
+   {
+    "name": "Prestige",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.83,
+    "seats": 7,
+    "mileage": 17.5
+   },
+   {
+    "name": "Corporate Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.46,
+    "seats": 7,
+    "mileage": 20.4
+   },
+   {
+    "name": "Prestige DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.1,
+    "seats": 7,
+    "mileage": 18.1
+   },
+   {
+    "name": "Corporate Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.83,
+    "seats": 7,
+    "mileage": 18.1
+   },
+   {
+    "name": "Platinum",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.03,
+    "seats": 7,
+    "mileage": 17.5
+   },
+   {
+    "name": "Platinum Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.03,
+    "seats": 7,
+    "mileage": 20.4
+   },
+   {
+    "name": "Platinum DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.07,
+    "seats": 7,
+    "mileage": 17.5
+   },
+   {
+    "name": "Platinum DT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.07,
+    "seats": 7,
+    "mileage": 20.4
+   },
+   {
+    "name": "Platinum DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.22,
+    "seats": 7,
+    "mileage": 18.0
+   },
+   {
+    "name": "Platinum Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.22,
+    "seats": 7,
+    "mileage": 18.1
+   },
+   {
+    "name": "Platinum 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.31,
+    "seats": 6,
+    "mileage": 18.0
+   },
+   {
+    "name": "Platinum 6Str Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.31,
+    "seats": 6,
+    "mileage": 18.1
+   },
+   {
+    "name": "Platinum Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.37,
+    "seats": 7,
+    "mileage": 18.1
+   },
+   {
+    "name": "Platinum DT DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.37,
+    "seats": 7,
+    "mileage": 18.0
+   },
+   {
+    "name": "Platinum 6Str Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.46,
+    "seats": 6,
+    "mileage": 18.1
+   },
+   {
+    "name": "Platinum 6Str DT DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.46,
+    "seats": 6,
+    "mileage": 18.0
+   },
+   {
+    "name": "Signature DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 20.98,
+    "seats": 7,
+    "mileage": 18.0
+   },
+   {
+    "name": "Signature Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.98,
+    "seats": 7,
+    "mileage": 18.1
+   },
+   {
+    "name": "Signature DCT Knight",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.12,
+    "seats": 7,
+    "mileage": 18.0
+   },
+   {
+    "name": "Signature Diesel AT Knight",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.12,
+    "seats": 7,
+    "mileage": 18.1
+   },
+   {
+    "name": "Signature Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.13,
+    "seats": 7,
+    "mileage": 18.1
+   },
+   {
+    "name": "Signature DT DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.13,
+    "seats": 7,
+    "mileage": 18.0
+   },
+   {
+    "name": "Signature 6Str Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.17,
+    "seats": 6,
+    "mileage": 18.1
+   },
+   {
+    "name": "Signature 6Str DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.17,
+    "seats": 6,
+    "mileage": 18.0
+   },
+   {
+    "name": "Signature 6Str Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.25,
+    "seats": 6,
+    "mileage": 18.1
+   },
+   {
+    "name": "Signature 6Str DT DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 21.32,
+    "seats": 6,
+    "mileage": 18.0
+   },
+   {
+    "name": "Signature Lounge Edition Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.83,
+    "seats": 5,
+    "mileage": 18.1
+   },
+   {
+    "name": "Signature Lounge Edition Diesel AT DT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.98,
+    "seats": 5,
+    "mileage": 18.1
+   }
+  ],
+  "colours": [
+   "Robust Emerald Pearl",
+   "Titanium Black Matte Knight",
+   "Starry Night",
+   "Atlas White",
+   "Golden Bronze",
+   "Atlas White Dual Tone",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "hyundai-creta",
+   "kia-carens",
+   "tata-safari",
+   "kia-carens-clavis",
+   "kia-seltos"
+  ],
+  "pros": [
+   "Six- and seven-seat layouts",
+   "Turbo petrol and diesel, both with automatics",
+   "Long feature list with ADAS on top trims"
+  ],
+  "cons": [
+   "Third row is best for children",
+   "Gets close to bigger SUVs in top-trim price"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/alcazar",
+   "https://www.cardekho.com/hyundai/alcazar/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-verna",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Verna",
+  "status": "live",
+  "launched": "2026-03",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   10.99,
+   18.48
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1497 cc 4-cyl petrol / 1482 cc 4-cyl petrol turbo",
+  "power": "113.18bhp / 157.57bhp",
+  "torque": "143.8Nm / 253Nm",
+  "airbags_std": 6,
+  "airbags_max": 7,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 528,
+  "dims": [
+   4565,
+   1765,
+   1475,
+   2670
+  ],
+  "gc": null,
+  "touchscreen_inch": 10.25,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HX4"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "HX8 Turbo"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "HX10 iVT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HX6"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HX6 Plus"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HX8"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "HX4"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HX6"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HX4"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "HX4"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HX6"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HX4"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "HX4"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "HX8"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "HX4"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "HX6"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HX4"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HX2",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.99,
+    "seats": 5
+   },
+   {
+    "name": "HX4",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.33,
+    "seats": 5
+   },
+   {
+    "name": "HX6",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.27,
+    "seats": 5
+   },
+   {
+    "name": "HX6 DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.42,
+    "seats": 5
+   },
+   {
+    "name": "HX6 Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.89,
+    "seats": 5
+   },
+   {
+    "name": "HX6 Plus DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.04,
+    "seats": 5
+   },
+   {
+    "name": "HX6 iVT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.48,
+    "seats": 5
+   },
+   {
+    "name": "HX6 iVT DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.63,
+    "seats": 5
+   },
+   {
+    "name": "HX8",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.96,
+    "seats": 5
+   },
+   {
+    "name": "HX6 Plus iVT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.05,
+    "seats": 5
+   },
+   {
+    "name": "HX8 DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.11,
+    "seats": 5
+   },
+   {
+    "name": "HX6 Plus iVT DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.2,
+    "seats": 5
+   },
+   {
+    "name": "HX8 iVT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 16.17,
+    "seats": 5
+   },
+   {
+    "name": "HX8 iVT DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 16.32,
+    "seats": 5
+   },
+   {
+    "name": "HX8 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.36,
+    "seats": 5
+   },
+   {
+    "name": "HX8 Turbo DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.51,
+    "seats": 5
+   },
+   {
+    "name": "HX10 iVT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.23,
+    "seats": 5
+   },
+   {
+    "name": "HX10 iVT DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.38,
+    "seats": 5
+   },
+   {
+    "name": "HX8 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.65,
+    "seats": 5
+   },
+   {
+    "name": "HX8 Turbo DCT DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.8,
+    "seats": 5
+   },
+   {
+    "name": "HX10 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.33,
+    "seats": 5
+   },
+   {
+    "name": "HX10 Turbo DCT DT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.48,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Titan Grey Matte",
+   "Starry Night",
+   "Atlas White",
+   "Titan Grey",
+   "Atlas White With Black Roof",
+   "Classy Blue",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "volkswagen-virtus",
+   "honda-city",
+   "skoda-slavia",
+   "hyundai-creta",
+   "hyundai-i20"
+  ],
+  "pros": [
+   "Big 528-litre boot",
+   "Two 1.5 petrol engines including a 158 bhp turbo",
+   "Feature-rich cabin"
+  ],
+  "cons": [
+   "No diesel option",
+   "Low seating may not suit everyone"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/verna",
+   "https://www.cardekho.com/hyundai/verna/specs",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-ioniq-5",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "IONIQ 5",
+  "status": "live",
+  "launched": "2026-04",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   55.71,
+   55.71
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 690
+  },
+  "engine": "84 kWh battery",
+  "power": "225bhp",
+  "torque": null,
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4655,
+   1890,
+   1625,
+   3000
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Long Range RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 55.71,
+    "seats": 5,
+    "battery": 84.0,
+    "range": 690.0
+   }
+  ],
+  "colours": [
+   "Gravity Gold Matte",
+   "Midnight Black Pearl",
+   "Optic White",
+   "Titan Grey"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard); battery 8 yr / 160,000 km",
+  "rivals": [
+   "honda-zr-v",
+   "byd-sealion-7",
+   "bmw-x1-lwb",
+   "audi-q3-sportback",
+   "audi-q5"
+  ],
+  "pros": [
+   "84 kWh battery with 690 km claimed range",
+   "Very fast DC charging support",
+   "Spacious, flat-floor cabin"
+  ],
+  "cons": [
+   "Single variant only, no AWD in India",
+   "Expensive compared with mass-market EVs"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/ioniq-5",
+   "https://www.cardekho.com/hyundai/ioniq-5/specs",
+   "https://www.hyundai.com/in/en/hyundai-story/media-center/press-release/new-ioniq5-with-enhanced-range-advanced-technology-and-refined-design",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-bayon",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Bayon",
+  "status": "new",
+  "launched": "2026-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "CVT"
+  ],
+  "price": [
+   10.0,
+   18.15
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 18.6
+  },
+  "engine": "1497 cc 4-cyl petrol",
+  "power": "113.18bhp",
+  "torque": "143.8Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4245,
+   1810,
+   1605,
+   2600
+  ],
+  "gc": null,
+  "touchscreen_inch": 12.3,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "HX 3Plus Petrol MT"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "HX 6 Petrol MT"
+   },
+   "adas": {
+    "has": true,
+    "from": "HX 10 Petrol MT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "HX 8 Petrol MT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "HX 3 Petrol MT"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "HX 8 Petrol MT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "HX 8 Petrol MT"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "HX 3 Petrol MT"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "HX 5 Petrol MT"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "HX 5 Petrol MT"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "HX 3 Petrol MT"
+   },
+   "cruise": {
+    "has": true,
+    "from": "HX 5 Petrol MT"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "HX 6 Petrol MT"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "HX 2 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 3 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.9,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 3Plus Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.8,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 5 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.45,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 5 Petrol MT DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.6,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 6 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.57,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 6 Petrol MT DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.72,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 5 Petrol CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 13.85,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HX 5 Petrol CVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 14.0,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HX 6 Petrol CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 14.97,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HX 8 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.1,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 6 Petrol CVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 15.12,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HX 8 Petrol MT DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.25,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 8 Petrol CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 16.54,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HX 10 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.65,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 8 Petrol CVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 16.69,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HX 10 Petrol MT DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.8,
+    "seats": 5,
+    "mileage": 17.2
+   },
+   {
+    "name": "HX 10 Petrol CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.0,
+    "seats": 5,
+    "mileage": 18.6
+   },
+   {
+    "name": "HX 10 Petrol CVT DT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.15,
+    "seats": 5,
+    "mileage": 18.6
+   }
+  ],
+  "colours": [
+   "Fiery Red",
+   "Titanium Black Matte",
+   "Classy Blue Matte",
+   "Atlas White",
+   "Ecotronic Grey",
+   "Atlas White With Black Roof",
+   "Classy Blue",
+   "Fiery-Red With Black Roof",
+   "Golden Bronze",
+   "Titanium Black"
+  ],
+  "warranty": "3 yr / unlimited km (Hyundai standard)",
+  "rivals": [
+   "hyundai-creta",
+   "hyundai-venue",
+   "maruti-brezza",
+   "maruti-victoris",
+   "kia-seltos"
+  ],
+  "pros": [
+   "Slots between Venue and Creta with more space than the Venue",
+   "1.5 petrol with manual or IVT automatic",
+   "Cheaper to buy than a Creta"
+  ],
+  "cons": [
+   "Only one engine at launch (CNG due in 2027)",
+   "No diesel option"
+  ],
+  "sources": [
+   "https://www.cardekho.com/hyundai/bayon",
+   "https://www.cardekho.com/hyundai/bayon/specs",
+   "https://www.autocarindia.com/car-news/hyundai-bayon-launched-at-rs-10-lakh-441124",
+   "https://www.hyundai.com/in/en/connect-to-service/warranty-policy/overview"
+  ]
+ },
+ {
+  "slug": "hyundai-ioniq-p",
+  "brand": "hyundai",
+  "brand_name": "Hyundai",
+  "name": "Ioniq P",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027-02",
+  "body": "compact-suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": [],
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "touchscreen_inch": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": null,
+  "cons": null,
+  "sources": [
+   "https://www.autocarindia.com/car-news/hyundai-ioniq-p-ev-to-debut-on-january-16-441421",
+   "https://www.cardekho.com/hyundai/ioniq-p"
+  ]
+ }
+]
