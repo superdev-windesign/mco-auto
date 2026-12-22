@@ -1,0 +1,534 @@
+[
+  {
+    "slug": "lotus-eletre",
+    "brand": "lotus",
+    "brand_name": "Lotus",
+    "name": "Eletre",
+    "status": "live",
+    "launched": "2023-11",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      255.0,
+      299.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 500.0
+    },
+    "engine": "112 kWh battery",
+    "power": "603 bhp",
+    "torque": "710-985 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 688,
+    "dims": [
+      5103,
+      2135,
+      1630,
+      3019
+    ],
+    "gc": 187,
+    "touchscreen_inch": 15.1,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "EV",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 255.0,
+        "seats": 5
+      },
+      {
+        "name": "EV S",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 275.0,
+        "seats": 5
+      },
+      {
+        "name": "EV R",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 299.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Stellar Black",
+      "Galoway Green",
+      "Dust Strom",
+      "Kaimu Grey",
+      "Solar Yellow",
+      "Blossom Gray"
+    ],
+    "warranty": "4 Year / Unlimited",
+    "rivals": [
+      "porsche-cayenne-electric",
+      "bmw-ix",
+      "mercedes-benz-eqs-suv"
+    ],
+    "pros": [
+      "112 kWh battery and over 600 hp",
+      "Fast charging"
+    ],
+    "cons": [
+      "Heavy",
+      "Small dealer network"
+    ],
+    "sources": [
+      "https://www.cardekho.com/lotus/eletre",
+      "https://www.carwale.com/lotus-cars/eletre/",
+      "https://www.autocarindia.com/cars/lotus/eletre"
+    ]
+  },
+  {
+    "slug": "lotus-emeya",
+    "brand": "lotus",
+    "brand_name": "Lotus",
+    "name": "Emeya",
+    "status": "live",
+    "launched": "2025-01",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      295.0,
+      295.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 610.0
+    },
+    "engine": "102 kWh battery",
+    "power": "905 bhp",
+    "torque": "710 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      5139,
+      2241,
+      1459,
+      3069
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "EV",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 295.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Stellar Black",
+      "Fireglow Orange",
+      "Kaimu Grey",
+      "Akoya White",
+      "Solar Yellow",
+      "Boreal Grey"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-taycan",
+      "mercedes-benz-eqs"
+    ],
+    "pros": [
+      "Electric four-door GT with about 600 hp"
+    ],
+    "cons": [
+      "Single variant",
+      "CarDekho and Autocar show different prices"
+    ],
+    "sources": [
+      "https://www.cardekho.com/lotus/emeya",
+      "https://www.carwale.com/lotus-cars/emeya/",
+      "https://www.autocarindia.com/cars/lotus/emeya"
+    ]
+  },
+  {
+    "slug": "lotus-emira",
+    "brand": "lotus",
+    "brand_name": "Lotus",
+    "name": "Emira",
+    "status": "live",
+    "launched": "2025-01",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      322.0,
+      322.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "1991 cc / 1998 cc 4-cyl",
+    "power": "360 bhp",
+    "torque": "430 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4412,
+      1895,
+      1225,
+      2575
+    ],
+    "gc": 140,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Turbo",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 322.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Dark Verdant Green",
+      "Magma Red",
+      "Cosmos Black",
+      "Nimbus Grey",
+      "Atlantic Blue",
+      "Hethel Yellow",
+      "Osmium Silver",
+      "Shadow Grey",
+      "Zinc Grey",
+      "Meridian Blue",
+      "Vivid Red",
+      "Seneca Blue",
+      "Mist White"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-911",
+      "aston-martin-vantage"
+    ],
+    "pros": [
+      "Light mid-engine sports car",
+      "Turbo four-cylinder from AMG"
+    ],
+    "cons": [
+      "Two seats",
+      "Price close to a 911"
+    ],
+    "sources": [
+      "https://www.cardekho.com/lotus/emira",
+      "https://www.carwale.com/lotus-cars/emira/",
+      "https://www.autocarindia.com/cars/lotus/emira"
+    ]
+  }
+]

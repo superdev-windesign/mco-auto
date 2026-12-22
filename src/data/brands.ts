@@ -41,7 +41,6 @@ export const BRANDS: Brand[] = [
   { slug: 'tesla', name: 'Tesla', short: 'TE', color: '#cc0000', country: 'USA', tier: 'luxury', about: 'Imported electric cars sold online and through its own showrooms.' },
   { slug: 'lexus', name: 'Lexus', short: 'LX', color: '#1a1a1a', country: 'Japan', tier: 'luxury', about: 'Toyota\'s luxury arm: quiet hybrids with a careful finish.' },
   { slug: 'mini', name: 'Mini', short: 'MI', color: '#1c1c1c', country: 'UK', tier: 'luxury', about: 'Small premium cars with go-kart handling.' },
-  { slug: 'jaguar', name: 'Jaguar', short: 'JA', color: '#0b3d2e', country: 'UK', tier: 'luxury', about: 'British luxury name moving to an all-electric range.' },
   { slug: 'denza', name: 'Denza', short: 'DZ', color: '#20302f', country: 'China', tier: 'luxury', about: 'BYD\'s premium electric brand.' },
   { slug: 'bentley', name: 'Bentley', short: 'BE', color: '#1f3d2b', country: 'UK', tier: 'super', about: 'Hand-finished grand tourers and SUVs.' },
   { slug: 'rolls-royce', name: 'Rolls-Royce', short: 'RR', color: '#3a2a5c', country: 'UK', tier: 'super', about: 'The quietest and most bespoke cars on sale.' },

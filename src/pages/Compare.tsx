@@ -32,12 +32,12 @@ import { update, useDB } from '../lib/store'
 export const POPULAR_PAIRS: [string, string][] = [
   ['hyundai-creta', 'kia-seltos'], ['tata-punch', 'maruti-fronx'], ['tata-nexon', 'maruti-brezza'], ['maruti-swift', 'maruti-baleno'],
   ['maruti-baleno', 'hyundai-i20'], ['hyundai-venue', 'kia-sonet'], ['maruti-fronx', 'maruti-brezza'], ['maruti-dzire', 'hyundai-aura'],
-  ['mahindra-scorpio-n', 'mahindra-xuv700'], ['mahindra-thar', 'maruti-jimny'], ['maruti-grand-vitara', 'toyota-hyryder'], ['maruti-ertiga', 'kia-carens'],
+  ['mahindra-scorpio-n', 'mahindra-xuv700'], ['mahindra-thar', 'maruti-jimny'], ['maruti-grand-vitara', 'toyota-hyryder'], ['maruti-ertiga', 'kia-carens-clavis'],
   ['tata-sierra', 'hyundai-creta'], ['tata-nexon', 'hyundai-venue'], ['tata-punch', 'hyundai-venue'], ['mahindra-xuv-3xo', 'hyundai-creta'],
   ['tata-curvv', 'hyundai-creta'], ['tata-nexon', 'skoda-kylaq'], ['tata-punch', 'renault-kiger'], ['tata-punch', 'hyundai-exter'],
   ['mahindra-xuv-3xo', 'kia-sonet'], ['tata-curvv', 'kia-seltos'], ['skoda-kushaq', 'volkswagen-taigun'], ['hyundai-verna', 'volkswagen-virtus'],
   ['skoda-slavia', 'volkswagen-virtus'], ['honda-city', 'hyundai-verna'], ['tata-nexon-ev', 'mg-windsor-ev'], ['tata-curvv-ev', 'mahindra-be-6'],
-  ['honda-alpha', 'hyundai-creta-electric'], ['tata-harrier', 'mahindra-xuv700'], ['tata-safari', 'mahindra-xuv700'], ['toyota-innova-hycross', 'kia-carens'],
+  ['honda-alpha', 'hyundai-creta-electric'], ['tata-harrier', 'mahindra-xuv700'], ['tata-safari', 'mahindra-xuv700'], ['toyota-innova-hycross', 'kia-carens-clavis'],
   ['mahindra-thar-roxx', 'mahindra-scorpio-n'], ['bmw-x1', 'mercedes-benz-gla'], ['bmw-3-series', 'mercedes-benz-c-class'], ['honda-elevate', 'hyundai-creta'],
 ]
 

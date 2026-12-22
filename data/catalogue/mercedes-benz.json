@@ -394,7 +394,9 @@
    1290.0
   ],
   "price_source": "cardekho, 2026-12-22",
-  "seats": null,
+  "seats": [
+   5
+  ],
   "mileage": null,
   "engine": "2999 cc, 6-cyl / 5980 cc, 12-cyl",
   "power": "429.1-612 bhp",
@@ -560,7 +562,8 @@
    "https://www.cardekho.com/mercedes-benz/s-class",
    "https://www.cardekho.com/overview/Mercedes-Benz_S-Class/Mercedes-Benz_S-Class_S_450e.htm",
    "https://www.cardekho.com/overview/Mercedes-Benz_S-Class/Mercedes-Benz_S-Class_S_450e_AMG_Line.htm",
-   "https://www.cardekho.com/overview/Mercedes-Benz_S-Class/Mercedes-Benz_S-Class_S_680_GUARD.htm"
+   "https://www.cardekho.com/overview/Mercedes-Benz_S-Class/Mercedes-Benz_S-Class_S_680_GUARD.htm",
+   "https://www.autocarindia.com/cars/mercedes-benz/s-class/specifications"
   ]
  },
  {
@@ -3015,7 +3018,9 @@
    148.0
   ],
   "price_source": "cardekho, 2026-12-22",
-  "seats": null,
+  "seats": [
+   5
+  ],
   "mileage": null,
   "engine": "2999 cc, 6-cyl",
   "power": "603 bhp",
@@ -3158,7 +3163,8 @@
   "sources": [
    "https://www.cardekho.com/mercedes-benz/amg-e-53",
    "https://www.cardekho.com/overview/Mercedes-Benz_AMG_E_53/Mercedes-Benz_AMG_E_53_Performance_Edition.htm",
-   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_E_53/Mercedes-Benz_AMG_E_53_Racing_Edition.htm"
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_E_53/Mercedes-Benz_AMG_E_53_Racing_Edition.htm",
+   "https://www.smartprix.com/cars/mercedes-benz-amg-e-53-ppd1k0kza02a"
   ]
  },
  {

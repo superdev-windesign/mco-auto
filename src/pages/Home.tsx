@@ -283,9 +283,9 @@ function BrandsGrid() {
   const cars = useCars()
   return (
     <section className="wrap band" id="brands">
-      <SectionHead title={t('All brands')} sub="Pick a brand to see all its models and prices." link="/brands" />
+      <SectionHead title={t('All brands')} sub="Pick a brand to see all its models and prices." link="/brands" linkText={`All ${BRANDS.length} brands`} />
       <div className="grid grid-cols-3 gap-2 sm:gap-3 md:grid-cols-4 lg:grid-cols-6">
-        {BRANDS.map((b) => {
+        {BRANDS.filter((b) => b.tier !== 'super').map((b) => {
           const list = cars.filter((c) => c.brand === b.slug && c.status !== 'upcoming')
           const from = list.length ? Math.min(...list.map((c) => c.price[0])) : 0
           return (
@@ -296,7 +296,7 @@ function BrandsGrid() {
             </Link>
           )
         })}
-        <Link to="/cars" className="card-link group col-span-2 flex items-center justify-between gap-4 p-5">
+        <Link to="/cars" className="card-link group col-span-2 flex items-center justify-between gap-4 p-5 md:max-lg:col-span-4">
           <span>
             <span className="block text-lg font-semibold">Not sure about the brand?</span>
             <span className="mt-0.5 block text-sm text-fg-secondary">See all {cars.length} cars in one list and filter them.</span>

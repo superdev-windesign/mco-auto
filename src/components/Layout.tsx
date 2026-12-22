@@ -58,7 +58,7 @@ const MAIN: NavLinkDef[] = [
 ]
 
 const MORE: NavLinkDef[] = [
-  { label: 'Brands', to: '/brands', icon: GridIcon, hue: 'cyan', note: 'All 22 carmakers' },
+  { label: 'Brands', to: '/brands', icon: GridIcon, hue: 'cyan', note: `All ${BRANDS.length} carmakers` },
   { label: 'EMI calculator', to: '/tools/emi', icon: CalculatorIcon, hue: 'yellow', note: 'Monthly EMI for any loan' },
   { label: 'Ownership cost', to: '/tools/ownership-cost', icon: PiggyBankIcon, hue: 'pink', note: '5-year fuel, service and resale' },
   { label: 'Price changes', to: '/price-changes', icon: TrendDownIcon, hue: 'lime', note: 'Recent cuts and hikes' },

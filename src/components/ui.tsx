@@ -23,6 +23,7 @@ import { BODY_LABEL, FUEL_UNIT, type CarModel } from '../data/cars'
 import { STATES } from '../data/states'
 import { lakh } from '../lib/format'
 import { setStateCode, toggleWish, useDB, useUser } from '../lib/store'
+import { NO_LOGO } from './BrandMark'
 import CarPic from './CarPic'
 import { SelectBox } from './form'
 import type { IconType } from './IconTile'
@@ -33,7 +34,9 @@ export function BrandLogo({ slug, size = 44, className = '' }: { slug: string; s
   if (!b) return null
   return (
     <span className={`inline-grid shrink-0 place-items-center overflow-hidden rounded-[28%] border border-line bg-surface ${className}`} style={{ width: size, height: size }}>
-      <img src={`/brands/${b.slug}.webp`} alt={`${b.name} logo`} loading="lazy" className="h-[70%] w-[78%] object-contain" />
+      {NO_LOGO.has(slug)
+        ? <span className="font-semibold tracking-tight text-fg" style={{ fontSize: size * 0.3 }} aria-hidden>{b.name}</span>
+        : <img src={`/brands/${b.slug}.webp`} alt={`${b.name} logo`} loading="lazy" className="h-[70%] w-[78%] object-contain" />}
     </span>
   )
 }

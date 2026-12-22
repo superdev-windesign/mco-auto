@@ -62,7 +62,7 @@ const QUIZ_BODIES: { id: Body; blurb: string; examples: string[] }[] = [
   { id: 'sedan', blurb: 'Separate boot, smooth on highways', examples: ['honda-city', 'maruti-dzire', 'hyundai-verna'] },
   { id: 'compact-suv', blurb: 'SUV look under 4 metres, city friendly', examples: ['tata-nexon', 'maruti-brezza', 'hyundai-venue'] },
   { id: 'suv', blurb: 'More space, height and road presence', examples: ['hyundai-creta', 'mahindra-scorpio-n', 'tata-harrier'] },
-  { id: 'muv', blurb: 'Seven seats for the whole family', examples: ['maruti-ertiga', 'toyota-innova-hycross', 'kia-carens'] },
+  { id: 'muv', blurb: 'Seven seats for the whole family', examples: ['maruti-ertiga', 'toyota-innova-hycross', 'kia-carens-clavis'] },
 ]
 
 const QUIZ_FUELS: { id: Fuel; blurb: string; icon: IconType; hue: Hue }[] = [

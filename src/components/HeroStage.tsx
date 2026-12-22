@@ -16,7 +16,7 @@ const LINE_UP: { slug: string; segment: Segment; word: string; label: string }[]
   { slug: 'honda-city', segment: 'sedan', word: 'SEDAN', label: 'Sedan' },
   { slug: 'mahindra-xev-9e', segment: 'Electric', word: 'ELECTRIC', label: 'Electric' },
   { slug: 'maruti-brezza', segment: 'compact-suv', word: 'COMPACT', label: 'Compact SUV' },
-  { slug: 'kia-carens', segment: 'muv', word: 'FAMILY', label: '7-seater' },
+  { slug: 'kia-carens-clavis', segment: 'muv', word: 'FAMILY', label: '7-seater' },
 ]
 
 const HOLD = 4600

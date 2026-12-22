@@ -1,0 +1,1956 @@
+[
+  {
+    "slug": "land-rover-defender",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Defender",
+    "status": "live",
+    "launched": "2025-01",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      99.0,
+      261.9
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5,
+      8
+    ],
+    "mileage": {
+      "Diesel": 10.8,
+      "Petrol": 8.3
+    },
+    "engine": "1997 cc 4-cyl / 2996 cc 6-cyl / 4395 cc 8-cyl / 4999 cc 8-cyl",
+    "power": "296-626 bhp",
+    "torque": "400-750 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      5018,
+      2105,
+      1967,
+      3022
+    ],
+    "gc": 228,
+    "touchscreen_inch": 13.1,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "110 X Dynamic HSE P300 2.0 Petrol"
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "110 Trophy Edition D350 3.0 Diesel"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "110 X Dynamic HSE P300 2.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 99.0,
+        "seats": 5
+      },
+      {
+        "name": "110 X Dynamic HSE P400 3.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 118.0,
+        "seats": 5
+      },
+      {
+        "name": "110 X Dynamic HSE D350 3.0 Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 118.0,
+        "seats": 5
+      },
+      {
+        "name": "110 Trophy Edition D350 3.0 Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 136.0,
+        "seats": 5
+      },
+      {
+        "name": "90 X P425 5.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 142.9,
+        "seats": 5
+      },
+      {
+        "name": "110 X Dynamic HSE P425 5.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 147.0,
+        "seats": 5
+      },
+      {
+        "name": "110 X D350 3.0 Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 144.0,
+        "seats": 5
+      },
+      {
+        "name": "130 HSE X-Dynamic D350 3.0 Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 146.0,
+        "seats": 8
+      },
+      {
+        "name": "110 V8 X P425 5.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 157.0,
+        "seats": 5
+      },
+      {
+        "name": "130 X D350 3.0 Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 156.0,
+        "seats": 8
+      },
+      {
+        "name": "130 HSE X-Dynamic P425 5.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 160.0,
+        "seats": 8
+      },
+      {
+        "name": "90 V8 P525 5.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 162.9,
+        "seats": 5
+      },
+      {
+        "name": "130 X P425 5.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 170.0,
+        "seats": 8
+      },
+      {
+        "name": "130 V8 P500 5.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 186.1,
+        "seats": 8
+      },
+      {
+        "name": "110 OCTA P635 4.4 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 241.9,
+        "seats": 5
+      },
+      {
+        "name": "110 OCTA Black P635 4.4 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 261.9,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Tasman Blue Matte White DT",
+      "Borasco Grey Matte DT",
+      "Woolstone Green Matte DT",
+      "Santorini Black White DT",
+      "Fuji White",
+      "Borasco Grey Matte White DT",
+      "Gondwana Stone Matte White DT",
+      "Sargasso Blue DT",
+      "Carpathian Grey Matte DT",
+      "Woolstone Green",
+      "Gondwana Stone DT",
+      "Gondwana Stone",
+      "Woolstone Green White DT",
+      "Tasman Blue",
+      "Fuji White DT",
+      "Carpathian Grey Matte White DT",
+      "Carpathian Grey",
+      "Carpathian Grey White DT",
+      "Charente Grey DT",
+      "Carpathian Grey DT",
+      "Woolstone Green Matte White DT",
+      "Sedona Red DT",
+      "Tasman Blue DT",
+      "Santorini Black",
+      "Borasco Grey",
+      "Woolstone Green DT",
+      "Sedona Red Matte DT",
+      "Petra Copper DT",
+      "Gondwana Stone Matte DT",
+      "Tasman Blue Matte DT",
+      "Santorini Black Matte",
+      "Sedona Red",
+      "Narvik Black",
+      "Borasco Grey DT",
+      "Santorini Black Matte White DT",
+      "Petra Copper Matte DT",
+      "Gondwana Stone White DT",
+      "Borasco Grey White DT",
+      "Sargasso Blue Matte DT",
+      "Tasman Blue White DT",
+      "Charente Grey Matte DT"
+    ],
+    "warranty": "3 Years / 100,000 kms",
+    "rivals": [
+      "mercedes-benz-g-class",
+      "land-rover-discovery",
+      "toyota-land-cruiser-300"
+    ],
+    "pros": [
+      "Three body lengths (90, 110, 130) with up to 8 seats in the 130",
+      "Wide engine choice from a 2.0 petrol to the 4.4 V8 Octa",
+      "Proper off-road hardware with full-time 4WD"
+    ],
+    "cons": [
+      "Prices climb steeply on V8 and Octa versions",
+      "Boxy, tall body makes city parking hard"
+    ],
+    "sources": [
+      "https://www.cardekho.com/land-rover/defender",
+      "https://www.carwale.com/land-rover-cars/defender/",
+      "https://www.autocarindia.com/cars/land-rover/defender"
+    ]
+  },
+  {
+    "slug": "land-rover-range-rover",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Range Rover",
+    "status": "live",
+    "launched": "2024-09",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      240.0,
+      490.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      5,
+      7
+    ],
+    "mileage": null,
+    "engine": "2996 cc 6-cyl / 2997 cc 6-cyl / 4395 cc 8-cyl",
+    "power": "346-530 bhp",
+    "torque": "550-750 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 541,
+    "dims": [
+      5052,
+      2209,
+      1870,
+      2997
+    ],
+    "gc": 219,
+    "touchscreen_inch": 13.1,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "3.0 I Diesel LWB HSE",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 240.0,
+        "seats": null
+      },
+      {
+        "name": "3.0 I LWB Autobiography",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 265.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L Petrol SWB Autobiography",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 280.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L Petrol LWB Autobiography",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 295.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L Petrol LWB Autobiography 7 Seats",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 300.0,
+        "seats": 7
+      },
+      {
+        "name": "4.4L Petrol SWB SV Black",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 335.0,
+        "seats": null
+      },
+      {
+        "name": "4.4 l Petrol LWB SV",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 350.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L Petrol LWB SV Black",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 350.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L Petrol SWB SV Ultra",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 365.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L Petrol LWB SV Ultra",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 380.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L SV Sawai Jaipur Edition",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 490.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L SV Sawai Jaisalmer Edition",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 490.0,
+        "seats": null
+      },
+      {
+        "name": "4.4L SV Sawai Jodhpur Edition",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 490.0,
+        "seats": null
+      }
+    ],
+    "colours": [
+      "Velocity Blue Gloss Finish DT",
+      "Ethereal Frost Silver Gloss Finish DT",
+      "Varesine Blue DT",
+      "Belgravia Green DT",
+      "Sunset Gold Gloss Finish DT",
+      "Flux Silver Satin Finish DT",
+      "Constellation Blue Gloss Finish",
+      "Carpathian Grey",
+      "Sunset Gold Gloss Finish",
+      "Tourmaline Brown Satin Finish DT",
+      "Sunset Gold Satin Finish",
+      "British Racing Green DT",
+      "Ostuni Pearl White",
+      "Flux Silver Satin Finish",
+      "Ionian Silver Satin Finish",
+      "Ethereal Frost Silver Satin Finish",
+      "Sunrise Copper Satin Finish",
+      "Borasco Grey",
+      "Velocity Blue Satin Finish DT",
+      "Obsidian Black Gloss Finish",
+      "Eiger Grey DT",
+      "Amethyst Grey Purple Gloss Finish",
+      "British Racing Green Satin Finish DT",
+      "Eiger Grey",
+      "Petrolix Blue Gloss Finish",
+      "Icy White Satin Finish DT",
+      "Flux Silver Gloss Finish DT",
+      "Tourmaline Brown Satin Finish",
+      "Sunrise Copper Gloss Finish DT",
+      "British Racing Green",
+      "Tourmaline Brown Gloss Finish DT",
+      "Varesine Blue",
+      "Tourmaline Brown Gloss Finish",
+      "Fuji White",
+      "Icy White Gloss Finish DT",
+      "Velocity Blue Gloss Finish",
+      "Amethyst Grey Purple Gloss Finish DT",
+      "Fuji White DT",
+      "Ionian Silver Satin Finish DT",
+      "Icy White Satin Finish",
+      "Velocity Blue Satin Finish",
+      "Icy White Gloss Finish",
+      "Flux Silver Gloss Finish",
+      "Hakuba Silver DT",
+      "Carpathian Grey DT",
+      "Ionian Silver Gloss Finish",
+      "Ostuni Pearl White DT",
+      "Ethereal Frost Silver Gloss Finish",
+      "Santorini Black",
+      "Ionian Silver Gloss Finish DT",
+      "Hakuba Silver",
+      "Ethereal Frost Silver Satin Finish DT",
+      "Obsidian Black Satin Finish",
+      "Sunrise Copper Gloss Finish",
+      "Borasco Grey DT",
+      "Sunrise Copper Satin Finish DT",
+      "Sunset Gold Satin Finish DT",
+      "Belgravia Green",
+      "British Racing Green Satin Finish",
+      "Petrolix Blue Gloss Finish DT"
+    ],
+    "warranty": "3 Year / 100,000 Km",
+    "rivals": [
+      "mercedes-benz-gls",
+      "bentley-bentayga",
+      "rolls-royce-cullinan"
+    ],
+    "pros": [
+      "Long-wheelbase and 7-seat options",
+      "Locally assembled 3.0 versions cost far less than SV models"
+    ],
+    "cons": [
+      "Top SV editions cost close to Rs 5 crore",
+      "Large size for Indian city streets"
+    ],
+    "sources": [
+      "https://www.cardekho.com/land-rover/range-rover",
+      "https://www.carwale.com/land-rover-cars/range-rover/",
+      "https://www.autocarindia.com/cars/land-rover/range-rover"
+    ]
+  },
+  {
+    "slug": "land-rover-range-rover-sport",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Range Rover Sport",
+    "status": "live",
+    "launched": "2025-01",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      143.0,
+      235.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": null,
+    "engine": "2996 cc / 4395 cc 8-cyl",
+    "power": "346-626 bhp",
+    "torque": "550-750 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 835,
+    "dims": [
+      4946,
+      2047,
+      1820,
+      2997
+    ],
+    "gc": 216,
+    "touchscreen_inch": 13.1,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "3.0L Diesel HSE",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 143.0,
+        "seats": 5
+      },
+      {
+        "name": "3.0L Petrol HSE",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 143.0,
+        "seats": 5
+      },
+      {
+        "name": "3.0L Diesel Autobiography",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 160.0,
+        "seats": 5
+      },
+      {
+        "name": "3.0L Petrol Autobiography",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 160.0,
+        "seats": 5
+      },
+      {
+        "name": "4.4L Petrol Autobiography",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 180.0,
+        "seats": 5
+      },
+      {
+        "name": "4.4L Petrol Twenty Edition",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 190.0,
+        "seats": 5
+      },
+      {
+        "name": "4.4L Petrol SV",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 205.0,
+        "seats": 5
+      },
+      {
+        "name": "4.4L Petrol SV Black",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 220.0,
+        "seats": 5
+      },
+      {
+        "name": "4.4L Petrol SV Carbon",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 235.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Velocity Blue Gloss Finish DT",
+      "Giola Green",
+      "Ethereal Frost Silver Gloss Finish DT",
+      "Varesine Blue DT",
+      "Sunset Gold Gloss Finish DT",
+      "Flux Silver Satin Finish DT",
+      "Constellation Blue Gloss Finish",
+      "Carpathian Grey",
+      "Sunset Gold Gloss Finish",
+      "Tourmaline Brown Satin Finish DT",
+      "Sunset Gold Satin Finish",
+      "Ostuni Pearl White",
+      "Flux Silver Satin Finish",
+      "Charente Grey DT",
+      "Ionian Silver Satin Finish",
+      "Ethereal Frost Silver Satin Finish",
+      "Sunrise Copper Satin Finish",
+      "Borasco Grey",
+      "Velocity Blue Satin Finish DT",
+      "British Racing Green Gloss Finish",
+      "Obsidian Black Gloss Finish",
+      "Eiger Grey DT",
+      "Amethyst Grey Purple Gloss Finish",
+      "Eiger Grey Satin Finish DT",
+      "British Racing Green Satin Finish DT",
+      "Eiger Grey",
+      "Petrolix Blue Gloss Finish",
+      "Flux Silver Gloss Finish DT",
+      "Tourmaline Brown Satin Finish",
+      "Sunrise Copper Gloss Finish DT",
+      "Tourmaline Brown Gloss Finish DT",
+      "Varesine Blue",
+      "Tourmaline Brown Gloss Finish",
+      "Fuji White",
+      "Giola Green DT",
+      "Velocity Blue Gloss Finish",
+      "Amethyst Grey Purple Gloss Finish DT",
+      "Fuji White DT",
+      "Ionian Silver Satin Finish DT",
+      "Velocity Blue Satin Finish",
+      "Firenze Red",
+      "Flux Silver Gloss Finish",
+      "British Racing Green Gloss Finish DT",
+      "Carpathian Grey DT",
+      "Ionian Silver Gloss Finish",
+      "Ostuni Pearl White DT",
+      "Eiger Grey Satin Finish",
+      "Ethereal Frost Silver Gloss Finish",
+      "Santorini Black",
+      "Charente Grey",
+      "Ionian Silver Gloss Finish DT",
+      "Firenze Red DT",
+      "Ethereal Frost Silver Satin Finish DT",
+      "Sunrise Copper Gloss Finish",
+      "Borasco Grey DT",
+      "Sunrise Copper Satin Finish DT",
+      "Sunset Gold Satin Finish DT",
+      "British Racing Green Satin Finish",
+      "Petrolix Blue Gloss Finish DT"
+    ],
+    "warranty": "3 Year / 100,000 Km",
+    "rivals": [
+      "porsche-cayenne",
+      "bmw-x5",
+      "mercedes-benz-gle"
+    ],
+    "pros": [
+      "Same price for petrol and diesel HSE versions",
+      "SV versions with the 4.4 V8 for performance buyers"
+    ],
+    "cons": [
+      "Only 5 seats",
+      "SV variants are much pricier than the 3.0 ones"
+    ],
+    "sources": [
+      "https://www.cardekho.com/land-rover/range-rover-sport",
+      "https://www.carwale.com/land-rover-cars/range-rover-sport/",
+      "https://www.autocarindia.com/cars/land-rover/range-rover-sport"
+    ]
+  },
+  {
+    "slug": "land-rover-range-rover-velar",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Range Rover Velar",
+    "status": "live",
+    "launched": "2025-07",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      81.0,
+      87.5
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Diesel": 15.8,
+      "Petrol": 15.8
+    },
+    "engine": "1997 cc 4-cyl",
+    "power": "247 bhp",
+    "torque": "365 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 673,
+    "dims": [
+      4797,
+      2041,
+      1683,
+      2874
+    ],
+    "gc": 196,
+    "touchscreen_inch": 11.4,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Dynamic SE 2.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 81.0,
+        "seats": 5
+      },
+      {
+        "name": "Autobiography 2.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 87.5,
+        "seats": 5
+      },
+      {
+        "name": "Autobiography 2.0 Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 87.5,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Batumi Gold DT",
+      "Ostuni Pearl White DT",
+      "Fuji White DT",
+      "Santorini Black",
+      "Arroios Grey DT",
+      "Varesine Blue DT"
+    ],
+    "warranty": "3 Year / 100,000 Km",
+    "rivals": [
+      "porsche-macan",
+      "mercedes-benz-glc",
+      "bmw-x3"
+    ],
+    "pros": [
+      "Petrol and diesel at the same price",
+      "Sleek design with a clean, screen-led cabin"
+    ],
+    "cons": [
+      "Only 2.0-litre four-cylinder engines",
+      "Few variants to choose from"
+    ],
+    "sources": [
+      "https://www.cardekho.com/land-rover/range-rover-velar",
+      "https://www.carwale.com/land-rover-cars/range-rover-velar/",
+      "https://www.autocarindia.com/cars/land-rover/range-rover-velar"
+    ]
+  },
+  {
+    "slug": "land-rover-range-rover-evoque",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Range Rover Evoque",
+    "status": "live",
+    "launched": "2025-04",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      64.86,
+      64.86
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Diesel": 10.6,
+      "Petrol": 12.82
+    },
+    "engine": "1997 cc 4-cyl",
+    "power": "247 bhp",
+    "torque": "365 Nm",
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": null,
+    "boot": 472,
+    "dims": [
+      4371,
+      1996,
+      1649,
+      2681
+    ],
+    "gc": 212,
+    "touchscreen_inch": 11.4,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Autobiography Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 64.86,
+        "seats": 5
+      },
+      {
+        "name": "Autobiography Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 64.86,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Carpathian Grey DT",
+      "Fuji White DT",
+      "Santorini Black",
+      "Tribeca Blue DT"
+    ],
+    "warranty": "3 Year / 100,000 Km",
+    "rivals": [
+      "mercedes-benz-gla",
+      "bmw-x1",
+      "volvo-xc40",
+      "land-rover-discovery-sport"
+    ],
+    "pros": [
+      "Cheapest way into a Range Rover",
+      "Fully loaded single Autobiography trim"
+    ],
+    "cons": [
+      "Tight rear seat and boot for the price",
+      "No lower, cheaper trim"
+    ],
+    "sources": [
+      "https://www.cardekho.com/land-rover/range-rover-evoque",
+      "https://www.carwale.com/land-rover-cars/range-rover-evoque/",
+      "https://www.autocarindia.com/cars/land-rover/range-rover-evoque"
+    ]
+  },
+  {
+    "slug": "land-rover-discovery",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Discovery",
+    "status": "live",
+    "launched": "2023-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      125.25,
+      139.06
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      7
+    ],
+    "mileage": {
+      "Diesel": 12.37
+    },
+    "engine": "2997 cc 6-cyl",
+    "power": "345 bhp",
+    "torque": "700 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 258,
+    "dims": [
+      4956,
+      2073,
+      1888,
+      2923
+    ],
+    "gc": 207,
+    "touchscreen_inch": 11.4,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": "Tempest"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 125.25,
+        "seats": 7
+      },
+      {
+        "name": "Gemini",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 126.0,
+        "seats": 7
+      },
+      {
+        "name": "Dynamic HSE",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 129.73,
+        "seats": 7
+      },
+      {
+        "name": "Metropolitan Edition",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 136.82,
+        "seats": 7
+      },
+      {
+        "name": "Tempest",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 139.06,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Lantau Bronze",
+      "Eiger Grey DT",
+      "Carpathian Grey DT",
+      "Sedona Red DT",
+      "Fuji White DT",
+      "Carpathian Grey",
+      "Eiger Grey",
+      "Varesine Blue",
+      "Santorini Black",
+      "Fuji White",
+      "Charente Grey",
+      "Varesine Blue DT"
+    ],
+    "warranty": "3 Year / 100,000 Km",
+    "rivals": [
+      "land-rover-defender",
+      "mercedes-benz-gls",
+      "volvo-xc90"
+    ],
+    "pros": [
+      "Seven full seats",
+      "3.0 six-cylinder diesel with strong torque"
+    ],
+    "cons": [
+      "Diesel only",
+      "Older design than newer Land Rovers"
+    ],
+    "sources": [
+      "https://www.cardekho.com/land-rover/discovery",
+      "https://www.carwale.com/land-rover-cars/discovery/",
+      "https://www.autocarindia.com/cars/land-rover/discovery"
+    ]
+  },
+  {
+    "slug": "land-rover-discovery-sport",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Discovery Sport",
+    "status": "live",
+    "launched": "2024-01",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      63.37,
+      63.37
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      7
+    ],
+    "mileage": null,
+    "engine": "1997 cc 4-cyl",
+    "power": "247 bhp",
+    "torque": "365 Nm",
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": null,
+    "boot": 559,
+    "dims": [
+      4597,
+      2069,
+      1727,
+      2741
+    ],
+    "gc": 167,
+    "touchscreen_inch": 10.0,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Dynamic SE 2.0 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 63.37,
+        "seats": 7
+      },
+      {
+        "name": "Dynamic SE 2.0 Diesel",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 63.37,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Firenze Red DT",
+      "Eiger Grey DT",
+      "Fuji White DT",
+      "Santorini Black",
+      "Varesine Blue DT"
+    ],
+    "warranty": "3 Year / 100,000 Km",
+    "rivals": [
+      "land-rover-range-rover-evoque",
+      "mercedes-benz-glb",
+      "audi-q5"
+    ],
+    "pros": [
+      "Seven seats in a compact luxury SUV",
+      "Petrol and diesel at the same price"
+    ],
+    "cons": [
+      "Third row only for children",
+      "Single trim level"
+    ],
+    "sources": [
+      "https://www.cardekho.com/carmodels/Land_Rover/Land_Rover_Discovery_Sport",
+      "https://www.carwale.com/land-rover-cars/discovery-sport/",
+      "https://www.autocarindia.com/cars/land-rover/discovery-sport"
+    ]
+  },
+  {
+    "slug": "land-rover-range-rover-electric",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Range Rover Electric",
+    "status": "upcoming",
+    "launched": null,
+    "expected": "2027 H1",
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": null,
+    "price_source": null,
+    "seats": null,
+    "mileage": null,
+    "engine": null,
+    "power": null,
+    "torque": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [],
+    "colours": [],
+    "warranty": null,
+    "rivals": [
+      "rolls-royce-spectre",
+      "mercedes-benz-eqs-suv"
+    ],
+    "pros": [
+      "First all-electric Range Rover"
+    ],
+    "cons": [
+      "India price not announced"
+    ],
+    "sources": [
+      "https://www.carwale.com/land-rover-cars/range-rover-electric/",
+      "https://www.autocarindia.com/cars/land-rover/range-rover-electric",
+      "https://www.carwale.com/land-rover-cars/range-rover-electric/"
+    ]
+  },
+  {
+    "slug": "land-rover-range-rover-sport-electric",
+    "brand": "land-rover",
+    "brand_name": "Land Rover",
+    "name": "Range Rover Sport Electric",
+    "status": "upcoming",
+    "launched": null,
+    "expected": "2027 H1",
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": null,
+    "price_source": null,
+    "seats": null,
+    "mileage": null,
+    "engine": "118.5 kWh battery",
+    "power": "542 bhp",
+    "torque": "850 Nm",
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4946,
+      2047,
+      1819,
+      2997
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [],
+    "colours": [
+      "Santorini Black",
+      "Carpathian Grey",
+      "Charente Grey",
+      "Fuji White",
+      "Giola Green",
+      "Eiger Grey",
+      "Sunrise Copper",
+      "Blue Nebula"
+    ],
+    "warranty": null,
+    "rivals": [
+      "porsche-cayenne-electric",
+      "bmw-ix"
+    ],
+    "pros": [
+      "Electric version of the Range Rover Sport"
+    ],
+    "cons": [
+      "India price not announced"
+    ],
+    "sources": [
+      "https://www.carwale.com/land-rover-cars/range-rover-sport-electric/",
+      "https://www.autocarindia.com/cars/land-rover/range-rover-sport-electric"
+    ]
+  }
+]

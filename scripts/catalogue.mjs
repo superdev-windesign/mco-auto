@@ -61,23 +61,32 @@ const PAINT = [
 ]
 const paint = (name) => PAINT.find(([re]) => re.test(name.toLowerCase()))?.[1] ?? '#8a8d92'
 
-const NOT_TRIM = /^(petrol|diesel|cng|electric|hybrid|ev|turbo|mt|at|amt|ags|cvt|ivt|dct|dsg|dca|imt|manual|automatic|4x2|4x4|2wd|4wd|awd|fwd|rwd|kwh|dual|tone|dt|strong|mild|smart|range|extender|xdrive|quattro|4matic|seater|str|\d+(\.\d+)?l?|\d+s|\d+str|\d+kwh)$/
-/** The trim words of a variant name, without fuel, gearbox and seat words. */
-const bare = (name) => norm(name).split(' ').filter((w) => !NOT_TRIM.test(w)).join(' ')
+// Words and sizes that name the engine, gearbox, battery, seats or paint, not the trim. A plain number stays: "HX 2" and "HX 10" are trims.
+const NOT_TRIM = /^(petrol|diesel|cng|electric|hybrid|ev|turbo|mt|at|amt|ags|cvt|ivt|dct|dsg|dca|imt|manual|automatic|4x2|4x4|2wd|4wd|awd|fwd|rwd|dual|tone|dt|xdrive|quattro|4matic|seater|t?gdi|crdi|mpi|tsi|t\d{3})$/
+const SIZE = /\b\d+(\.\d+)?[ -]?(kwh|kw|l|litre|liter|seater|str|s|bhp|hp)\b|\b\d\.\d\b/g
+const PHRASE = /\b(strong|mild|smart) hybrid\b|\b(long|medium|standard|extended) range\b/g
+/** The trim words of a variant name. */
+const bare = (name) => norm(norm(name).replace(SIZE, ' ').replace(PHRASE, ' ')).split(' ').filter((w) => !NOT_TRIM.test(w)).join(' ')
 
 /** Puts the variants under their trims, low to high by the cheapest variant of each trim. Sets `trimName` on every row. */
 function trimsOf(m, rows) {
   // "Smart CNG" is the Smart trim with another fuel, so it does not count as a trim of its own.
-  const listed = (m.trims ?? []).filter(Boolean)
+  // Above ₹1 crore a "variant" is a car of its own ("Turbo S", "GT3"), so its full name is the trim.
+  const listed = (rows[0]?.price >= 100 ? rows.map((r) => r.name) : (m.trims ?? [])).filter(Boolean)
   const given = listed.filter((t) => !listed.some((x) => x !== t && norm(x) === bare(t)))
-  const names = given.length ? given : [...new Set(rows.map((r) => bare(r.name) || norm(r.name)))]
+  // "Empowered 75" with a 75 kWh pack is the Empowered trim.
+  const own = (r) => {
+    const words = bare(r.name).split(' ').filter((w) => !r.battery || (w !== String(r.battery) && w !== String(Math.round(r.battery))))
+    return words.join(' ') || bare(r.name) || norm(r.name)
+  }
+  const names = given.length ? given : [...new Set(rows.map(own))]
   const find = (name) => {
     const s = ` ${norm(name)} `
     let best = null
     for (const t of names) if (s.includes(` ${norm(t)} `) && (!best || norm(t).length > norm(best).length)) best = t
     return best
   }
-  for (const r of rows) r.trimName = find(r.name) ?? find(bare(r.name)) ?? (given.length ? r.name : bare(r.name) || norm(r.name))
+  for (const r of rows) r.trimName = given.length ? (find(r.name) ?? find(bare(r.name)) ?? r.name) : own(r)
   const low = new Map()
   const cheapest = (t, fuel) => Math.min(...rows.filter((r) => r.trimName === t && (!fuel || r.fuel === fuel)).map((r) => r.price))
   const used = [...new Set(rows.map((r) => r.trimName))]
@@ -90,7 +99,9 @@ function trimsOf(m, rows) {
   const label = (t) => {
     if (given.includes(t)) return t
     const row = rows.find((r) => r.trimName === t)
-    return row ? row.name.split(/\s+/).filter((w) => t.split(' ').some((x) => norm(w).split(' ').includes(x))).join(' ') || row.name : cap(t)
+    const left = t.split(' ')
+    const words = row ? row.name.split(/\s+/).filter((w) => norm(w).split(' ').every((x) => left.includes(x))) : []
+    return words.join(' ') || row?.name || cap(t)
   }
   return { order: [...low].sort((a, b) => a[1] - b[1]).map(([t]) => t), find, label }
 }
@@ -171,9 +182,11 @@ function convert(m) {
   }
   if (!BODIES.includes(m.body)) note(slug, `unknown body "${m.body}"`)
 
+  const plugIn = /phev|plug-?in/i.test(JSON.stringify([m.engine, m.pros, m.variants]))
   const rows = (m.variants ?? [])
     .map((v) => {
-      const fuel = fuelOf(v.fuel) ?? fuelOf(m.fuels?.[0])
+      const listed = fuelOf(v.fuel) ?? fuelOf(m.fuels?.[0])
+      const fuel = plugIn && listed === 'Petrol' && (m.fuels ?? []).length < 2 ? 'Hybrid' : listed
       const only = (m.trans ?? []).length === 1 ? transOf(m.trans[0]) : null
       return { name: String(v.name).trim(), fuel, trans: transOf(v.trans) ?? (fuel === 'Electric' ? 'Automatic' : only), price: num(v.price) && Math.round(num(v.price) * 100) / 100, seats: num(v.seats), claimed: num(v.range) ?? num(v.mileage), battery: num(v.battery) }
     })

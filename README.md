@@ -47,7 +47,7 @@ Bonus: global search with suggestions, recently viewed cars, compare tray, EMI a
 
 ```
 src/
-  data/        brands, cars (85 models), images, reels, states (road tax), news, sales, guides
+  data/        brands, cars, catalogue.json (every car on sale), images, reels, states (road tax), news, sales, guides
   lib/         calc (variants, on-road, EMI, ownership), specs, score, store, i18n, hooks
   components/  Layout (header/footer/search/alerts/compare tray), HeroStage, Finder (quiz), CarPic, Gallery, form, ui, widgets
   pages/       Home, Cars, Brands, CarDetail, CityPrice, Compare, OnRoadPrice, News,
@@ -56,7 +56,7 @@ src/
 
 ## Before going live
 
-- **Data**: prices, specs, news and sales figures are indicative demo content. Replace them via the Admin panel or edit `src/data/*`.
+- **Data**: `data/catalogue/<brand>.json` holds the research for every car on sale in India (variants, ex-showroom prices, equipment, sources), collected in December 2026. `npm run catalogue` turns it into `src/data/catalogue.json` and prints what is still unconfirmed; the site shows such gaps as "not confirmed". Prices change often, so check them before a real launch. News and sales figures are demo content. Edit through the Admin panel or in these files.
 - **Backend**: users, leads and edits are stored in the visitor's browser (`src/lib/store.ts`). For production, point the functions in that file to a real API and database (for example Supabase, Firebase or a Node/Postgres API) and use proper server-side auth. Pages don't need to change.
 - **Demo login**: `/login` shows a sample admin account. Remove it when there is a real backend.
 - **Contact details**: set the real WhatsApp number in `src/components/widgets.tsx` (`WA_NUMBER`) and the email in the footer and contact page.

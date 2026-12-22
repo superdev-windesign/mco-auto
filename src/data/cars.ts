@@ -1,6 +1,7 @@
-// Motor Cosmo sample catalogue. Prices are indicative ex-showroom (Delhi) in ₹ lakh,
-// checked against CarDekho's brand price lists on 2026-12-21 (some of those lists were from October 2026).
-// Edit them from the Admin panel; edits are logged as price changes.
+// Every car on sale in India, with its real variants, prices and equipment. The facts live in data/catalogue/<brand>.json
+// (collected from CarDekho, Autocar India, CarWale and brand sites in December 2026, with sources per car);
+// `npm run catalogue` turns them into catalogue.json. Prices are ex-showroom (Delhi) in ₹ lakh.
+// The list further down only adds a few announced cars and fallback figures. Admin panel edits are logged as price changes.
 
 import CATALOGUE from './catalogue.json'
 
