@@ -61,14 +61,14 @@ export default function EmiTool() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Tools'], ['EMI calculator']]} />
-      <h1 className="text-3xl font-black sm:text-4xl">Car loan EMI calculator</h1>
-      <p className="mt-1 text-muted">Pick a car to use its on-road price in your state, or type any loan amount.</p>
+      <h1 className="text-3xl font-semibold sm:text-4xl">Car loan EMI calculator</h1>
+      <p className="mt-1 text-fg-secondary">Pick a car to use its on-road price in your state, or type any loan amount.</p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
         <div className="card grid gap-5 p-5">
           <div className="flex gap-1 rounded-xl bg-paper p-1" role="group">
             {([['car', 'Choose a car'], ['amount', 'Enter amount']] as const).map(([k, l]) => (
-              <button key={k} className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold ${mode === k ? 'bg-white shadow' : 'text-muted'}`} onClick={() => setMode(k)}>{l}</button>
+              <button key={k} className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold ${mode === k ? 'bg-white shadow' : 'text-fg-secondary'}`} onClick={() => setMode(k)}>{l}</button>
             ))}
           </div>
           {mode === 'car' ? (
@@ -100,7 +100,7 @@ export default function EmiTool() {
               <input className="input" type="number" min={100000} step={10000} value={custom} onChange={(e) => setCustom(Math.max(0, +e.target.value))} />
             </label>
           )}
-          <p className="text-sm text-muted">Price used: <b className="text-ink tabular-nums">{inr(price)}</b>{mode === 'car' ? ' on-road' : ''}</p>
+          <p className="text-sm text-fg-secondary">Price used: <b className="text-ink tabular-nums">{inr(price)}</b>{mode === 'car' ? ' on-road' : ''}</p>
           <label>
             <span className="label flex justify-between">Down payment <span className="tabular-nums">{downPct}% · {inr(down)}</span></span>
             <input type="range" min={0} max={90} value={downPct} onChange={(e) => setDownPct(+e.target.value)} />
@@ -117,26 +117,26 @@ export default function EmiTool() {
           </div>
         </div>
         <div className="grid content-start gap-4">
-          <div className="rounded-3xl bg-ink p-6 text-white">
-            <p className="text-white/70">Your monthly EMI</p>
-            <p className="font-display text-5xl font-extrabold tabular-nums">{inr(e)}</p>
+          <div className="text-fg rounded-3xl border border-accent-100 bg-accent-50 p-6">
+            <p className="text-fg-secondary">Your monthly EMI</p>
+            <p className="font-display text-5xl font-semibold tabular-nums">{inr(e)}</p>
             <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
-              <div><dt className="text-white/60">Loan amount</dt><dd className="font-semibold tabular-nums">{inr(loan)}</dd></div>
-              <div><dt className="text-white/60">Total interest</dt><dd className="font-semibold tabular-nums">{inr(total - loan)}</dd></div>
-              <div><dt className="text-white/60">Total payable</dt><dd className="font-semibold tabular-nums">{inr(total)}</dd></div>
-              <div><dt className="text-white/60">Tenure</dt><dd className="font-semibold">{months} months</dd></div>
+              <div><dt className="text-fg-secondary">Loan amount</dt><dd className="font-semibold tabular-nums">{inr(loan)}</dd></div>
+              <div><dt className="text-fg-secondary">Total interest</dt><dd className="font-semibold tabular-nums">{inr(total - loan)}</dd></div>
+              <div><dt className="text-fg-secondary">Total payable</dt><dd className="font-semibold tabular-nums">{inr(total)}</dd></div>
+              <div><dt className="text-fg-secondary">Tenure</dt><dd className="font-semibold">{months} months</dd></div>
             </dl>
             <button className="btn-primary mt-5 w-full" onClick={() => setLead(true)}>Check loan offers</button>
           </div>
           <div className="card p-5">
-            <p className="font-display text-lg font-extrabold">Can I afford it?</p>
+            <p className="font-display text-lg font-semibold">Can I afford it?</p>
             <div className="mt-3 grid grid-cols-2 gap-3">
               <label>
-                <span className="text-xs font-semibold text-muted">Monthly take-home (₹)</span>
+                <span className="text-xs font-semibold text-fg-secondary">Monthly take-home (₹)</span>
                 <input className="input !min-h-10" type="number" step={5000} value={income} onChange={(e) => setIncome(Math.max(0, +e.target.value))} />
               </label>
               <label>
-                <span className="text-xs font-semibold text-muted">Existing EMIs (₹)</span>
+                <span className="text-xs font-semibold text-fg-secondary">Existing EMIs (₹)</span>
                 <input className="input !min-h-10" type="number" step={1000} value={existing} onChange={(e) => setExisting(Math.max(0, +e.target.value))} />
               </label>
             </div>
@@ -179,7 +179,7 @@ export default function EmiTool() {
             </tbody>
           </table>
         </div>
-        <p className="mt-2 text-xs text-muted">Reducing-balance method. Bank processing fees and insurance add-ons are not included. Read our <Link to="/guides/car-loan-tips" className="link">car loan tips</Link>.</p>
+        <p className="mt-2 text-xs text-fg-secondary">Reducing-balance method. Bank processing fees and insurance add-ons are not included. Read our <Link to="/guides/car-loan-tips" className="link">car loan tips</Link>.</p>
       </section>
       {lead && <LeadModal open onClose={() => setLead(false)} type="loan" car={mode === 'car' ? car : undefined} variant={mode === 'car' ? v?.name : undefined} />}
     </div>

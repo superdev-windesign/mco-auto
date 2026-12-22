@@ -5,6 +5,8 @@ import { BODY_LABEL, FUEL_UNIT, type CarModel } from '../data/cars'
 import { STATES } from '../data/states'
 import { lakh } from '../lib/format'
 import { setStateCode, toggleWish, useDB, useUser } from '../lib/store'
+import CarPic from './CarPic'
+import { SeatIcon, ShieldCheckIcon } from '@agenticuix/react'
 import CarArt from './CarArt'
 
 export function BrandBadge({ slug, size = 44 }: { slug: string; size?: number }) {
@@ -12,7 +14,7 @@ export function BrandBadge({ slug, size = 44 }: { slug: string; size?: number })
   if (!b) return null
   return (
     <span
-      className="inline-grid shrink-0 place-items-center rounded-xl font-display font-extrabold text-white"
+      className="inline-grid shrink-0 place-items-center rounded-xl font-display font-semibold text-white"
       style={{ width: size, height: size, background: b.color, fontSize: size * 0.36 }}
       aria-hidden
     >
@@ -26,7 +28,7 @@ export function SectionHead({ title, sub, link, linkText = 'View all' }: { title
     <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
       <div>
         <h2 className="h-sec">{title}</h2>
-        {sub && <p className="mt-1 max-w-2xl text-muted">{sub}</p>}
+        {sub && <p className="mt-1 max-w-2xl text-fg-secondary">{sub}</p>}
       </div>
       {link && (
         <Link to={link} className="link whitespace-nowrap">
@@ -84,32 +86,42 @@ export function CarCard({ car, showState = false }: { car: CarModel; showState?:
   const mil = car.mileage[f]
   void showState
   return (
-    <Link to={`/car/${car.slug}`} className="card group relative flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:shadow-lg">
-      <div className="relative bg-gradient-to-b from-paper to-white px-3 pt-4">
-        <div className="absolute left-3 top-3 flex gap-1">
+    <Link to={`/car/${car.slug}`} className="card group relative flex flex-col overflow-hidden transition-[translate,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:shadow-lg">
+      <div className="relative p-1.5">
+        <div className="absolute left-3 top-3 z-10 flex gap-1">
           <StatusBadge car={car} />
           {car.owner && car.owner.reports >= 50 && <span className="rounded-md bg-good px-2 py-0.5 text-[11px] font-bold text-white">REAL MILEAGE</span>}
         </div>
-        <div className="absolute right-3 top-3">
+        <div className="absolute right-3 top-3 z-10">
           <WishButton slug={car.slug} />
         </div>
-        <CarArt body={car.body} color={car.colours[0]?.[1]} className="mx-auto mt-4 h-28 w-full max-w-[300px]" label={`${b?.name} ${car.name}`} />
+        <CarPic car={car} prefer="cutout" className="aspect-[16/10] w-full" />
       </div>
       <div className="flex flex-1 flex-col p-4">
-        <p className="text-xs font-semibold uppercase text-muted">{b?.name}</p>
+        <p className="text-xs font-semibold uppercase text-fg-secondary">{b?.name}</p>
         <h3 className="text-lg font-bold leading-snug group-hover:text-brand">{car.name}</h3>
-        <p className="mt-1 text-sm text-muted">
+        <p className="mt-1 text-sm text-fg-secondary">
           {BODY_LABEL[car.body]} · {car.fuels.join(' / ')} · {car.trans.map((t) => (t === 'Manual' ? 'MT' : t === 'Automatic' ? 'AT' : t)).join(', ')}
         </p>
-        <p className="mt-1 text-sm text-muted">
+        <p className="mt-2 flex flex-wrap gap-1">
+          <span className="inline-flex items-center gap-1 rounded-chip bg-sunken px-1.5 py-0.5 text-xs text-fg-secondary">
+            <ShieldCheckIcon className="size-3.5" aria-hidden />
+            {car.ncap ? `${car.ncap}★ NCAP` : 'Not crash-tested'} · {car.airbags} airbags
+          </span>
+          <span className="inline-flex items-center gap-1 rounded-chip bg-sunken px-1.5 py-0.5 text-xs text-fg-secondary">
+            <SeatIcon className="size-3.5" aria-hidden />
+            {car.seats} seats
+          </span>
+        </p>
+        <p className="mt-1 text-sm text-fg-secondary">
           {car.status === 'upcoming' ? `Expected ${car.expected}` : mil ? `${f === 'Electric' ? 'Range' : 'Claimed'} ${mil} ${FUEL_UNIT[f]}` : '—'}
           {car.owner && car.fuels[0] !== 'Electric' && <span className="text-good"> · Owners: {car.owner.city} city</span>}
         </p>
         <div className="mt-auto pt-3">
-          <p className="text-xl font-extrabold tabular-nums">
-            {lakh(car.price[0])} <span className="text-sm font-medium text-muted">{car.status === 'upcoming' ? 'expected' : 'onwards'}</span>
+          <p className="text-xl font-semibold tabular-nums">
+            {lakh(car.price[0])} <span className="text-sm font-medium text-fg-secondary">{car.status === 'upcoming' ? 'expected' : 'onwards'}</span>
           </p>
-          <p className="text-xs text-muted">Indicative ex-showroom, Delhi</p>
+          <p className="text-xs text-fg-secondary">Indicative ex-showroom, Delhi</p>
         </div>
       </div>
     </Link>
@@ -131,7 +143,7 @@ export function StateSelect({ className = '', id = 'state' }: { className?: stri
 
 export function Breadcrumb({ items }: { items: [string, string?][] }) {
   return (
-    <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
+    <nav aria-label="Breadcrumb" className="mb-4 text-sm text-fg-secondary">
       {items.map(([label, to], i) => (
         <span key={i}>
           {i > 0 && <span className="mx-1.5">›</span>}
@@ -160,7 +172,7 @@ export function Modal({ open, onClose, title, children }: { open: boolean; onClo
     <div className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-3" onClick={onClose} role="dialog" aria-modal aria-label={title}>
       <div className="card max-h-[92vh] w-full max-w-lg overflow-y-auto p-5 shadow-2xl sm:p-6" onClick={(e) => e.stopPropagation()}>
         <div className="mb-4 flex items-start justify-between gap-3">
-          <h2 className="text-xl font-extrabold">{title}</h2>
+          <h2 className="text-xl font-semibold">{title}</h2>
           <button className="grid h-10 w-10 place-items-center rounded-full hover:bg-paper" onClick={onClose} aria-label="Close">
             ✕
           </button>
@@ -175,7 +187,7 @@ export function Empty({ title, children }: { title: string; children?: ReactNode
   return (
     <div className="card grid place-items-center gap-2 p-10 text-center">
       <p className="text-lg font-bold">{title}</p>
-      {children && <div className="text-muted">{children}</div>}
+      {children && <div className="text-fg-secondary">{children}</div>}
     </div>
   )
 }
@@ -189,7 +201,7 @@ export function Faq({ items }: { items: [string, string][] }) {
             {q}
             <span className="text-brand transition group-open:rotate-45">＋</span>
           </summary>
-          <p className="mt-2 text-muted">{a}</p>
+          <p className="mt-2 text-fg-secondary">{a}</p>
         </details>
       ))}
     </div>
@@ -200,5 +212,5 @@ export const Check = ({ on }: { on: boolean }) =>
   on ? (
     <span className="font-bold text-good" aria-label="Yes">✓</span>
   ) : (
-    <span className="text-muted" aria-label="No">—</span>
+    <span className="text-fg-secondary" aria-label="No">—</span>
   )

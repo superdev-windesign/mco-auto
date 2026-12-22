@@ -26,7 +26,7 @@ const SECTIONS: Section[] = [
 const yoy = (r: { units: number; lastYear: number }) => (r.lastYear ? ((r.units - r.lastYear) / r.lastYear) * 100 : null)
 
 function Yoy({ v }: { v: number | null }) {
-  if (v === null) return <span className="text-muted">New</span>
+  if (v === null) return <span className="text-fg-secondary">New</span>
   return <span className={`font-semibold ${v >= 0 ? 'text-good' : 'text-brand'}`}>{v >= 0 ? '▲' : '▼'} {Math.abs(v).toFixed(1)}%</span>
 }
 
@@ -77,34 +77,34 @@ export default function SalesReport() {
       <Breadcrumb items={[['Home', '/'], ['Sales report']]} />
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-black sm:text-4xl">Car sales report: {monthLabel(month)}</h1>
-          <p className="mt-1 text-muted">Model-wise and brand-wise rankings with year-on-year change.</p>
+          <h1 className="text-3xl font-semibold sm:text-4xl">Car sales report: {monthLabel(month)}</h1>
+          <p className="mt-1 text-fg-secondary">Model-wise and brand-wise rankings with year-on-year change.</p>
         </div>
         <div className="flex gap-1 rounded-xl bg-paper p-1" role="group" aria-label="Month">
           {SALES_MONTHS.map((m) => (
-            <button key={m} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${m === month ? 'bg-white shadow' : 'text-muted'}`} onClick={() => set('m', m)}>{monthLabel(m)}</button>
+            <button key={m} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${m === month ? 'bg-white shadow' : 'text-fg-secondary'}`} onClick={() => set('m', m)}>{monthLabel(m)}</button>
           ))}
         </div>
       </div>
 
       <dl className="mt-6 grid gap-3 md:grid-cols-3">
-        <div className="rounded-2xl bg-ink p-5 text-white">
-          <dt className="text-sm text-white/70">Total sales (models we track)</dt>
-          <dd className="mt-1 font-display text-3xl font-extrabold tabular-nums">{num(total)}</dd>
-          <dd className="text-sm"><Yoy v={totalLy ? ((total - totalLy) / totalLy) * 100 : null} /> <span className="text-white/60">vs last year</span></dd>
+        <div className="text-fg rounded-2xl border border-accent-100 bg-accent-50 p-5">
+          <dt className="text-sm text-fg-secondary">Total sales (models we track)</dt>
+          <dd className="mt-1 font-display text-3xl font-semibold tabular-nums">{num(total)}</dd>
+          <dd className="text-sm"><Yoy v={totalLy ? ((total - totalLy) / totalLy) * 100 : null} /> <span className="text-fg-secondary">vs last year</span></dd>
         </div>
         <div className="card p-5">
-          <dt className="text-sm text-muted">No. 1 car</dt>
-          <dd className="mt-1 text-xl font-extrabold">{topCar ? <Link to={`/car/${topCar.slug}`} className="hover:text-brand">{nameOf(topCar.slug)}</Link> : '—'}</dd>
-          <dd className="text-sm text-muted tabular-nums">{num(rows[0]?.units ?? 0)} units</dd>
+          <dt className="text-sm text-fg-secondary">No. 1 car</dt>
+          <dd className="mt-1 text-xl font-semibold">{topCar ? <Link to={`/car/${topCar.slug}`} className="hover:text-brand">{nameOf(topCar.slug)}</Link> : '—'}</dd>
+          <dd className="text-sm text-fg-secondary tabular-nums">{num(rows[0]?.units ?? 0)} units</dd>
         </div>
         <div className="card p-5">
-          <dt className="text-sm text-muted">No. 1 brand</dt>
-          <dd className="mt-1 text-xl font-extrabold">{brandBySlug(topBrand?.slug ?? '')?.name}</dd>
-          <dd className="text-sm text-muted tabular-nums">{num(topBrand?.units ?? 0)} units · {((topBrand?.units ?? 0) / Math.max(total, 1) * 100).toFixed(1)}% share</dd>
+          <dt className="text-sm text-fg-secondary">No. 1 brand</dt>
+          <dd className="mt-1 text-xl font-semibold">{brandBySlug(topBrand?.slug ?? '')?.name}</dd>
+          <dd className="text-sm text-fg-secondary tabular-nums">{num(topBrand?.units ?? 0)} units · {((topBrand?.units ?? 0) / Math.max(total, 1) * 100).toFixed(1)}% share</dd>
         </div>
       </dl>
-      <p className="mt-2 text-xs text-muted">Demo figures generated for this prototype. Wire in VAHAN registrations or dispatch data from the Admin panel before going live.</p>
+      <p className="mt-2 text-xs text-fg-secondary">Demo figures generated for this prototype. Wire in VAHAN registrations or dispatch data from the Admin panel before going live.</p>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-[260px_minmax(0,1fr)]">
         <nav className="flex gap-2 overflow-x-auto lg:flex-col lg:overflow-visible" aria-label="Report sections">
@@ -115,8 +115,8 @@ export default function SalesReport() {
           ))}
         </nav>
         <div className="min-w-0">
-          <h2 className="text-2xl font-extrabold">{sec.title}</h2>
-          <p className="text-muted">{sec.desc}</p>
+          <h2 className="text-2xl font-semibold">{sec.title}</h2>
+          <p className="text-fg-secondary">{sec.desc}</p>
           <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
             <table className="tbl">
               <thead>
@@ -132,18 +132,18 @@ export default function SalesReport() {
               <tbody>
                 {(sec.brands ? bTable : table).map((r, i) => (
                   <tr key={r.slug}>
-                    <td className="font-display font-black text-muted">{i + 1}</td>
+                    <td className="font-display font-semibold text-fg-secondary">{i + 1}</td>
                     <td className="font-semibold">
                       {sec.brands ? <Link to={`/brand/${r.slug}`} className="hover:text-brand">{brandBySlug(r.slug)?.name}</Link> : <Link to={`/car/${r.slug}`} className="hover:text-brand">{nameOf(r.slug)}</Link>}
                     </td>
                     <td className="hidden sm:table-cell">
                       <div className="flex items-center gap-2">
                         <div className="h-2 w-32 rounded-full bg-paper"><div className="h-full rounded-full bg-brand" style={{ width: `${(r.units / max) * 100}%` }} /></div>
-                        <span className="text-xs text-muted tabular-nums">{((r.units / Math.max(segTotal, 1)) * 100).toFixed(1)}%</span>
+                        <span className="text-xs text-fg-secondary tabular-nums">{((r.units / Math.max(segTotal, 1)) * 100).toFixed(1)}%</span>
                       </div>
                     </td>
                     <td className="num font-bold">{num(r.units)}</td>
-                    <td className="num text-muted">{r.lastYear ? num(r.lastYear) : '—'}</td>
+                    <td className="num text-fg-secondary">{r.lastYear ? num(r.lastYear) : '—'}</td>
                     <td className="num"><Yoy v={yoy(r)} /></td>
                   </tr>
                 ))}

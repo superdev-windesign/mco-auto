@@ -32,8 +32,8 @@ export default function OnRoadPrice() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['On-road price']]} />
-      <h1 className="text-3xl font-black sm:text-4xl">On-road price calculator</h1>
-      <p className="mt-1 max-w-3xl text-muted">Road tax is different in every state. Choose your state, brand, car and variant to see the full on-road price with each charge broken out.</p>
+      <h1 className="text-3xl font-semibold sm:text-4xl">On-road price calculator</h1>
+      <p className="mt-1 max-w-3xl text-fg-secondary">Road tax is different in every state. Choose your state, brand, car and variant to see the full on-road price with each charge broken out.</p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[360px_minmax(0,1fr)]">
         <div className="card grid h-fit gap-4 p-5">
@@ -66,28 +66,28 @@ export default function OnRoadPrice() {
             <>
               <div className="flex flex-wrap items-end justify-between gap-3">
                 <div>
-                  <p className="text-sm text-muted">{brandBySlug(car.brand)?.name} {car.name} · {v.name}</p>
-                  <p className="font-display text-4xl font-extrabold tabular-nums text-brand">{inr(o.total)}</p>
-                  <p className="text-sm text-muted">On-road in {st.name}</p>
+                  <p className="text-sm text-fg-secondary">{brandBySlug(car.brand)?.name} {car.name} · {v.name}</p>
+                  <p className="font-display text-4xl font-semibold tabular-nums text-brand">{inr(o.total)}</p>
+                  <p className="text-sm text-fg-secondary">On-road in {st.name}</p>
                 </div>
               </div>
               <div className="mt-4 card p-4">
                 <OnRoadTable ex={v.price} fuel={v.fuel} />
               </div>
               <details className="card mt-4 p-4">
-                <summary className="cursor-pointer font-display text-lg font-extrabold">EMI for this on-road price</summary>
+                <summary className="cursor-pointer font-display text-lg font-semibold">EMI for this on-road price</summary>
                 <div className="mt-4"><EmiCalc key={v.id + code} price={o.total} /></div>
               </details>
             </>
           ) : (
-            <p className="text-muted">No cars available for this brand yet.</p>
+            <p className="text-fg-secondary">No cars available for this brand yet.</p>
           )}
         </div>
       </div>
 
       <section className="mt-12">
         <h2 className="h-sec">Road tax by state</h2>
-        <p className="mt-1 text-muted">Indicative road tax for private cars as a percentage of ex-showroom price. Click a state to use it.</p>
+        <p className="mt-1 text-fg-secondary">Indicative road tax for private cars as a percentage of ex-showroom price. Click a state to use it.</p>
         <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
           <table className="tbl">
             <thead>
@@ -115,7 +115,7 @@ export default function OnRoadPrice() {
             </tbody>
           </table>
         </div>
-        <p className="mt-2 text-xs text-muted">Simplified slabs for estimates. Actual rates depend on engine size, fuel, ownership type and local cess. Confirm with your RTO or dealer.</p>
+        <p className="mt-2 text-xs text-fg-secondary">Simplified slabs for estimates. Actual rates depend on engine size, fuel, ownership type and local cess. Confirm with your RTO or dealer.</p>
       </section>
 
       <section className="mt-12">

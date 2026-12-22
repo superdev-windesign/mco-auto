@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { HashRouter, Route, Routes } from 'react-router-dom'
 import './index.css'
+import { ThemeProvider } from '@agenticuix/react'
 import Layout from './components/Layout'
 import Home from './pages/Home'
 import Cars from './pages/Cars'
@@ -25,6 +26,7 @@ import NotFound from './pages/NotFound'
 // HashRouter keeps every page working on any static host (and inside the preview).
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
+    <ThemeProvider defaultTheme="light" storageKey={null} accentStorageKey={null} defaultAccent="#0a8fcc">
     <HashRouter>
       <Layout>
         <Routes>
@@ -57,5 +59,6 @@ createRoot(document.getElementById('root')!).render(
         </Routes>
       </Layout>
     </HashRouter>
+    </ThemeProvider>
   </StrictMode>,
 )

@@ -12,18 +12,18 @@ export function About() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['About']]} />
       <div className="mx-auto max-w-3xl">
-        <h1 className="text-3xl font-black sm:text-4xl">About MCO Auto</h1>
+        <h1 className="text-3xl font-semibold sm:text-4xl">About MCO Auto</h1>
         <p className="mt-4 text-lg leading-relaxed">
           MCO Auto is an independent car research site for Indian buyers. We publish variant-wise prices for {cars.length}+ models, work out on-road prices for every state and UT, collect real mileage from owners and compare cars on what they cost to run, not just what they cost to buy.
         </p>
-        <h2 className="mt-8 text-2xl font-extrabold">What we stand for</h2>
+        <h2 className="mt-8 text-2xl font-semibold">What we stand for</h2>
         <ul className="mt-3 grid gap-3 text-[17px]">
           <li><b>Real numbers.</b> Claimed mileage sits next to what owners actually get.</li>
           <li><b>Full price.</b> Road tax, registration, insurance, TCS and FASTag, shown line by line.</li>
           <li><b>No paid rankings.</b> Our lists use a published scoring formula.</li>
           <li><b>Plain language.</b> In English and Hindi.</li>
         </ul>
-        <h2 className="mt-8 text-2xl font-extrabold">Independence</h2>
+        <h2 className="mt-8 text-2xl font-semibold">Independence</h2>
         <p className="mt-3 text-[17px] leading-relaxed">MCO Auto is not affiliated with any carmaker. When you send an enquiry, we pass it to a dealer partner only for the car you asked about.</p>
         <Link to="/contact" className="btn-dark mt-8">Contact us</Link>
       </div>
@@ -43,12 +43,12 @@ export function Contact() {
       <Breadcrumb items={[['Home', '/'], ['Contact']]} />
       <div className="grid gap-8 lg:grid-cols-[1fr_360px]">
         <div>
-          <h1 className="text-3xl font-black sm:text-4xl">Contact us</h1>
-          <p className="mt-1 text-muted">Questions, corrections, partnership or a guide you'd like us to write. We reply within one working day.</p>
+          <h1 className="text-3xl font-semibold sm:text-4xl">Contact us</h1>
+          <p className="mt-1 text-fg-secondary">Questions, corrections, partnership or a guide you'd like us to write. We reply within one working day.</p>
           {done ? (
             <div className="card mt-6 p-6">
               <p className="text-lg font-bold">Thanks, {f.name.split(' ')[0]}. We got your message.</p>
-              <p className="mt-1 text-muted">Our team will get back to you on {f.email || f.phone}.</p>
+              <p className="mt-1 text-fg-secondary">Our team will get back to you on {f.email || f.phone}.</p>
             </div>
           ) : (
             <form
@@ -81,10 +81,10 @@ export function Contact() {
         </div>
         <aside className="grid content-start gap-4">
           <div className="card p-5">
-            <p className="font-display text-lg font-extrabold">Reach us directly</p>
+            <p className="font-display text-lg font-semibold">Reach us directly</p>
             <p className="mt-2 text-sm">Email: <b>hello@mcoauto.in</b></p>
             <p className="text-sm">WhatsApp / phone: <b>+91 90000 00000</b></p>
-            <p className="text-sm text-muted">Mon–Sat, 10 am to 7 pm</p>
+            <p className="text-sm text-fg-secondary">Mon–Sat, 10 am to 7 pm</p>
             <a className="btn-wa mt-4 w-full" href={waLink('Hi MCO Auto, I have a question.')} target="_blank" rel="noreferrer">Chat on WhatsApp</a>
           </div>
         </aside>
@@ -106,11 +106,11 @@ export function Privacy() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Privacy']]} />
       <div className="mx-auto max-w-3xl">
-        <h1 className="text-3xl font-black sm:text-4xl">Privacy policy</h1>
-        <p className="mt-1 text-sm text-muted">Last updated 27 November 2026. Draft for review by your legal adviser before launch.</p>
+        <h1 className="text-3xl font-semibold sm:text-4xl">Privacy policy</h1>
+        <p className="mt-1 text-sm text-fg-secondary">Last updated 27 November 2026. Draft for review by your legal adviser before launch.</p>
         {s.map(([h, p]) => (
           <section key={h} className="mt-6">
-            <h2 className="text-xl font-extrabold">{h}</h2>
+            <h2 className="text-xl font-semibold">{h}</h2>
             <p className="mt-2 text-[17px] leading-relaxed">{p}</p>
           </section>
         ))}

@@ -25,9 +25,9 @@ const CATS: NewsCat[] = ['Launch', 'Price update', 'Facelift', 'Sales', 'EV', 'S
 function Stat({ label, value, sub, to }: { label: string; value: string | number; sub?: string; to?: string }) {
   const inner = (
     <>
-      <p className="text-sm text-muted">{label}</p>
-      <p className="font-display text-3xl font-extrabold tabular-nums">{value}</p>
-      {sub && <p className="text-xs text-muted">{sub}</p>}
+      <p className="text-sm text-fg-secondary">{label}</p>
+      <p className="font-display text-3xl font-semibold tabular-nums">{value}</p>
+      {sub && <p className="text-xs text-fg-secondary">{sub}</p>}
     </>
   )
   return to ? <Link to={to} className="card p-4 hover:border-ink">{inner}</Link> : <div className="card p-4">{inner}</div>
@@ -54,7 +54,7 @@ function Dashboard() {
       </div>
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="card p-5">
-          <h3 className="font-display text-lg font-extrabold">Leads by type</h3>
+          <h3 className="font-display text-lg font-semibold">Leads by type</h3>
           <div className="mt-3 grid gap-2">
             {Object.entries(byType).map(([k, v]) => (
               <div key={k} className="grid grid-cols-[110px_minmax(0,1fr)_32px] items-center gap-3 text-sm">
@@ -63,21 +63,21 @@ function Dashboard() {
                 <span className="num font-bold">{v}</span>
               </div>
             ))}
-            {!leads.length && <p className="text-sm text-muted">No leads yet.</p>}
+            {!leads.length && <p className="text-sm text-fg-secondary">No leads yet.</p>}
           </div>
         </div>
         <div className="card p-5">
-          <h3 className="font-display text-lg font-extrabold">Most-enquired cars</h3>
+          <h3 className="font-display text-lg font-semibold">Most-enquired cars</h3>
           <ol className="mt-3 grid gap-2 text-sm">
             {topCars.map(([s, n], i) => (
               <li key={s} className="flex justify-between"><span>{i + 1}. {cars.find((c) => c.slug === s)?.name ?? s}</span><b>{n}</b></li>
             ))}
-            {!topCars.length && <li className="text-muted">No car enquiries yet.</li>}
+            {!topCars.length && <li className="text-fg-secondary">No car enquiries yet.</li>}
           </ol>
         </div>
       </div>
       <div className="card p-5">
-        <h3 className="font-display text-lg font-extrabold">Latest leads</h3>
+        <h3 className="font-display text-lg font-semibold">Latest leads</h3>
         <LeadsTable leads={leads.slice(0, 5)} />
       </div>
     </div>
@@ -165,7 +165,7 @@ function CarEditor({ car, onClose }: { car: CarModel | null; onClose: () => void
           <label><span className="label">Cons (one per line)</span><textarea className="input min-h-24 py-2" value={c.cons.join('\n')} onChange={(e) => set('cons', e.target.value.split('\n').filter(Boolean))} /></label>
         </div>
         {err && <p className="text-sm font-semibold text-brand" role="alert">{err}</p>}
-        <p className="text-xs text-muted">Saving a lower starting price logs a price change and alerts users who shortlisted this car or saved a matching search.</p>
+        <p className="text-xs text-fg-secondary">Saving a lower starting price logs a price change and alerts users who shortlisted this car or saved a matching search.</p>
         <div className="flex justify-end gap-2">
           <button className="btn-ghost" onClick={onClose}>Cancel</button>
           <button className="btn-primary" onClick={save}>{isNew ? 'Add car' : 'Save changes'}</button>
@@ -201,7 +201,7 @@ function CarsTab() {
           <tbody>
             {list.map((c) => (
               <tr key={c.slug}>
-                <td><Link to={`/car/${c.slug}`} className="font-semibold hover:text-brand">{brandBySlug(c.brand)?.name} {c.name}</Link><span className="block text-xs text-muted">{BODY_LABEL[c.body]} · {c.fuels.join(', ')}</span></td>
+                <td><Link to={`/car/${c.slug}`} className="font-semibold hover:text-brand">{brandBySlug(c.brand)?.name} {c.name}</Link><span className="block text-xs text-fg-secondary">{BODY_LABEL[c.body]} · {c.fuels.join(', ')}</span></td>
                 <td><span className="tag capitalize">{c.status}</span></td>
                 <td className="num">{lakh(c.price[0])} – {lakh(c.price[1]).replace('₹', '')}</td>
                 <td>
@@ -222,7 +222,7 @@ function CarsTab() {
                 </td>
                 <td className="whitespace-nowrap">
                   <button className="link mr-3 text-sm" onClick={() => setEdit(c)}>Edit</button>
-                  <button className="text-sm font-semibold text-muted hover:text-brand" onClick={() => setConfirm(c)}>Delete</button>
+                  <button className="text-sm font-semibold text-fg-secondary hover:text-brand" onClick={() => setConfirm(c)}>Delete</button>
                 </td>
               </tr>
             ))}
@@ -232,7 +232,7 @@ function CarsTab() {
       {edit && <CarEditor car={edit === 'new' ? null : edit} onClose={() => setEdit(null)} />}
       {confirm && (
         <Modal open onClose={() => setConfirm(null)} title={`Delete ${confirm.name}?`}>
-          <p className="text-muted">This removes the car from the site and logs it as discontinued. You can restore all demo data from Settings.</p>
+          <p className="text-fg-secondary">This removes the car from the site and logs it as discontinued. You can restore all demo data from Settings.</p>
           <div className="mt-4 flex justify-end gap-2">
             <button className="btn-ghost" onClick={() => setConfirm(null)}>Cancel</button>
             <button className="btn-primary" onClick={() => { deleteCar(confirm.slug); setConfirm(null) }}>Delete</button>
@@ -245,7 +245,7 @@ function CarsTab() {
 
 function LeadsTable({ leads }: { leads: Lead[] }) {
   const cars = useCars()
-  if (!leads.length) return <p className="mt-3 text-sm text-muted">No leads match.</p>
+  if (!leads.length) return <p className="mt-3 text-sm text-fg-secondary">No leads match.</p>
   return (
     <div className="mt-3 overflow-x-auto rounded-2xl border border-line">
       <table className="tbl">
@@ -255,10 +255,10 @@ function LeadsTable({ leads }: { leads: Lead[] }) {
         <tbody>
           {leads.map((l) => (
             <tr key={l.id}>
-              <td className="whitespace-nowrap text-sm text-muted">{fmtDate(l.created)}</td>
+              <td className="whitespace-nowrap text-sm text-fg-secondary">{fmtDate(l.created)}</td>
               <td className="font-semibold capitalize">{l.type.replace('-', ' ')}</td>
-              <td className="text-sm"><b>{l.name}</b><span className="block text-muted">{l.phone}{l.city ? ` · ${l.city}` : ''}</span></td>
-              <td className="text-sm">{cars.find((c) => c.slug === l.car)?.name ?? '—'}{l.variant && <span className="block text-xs text-muted">{l.variant}</span>}</td>
+              <td className="text-sm"><b>{l.name}</b><span className="block text-fg-secondary">{l.phone}{l.city ? ` · ${l.city}` : ''}</span></td>
+              <td className="text-sm">{cars.find((c) => c.slug === l.car)?.name ?? '—'}{l.variant && <span className="block text-xs text-fg-secondary">{l.variant}</span>}</td>
               <td className="text-sm">{l.date ? `${l.date} · ${l.slot}` : l.message ?? '—'}</td>
               <td>
                 <select className="input !min-h-9 !w-auto text-sm capitalize" value={l.status} onChange={(e) => update((d) => void (d.leads.find((x) => x.id === l.id)!.status = e.target.value as LeadStatus))} aria-label={`Status for ${l.name}`}>
@@ -340,12 +340,12 @@ function ReportsTab() {
         <tbody>
           {reports.map((r) => (
             <tr key={r.id}>
-              <td className="font-semibold">{cars.find((c) => c.slug === r.car)?.name ?? r.car}<span className="block text-xs text-muted">{r.fuel}</span></td>
-              <td className="text-sm">{r.name}<span className="block text-xs text-muted">{fmtDate(r.created)}</span></td>
+              <td className="font-semibold">{cars.find((c) => c.slug === r.car)?.name ?? r.car}<span className="block text-xs text-fg-secondary">{r.fuel}</span></td>
+              <td className="text-sm">{r.name}<span className="block text-xs text-fg-secondary">{fmtDate(r.created)}</span></td>
               <td className="num">{r.city}</td>
               <td className="num">{r.highway}</td>
               <td className="num">{r.kms.toLocaleString('en-IN')}</td>
-              <td className="max-w-56 text-sm text-muted">{r.note || '—'}</td>
+              <td className="max-w-56 text-sm text-fg-secondary">{r.note || '—'}</td>
               <td><span className="tag capitalize">{r.status}</span></td>
               <td className="whitespace-nowrap">
                 {r.status !== 'approved' && <button className="mr-3 text-sm font-semibold text-good hover:underline" onClick={() => act(r.id, 'approved')}>Approve</button>}
@@ -355,7 +355,7 @@ function ReportsTab() {
           ))}
         </tbody>
       </table>
-      <p className="p-3 text-xs text-muted">Approving a report for the car's main fuel updates its owner-reported average on the car page.</p>
+      <p className="p-3 text-xs text-fg-secondary">Approving a report for the car's main fuel updates its owner-reported average on the car page.</p>
     </div>
   )
 }
@@ -413,9 +413,9 @@ function NewsTab() {
           <li key={n.slug} className="card flex flex-wrap items-center gap-3 p-3">
             <span className="tag">{n.cat}</span>
             <Link to={`/news/${n.slug}`} className="min-w-0 flex-1 font-semibold hover:text-brand">{n.title}</Link>
-            <span className="text-sm text-muted">{fmtDate(n.date)}</span>
+            <span className="text-sm text-fg-secondary">{fmtDate(n.date)}</span>
             <button className="link text-sm" onClick={() => setEdit(n)}>Edit</button>
-            <button className="text-sm font-semibold text-muted hover:text-brand" onClick={() => update((d) => void (d.news = d.news.filter((x) => x.slug !== n.slug)))}>Delete</button>
+            <button className="text-sm font-semibold text-fg-secondary hover:text-brand" onClick={() => update((d) => void (d.news = d.news.filter((x) => x.slug !== n.slug)))}>Delete</button>
           </li>
         ))}
       </ul>
@@ -440,7 +440,7 @@ function UsersTab() {
               <td className="text-sm">{u.city || '—'}</td>
               <td className="num">{u.wishlist.length}</td>
               <td className="num">{u.saved.length}</td>
-              <td className="text-sm text-muted">{fmtDate(u.created)}</td>
+              <td className="text-sm text-fg-secondary">{fmtDate(u.created)}</td>
               <td>
                 <select className="input !min-h-9 !w-auto text-sm" value={u.role} disabled={u.id === me?.id} onChange={(e) => update((d) => void (d.users.find((x) => x.id === u.id)!.role = e.target.value as 'user' | 'admin'))} aria-label={`Role for ${u.name}`}>
                   <option value="user">User</option>
@@ -460,12 +460,12 @@ function SettingsTab() {
   return (
     <div className="grid max-w-2xl gap-4">
       <div className="card p-5">
-        <h3 className="font-display text-lg font-extrabold">Data storage in this build</h3>
-        <p className="mt-1 text-sm text-muted">This version stores cars, users, leads and reports in the browser so the whole site works without a server. All reads and writes go through one file (src/lib/store.ts), so it can be connected to a real database and API without touching the pages.</p>
+        <h3 className="font-display text-lg font-semibold">Data storage in this build</h3>
+        <p className="mt-1 text-sm text-fg-secondary">This version stores cars, users, leads and reports in the browser so the whole site works without a server. All reads and writes go through one file (src/lib/store.ts), so it can be connected to a real database and API without touching the pages.</p>
       </div>
       <div className="card p-5">
-        <h3 className="font-display text-lg font-extrabold">Reset demo data</h3>
-        <p className="mt-1 text-sm text-muted">Restores the original catalogue, news and sample leads, and signs everyone out on this browser.</p>
+        <h3 className="font-display text-lg font-semibold">Reset demo data</h3>
+        <p className="mt-1 text-sm text-fg-secondary">Restores the original catalogue, news and sample leads, and signs everyone out on this browser.</p>
         {confirm ? (
           <div className="mt-3 flex gap-2">
             <button className="btn-primary" onClick={() => { resetDemo(); setConfirm(false) }}>Yes, reset everything</button>
@@ -498,8 +498,8 @@ export default function Admin() {
     <div className="wrap py-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-black">Admin panel</h1>
-          <p className="text-muted">Manage the catalogue, prices, news, leads and owner reports.</p>
+          <h1 className="text-3xl font-semibold">Admin panel</h1>
+          <p className="text-fg-secondary">Manage the catalogue, prices, news, leads and owner reports.</p>
         </div>
         <Link to="/" className="btn-ghost">View site</Link>
       </div>

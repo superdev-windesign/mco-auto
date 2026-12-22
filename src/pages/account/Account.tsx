@@ -19,7 +19,7 @@ const STATUS_STYLE: Record<string, string> = {
   new: 'bg-brand-soft text-brand',
   contacted: 'bg-paper text-ink-2',
   scheduled: 'bg-good-soft text-good',
-  closed: 'bg-line text-muted',
+  closed: 'bg-line text-fg-secondary',
   pending: 'bg-paper text-ink-2',
   approved: 'bg-good-soft text-good',
   rejected: 'bg-brand-soft text-brand',
@@ -47,10 +47,10 @@ export default function Account() {
   return (
     <div className="wrap py-8">
       <div className="flex flex-wrap items-center gap-4">
-        <span className="grid h-14 w-14 place-items-center rounded-2xl bg-ink font-display text-2xl font-black text-white">{user.name.slice(0, 1).toUpperCase()}</span>
+        <span className="grid h-14 w-14 place-items-center rounded-2xl bg-ink font-display text-2xl font-semibold text-white">{user.name.slice(0, 1).toUpperCase()}</span>
         <div className="min-w-0 flex-1">
-          <h1 className="text-3xl font-black">My Garage</h1>
-          <p className="text-muted">{user.name} · {user.email}{user.city ? ` · ${user.city}` : ''}</p>
+          <h1 className="text-3xl font-semibold">My Garage</h1>
+          <p className="text-fg-secondary">{user.name} · {user.email}{user.city ? ` · ${user.city}` : ''}</p>
         </div>
         {user.role === 'admin' && <Link to="/admin" className="btn-primary">Open admin panel</Link>}
         <button className="btn-ghost" onClick={signOut}>Sign out</button>
@@ -58,7 +58,7 @@ export default function Account() {
 
       <div className="mt-6 flex gap-1 overflow-x-auto border-b border-line" role="tablist">
         {TABS.map(([k, l]) => (
-          <button key={k} role="tab" aria-selected={tab === k} onClick={() => setSp({ tab: k })} className={`shrink-0 border-b-2 px-4 py-3 text-sm font-semibold ${tab === k ? 'border-brand text-brand' : 'border-transparent text-muted hover:text-ink'}`}>
+          <button key={k} role="tab" aria-selected={tab === k} onClick={() => setSp({ tab: k })} className={`shrink-0 border-b-2 px-4 py-3 text-sm font-semibold ${tab === k ? 'border-brand text-brand' : 'border-transparent text-fg-secondary hover:text-ink'}`}>
             {l}
             {count(k) > 0 && <span className="ml-1.5 rounded-full bg-paper px-1.5 text-xs text-ink-2">{count(k)}</span>}
           </button>
@@ -75,7 +75,7 @@ export default function Account() {
               {shortlist.length >= 2 && (
                 <Link to={`/compare/${shortlist[0]!.slug}-vs-${shortlist[1]!.slug}`} className="btn-dark mt-6">Compare first two</Link>
               )}
-              <p className="mt-3 text-sm text-muted">You'll get an alert here and on the bell icon when any shortlisted car's starting price drops.</p>
+              <p className="mt-3 text-sm text-fg-secondary">You'll get an alert here and on the bell icon when any shortlisted car's starting price drops.</p>
             </>
           ) : (
             <Empty title="Your shortlist is empty">Tap the heart on any car to save it here. <Link to="/cars" className="link">Browse cars</Link></Empty>
@@ -90,7 +90,7 @@ export default function Account() {
                   <li key={s.id} className="card flex flex-wrap items-center gap-3 p-4">
                     <div className="min-w-0 flex-1">
                       <p className="font-bold">{s.label}</p>
-                      <p className="text-sm text-muted">{n} cars match now · saved {fmtDate(s.created)}</p>
+                      <p className="text-sm text-fg-secondary">{n} cars match now · saved {fmtDate(s.created)}</p>
                     </div>
                     <label className="flex items-center gap-2 text-sm font-semibold">
                       <input type="checkbox" checked={s.alerts} onChange={() => update((d) => { const u = d.users.find((x) => x.id === user.id)!; const x = u.saved.find((y) => y.id === s.id)!; x.alerts = !x.alerts })} />
@@ -112,7 +112,7 @@ export default function Account() {
               {myNotices.map((n) => (
                 <li key={n.id} className={`card p-4 ${n.read ? '' : '!border-brand'}`}>
                   <Link to={n.link} className="font-semibold hover:text-brand">{n.text}</Link>
-                  <p className="text-xs text-muted">{new Date(n.date).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</p>
+                  <p className="text-xs text-fg-secondary">{new Date(n.date).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</p>
                 </li>
               ))}
             </ul>
@@ -133,9 +133,9 @@ export default function Account() {
                     return (
                       <tr key={l.id}>
                         <td className="font-semibold capitalize">{l.type.replace('-', ' ')}</td>
-                        <td>{c ? <Link to={`/car/${c.slug}`} className="link">{brandBySlug(c.brand)?.name} {c.name}</Link> : '—'}{l.variant && <span className="block text-xs text-muted">{l.variant}</span>}</td>
+                        <td>{c ? <Link to={`/car/${c.slug}`} className="link">{brandBySlug(c.brand)?.name} {c.name}</Link> : '—'}{l.variant && <span className="block text-xs text-fg-secondary">{l.variant}</span>}</td>
                         <td className="text-sm">{l.date ? `${l.date}, ${l.slot}` : l.message ?? '—'}</td>
-                        <td className="text-sm text-muted">{fmtDate(l.created)}</td>
+                        <td className="text-sm text-fg-secondary">{fmtDate(l.created)}</td>
                         <td><span className={`rounded-md px-2 py-0.5 text-xs font-bold capitalize ${STATUS_STYLE[l.status]}`}>{l.status}</span></td>
                       </tr>
                     )
@@ -175,7 +175,7 @@ export default function Account() {
                 setSavedMsg('Profile saved.')
               }}
             >
-              <h2 className="text-xl font-extrabold">Profile</h2>
+              <h2 className="text-xl font-semibold">Profile</h2>
               <label><span className="label">Name</span><input className="input" value={profile.name} onChange={(e) => setProfile({ ...profile, name: e.target.value })} /></label>
               <label><span className="label">Mobile</span><input className="input" value={profile.phone} onChange={(e) => setProfile({ ...profile, phone: e.target.value })} /></label>
               <label><span className="label">City</span><input className="input" value={profile.city} onChange={(e) => setProfile({ ...profile, city: e.target.value })} /></label>
@@ -192,7 +192,7 @@ export default function Account() {
                 setPw({ next: '', msg: 'Password updated.' })
               }}
             >
-              <h2 className="text-xl font-extrabold">Change password</h2>
+              <h2 className="text-xl font-semibold">Change password</h2>
               <label><span className="label">New password</span><input className="input" type="password" autoComplete="new-password" value={pw.next} onChange={(e) => setPw({ next: e.target.value, msg: '' })} /></label>
               {pw.msg && <p className="text-sm font-semibold">{pw.msg}</p>}
               <button className="btn-ghost">Update password</button>

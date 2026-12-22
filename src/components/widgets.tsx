@@ -41,18 +41,18 @@ export function OnRoadTable({ ex, fuel }: { ex: number; fuel: Fuel }) {
             <tr key={h}>
               <td>
                 {h}
-                {n && <span className="block text-xs text-muted">{n}</span>}
+                {n && <span className="block text-xs text-fg-secondary">{n}</span>}
               </td>
               <td className="num">{inr(a)}</td>
             </tr>
           ))}
           <tr>
             <td className="font-bold">On-road price, {st.name}</td>
-            <td className="num text-lg font-extrabold text-brand">{inr(o.total)}</td>
+            <td className="num text-lg font-semibold text-brand">{inr(o.total)}</td>
           </tr>
         </tbody>
       </table>
-      <p className="mt-2 text-xs text-muted">Estimate. Dealer handling, accessories and extended warranty are extra. Confirm with your dealer.</p>
+      <p className="mt-2 text-xs text-fg-secondary">Estimate. Dealer handling, accessories and extended warranty are extra. Confirm with your dealer.</p>
     </div>
   )
 }
@@ -92,20 +92,20 @@ export function EmiCalc({ price, compact = false }: { price: number; compact?: b
           </div>
         </div>
       </div>
-      <div className="rounded-2xl bg-ink p-5 text-white">
-        <p className="text-sm text-white/70">Monthly EMI</p>
-        <p className="font-display text-4xl font-extrabold tabular-nums">{inr(e)}</p>
-        <p className="mt-1 text-sm text-white/70">for {months} months</p>
+      <div className="text-fg rounded-2xl border border-accent-100 bg-accent-50 p-5">
+        <p className="text-sm text-fg-secondary">Monthly EMI</p>
+        <p className="font-display text-4xl font-semibold tabular-nums">{inr(e)}</p>
+        <p className="mt-1 text-sm text-fg-secondary">for {months} months</p>
         <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-white/20" aria-hidden>
           <div className="h-full bg-brand" style={{ width: `${pct}%` }} />
         </div>
         <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
           <div>
-            <dt className="text-white/60">Loan amount</dt>
+            <dt className="text-fg-secondary">Loan amount</dt>
             <dd className="font-semibold tabular-nums">{inr(loan)}</dd>
           </div>
           <div>
-            <dt className="text-white/60">Total interest</dt>
+            <dt className="text-fg-secondary">Total interest</dt>
             <dd className="font-semibold tabular-nums">{inr(interest)}</dd>
           </div>
         </dl>
@@ -150,7 +150,7 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
         <div className="grid gap-3 text-center">
           <p className="text-4xl">✓</p>
           <p className="text-lg font-bold">Request received</p>
-          <p className="text-muted">
+          <p className="text-fg-secondary">
             A dealer partner will call you on {f.phone}.
             {type === 'test-drive' && ` Your preferred slot is ${f.date}, ${f.slot.toLowerCase()}.`}
           </p>
@@ -159,7 +159,7 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
               Open WhatsApp chat
             </a>
           )}
-          {user ? <Link className="link" to="/account" onClick={close}>Track it in My Garage</Link> : <p className="text-sm text-muted"><Link className="link" to="/signup" onClick={close}>Create an account</Link> to track your requests.</p>}
+          {user ? <Link className="link" to="/account" onClick={close}>Track it in My Garage</Link> : <p className="text-sm text-fg-secondary"><Link className="link" to="/signup" onClick={close}>Create an account</Link> to track your requests.</p>}
           <button className="btn-ghost" onClick={close}>Close</button>
         </div>
       ) : (
@@ -202,7 +202,7 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
           )}
           {err && <p className="text-sm font-semibold text-brand" role="alert">{err}</p>}
           <button className={type === 'whatsapp' ? 'btn-wa' : 'btn-primary'}>{type === 'whatsapp' ? 'Continue to WhatsApp' : 'Submit request'}</button>
-          <p className="text-xs text-muted">By submitting, you agree to be contacted by MCO Auto and its dealer partners about this enquiry.</p>
+          <p className="text-xs text-fg-secondary">By submitting, you agree to be contacted by MCO Auto and its dealer partners about this enquiry.</p>
         </form>
       )}
     </Modal>

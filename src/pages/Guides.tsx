@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { brandBySlug } from '../data/brands'
 import { ARTICLE_GUIDES, BEST_LISTS, PDI, sortList } from '../data/guides'
 import { BODY_LABEL, FUEL_UNIT } from '../data/cars'
-import CarArt from '../components/CarArt'
+import CarPic from '../components/CarPic'
 import { Breadcrumb, Empty } from '../components/ui'
 import { fmtDate, priceRange } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
@@ -18,16 +18,16 @@ export function GuidesList() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Guides']]} />
-      <h1 className="text-3xl font-black sm:text-4xl">Buying guides</h1>
-      <p className="mt-1 max-w-3xl text-muted">Shortlists, cost maths and checklists focused on what you actually pay and the mileage you actually get.</p>
+      <h1 className="text-3xl font-semibold sm:text-4xl">Buying guides</h1>
+      <p className="mt-1 max-w-3xl text-fg-secondary">Shortlists, cost maths and checklists focused on what you actually pay and the mileage you actually get.</p>
 
       <section className="mt-8">
-        <h2 className="mb-3 text-xl font-extrabold">Best cars lists</h2>
+        <h2 className="mb-3 text-xl font-semibold">Best cars lists</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {BEST_LISTS.map((g) => (
             <Link key={g.slug} to={`/guides/${g.slug}`} className="card p-4 hover:border-ink">
-              <p className="font-display text-lg font-extrabold">{g.title}</p>
-              <p className="mt-1 text-sm text-muted">{g.blurb}</p>
+              <p className="font-display text-lg font-semibold">{g.title}</p>
+              <p className="mt-1 text-sm text-fg-secondary">{g.blurb}</p>
               <p className="mt-2 text-sm font-semibold text-brand">{cars.filter(g.filter).length} cars ranked →</p>
             </Link>
           ))}
@@ -36,13 +36,13 @@ export function GuidesList() {
 
       {groups.map((grp) => (
         <section key={grp} className="mt-10">
-          <h2 className="mb-3 text-xl font-extrabold">{grp}</h2>
+          <h2 className="mb-3 text-xl font-semibold">{grp}</h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {ARTICLE_GUIDES.filter((g) => g.group === grp).map((g) => (
               <Link key={g.slug} to={`/guides/${g.slug}`} className="card p-4 hover:border-ink">
-                <p className="text-xs text-muted">{fmtDate(g.date)}</p>
-                <p className="mt-1 font-display text-lg font-extrabold leading-snug">{g.title}</p>
-                <p className="mt-1 text-sm text-muted">{g.blurb}</p>
+                <p className="text-xs text-fg-secondary">{fmtDate(g.date)}</p>
+                <p className="mt-1 font-display text-lg font-semibold leading-snug">{g.title}</p>
+                <p className="mt-1 text-sm text-fg-secondary">{g.blurb}</p>
                 <p className="mt-2 text-sm font-semibold text-brand">Read guide →</p>
               </Link>
             ))}
@@ -51,16 +51,16 @@ export function GuidesList() {
       ))}
 
       <section className="mt-10">
-        <h2 className="mb-1 text-xl font-extrabold">Owner-reported mileage</h2>
-        <p className="mb-3 text-sm text-muted">From owner reports, not lab tests.</p>
+        <h2 className="mb-1 text-xl font-semibold">Owner-reported mileage</h2>
+        <p className="mb-3 text-sm text-fg-secondary">From owner reports, not lab tests.</p>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {owners.map((c) => (
             <Link key={c.slug} to={`/car/${c.slug}`} className="card flex items-center gap-4 p-4 hover:border-ink">
-              <CarArt body={c.body} color={c.colours[0][1]} className="h-14 w-28 shrink-0" />
+              <CarPic car={c} className="h-16 w-28 shrink-0" />
               <div>
                 <p className="font-bold">{brandBySlug(c.brand)?.name} {c.name}</p>
-                <p className="text-sm text-muted">Claimed {c.mileage[c.fuels[0]]} · <span className="font-semibold text-good">Owners {c.owner!.city} city</span> {FUEL_UNIT[c.fuels[0]]}</p>
-                <p className="text-xs text-muted">{c.owner!.reports} reports</p>
+                <p className="text-sm text-fg-secondary">Claimed {c.mileage[c.fuels[0]]} · <span className="font-semibold text-good">Owners {c.owner!.city} city</span> {FUEL_UNIT[c.fuels[0]]}</p>
+                <p className="text-xs text-fg-secondary">{c.owner!.reports} reports</p>
               </div>
             </Link>
           ))}
@@ -68,8 +68,8 @@ export function GuidesList() {
       </section>
 
       <section className="mt-10 rounded-3xl bg-paper p-6">
-        <h2 className="text-xl font-extrabold">Want a guide on something else?</h2>
-        <p className="mt-1 text-muted">Tell us the topic. The most-requested one becomes our next guide.</p>
+        <h2 className="text-xl font-semibold">Want a guide on something else?</h2>
+        <p className="mt-1 text-fg-secondary">Tell us the topic. The most-requested one becomes our next guide.</p>
         <Link to="/contact?topic=guide" className="btn-dark mt-4">Request a topic</Link>
       </section>
     </div>
@@ -125,14 +125,14 @@ function PdiChecklist() {
           const c = s.items.filter((i) => done[i]).length
           return (
             <section key={s.h} className="card p-5">
-              <h2 className="flex items-center justify-between text-xl font-extrabold">
+              <h2 className="flex items-center justify-between text-xl font-semibold">
                 {s.h}
-                <span className={`text-sm ${c === s.items.length ? 'text-good' : 'text-muted'}`}>{c}/{s.items.length}</span>
+                <span className={`text-sm ${c === s.items.length ? 'text-good' : 'text-fg-secondary'}`}>{c}/{s.items.length}</span>
               </h2>
               <ul className="mt-3 grid gap-1">
                 {s.items.map((i) => (
                   <li key={i}>
-                    <label className={`flex min-h-11 cursor-pointer items-start gap-3 rounded-lg px-2 py-2 hover:bg-paper ${done[i] ? 'text-muted line-through' : ''}`}>
+                    <label className={`flex min-h-11 cursor-pointer items-start gap-3 rounded-lg px-2 py-2 hover:bg-paper ${done[i] ? 'text-fg-secondary line-through' : ''}`}>
                       <input type="checkbox" className="mt-0.5" checked={!!done[i]} onChange={() => setDone({ ...done, [i]: !done[i] })} />
                       {i}
                     </label>
@@ -159,30 +159,30 @@ export function GuidePage() {
     return (
       <div className="wrap py-8">
         <Breadcrumb items={[['Home', '/'], ['Guides', '/guides'], [list.title]]} />
-        <h1 className="text-3xl font-black sm:text-4xl">{list.title}</h1>
-        <p className="mt-2 max-w-3xl text-muted">{list.intro}</p>
-        <p className="mt-1 text-sm text-muted">Updated automatically whenever prices or specs change. {ranked.length} cars.</p>
+        <h1 className="text-3xl font-semibold sm:text-4xl">{list.title}</h1>
+        <p className="mt-2 max-w-3xl text-fg-secondary">{list.intro}</p>
+        <p className="mt-1 text-sm text-fg-secondary">Updated automatically whenever prices or specs change. {ranked.length} cars.</p>
         {!ranked.length && <div className="mt-6"><Empty title="No cars in this list right now" /></div>}
         <ol className="mt-6 grid gap-3">
           {ranked.map((c, i) => (
             <li key={c.slug}>
               <Link to={`/car/${c.slug}`} className="card grid items-center gap-4 p-4 hover:border-ink sm:grid-cols-[44px_140px_minmax(0,1fr)_auto]">
-                <span className="font-display text-3xl font-black text-brand">{i + 1}</span>
-                <CarArt body={c.body} color={c.colours[0][1]} className="h-16 w-36" />
+                <span className="font-display text-3xl font-semibold text-brand">{i + 1}</span>
+                <CarPic car={c} className="aspect-[16/10] w-36" />
                 <div>
                   <p className="text-lg font-bold">{brandBySlug(c.brand)?.name} {c.name}</p>
-                  <p className="text-sm text-muted">{BODY_LABEL[c.body]} · {c.fuels.join(', ')} · {c.seats} seats{c.ncap ? ` · ${c.ncap}-star NCAP` : ''}</p>
+                  <p className="text-sm text-fg-secondary">{BODY_LABEL[c.body]} · {c.fuels.join(', ')} · {c.seats} seats{c.ncap ? ` · ${c.ncap}-star NCAP` : ''}</p>
                   <p className="text-sm text-ink-2">{list.metric ? list.metric(c) : c.pros[0]}</p>
                 </div>
                 <div className="sm:text-right">
                   <p className="font-bold tabular-nums">{priceRange(c.price)}</p>
-                  <p className="text-sm text-muted">MCO score <b className="text-ink">{mcoScore(c)}</b></p>
+                  <p className="text-sm text-fg-secondary">MCO score <b className="text-ink">{mcoScore(c)}</b></p>
                 </div>
               </Link>
             </li>
           ))}
         </ol>
-        <p className="mt-6 text-sm text-muted">How we rank: the MCO score weighs safety (32%), real-world efficiency (22%), space (18%), value for money (18%) and the depth of owner data (10%).</p>
+        <p className="mt-6 text-sm text-fg-secondary">How we rank: the MCO score weighs safety (32%), real-world efficiency (22%), space (18%), value for money (18%) and the depth of owner data (10%).</p>
       </div>
     )
   }
@@ -191,18 +191,18 @@ export function GuidePage() {
     <article className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Guides', '/guides'], [art.title]]} />
       <div className="mx-auto max-w-3xl">
-        <p className="text-sm text-muted">{art.group} · {fmtDate(art.date)}</p>
-        <h1 className="mt-1 text-3xl font-black leading-tight sm:text-[40px]">{art.title}</h1>
-        <p className="mt-2 text-lg text-muted">{art.blurb}</p>
+        <p className="text-sm text-fg-secondary">{art.group} · {fmtDate(art.date)}</p>
+        <h1 className="mt-1 text-3xl font-semibold leading-tight sm:text-[40px]">{art.title}</h1>
+        <p className="mt-2 text-lg text-fg-secondary">{art.blurb}</p>
         {art.sections.map((s) => (
           <section key={s.h} className="mt-8">
-            <h2 className="text-2xl font-extrabold">{s.h}</h2>
+            <h2 className="text-2xl font-semibold">{s.h}</h2>
             {s.p.map((p, i) => <p key={i} className="mt-3 text-[17px] leading-relaxed">{p}</p>)}
           </section>
         ))}
         {art.slug === 'car-pdi-checklist' && <PdiChecklist />}
         {art.tool && (
-          <div className="mt-10 flex flex-wrap items-center justify-between gap-3 rounded-3xl bg-ink p-6 text-white">
+          <div className="text-fg mt-10 flex flex-wrap items-center justify-between gap-3 rounded-3xl border border-accent-100 bg-accent-50 p-6">
             <p className="text-lg font-bold">Put your own numbers in</p>
             <Link to={art.tool[1]} className="btn-primary">{art.tool[0]}</Link>
           </div>

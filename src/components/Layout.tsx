@@ -10,19 +10,18 @@ import { WA_NUMBER, waLink } from './widgets'
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
-    <span className="flex items-center gap-2" aria-label="MCO Auto">
-      <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden>
-        <rect width="40" height="40" rx="11" fill="#d7262f" />
-        <path d="M8 28 L14 12 L20 22 L26 12 L32 28" stroke="#fff" strokeWidth="4" fill="none" strokeLinejoin="round" strokeLinecap="round" />
-      </svg>
-      <span className={`font-display text-[22px] font-black leading-none tracking-tight ${light ? 'text-white' : 'text-ink'}`}>
-        MCO<span className="text-brand">AUTO</span>
+    <span className="flex items-center gap-2.5" aria-label="MCO Auto by Motor Cosmo">
+      <img src="/brand/motorcosmo-logo.svg" alt="" className={`h-7 w-auto sm:h-8 ${light ? 'brightness-0 invert' : ''}`} />
+      <span className="h-6 w-px bg-line" aria-hidden />
+      <span className={`text-[15px] font-semibold leading-none tracking-tight ${light ? 'text-white' : 'text-fg'}`}>
+        MCO <span className="text-accent-600">Auto</span>
       </span>
     </span>
   )
 }
 
 const NAV: [string, string][] = [
+  ['Find my car', '/#finder'],
   ['New cars', '/cars'],
   ['Brands', '/brands'],
   ['Compare', '/compare'],
@@ -96,7 +95,7 @@ function SearchBox({ onDone }: { onDone?: () => void }) {
         aria-expanded={open && results.length > 0}
         aria-controls="search-list"
       />
-      <svg className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-muted" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
+      <svg className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-fg-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
         <circle cx="11" cy="11" r="7" />
         <path d="M20 20l-3.5-3.5" />
       </svg>
@@ -105,10 +104,10 @@ function SearchBox({ onDone }: { onDone?: () => void }) {
           {results.map((r, i) => (
             <li key={r.to} role="option" aria-selected={i === hi}>
               <button type="button" onMouseDown={() => go(r.to)} className={`flex w-full items-center gap-3 px-3 py-2.5 text-left ${i === hi ? 'bg-paper' : ''}`}>
-                {r.brand ? <BrandBadge slug={r.brand} size={30} /> : <span className="grid h-[30px] w-[30px] place-items-center rounded-lg bg-paper text-[10px] font-bold text-muted">NEWS</span>}
+                {r.brand ? <BrandBadge slug={r.brand} size={30} /> : <span className="grid h-[30px] w-[30px] place-items-center rounded-lg bg-paper text-[10px] font-bold text-fg-secondary">NEWS</span>}
                 <span className="min-w-0">
                   <span className="block truncate font-semibold">{r.label}</span>
-                  <span className="block text-xs text-muted">{r.sub}</span>
+                  <span className="block text-xs text-fg-secondary">{r.sub}</span>
                 </span>
               </button>
             </li>
@@ -150,13 +149,13 @@ function Bell() {
       {open && (
         <div className="absolute right-0 top-12 z-50 w-80 rounded-2xl border border-line bg-white p-2 shadow-xl">
           <p className="px-2 py-1 text-sm font-bold">Alerts</p>
-          {mine.length === 0 && <p className="px-2 py-3 text-sm text-muted">No alerts yet. Shortlist a car or save a search to get price-drop alerts.</p>}
+          {mine.length === 0 && <p className="px-2 py-3 text-sm text-fg-secondary">No alerts yet. Shortlist a car or save a search to get price-drop alerts.</p>}
           <ul className="max-h-80 overflow-y-auto">
             {mine.slice(0, 12).map((n) => (
               <li key={n.id}>
                 <Link to={n.link} onClick={() => setOpen(false)} className="block rounded-xl px-2 py-2 text-sm hover:bg-paper">
                   {n.text}
-                  <span className="block text-xs text-muted">{new Date(n.date).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</span>
+                  <span className="block text-xs text-fg-secondary">{new Date(n.date).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</span>
                 </Link>
               </li>
             ))}
@@ -192,7 +191,7 @@ function UserMenu() {
         <div className="absolute right-0 top-12 z-50 w-56 rounded-2xl border border-line bg-white p-2 shadow-xl" onClick={() => setOpen(false)}>
           <p className="truncate px-3 py-2 text-sm">
             <span className="block font-bold">{user.name}</span>
-            <span className="text-muted">{user.email}</span>
+            <span className="text-fg-secondary">{user.email}</span>
           </p>
           <Link className="block rounded-lg px-3 py-2 hover:bg-paper" to="/account">{t('My Garage')}</Link>
           <Link className="block rounded-lg px-3 py-2 hover:bg-paper" to="/account?tab=saved">Saved searches</Link>
@@ -216,21 +215,21 @@ function Header() {
     setTools(false)
   }, [loc.pathname])
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
-      <div className="hidden bg-ink text-[13px] text-white/80 md:block">
+    <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur">
+      <div className="hidden border-b border-line bg-sunken text-[13px] text-fg-secondary md:block">
         <div className="wrap flex h-9 items-center justify-between gap-4">
           <p>
-            Prices shown for <span className="font-semibold text-white">{stateByCode(code).name}</span> ·{' '}
+            Prices shown for <span className="font-semibold text-fg">{stateByCode(code).name}</span> ·{' '}
             <Link to="/on-road-price" className="underline-offset-2 hover:underline">change state</Link>
           </p>
           <div className="flex items-center gap-4">
-            <a href={waLink('Hi MCO Auto, I need help choosing a car.')} target="_blank" rel="noreferrer" className="hover:text-white">
+            <a href={waLink('Hi MCO Auto, I need help choosing a car.')} target="_blank" rel="noreferrer" className="transition-colors duration-200 hover:text-fg">
               WhatsApp +{WA_NUMBER.slice(0, 2)} {WA_NUMBER.slice(2, 7)} {WA_NUMBER.slice(7)}
             </a>
-            <Link to="/price-changes" className="hover:text-white">{t('Price changes')}</Link>
-            <div className="flex overflow-hidden rounded-full border border-white/25" role="group" aria-label="Language">
+            <Link to="/price-changes" className="transition-colors duration-200 hover:text-fg">{t('Price changes')}</Link>
+            <div className="flex overflow-hidden rounded-control-sm border border-line-control bg-surface" role="group" aria-label="Language">
               {(['en', 'hi'] as const).map((l) => (
-                <button key={l} onClick={() => setLang(l)} className={`px-2.5 py-0.5 text-xs font-semibold ${lang === l ? 'bg-white text-ink' : ''}`} aria-pressed={lang === l}>
+                <button key={l} onClick={() => setLang(l)} className={`px-2.5 py-0.5 text-xs font-semibold ${lang === l ? 'bg-accent-600 text-white' : ''}`} aria-pressed={lang === l}>
                   {l === 'en' ? 'EN' : 'हिं'}
                 </button>
               ))}
@@ -249,12 +248,12 @@ function Header() {
         </Link>
         <nav className="ml-4 hidden items-center gap-0.5 lg:flex" aria-label="Main">
           {NAV.map(([l, to]) => (
-            <NavLink key={to} to={to} className={({ isActive }) => `rounded-lg px-2.5 py-2 text-[14.5px] font-semibold whitespace-nowrap ${isActive ? 'text-brand' : 'text-ink-2 hover:text-ink'}`}>
+            <NavLink key={to} to={to} className={({ isActive }) => `rounded-control-sm px-2.5 py-2 text-[14.5px] font-medium whitespace-nowrap transition-colors duration-200 ${isActive && to !== '/#finder' ? 'text-accent-600' : 'text-fg-secondary hover:text-fg'}`}>
               {t(l)}
             </NavLink>
           ))}
           <div className="relative">
-            <button className="rounded-lg px-2.5 py-2 text-[14.5px] font-semibold whitespace-nowrap text-ink-2 hover:text-ink" onClick={() => setTools(!tools)} aria-expanded={tools}>
+            <button className="rounded-control-sm px-2.5 py-2 text-[14.5px] font-medium whitespace-nowrap text-fg-secondary transition-colors duration-200 hover:text-fg" onClick={() => setTools(!tools)} aria-expanded={tools}>
               {t('Tools')} ▾
             </button>
             {tools && (
@@ -262,7 +261,7 @@ function Header() {
                 {TOOLS.map(([l, to, d]) => (
                   <Link key={to} to={to} className="block rounded-xl px-3 py-2 hover:bg-paper">
                     <span className="block font-semibold">{t(l)}</span>
-                    <span className="text-sm text-muted">{d}</span>
+                    <span className="text-sm text-fg-secondary">{d}</span>
                   </Link>
                 ))}
               </div>
@@ -288,7 +287,7 @@ function Header() {
                 {t(l)}
               </NavLink>
             ))}
-            <label className="mt-2 px-3 text-sm font-semibold text-muted">
+            <label className="mt-2 px-3 text-sm font-semibold text-fg-secondary">
               State for on-road prices
               <StateSelect id="state-mobile" className="mt-1" />
             </label>
@@ -319,7 +318,7 @@ function CompareTray() {
         {items.map(({ car, variant }) => (
           <span key={variant.id} className="tag !gap-2 !py-1.5 !text-sm">
             {car.name} {variant.name}
-            <button onClick={() => toggleCompare(variant.id)} aria-label={`Remove ${car.name} ${variant.name}`} className="text-muted hover:text-brand">✕</button>
+            <button onClick={() => toggleCompare(variant.id)} aria-label={`Remove ${car.name} ${variant.name}`} className="text-fg-secondary hover:text-brand">✕</button>
           </span>
         ))}
         <div className="ml-auto flex gap-2">
@@ -341,33 +340,32 @@ function Footer() {
     ['MCO Auto', [['About us', '/about'], ['Contact us', '/contact'], ['Privacy policy', '/privacy'], ['My Garage', '/account'], ['Admin', '/admin']]],
   ]
   return (
-    <footer className="mt-16 bg-ink text-white/75">
+    <footer className="mt-16 border-t border-line bg-surface text-fg-secondary">
+      <div className="mc-gradient h-1" aria-hidden />
       <div className="wrap grid gap-10 py-12 md:grid-cols-[1.3fr_repeat(3,1fr)]">
         <div>
-          <Logo light />
+          <Logo />
           <p className="mt-4 max-w-sm text-sm leading-relaxed">
             MCO Auto helps you choose your next car with variant-wise prices, state-wise on-road estimates, real owner mileage, honest comparisons and five-year ownership costs.
           </p>
           <p className="mt-4 text-sm">
-            Email: <span className="text-white">hello@mcoauto.in</span>
+            Email: <span className="text-fg">hello@mcoauto.in</span>
             <br />
-            WhatsApp: <a className="text-white hover:underline" href={waLink('Hi MCO Auto')} target="_blank" rel="noreferrer">+91 90000 00000</a>
+            WhatsApp: <a className="text-fg hover:underline" href={waLink('Hi MCO Auto')} target="_blank" rel="noreferrer">+91 90000 00000</a>
           </p>
           <div className="mt-4 flex gap-2">
-            {['YouTube', 'Instagram', 'Facebook', 'X'].map((s) => (
-              <a key={s} href="#" onClick={(e) => e.preventDefault()} className="rounded-full border border-white/20 px-3 py-1 text-xs hover:border-white hover:text-white">
-                {s}
-              </a>
-            ))}
+            <a href="https://www.instagram.com/motorcosmo7/" target="_blank" rel="noreferrer" className="chip">
+              Motor Cosmo on Instagram
+            </a>
           </div>
         </div>
         {cols.map(([h, links]) => (
           <div key={h}>
-            <p className="mb-3 font-display font-bold text-white">{h}</p>
+            <p className="mb-3 font-semibold text-fg">{h}</p>
             <ul className="grid gap-2 text-sm">
               {links.map(([l, to]) => (
                 <li key={to + l}>
-                  <Link to={to} className="hover:text-white">
+                  <Link to={to} className="transition-colors duration-200 hover:text-fg">
                     {t(l)}
                   </Link>
                 </li>
@@ -376,10 +374,10 @@ function Footer() {
           </div>
         ))}
       </div>
-      <div className="border-t border-white/10">
-        <div className="wrap grid gap-2 py-6 text-xs text-white/55">
-          <p>Prices are indicative ex-showroom figures. On-road prices are estimates that vary by state, city and dealer; please confirm with an authorised dealer before buying. MCO Auto is independent and not affiliated with any carmaker. Brand names belong to their owners. Car illustrations are original MCO Auto artwork.</p>
-          <p>© 2026 MCO Auto. All rights reserved.</p>
+      <div className="border-t border-line">
+        <div className="wrap grid gap-2 py-6 text-xs text-fg-tertiary">
+          <p>Prices are indicative ex-showroom figures. On-road prices are estimates that vary by state, city and dealer; please confirm with an authorised dealer before buying. MCO Auto is independent and not affiliated with any carmaker. Brand names belong to their owners. Car photos are used under their stated licences (credits on each image); drawn car outlines are original MCO Auto artwork. MCO Auto is made by Motor Cosmo.</p>
+          <p>© 2026 MCO Auto by Motor Cosmo. All rights reserved.</p>
         </div>
       </div>
     </footer>

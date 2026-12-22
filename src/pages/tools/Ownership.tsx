@@ -84,8 +84,8 @@ export default function Ownership() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Tools'], ['Ownership cost']]} />
-      <h1 className="text-3xl font-black sm:text-4xl">What will this car really cost you?</h1>
-      <p className="mt-1 max-w-3xl text-muted">Compare up to three cars or fuel types over {years} years: fuel or charging, service, insurance, tyres and the value you lose when you sell. Uses owner-reported mileage where we have it.</p>
+      <h1 className="text-3xl font-semibold sm:text-4xl">What will this car really cost you?</h1>
+      <p className="mt-1 max-w-3xl text-fg-secondary">Compare up to three cars or fuel types over {years} years: fuel or charging, service, insurance, tyres and the value you lose when you sell. Uses owner-reported mileage where we have it.</p>
 
       <div className="mt-6 grid gap-4 rounded-2xl bg-paper p-4 sm:grid-cols-3">
         <label>
@@ -108,8 +108,8 @@ export default function Ownership() {
         {data.map((d, i) => (
           <div key={i} className={`card p-4 ${cheapest === d && data.length > 1 ? '!border-good' : ''}`}>
             <div className="flex items-center justify-between">
-              <p className="text-sm font-bold text-muted">Option {i + 1}</p>
-              {data.length > 1 && <button className="text-sm text-muted hover:text-brand" onClick={() => setOpts(opts.filter((_, j) => j !== i))}>Remove</button>}
+              <p className="text-sm font-bold text-fg-secondary">Option {i + 1}</p>
+              {data.length > 1 && <button className="text-sm text-fg-secondary hover:text-brand" onClick={() => setOpts(opts.filter((_, j) => j !== i))}>Remove</button>}
             </div>
             <select className="input mt-2" value={d.car.slug} onChange={(e) => { const c = cars.find((x) => x.slug === e.target.value)!; setOpt(i, { id: variants(c)[0].id, mileage: undefined, fuelPrice: undefined }) }} aria-label={`Car for option ${i + 1}`}>
               {BRANDS.map((b) => (
@@ -123,18 +123,18 @@ export default function Ownership() {
             </select>
             <div className="mt-2 grid grid-cols-2 gap-2">
               <label>
-                <span className="text-xs font-semibold text-muted">{d.variant.fuel === 'Electric' ? 'km per kWh' : d.variant.fuel === 'CNG' ? 'km per kg' : 'Real kmpl'}</span>
+                <span className="text-xs font-semibold text-fg-secondary">{d.variant.fuel === 'Electric' ? 'km per kWh' : d.variant.fuel === 'CNG' ? 'km per kg' : 'Real kmpl'}</span>
                 <input className="input !min-h-10" type="number" step="0.1" value={d.mileage} onChange={(e) => setOpt(i, { mileage: +e.target.value || 0.1 })} />
               </label>
               <label>
-                <span className="text-xs font-semibold text-muted">₹ per {d.variant.fuel === 'Electric' ? 'kWh' : d.variant.fuel === 'CNG' ? 'kg' : 'litre'}</span>
+                <span className="text-xs font-semibold text-fg-secondary">₹ per {d.variant.fuel === 'Electric' ? 'kWh' : d.variant.fuel === 'CNG' ? 'kg' : 'litre'}</span>
                 <input className="input !min-h-10" type="number" step="0.1" value={d.fuelPrice} onChange={(e) => setOpt(i, { fuelPrice: +e.target.value || 0 })} />
               </label>
             </div>
             <div className="mt-4 border-t border-line pt-3">
-              <p className="text-sm text-muted">On-road ({st.code}) {inr(d.or.total)}</p>
-              <p className="font-display text-3xl font-extrabold tabular-nums">{inr(d.r.total)}</p>
-              <p className="text-sm text-muted">Total cost over {years} years · ₹{d.r.perKm.toFixed(2)}/km</p>
+              <p className="text-sm text-fg-secondary">On-road ({st.code}) {inr(d.or.total)}</p>
+              <p className="font-display text-3xl font-semibold tabular-nums">{inr(d.r.total)}</p>
+              <p className="text-sm text-fg-secondary">Total cost over {years} years · ₹{d.r.perKm.toFixed(2)}/km</p>
               {cheapest === d && data.length > 1 && <p className="mt-1 text-sm font-bold text-good">Cheapest to own</p>}
             </div>
           </div>
@@ -148,7 +148,7 @@ export default function Ownership() {
 
       {data.length > 0 && (
         <section className="mt-8 card p-5">
-          <h2 className="text-xl font-extrabold">Where the money goes</h2>
+          <h2 className="text-xl font-semibold">Where the money goes</h2>
           <div className="mt-4 grid gap-4">
             {data.map((d, i) => (
               <div key={i}>
@@ -171,7 +171,7 @@ export default function Ownership() {
               <thead>
                 <tr>
                   <th>Cost head</th>
-                  {data.map((d, i) => <th key={i} className="num">{d.car.name}<span className="block text-xs font-normal text-muted">{d.variant.name}</span></th>)}
+                  {data.map((d, i) => <th key={i} className="num">{d.car.name}<span className="block text-xs font-normal text-fg-secondary">{d.variant.name}</span></th>)}
                 </tr>
               </thead>
               <tbody>
@@ -187,13 +187,13 @@ export default function Ownership() {
                 </tr>
                 <tr>
                   <td className="font-bold">Total cost to own</td>
-                  {data.map((d, i) => <td key={i} className="num font-extrabold">{inr(d.r.total)}</td>)}
+                  {data.map((d, i) => <td key={i} className="num font-semibold">{inr(d.r.total)}</td>)}
                 </tr>
               </tbody>
             </table>
           </div>
           {breakEven && <p className="mt-4 rounded-xl bg-good-soft p-3 text-sm font-semibold text-good">{breakEven}</p>}
-          <p className="mt-3 text-xs text-muted">Assumptions: service at about 0.8% of on-road price a year plus ₹5,000 (EVs about half), insurance starting at 3.5% and falling 15% a year, one tyre set after year 4, and resale of roughly 9% depreciation a year (11% for EVs). Change mileage and fuel price above to match your use.</p>
+          <p className="mt-3 text-xs text-fg-secondary">Assumptions: service at about 0.8% of on-road price a year plus ₹5,000 (EVs about half), insurance starting at 3.5% and falling 15% a year, one tyre set after year 4, and resale of roughly 9% depreciation a year (11% for EVs). Change mileage and fuel price above to match your use.</p>
         </section>
       )}
       <p className="mt-6 text-sm">

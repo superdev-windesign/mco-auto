@@ -4,6 +4,7 @@ import { BRANDS, brandBySlug } from '../data/brands'
 import { FUEL_UNIT, type CarModel } from '../data/cars'
 import { salesFor, SALES_MONTHS } from '../data/sales'
 import { stateByCode } from '../data/states'
+import CarPic from '../components/CarPic'
 import CarArt from '../components/CarArt'
 import { Breadcrumb, Check, StateSelect } from '../components/ui'
 import { emi, onRoad, ownership, realMileage, defaultFuelPrice, type Variant } from '../lib/calc'
@@ -51,7 +52,7 @@ function Picker({ onPick, onCancel }: { onPick: (id: string) => void; onCancel?:
         <option value="">Select variant</option>
         {car && variants(car).map((v) => <option key={v.id} value={v.id}>{v.name} · {lakh(v.price)}</option>)}
       </select>
-      {onCancel && <button className="text-sm font-semibold text-muted hover:text-ink" onClick={onCancel}>← Back</button>}
+      {onCancel && <button className="text-sm font-semibold text-fg-secondary hover:text-ink" onClick={onCancel}>← Back</button>}
     </div>
   )
 }
@@ -184,8 +185,8 @@ export default function Compare() {
       <Breadcrumb items={[['Home', '/'], ['Compare', '/compare'], ...(items.length >= 2 ? [[names.join(' vs ')] as [string]] : [])]} />
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-black sm:text-4xl">{items.length >= 2 ? names.join(' vs ') : 'Compare cars'}</h1>
-          <p className="mt-1 text-muted">Put 2 to 4 cars or variants side by side: exact prices, on-road estimates, specs, features, real mileage and 5-year ownership cost.</p>
+          <h1 className="text-3xl font-semibold sm:text-4xl">{items.length >= 2 ? names.join(' vs ') : 'Compare cars'}</h1>
+          <p className="mt-1 text-fg-secondary">Put 2 to 4 cars or variants side by side: exact prices, on-road estimates, specs, features, real mileage and 5-year ownership cost.</p>
         </div>
         <div className="flex flex-wrap items-end gap-2">
           <label className="w-64">
@@ -217,8 +218,8 @@ export default function Compare() {
         {items.map(({ car, variant }, i) => (
           <div key={variant.id} className="card relative p-3">
             <button className="absolute right-2 top-2 grid h-8 w-8 place-items-center rounded-full bg-paper text-sm hover:bg-line" aria-label={`Remove ${car.name}`} onClick={() => setIds(items.filter((_, j) => j !== i).map((x) => x.variant.id))}>✕</button>
-            <CarArt body={car.body} color={car.colours[0][1]} className="mx-auto h-20" />
-            <p className="text-xs font-semibold uppercase text-muted">{brandBySlug(car.brand)?.name}</p>
+            <CarPic car={car} prefer="cutout" className="mb-2 aspect-[16/10] w-full" />
+            <p className="text-xs font-semibold uppercase text-fg-secondary">{brandBySlug(car.brand)?.name}</p>
             <Link to={`/car/${car.slug}`} className="font-bold hover:text-brand">{car.name}</Link>
             <select
               className="input mt-2 !min-h-10 text-sm"
@@ -228,7 +229,7 @@ export default function Compare() {
             >
               {variants(car).map((v) => <option key={v.id} value={v.id}>{v.name}</option>)}
             </select>
-            <p className="mt-2 font-display text-lg font-extrabold tabular-nums">{lakh(variant.price)}</p>
+            <p className="mt-2 font-display text-lg font-semibold tabular-nums">{lakh(variant.price)}</p>
           </div>
         ))}
         {items.length < 4 && (
@@ -244,21 +245,21 @@ export default function Compare() {
           </div>
         )}
       </div>
-      {items.length < 2 && <p className="mt-3 text-sm text-muted">Select at least two cars or variants to see the comparison.</p>}
+      {items.length < 2 && <p className="mt-3 text-sm text-fg-secondary">Select at least two cars or variants to see the comparison.</p>}
 
       {data.length >= 2 && (
         <>
-          <div className="mt-8 rounded-3xl bg-ink p-5 text-white sm:p-6">
-            <h2 className="text-xl font-extrabold">Quick take</h2>
+          <div className="text-fg mt-8 rounded-3xl border border-accent-100 bg-accent-50 p-5 sm:p-6">
+            <h2 className="text-xl font-semibold">Quick take</h2>
             <dl className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
               {quick.map(([k, d]) => (
-                <div key={k} className="rounded-2xl bg-white/10 p-3">
-                  <dt className="text-xs text-white/65">{k}</dt>
+                <div key={k} className="rounded-2xl bg-surface p-3">
+                  <dt className="text-xs text-fg-secondary">{k}</dt>
                   <dd className="mt-0.5 font-bold">{d?.car.name}</dd>
                 </div>
               ))}
             </dl>
-            <p className="mt-3 text-sm text-white/70">Higher sales show what buyers prefer, not which car is better. Test-drive your top two before deciding.</p>
+            <p className="mt-3 text-sm text-fg-secondary">Higher sales show what buyers prefer, not which car is better. Test-drive your top two before deciding.</p>
           </div>
 
           <div className="mt-6 flex flex-wrap gap-4">
@@ -270,15 +271,16 @@ export default function Compare() {
             </label>
           </div>
 
-          <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
+          <div className="mt-4 overflow-x-auto rounded-surface border border-line lg:overflow-visible">
             <table className="tbl min-w-[640px]">
-              <thead className="sticky top-0">
+              <thead className="sticky top-0 z-10 shadow-[0_1px_0_var(--color-line)] lg:top-[100px]">
                 <tr>
                   <th className="w-[26%]">Spec</th>
                   {data.map((d) => (
-                    <th key={d.variant.id}>
+                    <th key={d.variant.id} className="!bg-surface">
+                      <CarPic car={d.car} prefer="cutout" className="mb-1 aspect-[16/9] w-full max-w-[160px]" />
                       {d.car.name}
-                      <span className="block text-xs font-normal text-muted">{d.variant.name}</span>
+                      <span className="block text-xs font-normal text-fg-secondary">{d.variant.name}</span>
                     </th>
                   ))}
                 </tr>
@@ -289,14 +291,15 @@ export default function Compare() {
                 return (
                   <tbody key={s.title}>
                     <tr>
-                      <td colSpan={data.length + 1} className="bg-ink font-display font-bold text-white">{s.title}</td>
+                      <td colSpan={data.length + 1} className="bg-sunken font-semibold text-fg">{s.title}</td>
                     </tr>
                     {rows.map((r) => (
                       <tr key={s.title + r.label} className={highlight && !same(r) ? 'bg-brand-soft/30' : ''}>
-                        <td className="text-muted">{r.label}</td>
+                        <td className="text-fg-secondary">{r.label}</td>
                         {r.values.map((v, i) => (
-                          <td key={i} className={`${cellBest(r, i) ? 'font-bold text-good' : ''} tabular-nums`}>
+                          <td key={i} className={`${cellBest(r, i) ? 'bg-status-success/50 font-semibold text-good' : ''} tabular-nums transition-colors duration-200`}>
                             {typeof v === 'boolean' ? <Check on={v} /> : typeof v === 'number' && r.fmt ? r.fmt(v) : String(v)}
+                            {cellBest(r, i) && typeof v !== 'boolean' && <span className="ml-1.5 rounded-chip bg-surface px-1 text-[10px] font-medium text-good">Best</span>}
                           </td>
                         ))}
                       </tr>
@@ -306,7 +309,7 @@ export default function Compare() {
               })}
             </table>
           </div>
-          <p className="mt-2 text-xs text-muted">Green marks the best value in a row. Prices are indicative ex-showroom; on-road figures are estimates for {st.name}.</p>
+          <p className="mt-2 text-xs text-fg-secondary">Green marks the best value in a row. Prices are indicative ex-showroom; on-road figures are estimates for {st.name}.</p>
         </>
       )}
 
@@ -320,7 +323,7 @@ export default function Compare() {
             return (
               <Link key={a + b} to={`/compare/${a}-vs-${b}`} className="card flex items-center justify-between gap-2 p-3 hover:border-ink">
                 <span className="font-semibold">{A.name} <span className="text-brand">vs</span> {B.name}</span>
-                <span className="text-xs text-muted tabular-nums">{lakh(A.price[0])} / {lakh(B.price[0])}</span>
+                <span className="text-xs text-fg-secondary tabular-nums">{lakh(A.price[0])} / {lakh(B.price[0])}</span>
               </Link>
             )
           })}

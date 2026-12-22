@@ -115,3 +115,9 @@ export function specGroups(m: CarModel, v: Variant | null): SpecGroup[] {
   groups.push({ title: 'Warranty', rows: [['Standard warranty', m.warranty]] })
   return groups
 }
+
+/** Whether the best variant of a model offers a named feature (used by the car finder). */
+export function hasFeatureByName(m: CarModel, name: string) {
+  const f = FEATURES.find((x) => x.name === name)
+  return f ? hasFeature(m, null, f) : false
+}

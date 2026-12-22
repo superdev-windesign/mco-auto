@@ -7,23 +7,23 @@ import { signIn, signUp, useUser } from '../../lib/store'
 function Shell({ title, sub, children }: { title: string; sub: string; children: React.ReactNode }) {
   return (
     <div className="grid min-h-[70vh] lg:grid-cols-2">
-      <div className="hidden flex-col justify-between bg-ink p-10 text-white lg:flex">
+      <div className="text-fg hidden flex-col justify-between border border-accent-100 bg-accent-50 p-10 lg:flex">
         <Logo light />
         <div>
-          <h2 className="text-4xl font-black leading-tight">Your shortlist, alerts and enquiries in one garage.</h2>
-          <ul className="mt-6 grid gap-3 text-white/80">
+          <h2 className="text-4xl font-semibold leading-tight">Your shortlist, alerts and enquiries in one garage.</h2>
+          <ul className="mt-6 grid gap-3 text-fg-secondary">
             <li>• Shortlist cars and get a price-drop alert</li>
             <li>• Save searches and hear when new cars match</li>
             <li>• Track test drives and dealer quotes</li>
             <li>• Share your real mileage with other buyers</li>
           </ul>
         </div>
-        <p className="text-sm text-white/50">Free. No spam.</p>
+        <p className="text-sm text-fg-secondary">Free. No spam.</p>
       </div>
       <div className="grid place-items-center p-6">
         <div className="w-full max-w-md">
-          <h1 className="text-3xl font-black">{title}</h1>
-          <p className="mt-1 text-muted">{sub}</p>
+          <h1 className="text-3xl font-semibold">{title}</h1>
+          <p className="mt-1 text-fg-secondary">{sub}</p>
           {children}
         </div>
       </div>
@@ -70,10 +70,10 @@ export function Login() {
         </label>
         {err && <p className="text-sm font-semibold text-brand" role="alert">{err}</p>}
         <button className="btn-primary" disabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</button>
-        <p className="text-sm text-muted">New here? <Link to={`/signup${loc.search}`} className="link">Create a free account</Link></p>
+        <p className="text-sm text-fg-secondary">New here? <Link to={`/signup${loc.search}`} className="link">Create a free account</Link></p>
         <div className="rounded-xl bg-paper p-3 text-sm">
           <p className="font-semibold">Demo admin login</p>
-          <p className="text-muted">admin@mcoauto.in / admin123</p>
+          <p className="text-fg-secondary">admin@mcoauto.in / admin123</p>
           <button type="button" className="link mt-1 text-sm" onClick={() => { setEmail('admin@mcoauto.in'); setPass('admin123') }}>Fill in demo admin</button>
         </div>
       </form>
@@ -137,7 +137,7 @@ export function Signup() {
         </label>
         {err && <p className="text-sm font-semibold text-brand" role="alert">{err}</p>}
         <button className="btn-primary" disabled={busy}>{busy ? 'Creating…' : 'Create account'}</button>
-        <p className="text-sm text-muted">Already have an account? <Link to="/login" className="link">Sign in</Link></p>
+        <p className="text-sm text-fg-secondary">Already have an account? <Link to="/login" className="link">Sign in</Link></p>
       </form>
     </Shell>
   )

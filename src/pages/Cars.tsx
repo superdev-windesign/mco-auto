@@ -141,7 +141,7 @@ export default function Cars() {
             <label key={b.slug} className="flex min-h-9 cursor-pointer items-center gap-2 rounded-lg px-1 hover:bg-paper">
               <input type="checkbox" checked={has('brand', b.slug)} onChange={() => toggleIn('brand', b.slug)} />
               <span className="text-sm">{b.name}</span>
-              <span className="ml-auto text-xs text-muted">{cars.filter((c) => c.brand === b.slug).length}</span>
+              <span className="ml-auto text-xs text-fg-secondary">{cars.filter((c) => c.brand === b.slug).length}</span>
             </label>
           ))}
         </div>
@@ -154,15 +154,15 @@ export default function Cars() {
       <Breadcrumb items={[['Home', '/'], [title]]} />
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-black sm:text-4xl">{title}</h1>
-          <p className="mt-1 text-muted">
+          <h1 className="text-3xl font-semibold sm:text-4xl">{title}</h1>
+          <p className="mt-1 text-fg-secondary">
             {list.length} {list.length === 1 ? 'model' : 'models'} · {describe(p)}
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <div className="flex gap-1 rounded-xl bg-paper p-1" role="group" aria-label="Launch status">
             {[['', 'All'], ['new', 'Just launched'], ['upcoming', 'Upcoming']].map(([v, l]) => (
-              <button key={v} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${status === v ? 'bg-white shadow' : 'text-muted'}`} onClick={() => set('status', v || null)}>{l}</button>
+              <button key={v} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${status === v ? 'bg-white shadow' : 'text-fg-secondary'}`} onClick={() => set('status', v || null)}>{l}</button>
             ))}
           </div>
           <select className="input !w-auto" value={sort} onChange={(e) => set('sort', e.target.value)} aria-label="Sort">

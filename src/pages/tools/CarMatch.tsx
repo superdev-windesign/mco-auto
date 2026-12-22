@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { brandBySlug } from '../../data/brands'
 import { BODY_LABEL, FUEL_UNIT, type CarModel, type Fuel } from '../../data/cars'
-import CarArt from '../../components/CarArt'
+import CarPic from '../../components/CarPic'
 import { Breadcrumb, WishButton } from '../../components/ui'
 import { LeadModal } from '../../components/widgets'
 import { lakh, priceRange } from '../../lib/format'
@@ -116,8 +116,8 @@ export default function CarMatch() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Tools'], ['Car Match']]} />
       <div className="mx-auto max-w-3xl">
-        <h1 className="text-3xl font-black sm:text-4xl">Car Match</h1>
-        <p className="mt-1 text-muted">Six quick questions. We score every car in our catalogue against your answers and explain each pick.</p>
+        <h1 className="text-3xl font-semibold sm:text-4xl">Car Match</h1>
+        <p className="mt-1 text-fg-secondary">Six quick questions. We score every car in our catalogue against your answers and explain each pick.</p>
 
         {!done && (
           <div className="mt-6">
@@ -126,12 +126,12 @@ export default function CarMatch() {
                 <li key={s} className={`h-1.5 flex-1 rounded-full ${i <= step ? 'bg-brand' : 'bg-line'}`} title={s} />
               ))}
             </ol>
-            <p className="mt-3 text-sm font-semibold text-muted">Step {step + 1} of {STEPS.length}: {STEPS[step]}</p>
+            <p className="mt-3 text-sm font-semibold text-fg-secondary">Step {step + 1} of {STEPS.length}: {STEPS[step]}</p>
             <div className="mt-4 card p-5 sm:p-6">
               {step === 0 && (
                 <div>
-                  <h2 className="text-2xl font-extrabold">What is your budget (ex-showroom)?</h2>
-                  <p className="mt-4 font-display text-4xl font-extrabold tabular-nums text-brand">up to {lakh(a.budget)}</p>
+                  <h2 className="text-2xl font-semibold">What is your budget (ex-showroom)?</h2>
+                  <p className="mt-4 font-display text-4xl font-semibold tabular-nums text-brand">up to {lakh(a.budget)}</p>
                   <input className="mt-3" type="range" min={4} max={100} step={0.5} value={a.budget} onChange={(e) => setA({ ...a, budget: +e.target.value })} aria-label="Budget in lakh" />
                   <div className="mt-3 flex flex-wrap gap-2">
                     {[6, 8, 10, 12, 15, 20, 30, 50].map((b) => (
@@ -142,7 +142,7 @@ export default function CarMatch() {
               )}
               {step === 1 && (
                 <div>
-                  <h2 className="text-2xl font-extrabold">How many people usually ride?</h2>
+                  <h2 className="text-2xl font-semibold">How many people usually ride?</h2>
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     {[[2, 'Just me or two of us'], [4, 'Small family of 3–4'], [5, 'Five, often full'], [7, 'Six or seven: need a third row']].map(([n, l]) => (
                       <Opt key={n} on={a.people === n} onClick={() => setA({ ...a, people: n as number })}>{l}</Opt>
@@ -152,7 +152,7 @@ export default function CarMatch() {
               )}
               {step === 2 && (
                 <div>
-                  <h2 className="text-2xl font-extrabold">How much will you drive each day?</h2>
+                  <h2 className="text-2xl font-semibold">How much will you drive each day?</h2>
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     {[[10, 'Under 20 km'], [30, '20–50 km'], [70, '50–100 km'], [120, 'More than 100 km']].map(([n, l]) => (
                       <Opt key={n} on={a.daily === n} onClick={() => setA({ ...a, daily: n as number })}>{l}</Opt>
@@ -162,7 +162,7 @@ export default function CarMatch() {
               )}
               {step === 3 && (
                 <div>
-                  <h2 className="text-2xl font-extrabold">Where will you drive most?</h2>
+                  <h2 className="text-2xl font-semibold">Where will you drive most?</h2>
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     {([['city', 'City traffic'], ['mixed', 'City and highway mix'], ['highway', 'Mostly highways'], ['rough', 'Rough or rural roads']] as const).map(([k, l]) => (
                       <Opt key={k} on={a.roads === k} onClick={() => setA({ ...a, roads: k })}>{l}</Opt>
@@ -172,7 +172,7 @@ export default function CarMatch() {
               )}
               {step === 4 && (
                 <div>
-                  <h2 className="text-2xl font-extrabold">Any fuel or gearbox preference?</h2>
+                  <h2 className="text-2xl font-semibold">Any fuel or gearbox preference?</h2>
                   <p className="label mt-4">Fuel</p>
                   <div className="flex flex-wrap gap-2">
                     {(['any', 'Petrol', 'Diesel', 'CNG', 'Electric', 'Hybrid'] as const).map((f) => (
@@ -189,7 +189,7 @@ export default function CarMatch() {
               )}
               {step === 5 && (
                 <div>
-                  <h2 className="text-2xl font-extrabold">What matters most? Pick up to 3</h2>
+                  <h2 className="text-2xl font-semibold">What matters most? Pick up to 3</h2>
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     {PRIORITIES.map(([k, l]) => {
                       const on = a.priorities.includes(k)
@@ -224,28 +224,28 @@ export default function CarMatch() {
             {results.length === 0 ? (
               <div className="card mt-4 p-6 text-center">
                 <p className="text-lg font-bold">No cars match all your must-haves</p>
-                <p className="mt-1 text-muted">Try a slightly higher budget, fewer seats or "no preference" for fuel and gearbox.</p>
+                <p className="mt-1 text-fg-secondary">Try a slightly higher budget, fewer seats or "no preference" for fuel and gearbox.</p>
                 <button className="btn-primary mt-4" onClick={() => setStep(0)}>Change answers</button>
               </div>
             ) : (
               <>
-                <h2 className="mt-6 text-2xl font-extrabold">Your top {results.length} matches</h2>
+                <h2 className="mt-6 text-2xl font-semibold">Your top {results.length} matches</h2>
                 <ol className="mt-4 grid gap-4">
                   {results.map(({ c, reasons, pct }, i) => {
                     const v = variants(c).filter((x) => x.price <= a.budget && (a.fuel === 'any' || x.fuel === a.fuel) && (a.gearbox !== 'auto' || x.trans !== 'Manual')).pop()
                     return (
                       <li key={c.slug} className={`card overflow-hidden ${i === 0 ? '!border-brand' : ''}`}>
                         <div className="grid gap-4 p-4 sm:grid-cols-[180px_minmax(0,1fr)] sm:p-5">
-                          <div className="relative rounded-2xl bg-paper p-2">
-                            <span className="absolute left-2 top-2 rounded-md bg-ink px-2 py-0.5 text-xs font-bold text-white">#{i + 1}</span>
-                            <CarArt body={c.body} color={c.colours[0][1]} className="mt-4 w-full" />
+                          <div className="relative">
+                            <span className="absolute left-2 top-2 z-10 rounded-md bg-ink px-2 py-0.5 text-xs font-bold text-white">#{i + 1}</span>
+                            <CarPic car={c} className="aspect-[16/10] w-full" />
                           </div>
                           <div>
                             <div className="flex flex-wrap items-start justify-between gap-3">
                               <div>
-                                <p className="text-xs font-semibold uppercase text-muted">{brandBySlug(c.brand)?.name}</p>
-                                <Link to={`/car/${c.slug}`} className="text-xl font-extrabold hover:text-brand">{c.name}</Link>
-                                <p className="text-sm text-muted tabular-nums">{priceRange(c.price)}</p>
+                                <p className="text-xs font-semibold uppercase text-fg-secondary">{brandBySlug(c.brand)?.name}</p>
+                                <Link to={`/car/${c.slug}`} className="text-xl font-semibold hover:text-brand">{c.name}</Link>
+                                <p className="text-sm text-fg-secondary tabular-nums">{priceRange(c.price)}</p>
                               </div>
                               <div className="flex items-center gap-2">
                                 <span className="rounded-full bg-good-soft px-3 py-1 text-sm font-bold text-good">{pct}% match</span>
@@ -267,7 +267,7 @@ export default function CarMatch() {
                   })}
                 </ol>
                 {results.length >= 2 && (
-                  <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-3xl bg-ink p-5 text-white">
+                  <div className="text-fg mt-6 flex flex-wrap items-center justify-between gap-3 rounded-3xl border border-accent-100 bg-accent-50 p-5">
                     <p className="font-bold">Compare your top {Math.min(3, results.length)} side by side</p>
                     <Link className="btn-primary" to={`/compare?v=${results.slice(0, 3).map((r) => variants(r.c)[Math.floor((variants(r.c).length - 1) / 2)].id).join(',')}`}>Compare now</Link>
                   </div>

@@ -21,9 +21,9 @@ export default function CityPrice() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], [b.name, `/brand/${b.slug}`], [car.name, `/car/${car.slug}`], [`Price in ${c.name}`]]} />
-      <h1 className="text-3xl font-black sm:text-4xl">{b.name} {car.name} price in {c.name}</h1>
+      <h1 className="text-3xl font-semibold sm:text-4xl">{b.name} {car.name} price in {c.name}</h1>
       {rows.length > 0 && (
-        <p className="mt-2 max-w-3xl text-muted">
+        <p className="mt-2 max-w-3xl text-fg-secondary">
           The {car.name} costs between <b className="text-ink">{inr(lo.o.total)}</b> and <b className="text-ink">{inr(hi.o.total)}</b> on-road in {c.name} across {rows.length} variants, including {st.name} road tax, registration, insurance and other charges.
         </p>
       )}
@@ -55,12 +55,12 @@ export default function CityPrice() {
           </tbody>
         </table>
       </div>
-      <p className="mt-3 max-w-3xl text-sm text-muted">
+      <p className="mt-3 max-w-3xl text-sm text-fg-secondary">
         How we calculate: ex-showroom price plus {st.name} road tax ({st.slabs.join('% / ')}% by price slab{st.dieselAdd ? `, +${st.dieselAdd}% for diesel` : ''}{st.evRate === 0 ? ', EVs exempt' : ''}), registration and HSRP, a first-year insurance estimate, TCS above ₹10 lakh and FASTag. These are estimates: confirm with your dealer.
       </p>
 
       <section className="mt-10">
-        <h2 className="mb-3 text-2xl font-extrabold">{car.name} price in other cities</h2>
+        <h2 className="mb-3 text-2xl font-semibold">{car.name} price in other cities</h2>
         <div className="flex flex-wrap gap-2">
           {CITIES.filter((x) => x.slug !== c.slug).map((x) => (
             <Link key={x.slug} to={`/car/${car.slug}/price-in/${x.slug}`} className="chip">{x.name}</Link>
@@ -70,7 +70,7 @@ export default function CityPrice() {
 
       {rows.length > 0 && (
         <section className="mt-10">
-          <h2 className="mb-3 text-2xl font-extrabold">FAQs</h2>
+          <h2 className="mb-3 text-2xl font-semibold">FAQs</h2>
           <Faq
             items={[
               [`What is the on-road price of the ${car.name} in ${c.name}?`, `From ${inr(lo.o.total)} for the ${lo.v.name} to ${inr(hi.o.total)} for the ${hi.v.name}.`],
