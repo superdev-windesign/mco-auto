@@ -97,7 +97,7 @@ export function specGroups(m: CarModel, v: Variant | null): SpecGroup[] {
       rows: [
         ['Body type', BODY_LABEL[m.body]],
         ['Seating', v?.seats ? `${v.seats} seats` : seatLabel(m)],
-        ['Global / Bharat NCAP', m.ncap ? `${m.ncap} star` : 'Not tested'],
+        ['Global / Bharat NCAP', m.ncap ? `${m.ncap} star` : 'No rating found'],
       ],
     },
   ]

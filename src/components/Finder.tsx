@@ -466,7 +466,7 @@ export function ResultCard({ m, rank }: { m: Match; rank: number }) {
             <Spec icon={FuelIcon}>{car.fuels.join(' / ')}</Spec>
             <Spec icon={GaugeUpIcon}>{claimedFor(car, v)}</Spec>
             <Spec icon={SeatIcon}>{v.seats ? `${v.seats} seats` : seatLabel(car)}</Spec>
-            <Spec icon={ShieldCheckIcon}>{car.ncap ? `${car.ncap}-star NCAP` : car.airbags ? `${car.airbags} airbags` : 'Not tested'}</Spec>
+            <Spec icon={ShieldCheckIcon}>{car.ncap ? `${car.ncap}-star NCAP` : car.airbags ? `${car.airbags} airbags` : 'No NCAP rating'}</Spec>
           </div>
           <p className="text-sm text-fg-secondary">
             Variant to pick: <Link to={`/car/${car.slug}?v=${v.id}`} className="font-semibold text-fg transition-colors duration-200 hover:text-accent-600">{v.name}</Link>, <span className="tabular-nums">{lakh(v.price)}</span>

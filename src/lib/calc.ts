@@ -46,8 +46,11 @@ export function variantsOf(m: CarModel): Variant[] {
 /** Every seat layout a model is sold with. */
 export const seatsOf = (m: CarModel) => (m.seatOptions?.length ? m.seatOptions : [m.seats])
 
-/** "5 seats", "6 or 7 seats". */
-export const seatLabel = (m: CarModel) => `${seatsOf(m).join(' or ')} seats`
+/** "5 seats", "6 or 7 seats", "10 to 17 seats". */
+export const seatLabel = (m: CarModel) => {
+  const s = seatsOf(m)
+  return s.length > 2 ? `${s[0]} to ${s[s.length - 1]} seats` : `${s.join(' or ')} seats`
+}
 
 // ---------- On-road price ----------
 export interface OnRoad {

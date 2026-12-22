@@ -11,7 +11,7 @@ import CityLinks from '../components/CityLinks'
 import { Pill, SelectBox, TextBox, Tick } from '../components/form'
 import { BrandLogo, Breadcrumb, CarCard, Check, Faq, NcapChip, StateSelect, StatusBadge, TableCard, WishButton } from '../components/ui'
 import { EmiCalc, LeadModal, OnRoadTable, waLink } from '../components/widgets'
-import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant, seatLabel, seatsOf } from '../lib/calc'
+import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant, seatLabel } from '../lib/calc'
 import { fmtDate, inr, lakh, priceRange } from '../lib/format'
 import { variants, useCar, useCars, useTitle } from '../lib/hooks'
 import { mcoScore, safetyScore, spaceScore, effScore } from '../lib/score'
@@ -461,8 +461,8 @@ export default function CarDetail() {
             <h2 className="h-sec">{upcoming ? 'What we know so far' : 'Our verdict'}</h2>
             <div className="card mt-5 p-5 sm:p-6">
               <p className="text-lg leading-relaxed">
-                The {b.name} {car.name} is a {seatsOf(car).join(' or ')}-seat {BODY_LABEL[car.body].replace(/^[A-Z](?=[a-z])/, (x) => x.toLowerCase())} {upcoming ? 'expected at about' : 'priced'} {priceRange(car.price)} ex-showroom, offered with {fuelSummary}.
-                {car.ncap ? ` It carries a ${car.ncap}-star crash-test rating.` : upcoming ? '' : ' It has not been crash-tested in its current form.'}
+                The {b.name} {car.name} is a {seatLabel(car).replace(/ seats$/, '')}-seat {BODY_LABEL[car.body].replace(/^[A-Z](?=[a-z])/, (x) => x.toLowerCase())} {upcoming ? 'expected at about' : 'priced'} {priceRange(car.price)} ex-showroom, offered with {fuelSummary}.
+                {car.ncap ? ` It carries a ${car.ncap}-star crash-test rating.` : upcoming ? '' : ' We found no Global or Bharat NCAP rating for it yet.'}
                 {rivals.length ? ` Its main rivals are the ${rivals.slice(0, 3).map((r) => r.name).join(', ')}.` : ''}
               </p>
               {!upcoming && <div className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2">
@@ -487,7 +487,7 @@ export default function CarDetail() {
                   [upcoming ? 'What looks good' : 'What we like', car.pros, CheckIcon, 'bg-status-success text-status-success-text'],
                   [upcoming ? 'What to wait for' : 'What could be better', car.cons, MinusIcon, 'bg-status-danger text-status-danger-text'],
                 ] as const
-              ).map(([h, list, Icon, tone]) => (
+              ).filter(([, list]) => list.length > 0).map(([h, list, Icon, tone]) => (
                 <div key={h} className="card p-5">
                   <h3 className="text-lg font-semibold">{h}</h3>
                   <ul className="mt-3 grid gap-2.5">
@@ -533,7 +533,7 @@ export default function CarDetail() {
                   ...(car.mileage[car.fuels[0]] ? [[`What is the mileage of the ${car.name}?`, `Claimed: ${fuelSummary}. These are lab figures, so expect less on real roads.`] as [string, string]] : []),
                   [`Which fuel and gearbox options does the ${car.name} get?`, `Fuel: ${car.fuels.join(', ')}. Transmission: ${car.trans.join(', ')}.`],
                   [`What are the ${car.name}'s rivals?`, rivals.length ? `The ${rivals.map((r) => `${brandBySlug(r.brand)?.name} ${r.name}`).join(', ')}.` : 'It has few direct rivals in India.'],
-                  ...(upcoming ? [[`When will the ${car.name} launch in India?`, `We expect it around ${car.expected}. The date can change until ${b.name} confirms it.`] as [string, string]] : [[`How safe is the ${car.name}?`, `${car.ncap ? `${car.ncap}-star NCAP rating, ` : 'Not yet crash-tested, '}with up to ${car.airbags} airbags${car.features?.adas !== undefined && car.features.adas !== NOT_OFFERED ? ' and ADAS on some variants' : ''}.`] as [string, string]]),
+                  ...(upcoming ? [[`When will the ${car.name} launch in India?`, `We expect it around ${car.expected}. The date can change until ${b.name} confirms it.`] as [string, string]] : [[`How safe is the ${car.name}?`, `${car.ncap ? `${car.ncap}-star NCAP rating, ` : 'We found no NCAP rating for it yet. It comes '}with up to ${car.airbags} airbags${car.features?.adas !== undefined && car.features.adas !== NOT_OFFERED ? ' and ADAS on some variants' : ''}.`] as [string, string]]),
                 ]}
               />
             </div>

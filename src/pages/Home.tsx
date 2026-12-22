@@ -197,7 +197,7 @@ function Reels() {
 function Rail({ title, sub, link, status }: { title: string; sub: string; link: string; status: 'new' | 'upcoming' }) {
   const cars = useCars()
   // Upcoming cars join the home page once there is a real photo of them.
-  const list = cars.filter((c) => c.status === status && (status === 'new' || heroImage(c.slug))).sort((a, b) => (status === 'new' ? b.launched.localeCompare(a.launched) : a.launched.localeCompare(b.launched)))
+  const list = cars.filter((c) => c.status === status && (status === 'new' || heroImage(c.slug))).sort((a, b) => (status === 'new' ? Number(Boolean(heroImage(b.slug))) - Number(Boolean(heroImage(a.slug))) || b.launched.localeCompare(a.launched) : a.launched.localeCompare(b.launched))).slice(0, 12)
   if (!list.length) return null
   return (
     <Shelf id={status === 'new' ? 'launched' : 'upcoming'} title={title} sub={sub} link={link}>
@@ -361,7 +361,7 @@ export default function Home() {
       <ToolsStrip />
       <PopularCompare />
       <Reels />
-      <Rail title={t('Just launched')} sub="Launched in the last few weeks, with full variant prices." link="/cars?status=new" status="new" />
+      <Rail title={t('Just launched')} sub="Launched in the last six months, with full variant prices." link="/cars?status=new" status="new" />
       <BodyTypes />
       <Rail title={t('Upcoming')} sub="Expected launches with estimated prices. Shortlist one to get an alert at launch." link="/cars?status=upcoming" status="upcoming" />
       <BrandsGrid />

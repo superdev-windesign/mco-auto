@@ -121,12 +121,12 @@ function Fact({ icon: Icon, children, title }: { icon: IconType; children: React
   )
 }
 
-/** Crash rating as a chip that reads on any card: green for tested cars, grey for untested. */
+/** Crash rating as a chip that reads on any card: green for tested cars, grey when we found no rating. */
 export function NcapChip({ car }: { car: CarModel }) {
   return car.ncap ? (
     <Chip variant="compact" color="lime" className="whitespace-nowrap">{car.ncap}-star NCAP</Chip>
   ) : (
-    <Chip variant="compact" color="gray" className="whitespace-nowrap">Not crash-tested</Chip>
+    <Chip variant="compact" color="gray" className="whitespace-nowrap">No NCAP rating</Chip>
   )
 }
 

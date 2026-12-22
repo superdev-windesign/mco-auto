@@ -1,0 +1,5785 @@
+[
+ {
+  "slug": "mercedes-benz-e-class",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "E-Class",
+  "status": "live",
+  "launched": "2024-10",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   82.0,
+   96.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1999 cc, 4-cyl / 2999 cc, 6-cyl / 1993 cc, 4-cyl / 2998 cc, 6-cyl",
+  "power": "194-375 bhp",
+  "torque": "320-500 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4949,
+   1880,
+   1468,
+   2961
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "E 200"
+   }
+  },
+  "variants": [
+   {
+    "name": "E 200",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 82.0,
+    "seats": 5
+   },
+   {
+    "name": "Celebration Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 82.7,
+    "seats": 5
+   },
+   {
+    "name": "E 220d",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 84.0,
+    "seats": 5
+   },
+   {
+    "name": "E 450",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 96.5,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Nautik Blue Metallic",
+   "Verde Sliver Metallic",
+   "Obsidian Black Metallic",
+   "High Tech Sliver Metallic",
+   "Polar White",
+   "Graphite Grey Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-5-series",
+   "bmw-m340i",
+   "mercedes-benz-c-class",
+   "mercedes-benz-gle",
+   "mg-motor-mg-cyberster"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/e-class",
+   "https://www.cardekho.com/overview/Mercedes-Benz_E-Class/Mercedes-Benz_E-Class_E_200.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_E-Class/Mercedes-Benz_E-Class_Celebration_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_E-Class/Mercedes-Benz_E-Class_E_220d.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_E-Class/Mercedes-Benz_E-Class_E_450.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-glc",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "GLC",
+  "status": "live",
+  "launched": "2023-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   77.0,
+   78.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1999 cc, 4-cyl / 1993 cc, 4-cyl",
+  "power": "194.4-254.8 bhp",
+  "torque": "400-440 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 11.9,
+  "ncap": null,
+  "boot": 620,
+  "dims": [
+   4716,
+   1890,
+   1640,
+   3095
+  ],
+  "gc": 201,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "300",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 77.0,
+    "seats": 5
+   },
+   {
+    "name": "220d",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 78.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Spectral Blue",
+   "High Tech Silver",
+   "Graphite Grey",
+   "Polar White",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x3",
+   "volvo-xc60",
+   "mercedes-benz-glc-electric",
+   "mercedes-benz-gle",
+   "mercedes-benz-c-class"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "Big 620-litre boot",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/glc",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLC/Mercedes-Benz_GLC_300.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLC/Mercedes-Benz_GLC_220d.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-s-class",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "S-Class",
+  "status": "live",
+  "launched": "2026-06",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid",
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   220.0,
+   1290.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": null,
+  "mileage": null,
+  "engine": "2999 cc, 6-cyl / 5980 cc, 12-cyl",
+  "power": "429.1-612 bhp",
+  "torque": "680-830 Nm",
+  "airbags_std": 15,
+  "airbags_max": 15,
+  "touchscreen_inch": 14.4,
+  "ncap": null,
+  "boot": 345,
+  "dims": [
+   5304,
+   null,
+   1503,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "S 680 GUARD"
+   }
+  },
+  "variants": [
+   {
+    "name": "S 450e",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 220.0,
+    "seats": null
+   },
+   {
+    "name": "S 450e AMG Line",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 238.0,
+    "seats": null
+   },
+   {
+    "name": "S 680 GUARD",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 1290.0,
+    "seats": null
+   }
+  ],
+  "colours": [
+   "MANUFAKTUR Exclusive Allanite Green Metallic",
+   "MANUFAKTUR Exclusive Chromite Black Metallic",
+   "Velvet Brown",
+   "MANUFAKTUR Exclusive Carneol Red Metallic",
+   "Verde Silver",
+   "Manufaktur Opalite White Bright",
+   "MANUFAKTUR Exclusive Silver Metallic",
+   "Obsidian Black",
+   "Emerald Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-7-series",
+   "bmw-m5",
+   "bmw-i7",
+   "bmw-x6",
+   "bmw-xm"
+  ],
+  "pros": [
+   "Serious performance, up to 612 bhp",
+   "Up to 15 airbags",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/s-class",
+   "https://www.cardekho.com/overview/Mercedes-Benz_S-Class/Mercedes-Benz_S-Class_S_450e.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_S-Class/Mercedes-Benz_S-Class_S_450e_AMG_Line.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_S-Class/Mercedes-Benz_S-Class_S_680_GUARD.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-c-class",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "C-Class",
+  "status": "live",
+  "launched": "2022-05",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   61.2,
+   67.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 16.9,
+   "Diesel": 23
+  },
+  "engine": "1496 cc, 4-cyl / 1993 cc, 4-cyl / 1999 cc, 4-cyl",
+  "power": "197.1-254.8 bhp",
+  "torque": "300-440 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 11.9,
+  "ncap": null,
+  "boot": 540,
+  "dims": [
+   4751,
+   1820,
+   1437,
+   null
+  ],
+  "gc": 164,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "C 200"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "C 200"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "C 300"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "C 200",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 61.2,
+    "seats": 5,
+    "mileage": 16.9
+   },
+   {
+    "name": "C 220d",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 62.0,
+    "seats": 5,
+    "mileage": 23.0
+   },
+   {
+    "name": "Celebration Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 62.4,
+    "seats": 5
+   },
+   {
+    "name": "C 300",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 67.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Selenite Grey",
+   "High Tech Silver",
+   "Sodalite Blue",
+   "Manufaktur Opalite White Bright",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-3-series",
+   "mercedes-benz-glc",
+   "mercedes-benz-e-class",
+   "toyota-camry",
+   "bmw-x3"
+  ],
+  "pros": [
+   "Big 540-litre boot",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "No ventilated seats",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/carmodels/Mercedes-Benz/Mercedes-Benz_C-Class",
+   "https://www.cardekho.com/overview/Mercedes-Benz_C-Class/Mercedes-Benz_C-Class_C_200.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_C-Class/Mercedes-Benz_C-Class_C_220d.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_C-Class/Mercedes-Benz_C-Class_Celebration_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_C-Class/Mercedes-Benz_C-Class_C_300.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-gls",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "GLS",
+  "status": "live",
+  "launched": "2024-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   137.5,
+   143.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": null,
+  "engine": "2999 cc, 6-cyl / 2925 cc, 6-cyl / 2989 cc, 6-cyl",
+  "power": "362.1-375.5 bhp",
+  "torque": "500-750 Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": 355,
+  "dims": [
+   5209,
+   2157,
+   1823,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "450 Night Edition"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "450 4MATIC AMG Line",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 137.5,
+    "seats": 7
+   },
+   {
+    "name": "450d 4MATIC AMG Line",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 139.7,
+    "seats": 7
+   },
+   {
+    "name": "450 Night Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 141.0,
+    "seats": 7
+   },
+   {
+    "name": "450d Night Edition",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 143.0,
+    "seats": 7
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "bmw-x7",
+   "mercedes-benz-gle",
+   "land-rover-defender",
+   "land-rover-range-rover-sport",
+   "toyota-vellfire"
+  ],
+  "pros": [
+   "Seven seats for big families",
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/gls",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLS/Mercedes-Benz_GLS_450_4MATIC_AMG_Line.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLS/Mercedes-Benz_GLS_450d_4MATIC_AMG_Line.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLS/Mercedes-Benz_GLS_450_Night_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLS/Mercedes-Benz_GLS_450d_Night_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-maybach-sl-680",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "Maybach SL 680",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   430.0,
+   430.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   2
+  ],
+  "mileage": null,
+  "engine": "3982 cc, 8-cyl",
+  "power": "577 bhp",
+  "torque": "800 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 11.9,
+  "ncap": null,
+  "boot": 240,
+  "dims": [
+   4697,
+   2100,
+   1358,
+   2700
+  ],
+  "gc": 146,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Monogram Series",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 430.0,
+    "seats": 2
+   }
+  ],
+  "colours": [
+   "Opal White Bright With Verde Silver Metallic",
+   "White Magno",
+   "Garnet Red Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "ferrari-amalfi",
+   "ferrari-296-gtb",
+   "lamborghini-urus",
+   "mclaren-gt",
+   "aston-martin-db12"
+  ],
+  "pros": [
+   "Serious performance, up to 577 bhp",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice",
+   "Small 240-litre boot"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/maybach-sl-680",
+   "https://www.cardekho.com/overview/Mercedes-Benz_Maybach_SL_680/Mercedes-Benz_Maybach_SL_680_Monogram_Series.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-gle",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "GLE",
+  "status": "live",
+  "launched": "2023-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel",
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   100.0,
+   116.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1993 cc, 4-cyl / 1950 cc, 4-cyl / 2999 cc, 6-cyl / 2989 cc, 6-cyl",
+  "power": "265.5-375.5 bhp",
+  "torque": "500-750 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": 630,
+  "dims": [
+   4924,
+   2157,
+   1795,
+   null
+  ],
+  "gc": 215,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "450 4Matic"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "450 4Matic"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "300d 4Matic AMG Line",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 100.0,
+    "seats": 5
+   },
+   {
+    "name": "300d Night Edition",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 105.0,
+    "seats": 5
+   },
+   {
+    "name": "450 4Matic",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 111.5,
+    "seats": 5
+   },
+   {
+    "name": "450 Night Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 114.0,
+    "seats": 5
+   },
+   {
+    "name": "450d 4Matic",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 116.5,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "White",
+   "High Tech Silver",
+   "Blue",
+   "Black",
+   "Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-gls",
+   "mercedes-benz-glc",
+   "land-rover-range-rover-velar",
+   "bmw-x5",
+   "mercedes-benz-e-class"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera",
+   "Big 630-litre boot"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/gle",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLE/Mercedes-Benz_GLE_300d_4Matic_AMG_Line.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLE/Mercedes-Benz_GLE_300d_Night_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLE/Mercedes-Benz_GLE_450_4Matic.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLE/Mercedes-Benz_GLE_450_Night_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLE/Mercedes-Benz_GLE_450d_4Matic.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-gla",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "GLA",
+  "status": "live",
+  "launched": "2024-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   51.8,
+   55.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 17.4,
+   "Diesel": 18.9
+  },
+  "engine": "1332 cc, 4-cyl / 1950 cc, 4-cyl",
+  "power": "160.9-187.7 bhp",
+  "torque": "270-400 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 425,
+  "dims": [
+   4412,
+   2020,
+   1616,
+   null
+  ],
+  "gc": 183,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "220d 4MATIC"
+   }
+  },
+  "variants": [
+   {
+    "name": "200",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 51.8,
+    "seats": 5,
+    "mileage": 17.4
+   },
+   {
+    "name": "220d 4MATIC",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 53.0,
+    "seats": 5,
+    "mileage": 18.9
+   },
+   {
+    "name": "220d 4MATIC AMG Line",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 55.0,
+    "seats": 5,
+    "mileage": 18.9
+   }
+  ],
+  "colours": [
+   "Mountain Grey",
+   "Iridium Silver",
+   "Polar White",
+   "Cosmos Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "skoda-kodiaq",
+   "bmw-x1",
+   "audi-q3",
+   "jsw-combat",
+   "toyota-camry"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/gla",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLA/Mercedes-Benz_GLA_200.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLA/Mercedes-Benz_GLA_220d_4MATIC.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLA/Mercedes-Benz_GLA_220d_4MATIC_AMG_Line.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-maybach-s-class",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "Maybach S-Class",
+  "status": "new",
+  "launched": "2026-10",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   335.0,
+   335.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "2998 cc, 6-cyl",
+  "power": "577 bhp",
+  "torque": "750 Nm",
+  "airbags_std": 15,
+  "airbags_max": 15,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 330,
+  "dims": [
+   5484,
+   1921,
+   1510,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "S580e",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 335.0,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Opal White Bright With Verde Silver Metallic",
+   "Obsidian Black Metallic High Tech Silver Metallic",
+   "MANUFAKTUR Dark Olive Green Magno",
+   "Verde Silver Metallic",
+   "Nautical Blue Metallic High Tech Silver Metallic",
+   "High Tech Silver Metallic\\Selenite Grey Metallic",
+   "Emerald Green Metallic",
+   "Warm Grey Solid",
+   "Emerald Green MetallicWith Mojave Silver Metallic"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 577 bhp",
+   "Ventilated seats on offer",
+   "Up to 15 airbags"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/maybach-s-class",
+   "https://www.cardekho.com/overview/Mercedes-Benz_Maybach_S-Class/Mercedes-Benz_Maybach_S-Class_S580e.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-maybach-gls",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "Maybach GLS",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   275.0,
+   410.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "3982 cc, 8-cyl",
+  "power": "550 bhp",
+  "torque": "700 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 520,
+  "dims": [
+   5208,
+   2157,
+   1838,
+   3135
+  ],
+  "gc": 200,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "600 4MATIC",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 275.0,
+    "seats": 5
+   },
+   {
+    "name": "600 Night Series",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 323.33,
+    "seats": 5
+   },
+   {
+    "name": "600 Celebration Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 410.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Nautic Blue High Tech Silver",
+   "Hyacinth Red Metallic",
+   "Obsidian Black With Rubellite Red",
+   "Sodalite Blue Metallic",
+   "Selenite Grey",
+   "High Tech Silver",
+   "Alpine Grey Solid",
+   "Obsidian Black With Kalahari Gold",
+   "Obsidian Black Rubellite Red",
+   "Polar White",
+   "Emerald Green Mojave Silver",
+   "Obsidian Black",
+   "Emerald Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "land-rover-range-rover",
+   "bmw-m5",
+   "bmw-xm",
+   "mercedes-benz-maybach-s-class",
+   "bmw-m8-coupe-competition"
+  ],
+  "pros": [
+   "Serious performance, up to 550 bhp",
+   "Ventilated seats on offer",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/maybach-gls",
+   "https://www.cardekho.com/overview/Mercedes-Benz_Maybach_GLS/Mercedes-Benz_Maybach_GLS_600_4MATIC.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_Maybach_GLS/Mercedes-Benz_Maybach_GLS_600_Night_Series.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_Maybach_GLS/Mercedes-Benz_Maybach_GLS_600_Celebration_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-eqs-suv",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "EQS SUV",
+  "status": "live",
+  "launched": "2024-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   133.5,
+   148.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5,
+   7
+  ],
+  "mileage": {
+   "Electric": 820
+  },
+  "engine": "122 kWh battery",
+  "power": "355-536.4 bhp",
+  "torque": "800-858 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 610,
+  "dims": [
+   5136,
+   1965,
+   1718,
+   3210
+  ],
+  "gc": 220,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "450 4Matic",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 133.5,
+    "seats": 5,
+    "battery": 122.0,
+    "range": 820
+   },
+   {
+    "name": "450 Celebration Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 134.0,
+    "seats": 5,
+    "battery": 122.0,
+    "range": 820
+   },
+   {
+    "name": "580 4Matic",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 147.5,
+    "seats": 7,
+    "battery": 122.0,
+    "range": 809
+   },
+   {
+    "name": "580 Celebration Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 148.0,
+    "seats": 7,
+    "battery": 122.0,
+    "range": 809
+   }
+  ],
+  "colours": [
+   "Velvet Brown",
+   "BLACK LACQUER",
+   "Obsidian Black Metallic",
+   "SMARAGD GREEN METALLIC",
+   "Selenite Grey Metallic",
+   "Opalith White Metallic",
+   "HIGH TECH SILBER METALLICLACK",
+   "Sodalite Blue Metallic",
+   "Polar White Non Metallic",
+   "ALPINGRAU UNILACK"
+  ],
+  "warranty": null,
+  "rivals": [
+   "denza-z9-gt",
+   "maserati-grecale-electric",
+   "volvo-ex90",
+   "porsche-cayenne-electric",
+   "mercedes-benz-eqs"
+  ],
+  "pros": [
+   "Claimed range of up to 820 km",
+   "Serious performance, up to 536.4 bhp",
+   "Seven seats for big families"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/eqs-suv",
+   "https://www.cardekho.com/overview/Mercedes-Benz_EQS_SUV/Mercedes-Benz_EQS_SUV_450_4Matic.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_EQS_SUV/Mercedes-Benz_EQS_SUV_450_Celebration_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_EQS_SUV/Mercedes-Benz_EQS_SUV_580_4Matic.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_EQS_SUV/Mercedes-Benz_EQS_SUV_580_Celebration_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-glc-electric",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "GLC Electric",
+  "status": "new",
+  "launched": "2026-11",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   78.5,
+   78.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 711
+  },
+  "engine": "94 kWh battery",
+  "power": "482.8 bhp",
+  "torque": "800 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 39.1,
+  "ncap": null,
+  "boot": 570,
+  "dims": [
+   4856,
+   1913,
+   1652,
+   2972
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "400 4Matic",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 78.5,
+    "seats": 5,
+    "battery": 94.0,
+    "range": 711
+   }
+  ],
+  "colours": [
+   "Lavender Silver",
+   "MANUFAKTUR ALPINE GREY SOLID",
+   "MANUFAKTUR Patagonia Red Metallic",
+   "Manufaktur Opalite White Bright",
+   "Sheer Blue",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x3",
+   "mercedes-benz-glc",
+   "mg-motor-mg-cyberster",
+   "mercedes-benz-e-class",
+   "audi-q7"
+  ],
+  "pros": [
+   "Claimed range of up to 711 km",
+   "Serious performance, up to 482.8 bhp",
+   "Big 570-litre boot"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/glc-electric",
+   "https://www.cardekho.com/overview/Mercedes-Benz_GLC_Electric/Mercedes-Benz_GLC_Electric_400_4Matic.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-g-class",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "G-Class",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel",
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   255.0,
+   430.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 8.47
+  },
+  "engine": "2925 cc, 6-cyl / 2989 cc, 6-cyl / 3982 cc, 8-cyl",
+  "power": "325.9-576.6 bhp",
+  "torque": "700-850 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 480,
+  "dims": [
+   4817,
+   1931,
+   1969,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "400d AMG Line"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "400d Adventure Edition",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 255.0,
+    "seats": 5
+   },
+   {
+    "name": "400d AMG Line",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 290.0,
+    "seats": 5
+   },
+   {
+    "name": "450d Mild Hybrid",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 290.0,
+    "seats": 5
+   },
+   {
+    "name": "AMG G 63",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 374.0,
+    "seats": 5,
+    "mileage": 8.47
+   },
+   {
+    "name": "AMG G 63 Collector's Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 430.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Obsidian Black Metallic",
+   "Selenite Grey Metallic",
+   "Rubellite Red",
+   "Polar White",
+   "Brilliant Blue Metallic",
+   "Mojave Silver",
+   "Iridium Silver Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "ferrari-amalfi",
+   "ferrari-296-gtb",
+   "lamborghini-urus",
+   "mclaren-gt",
+   "aston-martin-db12"
+  ],
+  "pros": [
+   "Serious performance, up to 576.6 bhp",
+   "Up to 9 airbags",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/g-class",
+   "https://www.cardekho.com/overview/Mercedes-Benz_G-Class/Mercedes-Benz_G-Class_400d_Adventure_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_G-Class/Mercedes-Benz_G-Class_400d_AMG_Line.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_G-Class/Mercedes-Benz_G-Class_450d_Mild_Hybrid.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_G-Class/Mercedes-Benz_G-Class_AMG_G_63.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_G-Class/Mercedes-Benz_G-Class_AMG_G_63_Collectors_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-cle-53",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG CLE 53",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   132.5,
+   132.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "2999 cc, 6-cyl",
+  "power": "442 bhp",
+  "torque": "560 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 11.9,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4941,
+   null,
+   null,
+   2875
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "4Matic",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 132.5,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Metallic-Spectral-Blue",
+   "Solid-Sun-Yellow",
+   "MANUFAKTUR-Patagonia-Red",
+   "MANUFAKTUR-Graphite-Grey-Magno",
+   "MANUFAKTUR ALPINE GREY SOLID",
+   "MANUFAKTUR-Spectral-Blue-Magno",
+   "Metallic-Obsidian-Black",
+   "MANUFAKTUR-Opalite-White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "bmw-x5",
+   "volvo-xc90",
+   "audi-q8",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Serious performance, up to 442 bhp",
+   "ADAS driver aids and a 360-degree camera",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-cle-53",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_CLE_53/Mercedes-Benz_AMG_CLE_53_4Matic.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-gt-4-door-coupe",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG GT 4 Door Coupe",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   326.99,
+   326.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "3982 cc, 8-cyl",
+  "power": "630.3 bhp",
+  "torque": "900 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 461,
+  "dims": [
+   5054,
+   1953,
+   1447,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "63 S E Performance",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 326.99,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Spectral Blue",
+   "High Tech Silver",
+   "Polar White",
+   "Graphite Grey Metallic",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-maybach-gls",
+   "ferrari-f8-tributo",
+   "mercedes-benz-amg-s-63"
+  ],
+  "pros": [
+   "Serious performance, up to 630.3 bhp",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-gt-4-door-coupe",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_GT_4_Door_Coupe/Mercedes-Benz_AMG_GT_4_Door_Coupe_63_S_E_Performance.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-v-class",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "V-Class",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   140.0,
+   140.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6
+  ],
+  "mileage": null,
+  "engine": "1999 cc, 4-cyl / 1951 cc, 4-cyl",
+  "power": "228-233.3 bhp",
+  "torque": "370-500 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5370,
+   1928,
+   1901,
+   3430
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "V300",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 140.0,
+    "seats": 6
+   },
+   {
+    "name": "V300d",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 140.0,
+    "seats": 6
+   }
+  ],
+  "colours": [
+   "Alpine Grey",
+   "Rock Crystal White Metallic",
+   "Obsidian Black Metallic",
+   "High Tech Sliver Metallic",
+   "Sothalite Blue Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-vellfire",
+   "bmw-m4-competition",
+   "land-rover-range-rover-sport",
+   "mercedes-benz-gls",
+   "porsche-cayenne"
+  ],
+  "pros": [
+   "Ventilated seats on offer",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/v-class",
+   "https://www.cardekho.com/overview/Mercedes-Benz_V_Class/Mercedes-Benz_V_Class_V300.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_V_Class/Mercedes-Benz_V_Class_V300d.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-e-53",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG E 53",
+  "status": "live",
+  "launched": "2026-07",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   145.0,
+   148.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": null,
+  "mileage": null,
+  "engine": "2999 cc, 6-cyl",
+  "power": "603 bhp",
+  "torque": "750 Nm",
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Performance Edition",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 145.0,
+    "seats": null
+   },
+   {
+    "name": "Racing Edition",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 148.0,
+    "seats": null
+   }
+  ],
+  "colours": [
+   "High Tech Silver",
+   "Velvet Brown",
+   "Graphite Grey",
+   "Polar White",
+   "Verde Silver",
+   "Nautic Blue",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 603 bhp",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-e-53",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_E_53/Mercedes-Benz_AMG_E_53_Performance_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_E_53/Mercedes-Benz_AMG_E_53_Racing_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-glc-43",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG GLC 43",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   99.85,
+   99.85
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1991 cc, 4-cyl",
+  "power": "416 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 550,
+  "dims": [
+   4749,
+   2096,
+   1585,
+   2873
+  ],
+  "gc": 201,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "4Matic",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 99.85,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Spectral Blue",
+   "High Tech Silver",
+   "Graphite Grey",
+   "Polar White",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x3",
+   "audi-q8",
+   "bmw-x5",
+   "volvo-xc90",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Serious performance, up to 416 bhp",
+   "Big 550-litre boot",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-glc-43",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_GLC_43/Mercedes-Benz_AMG_GLC_43_4Matic.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-g-class-electric",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "G-Class Electric",
+  "status": "live",
+  "launched": "2025-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   310.0,
+   310.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 473
+  },
+  "engine": "116 kWh battery",
+  "power": "579 bhp",
+  "torque": "1164 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 620,
+  "dims": [
+   4863,
+   2187,
+   1983,
+   2890
+  ],
+  "gc": 250,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "G 580",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 310.0,
+    "seats": 5,
+    "battery": 116.0,
+    "range": 473
+   }
+  ],
+  "colours": [
+   "South Seas Blue Magno",
+   "Classic Grey Non Metallic",
+   "Opalite White Magno",
+   "Obsidian Black",
+   "Opalite White Bright"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-maybach-eqs-suv",
+   "lotus-emeya",
+   "lotus-eletre",
+   "mercedes-benz-amg-eqs",
+   "mercedes-benz-maybach-s-class"
+  ],
+  "pros": [
+   "Serious performance, up to 579 bhp",
+   "Big 620-litre boot",
+   "Up to 9 airbags"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/g-class-electric",
+   "https://www.cardekho.com/overview/Mercedes-Benz_G-Class_Electric/Mercedes-Benz_G-Class_Electric_G_580.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-c43",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG C43",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   94.05,
+   94.05
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1991 cc, 4-cyl",
+  "power": "402.3 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 435,
+  "dims": [
+   4791,
+   2033,
+   1450,
+   null
+  ],
+  "gc": 112,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "4Matic",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 94.05,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Spectral Blue",
+   "White",
+   "High Tech Silver",
+   "Polar White",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "bmw-x5",
+   "volvo-xc90",
+   "audi-q8",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Serious performance, up to 402.3 bhp",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Low 112 mm ground clearance needs care over speed breakers"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-c43",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_C43/Mercedes-Benz_AMG_C43_4Matic.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-maybach-eqs-suv",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "Maybach EQS SUV",
+  "status": "live",
+  "launched": "2024-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   240.0,
+   265.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": {
+   "Electric": 611
+  },
+  "engine": "122 kWh battery",
+  "power": "649 bhp",
+  "torque": "955 Nm",
+  "airbags_std": 11,
+  "airbags_max": 11,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 440,
+  "dims": [
+   5125,
+   2157,
+   1721,
+   3210
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "680",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 240.0,
+    "seats": 4,
+    "battery": 122.0,
+    "range": 611
+   },
+   {
+    "name": "Night Series",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 265.0,
+    "seats": 4,
+    "battery": 122.0,
+    "range": 611
+   }
+  ],
+  "colours": [
+   "Selenite Grey",
+   "High Tech Silver",
+   "Velvet Brown",
+   "Sodalite Blue",
+   "Obsidian Black",
+   "Emerald Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "maserati-grecale-electric",
+   "bmw-i7",
+   "porsche-cayenne-electric",
+   "porsche-taycan",
+   "lotus-emeya"
+  ],
+  "pros": [
+   "Claimed range of up to 611 km",
+   "Serious performance, up to 649 bhp",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/maybach-eqs-suv",
+   "https://www.cardekho.com/overview/Mercedes-Benz_Maybach_EQS_SUV/Mercedes-Benz_Maybach_EQS_SUV_680.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_Maybach_EQS_SUV/Mercedes-Benz_Maybach_EQS_SUV_Night_Series.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-s-63",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG S 63",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   327.0,
+   380.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Hybrid": 9.5
+  },
+  "engine": "3982 cc, 8-cyl",
+  "power": "791 bhp",
+  "torque": "1430 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 305,
+  "dims": [
+   5336,
+   2130,
+   1515,
+   3216
+  ],
+  "gc": 140,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "E Performance",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 327.0,
+    "seats": 5,
+    "mileage": 9.5
+   },
+   {
+    "name": "E Performance Edition 1",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 380.0,
+    "seats": 5,
+    "mileage": 9.5
+   }
+  ],
+  "colours": [
+   "Selenite Grey",
+   "High Tech Silver",
+   "Velvet Brown",
+   "Graphite Grey",
+   "Black",
+   "Verde Silver",
+   "Nautic Blue",
+   "Obsidian Black",
+   "Emerald Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "lamborghini-urus",
+   "mclaren-gt",
+   "aston-martin-db12",
+   "mercedes-benz-g-class",
+   "mercedes-benz-maybach-sl-680"
+  ],
+  "pros": [
+   "Serious performance, up to 791 bhp",
+   "Ventilated seats on offer",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-s-63",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_S_63/Mercedes-Benz_AMG_S_63_E_Performance.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_S_63/Mercedes-Benz_AMG_S_63_E_Performance_Edition_1.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-a-45-s",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG A 45 S",
+  "status": "unsure",
+  "unsure_reason": "Mercedes-AMG announced a Final Edition send-off for the A 45 S (Autocar India, Jul 2026); other listing sites mark it discontinued in India.",
+  "launched": null,
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   87.0,
+   94.8
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1991 cc, 4-cyl",
+  "power": "415.7 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": 370,
+  "dims": [
+   4453,
+   1992,
+   1414,
+   2729
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Aero Track Edition",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 87.0,
+    "seats": 5
+   },
+   {
+    "name": "4MATIC Plus",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 94.8,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Mountain Grey",
+   "Iridium Silver",
+   "Night Black",
+   "Designo Patagonia Red Metallic",
+   "Sun Yellow",
+   "Polar White",
+   "Denim Blue",
+   "Cosmos Black",
+   "Designo Mountain Grey Magno"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "bmw-x5",
+   "volvo-xc90",
+   "audi-q8",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Serious performance, up to 415.7 bhp",
+   "ADAS driver aids and a 360-degree camera",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-a-45-s",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_A_45_S/Mercedes-Benz_AMG_A_45_S_Aero_Track_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_A_45_S/Mercedes-Benz_AMG_A_45_S_4MATIC_Plus.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-eqs",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "EQS",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   130.0,
+   147.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 857
+  },
+  "engine": "107.8 kWh battery",
+  "power": "536-751 bhp",
+  "torque": "855-858 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 610,
+  "dims": [
+   5216,
+   2125,
+   1512,
+   null
+  ],
+  "gc": 110,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "580 4MATIC Celebration Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 130.0,
+    "seats": 5,
+    "battery": 107.8,
+    "range": 813
+   },
+   {
+    "name": "580 4Matic",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 147.5,
+    "seats": 5,
+    "battery": 107.8,
+    "range": 857
+   }
+  ],
+  "colours": [
+   "High Tech Silver",
+   "Graphite Grey",
+   "Sodalite Blue",
+   "Obsidian Black",
+   "Diamond White Bright"
+  ],
+  "warranty": null,
+  "rivals": [
+   "denza-z9-gt",
+   "maserati-grecale-electric",
+   "volvo-ex90",
+   "lexus-es-500e",
+   "mercedes-benz-eqs-suv"
+  ],
+  "pros": [
+   "Claimed range of up to 857 km",
+   "Serious performance, up to 751 bhp",
+   "Big 610-litre boot"
+  ],
+  "cons": [
+   "Low 110 mm ground clearance needs care over speed breakers",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/eqs",
+   "https://www.cardekho.com/overview/Mercedes-Benz_EQS/Mercedes-Benz_EQS_580_4MATIC_Celebration_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_EQS/Mercedes-Benz_EQS_580_4Matic.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-sl",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG SL",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   233.84,
+   233.84
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "3982 cc, 8-cyl",
+  "power": "469.4 bhp",
+  "torque": "700 Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 213,
+  "dims": [
+   4705,
+   1915,
+   1359,
+   null
+  ],
+  "gc": 130,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "55 4Matic Plus Roadster",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 233.84,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Selenite Grey",
+   "Spectral Blue Magno",
+   "Alpine Grey Solid",
+   "Hyper Blue",
+   "Monza Grey Magno",
+   "Patagonia Red Bright",
+   "Obsidian Black",
+   "Opalite White Bright"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 469.4 bhp",
+   "Ventilated seats on offer",
+   "Up to 10 airbags"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice",
+   "Small 213-litre boot"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-sl",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_SL/Mercedes-Benz_AMG_SL_55_4Matic_Plus_Roadster.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-cla-electric",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "CLA Electric",
+  "status": "live",
+  "launched": "2026-04",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   56.5,
+   64.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 792
+  },
+  "engine": "58 kWh battery / 85.5 kWh battery",
+  "power": "221.3-268.2 bhp",
+  "torque": "335 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 14.0,
+  "ncap": null,
+  "boot": 405,
+  "dims": [
+   4723,
+   1855,
+   1468,
+   2790
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "200"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "200",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 56.5,
+    "seats": 5,
+    "battery": 58.0,
+    "range": 542
+   },
+   {
+    "name": "250 Plus",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 59.0,
+    "seats": 5,
+    "battery": 85.5,
+    "range": 792
+   },
+   {
+    "name": "CLA 250 Plus Launch Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 64.0,
+    "seats": 5,
+    "battery": 85.5,
+    "range": 792
+   }
+  ],
+  "colours": [
+   "Night Black",
+   "MANUFAKTUR Patagonia Red",
+   "Cosmit Black",
+   "MANUFAKTUR Alpine Grey",
+   "Clear Blue",
+   "Polar White",
+   "Aqua Mint",
+   "MANUFAKTUR Cosmos Black Magno"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-3-series",
+   "mini-cooper-se",
+   "mercedes-benz-glc-electric",
+   "tesla-roadster",
+   "byd-sealion-7"
+  ],
+  "pros": [
+   "Claimed range of up to 792 km",
+   "ADAS driver aids and a 360-degree camera",
+   "Large 14-inch touchscreen"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/cla-electric",
+   "https://www.cardekho.com/overview/Mercedes-Benz_CLA_Electric/Mercedes-Benz_CLA_Electric_200.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_CLA_Electric/Mercedes-Benz_CLA_Electric_250_Plus.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_CLA_Electric/Mercedes-Benz_CLA_Electric_CLA_250_Plus_Launch_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-gle-53",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG GLE 53",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   152.0,
+   187.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 8.9
+  },
+  "engine": "2999 cc, 6-cyl",
+  "power": "429.1 bhp",
+  "torque": "520 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": 655,
+  "dims": [
+   4961,
+   2157,
+   1716,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Coupe Performance Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 152.0,
+    "seats": 5,
+    "mileage": 8.9
+   },
+   {
+    "name": "Coupe",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 187.5,
+    "seats": 5,
+    "mileage": 8.9
+   }
+  ],
+  "colours": [
+   "High Tech Silver",
+   "Sodalite Blue",
+   "Selenite Grey Metallic",
+   "Polar White",
+   "Obsidian Black",
+   "Emerald Green"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 429.1 bhp",
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Thirsty: about 8.9 kmpl claimed",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-gle-53",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_GLE_53/Mercedes-Benz_AMG_GLE_53_Coupe_Performance_Edition.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_GLE_53/Mercedes-Benz_AMG_GLE_53_Coupe.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-c-63",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG C 63",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   190.91,
+   190.91
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1991 cc, 4-cyl",
+  "power": "469 bhp",
+  "torque": "545 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 279,
+  "dims": [
+   4842,
+   1900,
+   1458,
+   2875
+  ],
+  "gc": 112,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "S E-Performance",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 190.91,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Spectral Blue",
+   "Selenite Grey",
+   "High Tech Silver",
+   "Graphite Grey",
+   "Sodalite Blue",
+   "Polar White",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 469 bhp",
+   "Ventilated seats on offer"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Small 279-litre boot",
+   "Low 112 mm ground clearance needs care over speed breakers"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-c-63",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_C_63/Mercedes-Benz_AMG_C_63_S_E_Performance.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-cle-cabriolet",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "CLE Cabriolet",
+  "status": "live",
+  "launched": "2024-08",
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   115.0,
+   115.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "1999 cc, 4-cyl",
+  "power": "255 bhp",
+  "torque": "400 Nm",
+  "airbags_std": 11,
+  "airbags_max": 11,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 295,
+  "dims": [
+   4850,
+   2042,
+   1424,
+   2865
+  ],
+  "gc": 157,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "300 4Matic AMG Line",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 115.0,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Spectral Blue",
+   "High Tech Silver",
+   "Graphite Grey",
+   "Obsidian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "audi-q8",
+   "bmw-x5",
+   "volvo-xc90",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera",
+   "Up to 11 airbags"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Small 295-litre boot",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/cle-cabriolet",
+   "https://www.cardekho.com/overview/Mercedes-Benz_CLE_Cabriolet/Mercedes-Benz_CLE_Cabriolet_300_4Matic_AMG_Line.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-eqs",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG EQS",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   245.0,
+   245.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 526
+  },
+  "engine": "107.8 kWh battery",
+  "power": "751 bhp",
+  "torque": "1020 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 610,
+  "dims": [
+   5223,
+   2125,
+   1518,
+   null
+  ],
+  "gc": 110,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "53 4Matic Plus",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 245.0,
+    "seats": 5,
+    "battery": 107.8,
+    "range": 526
+   }
+  ],
+  "colours": [
+   "Obsidian Black Metallic",
+   "Designo Hyacinth Red Metallic",
+   "Designo Selenite Grey Magno",
+   "Graphite Grey Metallic",
+   "Nautic Blue Metallic",
+   "Designo Diamond White Metallic",
+   "Polar White Non Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "maserati-grecale-electric",
+   "bmw-i7",
+   "porsche-cayenne-electric",
+   "mercedes-benz-maybach-eqs-suv",
+   "lotus-emeya"
+  ],
+  "pros": [
+   "Claimed range of up to 526 km",
+   "Serious performance, up to 751 bhp",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice",
+   "Low 110 mm ground clearance needs care over speed breakers"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-eqs",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_EQS/Mercedes-Benz_AMG_EQS_53_4Matic_Plus.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-amg-gt-coupe",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "AMG GT Coupe",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   300.0,
+   355.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "3982 cc, 8-cyl",
+  "power": "576-603 bhp",
+  "torque": "800-850 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4728,
+   1984,
+   1354,
+   2700
+  ],
+  "gc": 164,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "63 4MATIC Plus",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 300.0,
+    "seats": 4
+   },
+   {
+    "name": "63 Pro 4MATIC Plus",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 355.0,
+    "seats": 4
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "lamborghini-urus",
+   "mclaren-gt",
+   "aston-martin-db12",
+   "mercedes-benz-g-class",
+   "mercedes-benz-maybach-sl-680"
+  ],
+  "pros": [
+   "Serious performance, up to 603 bhp",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/amg-gt-coupe",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_GT_Coupe/Mercedes-Benz_AMG_GT_Coupe_63_4MATIC_Plus.htm",
+   "https://www.cardekho.com/overview/Mercedes-Benz_AMG_GT_Coupe/Mercedes-Benz_AMG_GT_Coupe_63_Pro_4MATIC_Plus.htm"
+  ]
+ },
+ {
+  "slug": "mercedes-benz-c-class-electric",
+  "brand": "mercedes-benz",
+  "brand_name": "Mercedes-Benz",
+  "name": "C-Class Electric",
+  "status": "upcoming",
+  "expected": "2027-04",
+  "expected_note": "CarDekho estimate (Apr 22, 2027), expected price about Rs 80 Lakh; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/mercedes-benz/c-class-electric"
+  ]
+ }
+]

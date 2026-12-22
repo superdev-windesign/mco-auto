@@ -67,7 +67,9 @@ const bare = (name) => norm(name).split(' ').filter((w) => !NOT_TRIM.test(w)).jo
 
 /** Puts the variants under their trims, low to high by the cheapest variant of each trim. Sets `trimName` on every row. */
 function trimsOf(m, rows) {
-  const given = (m.trims ?? []).filter(Boolean)
+  // "Smart CNG" is the Smart trim with another fuel, so it does not count as a trim of its own.
+  const listed = (m.trims ?? []).filter(Boolean)
+  const given = listed.filter((t) => !listed.some((x) => x !== t && norm(x) === bare(t)))
   const names = given.length ? given : [...new Set(rows.map((r) => bare(r.name) || norm(r.name)))]
   const find = (name) => {
     const s = ` ${norm(name)} `
@@ -112,36 +114,48 @@ function featureLevel(slug, key, f, trims, rows) {
   return SOME_VARIANTS
 }
 
-/** Plain highlights worked out from the facts, for cars without a written review. */
+/** Plain highlights worked out from the facts, for cars without a review of their own. */
 function highlights(c) {
   const f = c.features
   const on = (k) => f[k] !== undefined && f[k] !== NOT_OFFERED
-  const pros = []
-  const cons = []
-  if (c.ncap === 5) pros.push('5-star crash-test rating')
-  if ((c.airbagsStd ?? 0) >= 6) pros.push(`${c.airbagsStd} airbags on every variant`)
-  if ((c.mileage.Electric ?? 0) >= 500) pros.push(`Long ${c.mileage.Electric} km claimed range`)
-  if ((c.mileage.Hybrid ?? 0) >= 20) pros.push(`Hybrid claims ${c.mileage.Hybrid} kmpl`)
-  else if ((c.mileage.Petrol ?? 0) >= 20) pros.push(`Claims ${c.mileage.Petrol} kmpl on petrol`)
-  if (on('awd_4x4')) pros.push(f.awd_4x4 === 0 ? 'All-wheel drive as standard' : 'All-wheel drive available')
-  if (on('adas')) pros.push(f.adas === 0 ? 'ADAS on every variant' : 'ADAS available')
-  if (c.boot >= 450) pros.push(`Big ${c.boot} litre boot`)
-  if (c.seats >= 7) pros.push(`${c.seats}-seat option for big families`)
-  if (on('panoramic_sunroof')) pros.push('Panoramic sunroof available')
-  if (c.gc >= 200) pros.push(`${c.gc} mm ground clearance`)
-  if (c.fuels.includes('CNG')) pros.push('Factory CNG option')
-  if (!c.ncap) cons.push('No crash-test rating yet')
-  else if (c.ncap <= 3) cons.push(`Only ${c.ncap} star in the crash test`)
-  if (c.airbags && c.airbags < 6) cons.push(`Only ${c.airbags} airbags at most`)
-  if (f.adas === NOT_OFFERED) cons.push('No ADAS on any variant')
-  if (c.boot && c.boot < 260) cons.push(`Small ${c.boot} litre boot`)
-  if (c.mileage.Electric && c.mileage.Electric < 350) cons.push(`Claimed range is only ${c.mileage.Electric} km`)
-  if (c.trans.length === 1 && c.trans[0] === 'Manual') cons.push('No automatic gearbox')
-  if (f.sunroof === NOT_OFFERED && c.price[0] > 9) cons.push('No sunroof on any variant')
-  if (c.gc && c.gc < 160) cons.push(`Low ${c.gc} mm ground clearance`)
-  if (cons.length < 2 && f.adas > 0 && f.adas !== SOME_VARIANTS) cons.push(`ADAS starts only from ${c.trims[f.adas]}`)
-  if (cons.length < 2 && c.price[0] >= 100) cons.push('High price adds a lot of road tax')
-  return { pros: pros.slice(0, 3), cons: cons.slice(0, 2) }
+  const bhp = Math.max(0, ...(c.power.match(/\d+(\.\d+)?(?=[\d\s./–-]*bhp)/gi) ?? []).map(Number))
+  const kmpl = Math.max(c.mileage.Petrol ?? 0, c.mileage.Diesel ?? 0)
+  const luxury = c.price[0] >= 40
+  const pros = [
+    c.ncap === 5 && '5-star crash-test rating',
+    c.mileage.Electric >= 500 && `Claims up to ${c.mileage.Electric} km on a full charge`,
+    c.mileage.Hybrid >= 20 && `Hybrid claims ${c.mileage.Hybrid} kmpl`,
+    c.mileage.Petrol >= 20 && `Claims ${c.mileage.Petrol} kmpl on petrol`,
+    bhp >= 400 && `Very quick, with ${Math.round(bhp)} bhp`,
+    c.seats >= 7 && `Seats ${c.seats}`,
+    c.boot >= 450 && `Big ${c.boot} litre boot`,
+    f.awd_4x4 === 0 ? 'All-wheel drive as standard' : on('awd_4x4') && 'All-wheel drive available',
+    !luxury && c.airbagsStd >= 6 && `${c.airbagsStd} airbags on every variant`,
+    f.adas === 0 ? 'ADAS on every variant' : on('adas') && 'ADAS available',
+    on('camera_360') && on('ventilated_seats') && '360-degree camera and ventilated seats on offer',
+    on('panoramic_sunroof') && 'Panoramic sunroof available',
+    c.airbags >= 8 && `Up to ${c.airbags} airbags`,
+    c.gc >= 200 && `${c.gc} mm ground clearance`,
+    c.fuels.includes('CNG') && 'Factory CNG option',
+  ]
+  const cons = [
+    c.ncap > 0 && c.ncap <= 3 && `Only ${c.ncap} star in the crash test`,
+    c.airbags > 0 && c.airbags < 6 && `Only ${c.airbags} airbags at most`,
+    f.adas === NOT_OFFERED && c.price[1] > 12 && 'No ADAS on any variant',
+    c.boot > 0 && c.boot < 260 && `Small ${c.boot} litre boot`,
+    c.mileage.Electric > 0 && c.mileage.Electric < 350 && `Claimed range is only ${c.mileage.Electric} km`,
+    kmpl > 0 && kmpl < 10 && `Thirsty, with a claimed ${kmpl} kmpl`,
+    c.gc > 0 && c.gc < 150 && `Low ${c.gc} mm ground clearance needs care over speed breakers`,
+    c.seats === 4 && 'Seats only four',
+    c.trans.length === 1 && c.trans[0] === 'Manual' && 'No automatic gearbox',
+    f.ventilated_seats === NOT_OFFERED && luxury && 'No ventilated seats',
+    f.sunroof === NOT_OFFERED && c.price[0] > 9 && 'No sunroof on any variant',
+    f.adas > 0 && f.adas !== SOME_VARIANTS && `ADAS starts only from ${c.trims[f.adas]}`,
+    c.fuels.length === 1 && c.fuels[0] === 'Petrol' && c.body !== 'coupe' && c.price[0] > 15 && 'No diesel or hybrid option',
+    c.variants?.length === 1 && 'Only one variant to choose from',
+    c.price[0] >= 100 && 'Road tax alone runs into many lakhs',
+  ]
+  return { pros: pros.filter(Boolean).slice(0, 3), cons: cons.filter(Boolean).slice(0, 2) }
 }
 
 function convert(m) {
@@ -161,9 +175,13 @@ function convert(m) {
     .map((v) => {
       const fuel = fuelOf(v.fuel) ?? fuelOf(m.fuels?.[0])
       const only = (m.trans ?? []).length === 1 ? transOf(m.trans[0]) : null
-      return { name: String(v.name).trim(), fuel, trans: transOf(v.trans) ?? (fuel === 'Electric' ? 'Automatic' : only), price: num(v.price), seats: num(v.seats), claimed: num(v.range) ?? num(v.mileage), battery: num(v.battery) }
+      return { name: String(v.name).trim(), fuel, trans: transOf(v.trans) ?? (fuel === 'Electric' ? 'Automatic' : only), price: num(v.price) && Math.round(num(v.price) * 100) / 100, seats: num(v.seats), claimed: num(v.range) ?? num(v.mileage), battery: num(v.battery) }
     })
     .filter((v) => {
+      if (/\bguard\b/i.test(v.name)) {
+        note(slug, `armoured variant "${v.name}" left out`)
+        return false
+      }
       if (v.price && v.fuel && v.trans) return true
       note(slug, `variant "${v.name}" left out: no ${!v.price ? 'price' : !v.fuel ? 'fuel' : 'gearbox'}`)
       return false
@@ -200,6 +218,12 @@ function convert(m) {
 
   const mileage = {}
   for (const [k, v] of Object.entries(m.mileage ?? {})) if (fuelOf(k) && num(v)) mileage[fuelOf(k)] = Math.max(num(v), mileage[fuelOf(k)] ?? 0)
+  // A plug-in hybrid's test figure counts the plug-in charge, so it cannot stand next to other kmpl figures.
+  if (mileage.Hybrid > 40) {
+    note(slug, `plug-in figure ${mileage.Hybrid} kmpl left out`)
+    delete mileage.Hybrid
+    for (const r of rows) if (r.claimed > 40) r.claimed = null
+  }
   for (const r of rows) if (r.claimed) mileage[r.fuel] = Math.max(r.claimed, mileage[r.fuel] ?? 0)
   const all = (list, own, from) => [...new Set(rows.length ? rows.map((r) => r[own]) : (list ?? []).map(from))].filter(Boolean)
   const fuels = all(m.fuels, 'fuel', fuelOf).sort((a, b) => FUELS.indexOf(a) - FUELS.indexOf(b))
@@ -207,6 +231,12 @@ function convert(m) {
   const packs = /kwh/i.test(m.engine ?? '') ? (m.engine.match(/\d+(\.\d+)?/g) ?? []).map(Number).filter((n) => n >= 8 && n < 250) : []
   const screen = num(m.touchscreen_inch ?? m.features?.touchscreen_inch)
   const checked = String(m.price_source ?? m.price_date ?? m.checked ?? '').match(/20\d\d-\d\d/)?.[0]
+
+  let airbags = num(m.airbags_max) ?? num(m.airbags) ?? num(m.airbags_std)
+  if (airbags && airbags < 4 && price[0] > 20) {
+    note(slug, `${airbags} airbags looks wrong for this price, left out`)
+    airbags = null
+  }
 
   const c = {
     slug,
@@ -222,8 +252,8 @@ function convert(m) {
     torque: m.torque ?? '',
     seats: seatOptions.at(-1) ?? 5,
     ...(manySeats ? { seatOptions } : {}),
-    airbags: num(m.airbags_max) ?? num(m.airbags) ?? num(m.airbags_std) ?? 0,
-    ...(num(m.airbags_std) !== null ? { airbagsStd: num(m.airbags_std) } : {}),
+    airbags: airbags ?? 0,
+    ...(airbags && num(m.airbags_std) !== null ? { airbagsStd: num(m.airbags_std) } : {}),
     ncap: num(m.ncap && typeof m.ncap === 'object' ? m.ncap.adult : m.ncap) ?? 0,
     boot: num(m.boot) ?? 0,
     dims: [0, 1, 2, 3].map((i) => num(m.dims?.[i]) ?? 0),
@@ -244,8 +274,11 @@ function convert(m) {
     warranty: m.warranty ?? '',
   }
   const own = highlights(c)
-  c.pros = m.pros?.length > 1 ? m.pros.slice(0, 3) : own.pros
-  c.cons = m.cons?.length > 1 ? m.cons.slice(0, 3) : own.cons
+  // Everyday cars have a written review. For the rest the facts say more than a stock line would.
+  const written = price[0] < 40 && m.pros?.length > 1 && m.cons?.length > 1
+  const tidy = (list) => list.filter((x) => !/cardekho|carwale|sales have/i.test(x)).map((x) => x.replace(/\bRs\.? ?/g, '₹')).slice(0, 3)
+  c.pros = written ? tidy(m.pros) : own.pros
+  c.cons = written ? tidy(m.cons) : own.cons
   for (const k of ['engine', 'power', 'torque']) if (!c[k]) note(slug, `no ${k}`)
   if (!c.dims[0]) note(slug, 'no dimensions')
   const quiet = fuels.filter((f) => !mileage[f])

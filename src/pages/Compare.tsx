@@ -155,7 +155,7 @@ export default function Compare() {
       rows: [
         { label: 'Body type', values: data.map((d) => d.specs[1].rows[0][1]) },
         { label: 'Seating', values: data.map((d) => d.variant.seats ?? d.car.seats), best: 'max', fmt: (v) => `${v} seats` },
-        { label: 'NCAP rating', values: data.map((d) => d.car.ncap), best: 'max', fmt: (v) => (v ? `${v} star` : 'Not tested') },
+        { label: 'NCAP rating', values: data.map((d) => d.car.ncap), best: 'max', fmt: (v) => (v ? `${v} star` : 'No rating found') },
       ],
     })
   }
