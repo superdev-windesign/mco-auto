@@ -16,7 +16,7 @@ const LINE_UP: { slug: string; segment: Segment; word: string; label: string }[]
   { slug: 'hyundai-verna', segment: 'sedan', word: 'SEDAN', label: 'Sedan' },
   { slug: 'mahindra-xev-9e', segment: 'Electric', word: 'ELECTRIC', label: 'Electric' },
   { slug: 'mahindra-xuv-3xo', segment: 'compact-suv', word: 'COMPACT', label: 'Compact SUV' },
-  { slug: 'toyota-innova-hycross', segment: 'muv', word: 'FAMILY', label: '7-seater' },
+  { slug: 'maruti-ertiga', segment: 'muv', word: 'FAMILY', label: '7-seater' },
 ]
 
 const HOLD = 4600
