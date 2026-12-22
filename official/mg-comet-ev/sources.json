@@ -1,0 +1,36 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "green-with-black.webp",
+   "name": "Green",
+   "roof": "Black",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0191?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "aurora-silver.webp",
+   "name": "Aurora Silver",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0192?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white.webp",
+   "name": "Pristine White",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0194?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "starry-black.webp",
+   "name": "Starry Black",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0190?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "white-with-black.webp",
+   "name": "White",
+   "roof": "Black",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0193?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "From the colour selector on the India Comet EV page (codes ECL_GB, ECL_AS, ECL_CW, ECL_SB, ECL_WB), Scene7 png-alpha at its stored size 849x602, transparent. The page gives no full official names for the two dual-tones: it only says 'Green & Black' / 'Green black' and 'White & Black' / 'White Black', so those words are used (MG elsewhere markets them as Apple Green / Candy White with Starry Black roof; not stated on this page). The single white is 'Pristine White' in most alt texts and 'Candy White' in one. No hex shown, so no swatch. 849x602 is the largest size the CDN has."
+}

@@ -1,0 +1,29 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "glaze-red.webp",
+   "name": "Glaze Red",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0315?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "aurora-silver.webp",
+   "name": "Aurora Silver",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0316?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "starry-black.webp",
+   "name": "Starry Black",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0314?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "candy-white.webp",
+   "name": "Candy White",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0317?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colours from the colour selector on the India ZS EV page (ECL_GR, ECL_AS, ECL_SB, ECL_CW). The selector itself shows 849x602 renders (zs-img-dsc-0318 to 0321) with generic alts (Red, Grey, Black, White); the same four colours appear on the page as larger 1813x1283 renders (zs-img-dsc-0314 to 0317) with the official names, same pose, so those were used. Scene7 png-alpha at stored size, transparent. No hex shown, so no swatch."
+}

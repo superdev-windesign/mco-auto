@@ -1,0 +1,69 @@
+{
+ "brand_credit": "Renault",
+ "page": "https://www.renault.co.in/cars/renault-triber/configurator.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "zanskar-blue.webp",
+   "name": "Zanskar Blue",
+   "image": "https://3dv2.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=07dfb86e-537d-82bb-baf4-848ebc879013"
+  },
+  {
+   "file": "shadow-grey.webp",
+   "name": "Shadow Grey",
+   "image": "https://3dv2.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=928b44fa-dbf7-a605-6ac8-14ad6ae6aa18"
+  },
+  {
+   "file": "moonlight-silver.webp",
+   "name": "Moonlight Silver",
+   "image": "https://3dv1.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=93c7e859-7e68-62bd-fdef-e40d54829693"
+  },
+  {
+   "file": "amber-terracotta.webp",
+   "name": "Amber Terracotta",
+   "image": "https://3dv1.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=6b1f0497-9c4d-3067-b3c4-4b688feb7ee8"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=59c116c9-ae32-e307-228d-ed73a16827f6"
+  },
+  {
+   "file": "ice-cool-white.webp",
+   "name": "Ice Cool White",
+   "image": "https://3dv1.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=c383cf13-9137-93e1-2a1c-36614a25bd72"
+  },
+  {
+   "file": "amber-terracotta-with-mystery-black.webp",
+   "name": "Amber Terracotta",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=941bb0fd-5836-7316-7c0b-33cf793284ed"
+  },
+  {
+   "file": "shadow-grey-with-mystery-black.webp",
+   "name": "Shadow Grey",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=247fff42-fb82-59a5-5b71-ed030262e0b2"
+  },
+  {
+   "file": "ice-cool-white-with-mystery-black.webp",
+   "name": "Ice Cool White",
+   "roof": "Mystery Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=14f54b4a-401e-33e3-0249-3139280884d6"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://3dv1.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=537133b7-a3a7-f51b-cf28-6e05a1e29ed0"
+  },
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://3dv1.renault.com/Image?databaseId=70330d9d-4879-4f35-a4a0-4918bf98f6a8&snapshotId=b0696a1a-0d57-a0d2-f91f-bb410b651f87"
+  }
+ ],
+ "notes": "Renders from the renault.co.in configurator's own 3D renderer (3dv.renault.com, Renault's image server), RSITE front three-quarter frame, 1920x1080 PNG with alpha (glass semi-transparent, soft ground shadow). Colour names and codes from Renault's rplug presentation data (in.co.rplug.renault.com/pres/BAE6). Each colour is on the variant the configurator uses for it: single-tones on the base variant with black steel wheels, dual-tones on a higher variant with alloys."
+}

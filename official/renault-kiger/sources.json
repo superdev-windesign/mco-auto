@@ -1,0 +1,92 @@
+{
+ "brand_credit": "Renault",
+ "page": "https://www.renault.co.in/cars/renault-kiger/configurator.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "caspian-blue.webp",
+   "name": "Caspian Blue",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=9619a044-83a3-1440-f6bf-b72027b5676e"
+  },
+  {
+   "file": "shadow-grey.webp",
+   "name": "Shadow Grey",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=4704e625-c604-7161-d2c1-ee648ecce423"
+  },
+  {
+   "file": "moonlight-silver.webp",
+   "name": "Moonlight Silver",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=ff9073b5-d74f-fc8b-8400-a2d78f31346a"
+  },
+  {
+   "file": "oasis-yellow.webp",
+   "name": "Oasis Yellow",
+   "image": "https://3dv2.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=d9be15e5-eca3-1e33-121d-9fed4bd415ca"
+  },
+  {
+   "file": "outback-bronze.webp",
+   "name": "Outback Bronze",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=7b3fe8f0-ae29-147a-fc57-bc08aa71a96b"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=130bc8e1-2cfc-e341-00a4-0112cc6d2703"
+  },
+  {
+   "file": "ice-cool-white.webp",
+   "name": "Ice Cool White",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=2115bc3a-6380-56f2-7a13-2e7e21b6da43"
+  },
+  {
+   "file": "oasis-yellow-with-mystery-black.webp",
+   "name": "Oasis Yellow",
+   "roof": "Mystery Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=4c46dacf-9712-f4cf-33a8-8e5edc6618ec"
+  },
+  {
+   "file": "shadow-grey-with-mystery-black.webp",
+   "name": "Shadow Grey",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=57e72a33-ad61-72cd-aee4-7a882d0e6ed3"
+  },
+  {
+   "file": "radiant-red-with-mystery-black.webp",
+   "name": "Radiant Red",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=45a9e68e-d68b-321c-34e2-fcd06e93a3a1"
+  },
+  {
+   "file": "moonlight-silver-with-mystery-black.webp",
+   "name": "Moonlight Silver",
+   "roof": "Mystery Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=849f3881-6411-b625-b853-f38d5d963586"
+  },
+  {
+   "file": "ice-cool-white-with-mystery-black.webp",
+   "name": "Ice Cool White",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=1d265948-bd7c-ec87-7d81-6ed9babb4383"
+  },
+  {
+   "file": "caspian-blue-with-mystery-black.webp",
+   "name": "Caspian Blue",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=7b9f0d70-44e1-dc69-9266-20beb3160fc5"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://3dv2.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=de464507-4828-cae8-d3bc-820ec1768abe"
+  },
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://3dv2.renault.com/Image?databaseId=080b0e70-098b-4e05-a349-aed6f1e5fbf2&snapshotId=dcc694c7-dc01-3f89-c25a-5b8dae0b6f3f"
+  }
+ ],
+ "notes": "Renders from the renault.co.in configurator's own 3D renderer (3dv.renault.com, Renault's image server), view RSITE/EXT_34_AV, 1920x1080 PNG with alpha (glass is semi-transparent, soft ground shadow included). Colour names and codes from Renault's own rplug presentation data (in.co.rplug.renault.com/pres/BAE5). Each colour is shown on the variant the configurator uses for it, so wheels and trim differ (single-tone base colours on steel or flex wheels, dual-tones on the top variant with black alloys). Radiant Red is offered only with the Mystery Black roof."
+}

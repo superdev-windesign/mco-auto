@@ -1,0 +1,34 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/mghector",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "celadon-blue.webp",
+   "name": "Celadon Blue",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0001?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "aurora-silver.webp",
+   "name": "Aurora Silver",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0002?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "glaze-red.webp",
+   "name": "Glaze Red",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0003?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0004?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "starry-black.webp",
+   "name": "Starry Black",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0005?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "From the colour selector on the India Hector page (codes ECL_CL, ECL_AS, ECL_GR, ECL_PW, ECL_SB); matches the page FAQ list of 5 colours. Scene7 png-alpha at its stored size 849x602 (largest available), transparent. All renders face RIGHT (front three-quarter, nose to the right); the site has no left-facing colour set. No hex shown, so no swatch."
+}

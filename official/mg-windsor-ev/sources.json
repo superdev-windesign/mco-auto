@@ -1,0 +1,45 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "celadon-blue.webp",
+   "name": "Celadon Blue",
+   "swatch": "#1f2a3b",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-129?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "aurora-silver.webp",
+   "name": "Aurora Silver",
+   "swatch": "#BDC1CD",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-130?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "glaze-red.webp",
+   "name": "Glaze Red",
+   "swatch": "#941A19",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-128?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "starry-black.webp",
+   "name": "Starry Black",
+   "swatch": "#242020",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-088?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "swatch": "#E3E8E5",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-087?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "turquoise-green.webp",
+   "name": "Turquoise Green",
+   "swatch": "#2F444D",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-086?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "From the 'Choose Your Signature Colour' colour selector on the India Windsor EV page (Adobe Scene7, mgmotor.scene7.com). Requested as fmt=png-alpha at scl=1, which is the stored original size 1813x1283 with a transparent background (window glass is also see-through). Names and hex are the selector's own swatch labels and data-swatch-color. The Celadon Blue, Aurora Silver and Glaze Red renders (dsc-128/129/130) are the newer Windsor Pro style shot (different alloys), the other three (dsc-086/087/088) are the earlier shot; same pose, the car sits slightly lower in the frame in the older three. The black is 'Starry Black' on the selector but 'Starburst Black' in some image alt texts. The variant spec table has smaller 1321x906 / 849x602 colour renders (wd_cc_ECL_*), not used."
+}
