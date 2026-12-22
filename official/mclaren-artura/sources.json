@@ -1,0 +1,20 @@
+{
+ "brand_credit": "Wikimedia Commons",
+ "page": "https://commons.wikimedia.org/wiki/File:2023_McLaren_Artura_in_Supernova_Silver,_front_left.jpg",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "supernova-silver.webp",
+   "name": "Supernova Silver",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2023_McLaren_Artura_in_Supernova_Silver%2C_front_left.jpg"
+  }
+ ],
+ "licence": {
+  "author": "Mr.choppers",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "file_page": "https://commons.wikimedia.org/wiki/File:2023_McLaren_Artura_in_Supernova_Silver,_front_left.jpg"
+ },
+ "notes": "2023 McLaren Artura coupe; Category:McLaren Artura; colour stated on the file page."
+}

@@ -1,0 +1,20 @@
+{
+ "brand_credit": "Wikimedia Commons",
+ "page": "https://commons.wikimedia.org/wiki/File:McLaren_750S.jpg",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/McLaren_750S.jpg"
+  }
+ ],
+ "licence": {
+  "author": "MrWalkr",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "file_page": "https://commons.wikimedia.org/wiki/File:McLaren_750S.jpg"
+ },
+ "notes": "McLaren 750S coupe at Donington Park (2023) per description; Category:McLaren 750S. Colour not named (white)."
+}
