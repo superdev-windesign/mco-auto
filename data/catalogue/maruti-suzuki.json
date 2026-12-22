@@ -1,0 +1,4641 @@
+[
+  {
+    "slug": "maruti-alto-k10",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Alto K10",
+    "status": "live",
+    "launched": "2022-08",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      3.7,
+      5.45
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      4,
+      5
+    ],
+    "mileage": {
+      "Petrol": 24.9,
+      "CNG": 33.4
+    },
+    "engine": "998 cc, 3-cyl",
+    "power": "67 bhp (CNG 55.9 bhp)",
+    "torque": "91.1 Nm (CNG 82.1 Nm)",
+    "touchscreen_inch": 7,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Global NCAP",
+      "adult": 2,
+      "child": null
+    },
+    "boot": 214,
+    "dims": [
+      3530,
+      1490,
+      1520,
+      2380
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": false,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": false,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "STD (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 3.7,
+        "seats": 5
+      },
+      {
+        "name": "LXI (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 4.0,
+        "seats": 5
+      },
+      {
+        "name": "VXI (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 4.52,
+        "seats": 5
+      },
+      {
+        "name": "LXI (O) S-CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 4.84,
+        "seats": 4
+      },
+      {
+        "name": "VXI (O) AT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 4.97,
+        "seats": 5
+      },
+      {
+        "name": "VXI Plus (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.0,
+        "seats": 5
+      },
+      {
+        "name": "VXI (O) S-CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 5.34,
+        "seats": 4
+      },
+      {
+        "name": "VXI Plus (O) AT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 5.45,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Metallic Sizzling Red",
+      "Metallic Silky Silver",
+      "Metallic Granite Grey",
+      "Metallic Speedy Blue",
+      "Premium Earth Gold",
+      "Solid White",
+      "Bluish Black"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-s-presso",
+      "renault-kwid",
+      "maruti-celerio"
+    ],
+    "pros": [
+      "Cheapest way into a new Maruti",
+      "Six airbags now standard",
+      "Very frugal, especially on CNG"
+    ],
+    "cons": [
+      "Basic cabin with few comforts",
+      "No reversing camera",
+      "Low crash-test score"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/alto-k10",
+      "https://www.cardekho.com/maruti/alto-k10/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/alto-k10/specs"
+    ]
+  },
+  {
+    "slug": "maruti-s-presso",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "S-Presso",
+    "status": "live",
+    "launched": "2019-09",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      3.5,
+      5.32
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 25.3,
+      "CNG": 32.73
+    },
+    "engine": "998 cc, 3-cyl",
+    "power": "67 bhp (CNG 56 bhp)",
+    "torque": "91.1 Nm (CNG 82.1 Nm)",
+    "touchscreen_inch": 7,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": {
+      "agency": "Global NCAP",
+      "adult": 1,
+      "child": null
+    },
+    "boot": 239,
+    "dims": [
+      3565,
+      1520,
+      1567,
+      2380
+    ],
+    "gc": 180,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": false,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": false,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "STD (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 3.5,
+        "seats": 5
+      },
+      {
+        "name": "LXi (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 3.87,
+        "seats": 5
+      },
+      {
+        "name": "VXI (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 4.37,
+        "seats": 5
+      },
+      {
+        "name": "LXI (O) CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 4.69,
+        "seats": 5
+      },
+      {
+        "name": "VXi (O) AT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 4.82,
+        "seats": 5
+      },
+      {
+        "name": "VXi Plus (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 4.87,
+        "seats": 5
+      },
+      {
+        "name": "VXI (O) CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 5.19,
+        "seats": 5
+      },
+      {
+        "name": "VXi Plus (O) AT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 5.32,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Solid Fire Red",
+      "Metallic Silky Silver",
+      "Solid White",
+      "Solid Sizzle Orange",
+      "Bluish Black",
+      "Metallic Granite Grey",
+      "Pearl Starry Blue"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-alto-k10",
+      "renault-kwid",
+      "maruti-celerio"
+    ],
+    "pros": [
+      "High seating and good ground clearance for the price",
+      "Light controls, easy in town",
+      "Very low running cost"
+    ],
+    "cons": [
+      "Plain, narrow cabin",
+      "Poor crash-test record",
+      "Few features even on top trim"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/s-presso",
+      "https://www.cardekho.com/maruti/s-presso/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/s-presso/specs"
+    ]
+  },
+  {
+    "slug": "maruti-celerio",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Celerio",
+    "status": "live",
+    "launched": "2021-11",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      4.7,
+      6.75
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 26.0,
+      "CNG": 34.43
+    },
+    "engine": "998 cc, 3-cyl",
+    "power": "67.6 bhp (CNG 55.9 bhp)",
+    "torque": "91.1 Nm (CNG 82.1 Nm)",
+    "touchscreen_inch": 7,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Global NCAP",
+      "adult": 3,
+      "child": 2
+    },
+    "boot": 292,
+    "dims": [
+      3695,
+      1655,
+      1555,
+      2435
+    ],
+    "gc": 170,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": false,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "LXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 4.7,
+        "seats": 5
+      },
+      {
+        "name": "VXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.18,
+        "seats": 5
+      },
+      {
+        "name": "VXI AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 5.63,
+        "seats": 5
+      },
+      {
+        "name": "ZXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.73,
+        "seats": 5
+      },
+      {
+        "name": "VXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 5.98,
+        "seats": 5
+      },
+      {
+        "name": "ZXI AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 6.18,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.3,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 6.75,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Metallic Glistening Grey",
+      "Solid Fire Red",
+      "Pearl Arctic White",
+      "Pearl Caffeine Brown",
+      "Metallic Silky Silver",
+      "Pearl Bluish Black",
+      "Metallic Speedy Blue"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-wagon-r",
+      "tata-tiago",
+      "maruti-s-presso"
+    ],
+    "pros": [
+      "One of the most fuel-efficient petrol cars",
+      "Six airbags standard",
+      "Roomy for its size"
+    ],
+    "cons": [
+      "Dull cabin plastics",
+      "Only wired phone mirroring",
+      "Small 3-cyl engine feels weak when full"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/celerio",
+      "https://www.cardekho.com/maruti/celerio/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/celerio/specs"
+    ]
+  },
+  {
+    "slug": "maruti-wagon-r",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Wagon R",
+    "status": "live",
+    "launched": "2019-01",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      4.99,
+      7.24
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 25.19,
+      "CNG": 33.47
+    },
+    "engine": "998 cc 3-cyl / 1197 cc 4-cyl (also Flex Fuel E85)",
+    "power": "66-89.7 bhp (CNG 55.9 bhp)",
+    "torque": "82.1-113.7 Nm",
+    "touchscreen_inch": 7,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Global NCAP",
+      "adult": 1,
+      "child": null
+    },
+    "boot": 335,
+    "dims": [
+      3655,
+      1620,
+      1675,
+      2435
+    ],
+    "gc": 165,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": false,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": false,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "LXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 4.99,
+        "seats": 5
+      },
+      {
+        "name": "VXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.57,
+        "seats": 5
+      },
+      {
+        "name": "LXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 5.99,
+        "seats": 5
+      },
+      {
+        "name": "VXI AT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 5.99,
+        "seats": 5
+      },
+      {
+        "name": "ZXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.0,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.44,
+        "seats": 5
+      },
+      {
+        "name": "ZXI AT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 6.46,
+        "seats": 5
+      },
+      {
+        "name": "VXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 6.54,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.55,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 6.89,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AT Dual Tone",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 7.0,
+        "seats": 5
+      },
+      {
+        "name": "Flex Fuel",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.24,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Solid White",
+      "Silky Silver",
+      "Magma Grey",
+      "Gallant Red",
+      "Nutmeg Brown",
+      "Poolside Blue",
+      "Bluish Black",
+      "Gallant Red with Black Roof",
+      "Magma Grey with Black Roof"
+    ],
+    "warranty": null,
+    "rivals": [
+      "tata-tiago",
+      "maruti-celerio",
+      "hyundai-grand-i10-nios"
+    ],
+    "pros": [
+      "Tall-boy body with easy entry and lots of headroom",
+      "Two petrol engines plus CNG and flex-fuel",
+      "Strong resale and low running cost"
+    ],
+    "cons": [
+      "Manual AC only, no rear camera",
+      "Narrow cabin for three at the back",
+      "Weak crash-test score"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/wagon-r",
+      "https://www.cardekho.com/maruti/wagon-r/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/wagon-r/specs"
+    ]
+  },
+  {
+    "slug": "maruti-swift",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Swift",
+    "status": "live",
+    "launched": "2024-05",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      5.84,
+      8.96
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 26.25,
+      "CNG": 35.34
+    },
+    "engine": "1197 cc, 3-cyl (Z12E)",
+    "power": "81.8 bhp (CNG 68.8 bhp)",
+    "torque": "112 Nm (CNG 101.8 Nm)",
+    "touchscreen_inch": 9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 265,
+    "dims": [
+      3860,
+      1735,
+      1520,
+      2450
+    ],
+    "gc": 163,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "VXi"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "ZXi"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "ZXi Plus"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "LXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.84,
+        "seats": 5
+      },
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.68,
+        "seats": 5
+      },
+      {
+        "name": "VXi Opt",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.94,
+        "seats": 5
+      },
+      {
+        "name": "VXi AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 7.13,
+        "seats": 5
+      },
+      {
+        "name": "VXi Opt AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 7.39,
+        "seats": 5
+      },
+      {
+        "name": "VXi CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 7.57,
+        "seats": 5
+      },
+      {
+        "name": "ZXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.62,
+        "seats": 5
+      },
+      {
+        "name": "VXi Opt CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 7.83,
+        "seats": 5
+      },
+      {
+        "name": "VXi CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 8.02,
+        "seats": 5
+      },
+      {
+        "name": "ZXi AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.07,
+        "seats": 5
+      },
+      {
+        "name": "VXi Opt CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 8.28,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.29,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.44,
+        "seats": 5
+      },
+      {
+        "name": "ZXi CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 8.51,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.74,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus AMT DT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.89,
+        "seats": 5
+      },
+      {
+        "name": "ZXi CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 8.96,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Pearl Arctic White",
+      "Sizzling Red",
+      "Magma Grey",
+      "Luster Blue",
+      "Novel Orange",
+      "Splendid Silver",
+      "Bluish Black",
+      "Sizzling Red with Bluish Black Roof",
+      "Luster Blue with Bluish Black Roof",
+      "Pearl Arctic White with Bluish Black Roof"
+    ],
+    "warranty": null,
+    "rivals": [
+      "hyundai-grand-i10-nios",
+      "tata-altroz",
+      "maruti-baleno"
+    ],
+    "pros": [
+      "Fun, light handling",
+      "Excellent mileage, CNG AMT available",
+      "Six airbags standard"
+    ],
+    "cons": [
+      "3-cyl engine is not as punchy as the old 4-cyl",
+      "Tight rear seat and small boot",
+      "No sunroof"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/swift",
+      "https://www.cardekho.com/maruti/swift/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/swift/specs"
+    ]
+  },
+  {
+    "slug": "maruti-dzire",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Dzire",
+    "status": "live",
+    "launched": "2024-11",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      6.34,
+      9.64
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 26.13,
+      "CNG": 36.47
+    },
+    "engine": "1197 cc, 3-cyl (Z12E)",
+    "power": "81.8 bhp (CNG 68.8 bhp)",
+    "torque": "112 Nm (CNG 101.8 Nm)",
+    "touchscreen_inch": null,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 5,
+      "child": null
+    },
+    "boot": 382,
+    "dims": [
+      3995,
+      1735,
+      1525,
+      2450
+    ],
+    "gc": 163,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "ZXI Plus"
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "ZXI Plus"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "ZXI Plus"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "LXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.34,
+        "seats": 5
+      },
+      {
+        "name": "VXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.3,
+        "seats": 5
+      },
+      {
+        "name": "VXI AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 7.75,
+        "seats": 5
+      },
+      {
+        "name": "VXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 8.21,
+        "seats": 5
+      },
+      {
+        "name": "ZXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.31,
+        "seats": 5
+      },
+      {
+        "name": "VXI CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 8.63,
+        "seats": 5
+      },
+      {
+        "name": "ZXI AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.76,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.99,
+        "seats": 5
+      },
+      {
+        "name": "ZXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 9.22,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 9.44,
+        "seats": 5
+      },
+      {
+        "name": "ZXI CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 9.64,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Arctic White",
+      "Nutmeg Brown",
+      "Magma Grey",
+      "Gallant Red",
+      "Bluish Black",
+      "Alluring Blue",
+      "Splendid Silver"
+    ],
+    "warranty": null,
+    "rivals": [
+      "honda-amaze",
+      "hyundai-aura",
+      "tata-tigor"
+    ],
+    "pros": [
+      "5-star crash rating (Global and Bharat NCAP)",
+      "Sunroof and 360 camera rare in its class",
+      "Best-in-class CNG efficiency"
+    ],
+    "cons": [
+      "3-cyl engine sounds thrummy",
+      "Rear seat not the widest",
+      "Base trims are bare"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/dzire",
+      "https://www.cardekho.com/maruti/dzire/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/dzire/specs",
+      "https://www.cardekho.com/maruti/dzire"
+    ]
+  },
+  {
+    "slug": "maruti-baleno",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Baleno",
+    "status": "live",
+    "launched": "2026-09",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      5.99,
+      9.99
+    ],
+    "price_source": "cardekho (introductory, facelift), 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 24.77,
+      "CNG": 34.47
+    },
+    "engine": "1197 cc, 3-cyl (Z12E)",
+    "power": "82 bhp (CNG 69 bhp)",
+    "torque": "112.4 Nm (CNG 101.8 Nm)",
+    "touchscreen_inch": 9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 4,
+      "child": 3
+    },
+    "boot": 318,
+    "dims": [
+      3990,
+      1745,
+      1530,
+      2520
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "Alpha (O)"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "Delta"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "Zeta"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "hud": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Sigma",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.99,
+        "seats": 5
+      },
+      {
+        "name": "Delta",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.0,
+        "seats": 5
+      },
+      {
+        "name": "Delta AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 7.5,
+        "seats": 5
+      },
+      {
+        "name": "Delta CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 7.92,
+        "seats": 5
+      },
+      {
+        "name": "Zeta",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.0,
+        "seats": 5
+      },
+      {
+        "name": "Delta CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 8.42,
+        "seats": 5
+      },
+      {
+        "name": "Zeta AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.5,
+        "seats": 5
+      },
+      {
+        "name": "Zeta CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 8.92,
+        "seats": 5
+      },
+      {
+        "name": "Alpha",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.1,
+        "seats": 5
+      },
+      {
+        "name": "Zeta CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 9.42,
+        "seats": 5
+      },
+      {
+        "name": "Alpha (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.5,
+        "seats": 5
+      },
+      {
+        "name": "Alpha AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 9.6,
+        "seats": 5
+      },
+      {
+        "name": "Alpha (O) AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 9.99,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Arctic White",
+      "Enigmatic Teal Green",
+      "Opulent Red",
+      "Grandeur Grey",
+      "Bluish Black",
+      "Nexa Blue",
+      "Splendid Silver"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-glanza",
+      "hyundai-i20",
+      "tata-altroz"
+    ],
+    "pros": [
+      "Level-2 ADAS and ventilated seats in a hatchback",
+      "Roomy cabin and big boot for the class",
+      "New 1.2 engine is very efficient"
+    ],
+    "cons": [
+      "3-cyl engine replaces the smoother 4-cyl",
+      "No sunroof",
+      "Only AMT, no proper automatic"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/baleno",
+      "https://www.cardekho.com/maruti/baleno/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/baleno/specs"
+    ]
+  },
+  {
+    "slug": "maruti-fronx",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Fronx",
+    "status": "live",
+    "launched": "2023-04",
+    "expected": null,
+    "body": "compact-suv",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      6.95,
+      12.08
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 22.89,
+      "CNG": 28.51
+    },
+    "engine": "1197 cc 4-cyl / 998 cc 3-cyl turbo",
+    "power": "88.5-98.7 bhp (CNG 76.4 bhp)",
+    "torque": "113-147.6 Nm",
+    "touchscreen_inch": 9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 308,
+    "dims": [
+      3995,
+      1765,
+      1550,
+      2520
+    ],
+    "gc": 190,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "hud": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Sigma",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.95,
+        "seats": 5
+      },
+      {
+        "name": "Delta",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.8,
+        "seats": 5
+      },
+      {
+        "name": "Sigma CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 7.99,
+        "seats": 5
+      },
+      {
+        "name": "Delta Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.2,
+        "seats": 5
+      },
+      {
+        "name": "Delta AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.3,
+        "seats": 5
+      },
+      {
+        "name": "Delta Plus AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.7,
+        "seats": 5
+      },
+      {
+        "name": "Delta CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 8.79,
+        "seats": 5
+      },
+      {
+        "name": "Delta Plus Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.02,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.81,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.66,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Turbo DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.8,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Turbo AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 11.09,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Turbo AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 11.94,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Turbo DT AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 12.08,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Arctic White",
+      "Earthen Brown with Bluish Black Roof",
+      "Opulent Red",
+      "Opulent Red with Black Roof",
+      "Splendid Silver with Black Roof",
+      "Grandeur Grey",
+      "Earthen Brown",
+      "Bluish Black",
+      "Nexa Blue",
+      "Splendid Silver"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-taisor",
+      "tata-nexon",
+      "hyundai-venue",
+      "kia-sonet"
+    ],
+    "pros": [
+      "Peppy 1.0 turbo with a real automatic",
+      "Coupe-like styling",
+      "Efficient 1.2 and CNG options"
+    ],
+    "cons": [
+      "No sunroof",
+      "Rear headroom limited by sloping roof",
+      "Not crash-tested in India yet"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/fronx",
+      "https://www.cardekho.com/maruti/fronx/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/fronx/specs"
+    ]
+  },
+  {
+    "slug": "maruti-brezza",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Brezza",
+    "status": "live",
+    "launched": "2026-07",
+    "expected": null,
+    "body": "compact-suv",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      7.55,
+      13.76
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 21.09,
+      "CNG": 26.9
+    },
+    "engine": "1462 cc 4-cyl / 998 cc 3-cyl turbo",
+    "power": "101.6-109 bhp (CNG 86.6 bhp)",
+    "torque": "139-170 Nm",
+    "touchscreen_inch": 10.1,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 5,
+      "child": null
+    },
+    "boot": 328,
+    "dims": [
+      3995,
+      1790,
+      1685,
+      2500
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "ZXi"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "ZXi Plus"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "ZXi Plus"
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "VXi"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": "ZXi Plus"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "LXi Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.55,
+        "seats": 5
+      },
+      {
+        "name": "LXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.4,
+        "seats": 5
+      },
+      {
+        "name": "VXi Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.7,
+        "seats": 5
+      },
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.31,
+        "seats": 5
+      },
+      {
+        "name": "LXi CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 9.45,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.99,
+        "seats": 5
+      },
+      {
+        "name": "VXi CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 9.99,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Turbo Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.13,
+        "seats": 5
+      },
+      {
+        "name": "ZXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.6,
+        "seats": 5
+      },
+      {
+        "name": "VXi AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 10.61,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.76,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.31,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus Turbo Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.47,
+        "seats": 5
+      },
+      {
+        "name": "ZXi CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 11.65,
+        "seats": 5
+      },
+      {
+        "name": "ZXi CNG Dual Tone",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 11.81,
+        "seats": 5
+      },
+      {
+        "name": "ZXi AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 11.9,
+        "seats": 5
+      },
+      {
+        "name": "ZXi AT Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 12.06,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.6,
+        "seats": 5
+      },
+      {
+        "name": "ZXi Plus AT Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.76,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Lustrous Beige with Bluish Black Roof",
+      "Pearl Arctic White",
+      "Lustrous Beige",
+      "Sizzling Red with Bluish Black Roof",
+      "Vivacious Orange",
+      "Magma Grey",
+      "Pearl Arctic White with Bluish Black Roof",
+      "Pearl Bluish Black",
+      "Splendid Silver"
+    ],
+    "warranty": null,
+    "rivals": [
+      "hyundai-venue",
+      "tata-nexon",
+      "kia-sonet",
+      "mahindra-xuv-3xo"
+    ],
+    "pros": [
+      "New turbo-petrol option with the 2026 facelift",
+      "5-star Bharat NCAP",
+      "Ventilated seats, HUD, 360 camera"
+    ],
+    "cons": [
+      "No ADAS",
+      "Turbo is manual only",
+      "No diesel"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/brezza",
+      "https://www.cardekho.com/maruti/brezza/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/brezza/specs"
+    ]
+  },
+  {
+    "slug": "maruti-ertiga",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Ertiga",
+    "status": "live",
+    "launched": "2022-04",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      8.95,
+      13.19
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      7
+    ],
+    "mileage": {
+      "Petrol": 20.51,
+      "CNG": 26.11
+    },
+    "engine": "1462 cc, 4-cyl (K15C)",
+    "power": "101.6 bhp (CNG 86.6 bhp)",
+    "torque": "139 Nm (CNG 121.5 Nm)",
+    "touchscreen_inch": 7,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Global NCAP",
+      "adult": 1,
+      "child": null
+    },
+    "boot": 209,
+    "dims": [
+      4435,
+      1735,
+      1690,
+      2740
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "ZXi Plus"
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "ZXi"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "ZXi Plus"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "LXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.95,
+        "seats": 7
+      },
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.99,
+        "seats": 7
+      },
+      {
+        "name": "VXi CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 10.97,
+        "seats": 7
+      },
+      {
+        "name": "ZXi",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.07,
+        "seats": 7
+      },
+      {
+        "name": "VXi AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 11.34,
+        "seats": 7
+      },
+      {
+        "name": "ZXi Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.84,
+        "seats": 7
+      },
+      {
+        "name": "ZXi CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 12.05,
+        "seats": 7
+      },
+      {
+        "name": "ZXi AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 12.42,
+        "seats": 7
+      },
+      {
+        "name": "ZXi Plus AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.19,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Arctic White",
+      "Pearl Metallic Dignity Brown",
+      "Prime Oxford Blue",
+      "Magma Grey",
+      "Auburn Red",
+      "Bluish Black",
+      "Splendid Silver"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-rumion",
+      "kia-carens",
+      "renault-triber",
+      "maruti-xl6"
+    ],
+    "pros": [
+      "Practical 7-seater at a low price",
+      "CNG option keeps costs low",
+      "Smooth 6-speed automatic"
+    ],
+    "cons": [
+      "Small boot with all seats up",
+      "No sunroof or 360 camera",
+      "Low Global NCAP score"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/ertiga",
+      "https://www.cardekho.com/maruti/ertiga/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/ertiga/specs"
+    ]
+  },
+  {
+    "slug": "maruti-xl6",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "XL6",
+    "status": "live",
+    "launched": "2022-04",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      11.67,
+      14.73
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      6
+    ],
+    "mileage": {
+      "Petrol": 20.9,
+      "CNG": 26.23
+    },
+    "engine": "1462 cc, 4-cyl (K15C)",
+    "power": "101.6 bhp (CNG 86.6 bhp)",
+    "torque": "139 Nm (CNG 121.5 Nm)",
+    "touchscreen_inch": 7,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 209,
+    "dims": [
+      4485,
+      1775,
+      1745,
+      2740
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "Alpha Plus"
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Zeta",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.67,
+        "seats": 6
+      },
+      {
+        "name": "Alpha",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 12.64,
+        "seats": 6
+      },
+      {
+        "name": "Zeta CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 12.66,
+        "seats": 6
+      },
+      {
+        "name": "Zeta AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.02,
+        "seats": 6
+      },
+      {
+        "name": "Alpha Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.22,
+        "seats": 6
+      },
+      {
+        "name": "Alpha Plus Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.38,
+        "seats": 6
+      },
+      {
+        "name": "Alpha AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.99,
+        "seats": 6
+      },
+      {
+        "name": "Alpha Plus AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 14.57,
+        "seats": 6
+      },
+      {
+        "name": "Alpha Plus AT Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 14.73,
+        "seats": 6
+      }
+    ],
+    "colours": [
+      "Arctic White",
+      "Opulent Red with Midnight Black",
+      "Opulent Red",
+      "Brave Khaki",
+      "Grandeur Grey",
+      "Brave Khaki with Midnight Black",
+      "Bluish Black",
+      "Splendid Silver with Midnight Black",
+      "Nexa Blue",
+      "Splendid Silver"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-ertiga",
+      "kia-carens",
+      "toyota-rumion"
+    ],
+    "pros": [
+      "Captain seats in the middle row",
+      "Ventilated seats and 360 camera",
+      "Efficient petrol and CNG"
+    ],
+    "cons": [
+      "Small boot with third row up",
+      "No sunroof",
+      "Engine needs revving when loaded"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/xl6",
+      "https://www.cardekho.com/maruti/xl6/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/xl6/specs"
+    ]
+  },
+  {
+    "slug": "maruti-grand-vitara",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Grand Vitara",
+    "status": "live",
+    "launched": "2022-09",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "CNG",
+      "Hybrid",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      10.77,
+      19.77
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 21.11,
+      "Hybrid": 27.97,
+      "CNG": 26.6
+    },
+    "engine": "1462 cc 4-cyl mild hybrid / 1490 cc 3-cyl strong hybrid",
+    "power": "101.6 bhp; hybrid 114 bhp; CNG 87 bhp",
+    "torque": "121.5-141 Nm",
+    "touchscreen_inch": 9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 373,
+    "dims": [
+      4345,
+      1795,
+      1645,
+      2600
+    ],
+    "gc": 210,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "Zeta Opt"
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "Delta"
+      },
+      "hud": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "Alpha AWD AT"
+      }
+    },
+    "variants": [
+      {
+        "name": "Sigma",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.77,
+        "seats": 5
+      },
+      {
+        "name": "Delta",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 12.15,
+        "seats": 5
+      },
+      {
+        "name": "Delta CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 13.05,
+        "seats": 5
+      },
+      {
+        "name": "Delta AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.5,
+        "seats": 5
+      },
+      {
+        "name": "Zeta",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.85,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Opt",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.89,
+        "seats": 5
+      },
+      {
+        "name": "Zeta DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 14.0,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Opt DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 14.05,
+        "seats": 5
+      },
+      {
+        "name": "Zeta CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 14.65,
+        "seats": 5
+      },
+      {
+        "name": "Zeta CNG DT",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 14.8,
+        "seats": 5
+      },
+      {
+        "name": "Zeta AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.2,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Opt AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.24,
+        "seats": 5
+      },
+      {
+        "name": "Alpha",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.35,
+        "seats": 5
+      },
+      {
+        "name": "Zeta AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.35,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Opt",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.39,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Opt AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.45,
+        "seats": 5
+      },
+      {
+        "name": "Alpha DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.5,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Opt DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.54,
+        "seats": 5
+      },
+      {
+        "name": "Delta Plus Hybrid CVT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 16.68,
+        "seats": 5
+      },
+      {
+        "name": "Alpha AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 16.7,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Opt AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 16.74,
+        "seats": 5
+      },
+      {
+        "name": "Alpha AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 16.85,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Opt AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 16.89,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Plus Hybrid CVT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 17.97,
+        "seats": 5
+      },
+      {
+        "name": "Alpha AWD AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.05,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Plus Hybrid CVT DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 18.12,
+        "seats": 5
+      },
+      {
+        "name": "Alpha AWD AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.2,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Plus Opt Hybrid CVT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 18.55,
+        "seats": 5
+      },
+      {
+        "name": "Alpha AWD Opt AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.63,
+        "seats": 5
+      },
+      {
+        "name": "Zeta Plus Opt Hybrid CVT DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 18.71,
+        "seats": 5
+      },
+      {
+        "name": "Alpha AWD Opt AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.78,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Plus Hybrid CVT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.55,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Plus Opt Hybrid CVT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.62,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Plus Hybrid CVT DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.71,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Plus Opt Hybrid CVT DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.77,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Arctic White",
+      "Opulent Red",
+      "Chestnut Brown",
+      "Grandeur Grey",
+      "Midnight Black",
+      "Nexa Blue",
+      "Splendid Silver",
+      "Arctic White with Black Roof",
+      "Opulent Red with Black Roof",
+      "Splendid Silver with Black Roof"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-hyryder",
+      "hyundai-creta",
+      "kia-seltos",
+      "maruti-victoris"
+    ],
+    "pros": [
+      "Strong hybrid returns close to 28 kmpl",
+      "AWD option is rare in the class",
+      "Panoramic sunroof, 360 camera"
+    ],
+    "cons": [
+      "Hybrid eats into boot space",
+      "No ADAS",
+      "Mild-hybrid petrol is slow"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/grand-vitara",
+      "https://www.cardekho.com/maruti/grand-vitara/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/grand-vitara/specs"
+    ]
+  },
+  {
+    "slug": "maruti-victoris",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Victoris",
+    "status": "live",
+    "launched": "2025-09",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "CNG",
+      "Hybrid",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      10.6,
+      19.99
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 21.18,
+      "Hybrid": 28.65,
+      "CNG": 27.02
+    },
+    "engine": "1462 cc 4-cyl mild hybrid / 1490 cc 3-cyl strong hybrid",
+    "power": "101.6 bhp; hybrid 114 bhp; CNG 86.6 bhp",
+    "torque": "121.5-141 Nm",
+    "touchscreen_inch": 10.1,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 5,
+      "child": 5
+    },
+    "boot": null,
+    "dims": [
+      4360,
+      1795,
+      1655,
+      2600
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "ZXI (O)"
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "ZXI Plus"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "ZXI Plus"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": "ZXI Plus"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "ZXI Plus AT AWD"
+      }
+    },
+    "variants": [
+      {
+        "name": "LXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.6,
+        "seats": 5
+      },
+      {
+        "name": "LXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 11.65,
+        "seats": 5
+      },
+      {
+        "name": "VXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.8,
+        "seats": 5
+      },
+      {
+        "name": "VXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 12.85,
+        "seats": 5
+      },
+      {
+        "name": "VXI AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.41,
+        "seats": 5
+      },
+      {
+        "name": "ZXI",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.62,
+        "seats": 5
+      },
+      {
+        "name": "ZXI (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.69,
+        "seats": 5
+      },
+      {
+        "name": "ZXI DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.77,
+        "seats": 5
+      },
+      {
+        "name": "ZXI (O) DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.84,
+        "seats": 5
+      },
+      {
+        "name": "ZXI CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 14.67,
+        "seats": 5
+      },
+      {
+        "name": "ZXI CNG DT",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 14.82,
+        "seats": 5
+      },
+      {
+        "name": "ZXI AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.18,
+        "seats": 5
+      },
+      {
+        "name": "ZXI (O) AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.25,
+        "seats": 5
+      },
+      {
+        "name": "ZXI AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.33,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.39,
+        "seats": 5
+      },
+      {
+        "name": "ZXI (O) AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 15.4,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O)",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.48,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.54,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O) DT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.63,
+        "seats": 5
+      },
+      {
+        "name": "VXI Strong Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 16.43,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 17.34,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 17.39,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O) AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 17.43,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O) AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 17.58,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Strong Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 17.85,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Strong Hybrid DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 18.0,
+        "seats": 5
+      },
+      {
+        "name": "ZXI (O) Strong Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 18.44,
+        "seats": 5
+      },
+      {
+        "name": "ZXI (O) Strong Hybrid DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 18.59,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AT AWD",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.69,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus AWD AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.84,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O) AT AWD",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 19.27,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O) AWD AT DT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 19.42,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus Strong Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.52,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus Strong Hybrid DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.67,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O) Strong Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.99,
+        "seats": 5
+      },
+      {
+        "name": "ZXI Plus (O) Strong Hybrid DT",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.99,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Pearl Arctic White",
+      "Sizzling Red with Bluish Black Roof",
+      "Splendid Silver with Bluish Black Roof",
+      "Eternal Blue",
+      "Eternal Blue with Bluish Black Roof",
+      "Magma Grey",
+      "Bluish Black",
+      "Sizzling Red",
+      "Splendid Silver",
+      "Mystic Green"
+    ],
+    "warranty": null,
+    "rivals": [
+      "hyundai-creta",
+      "kia-seltos",
+      "maruti-grand-vitara",
+      "toyota-hyryder"
+    ],
+    "pros": [
+      "Petrol, CNG, strong hybrid and AWD in one model",
+      "5-star Bharat NCAP",
+      "Loaded: ADAS, HUD, Dolby Atmos"
+    ],
+    "cons": [
+      "No diesel or turbo-petrol",
+      "Hybrid and CNG cut boot space",
+      "Top hybrid nears 20 lakh"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/victoris",
+      "https://www.cardekho.com/maruti/victoris/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/victoris/specs"
+    ]
+  },
+  {
+    "slug": "maruti-jimny",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Jimny",
+    "status": "live",
+    "launched": "2023-06",
+    "expected": null,
+    "body": "compact-suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      12.69,
+      14.77
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      4
+    ],
+    "mileage": {
+      "Petrol": 16.94
+    },
+    "engine": "1462 cc, 4-cyl (K15B)",
+    "power": "103 bhp",
+    "torque": "134.2 Nm",
+    "touchscreen_inch": 9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 211,
+    "dims": [
+      3985,
+      1645,
+      1720,
+      2590
+    ],
+    "gc": 210,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Zeta",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 12.69,
+        "seats": 4
+      },
+      {
+        "name": "Alpha",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.56,
+        "seats": 4
+      },
+      {
+        "name": "Alpha Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.71,
+        "seats": 4
+      },
+      {
+        "name": "Zeta AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.75,
+        "seats": 4
+      },
+      {
+        "name": "Alpha AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 14.62,
+        "seats": 4
+      },
+      {
+        "name": "Alpha Dual Tone AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 14.77,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Pearl Arctic White",
+      "Sizzling Red with Bluish Black Roof",
+      "Granite Grey",
+      "Bluish Black",
+      "Sizzling Red",
+      "Nexa Blue",
+      "Kinetic Yellow with Bluish Black Roof"
+    ],
+    "warranty": null,
+    "rivals": [
+      "mahindra-thar",
+      "mahindra-thar-roxx",
+      "force-gurkha"
+    ],
+    "pros": [
+      "Proper 4x4 with low range on every variant",
+      "Compact and light, great off-road",
+      "Reliable petrol engine"
+    ],
+    "cons": [
+      "Only 4 seats and a tiny boot",
+      "Underpowered on highways",
+      "Firm, bouncy ride"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/jimny",
+      "https://www.cardekho.com/maruti/jimny/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/jimny/specs"
+    ]
+  },
+  {
+    "slug": "maruti-invicto",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Invicto",
+    "status": "live",
+    "launched": "2023-07",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      25.27,
+      28.96
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      7,
+      8
+    ],
+    "mileage": {
+      "Hybrid": 23.24
+    },
+    "engine": "1987 cc, 4-cyl strong hybrid",
+    "power": "186 bhp (combined)",
+    "torque": "206 Nm (engine)",
+    "touchscreen_inch": 10.1,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 5,
+      "child": 5
+    },
+    "boot": 239,
+    "dims": [
+      4755,
+      1850,
+      1790,
+      2850
+    ],
+    "gc": 185,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "Alpha Plus"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "Alpha Plus"
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Alpha Plus"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "Alpha Plus"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Zeta Plus 7Str",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 25.27,
+        "seats": 7
+      },
+      {
+        "name": "Zeta Plus 8Str",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 25.62,
+        "seats": 8
+      },
+      {
+        "name": "Alpha Plus 7Str",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 28.96,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Mystic White",
+      "Magnificent Black",
+      "Majestic Silver",
+      "Stellar Bronze",
+      "Nexa Blue Celestial"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-innova-hycross",
+      "kia-carens",
+      "mahindra-xuv700"
+    ],
+    "pros": [
+      "Strong hybrid gives over 20 kmpl in a big MPV",
+      "Roomy three rows",
+      "5-star Bharat NCAP"
+    ],
+    "cons": [
+      "Costs more than similar Hycross trims for fewer features",
+      "No ADAS",
+      "Only three variants"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/invicto",
+      "https://www.cardekho.com/maruti/invicto/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/invicto/specs"
+    ]
+  },
+  {
+    "slug": "maruti-e-vitara",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "e Vitara",
+    "status": "live",
+    "launched": "2026-02",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      16.19,
+      20.21
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 543
+    },
+    "engine": "49 kWh / 61 kWh battery",
+    "power": "142-172 bhp",
+    "torque": "193 Nm",
+    "touchscreen_inch": 10.1,
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 5,
+      "child": 5
+    },
+    "boot": 310,
+    "dims": [
+      4275,
+      1800,
+      1640,
+      2700
+    ],
+    "gc": 185,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "Delta"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "Delta"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "Alpha"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Delta",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 16.19,
+        "seats": 5
+      },
+      {
+        "name": "Zeta",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 17.94,
+        "seats": 5
+      },
+      {
+        "name": "Alpha",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 19.99,
+        "seats": 5
+      },
+      {
+        "name": "Alpha Dual Tone",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 20.21,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Arctic White",
+      "Opulent Red",
+      "Splendid Silver",
+      "Splendid Silver with Bluish Black Roof",
+      "Grandeur Grey",
+      "Land Breeze Green with Bluish Black Roof",
+      "Bluish Black",
+      "Celestial Blue",
+      "Arctic White Pearl with Bluish Black Roof",
+      "Opulent Red with Bluish Black Roof"
+    ],
+    "warranty": null,
+    "rivals": [
+      "hyundai-creta-electric",
+      "tata-curvv-ev",
+      "mg-zs-ev",
+      "mahindra-be-6"
+    ],
+    "pros": [
+      "Up to 543 km claimed range",
+      "7 airbags and Level-2 ADAS",
+      "5-star Bharat NCAP"
+    ],
+    "cons": [
+      "Torque is modest for an EV",
+      "Many features only on Alpha",
+      "Boot is average"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/e-vitara",
+      "https://www.cardekho.com/maruti/e-vitara/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/e-vitara/specs"
+    ]
+  },
+  {
+    "slug": "maruti-eeco",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Eeco",
+    "status": "live",
+    "launched": "2022-11",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "Manual"
+    ],
+    "price": [
+      5.31,
+      6.48
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5,
+      6
+    ],
+    "mileage": {
+      "Petrol": 19.71,
+      "CNG": 26.78
+    },
+    "engine": "1197 cc, 4-cyl",
+    "power": "81.1 bhp (CNG 70.7 bhp)",
+    "torque": "105.5 Nm (CNG 95 Nm)",
+    "touchscreen_inch": null,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Global NCAP",
+      "adult": 0,
+      "child": null
+    },
+    "boot": 540,
+    "dims": [
+      3675,
+      1475,
+      1825,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": false,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "5 Seater STD",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.31,
+        "seats": 5
+      },
+      {
+        "name": "6 Seater STD",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.57,
+        "seats": 6
+      },
+      {
+        "name": "5 Seater AC",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.64,
+        "seats": 5
+      },
+      {
+        "name": "5 Seater AC CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 6.48,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Metallic Glistening Grey",
+      "Metallic Silky Silver",
+      "Metallic Brisk Blue",
+      "Solid White",
+      "Bluish Black"
+    ],
+    "warranty": null,
+    "rivals": [
+      "renault-triber",
+      "maruti-ertiga"
+    ],
+    "pros": [
+      "Huge space for people or goods",
+      "Cheap to buy and run on CNG",
+      "Now with six airbags"
+    ],
+    "cons": [
+      "Very basic, no touchscreen",
+      "Poor crash protection",
+      "Rear-wheel drive van ride and handling"
+    ],
+    "sources": [
+      "https://www.cardekho.com/maruti/eeco",
+      "https://www.cardekho.com/maruti/eeco/price-in-new-delhi",
+      "https://www.cardekho.com/maruti/eeco/specs"
+    ]
+  },
+  {
+    "slug": "maruti-ignis",
+    "brand": "maruti-suzuki",
+    "brand_name": "Maruti Suzuki",
+    "name": "Ignis",
+    "status": "unsure",
+    "unsure_reason": "Reports from April 2026 say production stopped and only dealer stock was left; it was still on the Nexa site then and Maruti made no statement. CarDekho's Maruti list (Dec 2026) no longer shows it.",
+    "launched": "2020-02",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Manual",
+      "AMT"
+    ],
+    "price": null,
+    "price_source": null,
+    "seats": [
+      5
+    ],
+    "mileage": null,
+    "engine": "1197 cc, 4-cyl",
+    "power": null,
+    "torque": null,
+    "touchscreen_inch": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": null,
+    "colours": null,
+    "warranty": null,
+    "rivals": [
+      "maruti-swift",
+      "tata-punch",
+      "hyundai-exter"
+    ],
+    "pros": [
+      "Compact, easy to park",
+      "Smooth 4-cyl engine"
+    ],
+    "cons": [
+      "Ageing design",
+      "Likely run-out stock only"
+    ],
+    "sources": [
+      "https://www.drivespark.com/four-wheelers/2026/maruti-suzuki-ignis-discontinued-production-stopped-083919.html",
+      "https://www.v3cars.com/news/maruti-suzuki-ignis-officially-discontinued-india",
+      "https://www.cardekho.com/cars/Maruti"
+    ]
+  }
+]

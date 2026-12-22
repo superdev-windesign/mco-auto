@@ -35,11 +35,12 @@ import {
 } from '@agenticuix/react'
 import { Checkbox as AriaCheckbox, CheckboxGroup } from 'react-aria-components'
 import { BRANDS } from '../data/brands'
-import { BODY_LABEL, type Body, type CarModel, type Fuel } from '../data/cars'
+import { BODY_LABEL, type Body, type CarModel, type FeatureKey, type Fuel } from '../data/cars'
 import { lakh } from '../lib/format'
-import { useCars, variants } from '../lib/hooks'
+import { useCars } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
-import { hasFeatureByName } from '../lib/specs'
+import { seatLabel, seatsOf, variantsOf, type Variant } from '../lib/calc'
+import { claimedFor, featureOn } from '../lib/specs'
 import { toggleCompare, useDB } from '../lib/store'
 import { Pill } from './form'
 import CarPic, { heroImage } from './CarPic'
@@ -79,15 +80,22 @@ const QUIZ_SEATS: { id: SeatChoice; label: string; blurb: string; icon: IconType
 ]
 
 export type FeatureId = 'auto' | 'sunroof' | 'six-airbags' | 'five-star' | 'adas' | 'cam360' | 'vent-seats' | 'wireless' | 'big-boot' | 'high-gc'
-export const QUIZ_FEATURES: { id: FeatureId; label: string; icon: IconType; hue: Hue; test: (c: CarModel) => boolean }[] = [
-  { id: 'auto', label: 'Automatic gearbox', icon: SettingsIcon, hue: 'violet', test: (c) => c.trans.some((t) => t !== 'Manual') },
-  { id: 'sunroof', label: 'Sunroof', icon: SunIcon, hue: 'yellow', test: (c) => hasFeatureByName(c, 'Electric sunroof') },
-  { id: 'six-airbags', label: '6 or more airbags', icon: ShieldCheckIcon, hue: 'lime', test: (c) => c.airbags >= 6 },
+
+/** true or false when we know it for this variant, 'some' when only that some variants have it, null when not confirmed. */
+type Fit = boolean | 'some' | null
+const equipped = (key: FeatureKey) => (c: CarModel, v: Variant): Fit => {
+  const on = featureOn(c, v, key)
+  return typeof on === 'string' ? 'some' : on
+}
+export const QUIZ_FEATURES: { id: FeatureId; label: string; icon: IconType; hue: Hue; test: (c: CarModel, v: Variant) => Fit }[] = [
+  { id: 'auto', label: 'Automatic gearbox', icon: SettingsIcon, hue: 'violet', test: (_, v) => v.trans !== 'Manual' },
+  { id: 'sunroof', label: 'Sunroof', icon: SunIcon, hue: 'yellow', test: equipped('sunroof') },
+  { id: 'six-airbags', label: '6 or more airbags', icon: ShieldCheckIcon, hue: 'lime', test: (c) => ((c.airbagsStd ?? c.airbags) >= 6 ? true : c.airbags >= 6 ? 'some' : c.airbags ? false : null) },
   { id: 'five-star', label: '5-star safety rating', icon: ShieldStarIcon, hue: 'cyan', test: (c) => c.ncap >= 5 },
-  { id: 'adas', label: 'ADAS (driver assist)', icon: SteeringWheelIcon, hue: 'orange', test: (c) => hasFeatureByName(c, 'Level-2 ADAS') },
-  { id: 'cam360', label: '360° camera', icon: CameraScanIcon, hue: 'pink', test: (c) => hasFeatureByName(c, '360-degree camera') },
-  { id: 'vent-seats', label: 'Ventilated seats', icon: WindIcon, hue: 'cyan', test: (c) => hasFeatureByName(c, 'Ventilated front seats') },
-  { id: 'wireless', label: 'Wireless Android Auto / CarPlay', icon: SmartphoneIcon, hue: 'violet', test: (c) => hasFeatureByName(c, 'Wireless Android Auto & Apple CarPlay') },
+  { id: 'adas', label: 'ADAS (driver assist)', icon: SteeringWheelIcon, hue: 'orange', test: equipped('adas') },
+  { id: 'cam360', label: '360° camera', icon: CameraScanIcon, hue: 'pink', test: equipped('camera_360') },
+  { id: 'vent-seats', label: 'Ventilated seats', icon: WindIcon, hue: 'cyan', test: equipped('ventilated_seats') },
+  { id: 'wireless', label: 'Wireless Android Auto / CarPlay', icon: SmartphoneIcon, hue: 'violet', test: equipped('wireless_aa_cp') },
   { id: 'big-boot', label: 'Big boot (400 L+)', icon: LuggageIcon, hue: 'orange', test: (c) => c.boot >= 400 },
   { id: 'high-gc', label: 'High ground clearance (200 mm+)', icon: MountainIcon, hue: 'lime', test: (c) => c.gc >= 200 },
 ]
@@ -96,35 +104,41 @@ export const BUDGET_MIN = 3
 export const BUDGET_MAX = 50
 export const EMPTY_ANSWERS: Answers = { bodies: [], fuels: [], seats: [], features: [], budget: [BUDGET_MIN, 25] }
 
-function seatOk(c: CarModel, s: SeatChoice[]) {
-  if (!s.length) return true
-  return s.some((x) => (x === '5' ? c.seats <= 5 : x === '7' ? c.seats === 6 || c.seats === 7 : c.seats >= 8))
-}
+const seatChoice = (n: number): SeatChoice => (n <= 5 ? '5' : n <= 7 ? '7' : '8')
 
 export interface Match {
   car: CarModel
+  variant: Variant // the cheapest variant with the most of what was asked for
   pct: number
   has: string[]
   missing: string[]
+  some: string[]
+  unsure: string[]
 }
 
+/** Cars that have at least one real variant with the chosen fuel, seats and price together, best equipped first. */
 export function matchCars(cars: CarModel[], a: Answers): Match[] {
   const [lo, hi] = a.budget
+  const top = hi >= BUDGET_MAX ? Infinity : hi // the top of the slider means "this much or more"
+  const feats = QUIZ_FEATURES.filter((f) => a.features.includes(f.id))
   const out: Match[] = []
   for (const c of cars) {
     if (c.status === 'upcoming') continue
-    if ((hi < BUDGET_MAX && c.price[0] > hi) || c.price[1] < lo) continue // the top of the slider means "this much or more"
     if (a.bodies.length && !a.bodies.includes(c.body)) continue
-    if (a.fuels.length && !c.fuels.some((f) => a.fuels.includes(f))) continue
-    if (!seatOk(c, a.seats)) continue
-    const feats = QUIZ_FEATURES.filter((f) => a.features.includes(f.id))
-    const has = feats.filter((f) => f.test(c)).map((f) => f.label)
-    const missing = feats.filter((f) => !f.test(c)).map((f) => f.label)
-    const featPart = feats.length ? has.length / feats.length : 1
-    // Price fit: cars whose starting price sits inside the budget score higher.
-    const priceFit = c.price[0] >= lo ? 1 : 0.85
-    const pct = Math.round((featPart * 0.7 + (mcoScore(c) - 5) / 5 * 0.2 + priceFit * 0.1) * 100)
-    out.push({ car: c, pct: Math.max(35, Math.min(99, pct)), has, missing })
+    let best: { v: Variant; n: number; res: Fit[] } | null = null
+    for (const v of variantsOf(c)) {
+      if (v.price > top || v.price < lo) continue
+      if (a.fuels.length && !a.fuels.includes(v.fuel)) continue
+      if (a.seats.length && !(v.seats ? [v.seats] : seatsOf(c)).some((n) => a.seats.includes(seatChoice(n)))) continue
+      const res = feats.map((f) => f.test(c, v))
+      const n = res.reduce<number>((sum, r) => sum + (r === true ? 1 : r === 'some' ? 0.6 + 0.2 * (v.trim / Math.max(1, c.trims.length - 1)) : r === null ? 0.3 : 0), 0)
+      if (!best || n > best.n) best = { v, n, res } // variants come cheapest first
+    }
+    if (!best) continue
+    const names = (want: Fit) => feats.filter((_, i) => best!.res[i] === want).map((f) => f.label)
+    const featPart = feats.length ? best.n / feats.length : 1
+    const pct = Math.round((featPart * 0.75 + ((mcoScore(c) - 5) / 5) * 0.25) * 100)
+    out.push({ car: c, variant: best.v, pct: Math.max(35, Math.min(99, pct)), has: names(true), missing: names(false), some: names('some'), unsure: names(null) })
   }
   return out.sort((x, y) => y.pct - x.pct || mcoScore(y.car) - mcoScore(x.car))
 }
@@ -426,10 +440,8 @@ export function ResultCard({ m, rank }: { m: Match; rank: number }) {
   const { car } = m
   const brand = BRANDS.find((b) => b.slug === car.brand)?.name ?? ''
   const compare = useDB((d) => d.compare)
-  const v0 = variants(car)[0]
-  const inCompare = v0 ? compare.includes(v0.id) : false
-  const fuel = car.fuels.includes('Electric') ? 'Electric' : car.fuels[0]
-  const mil = car.mileage[fuel]
+  const v = m.variant
+  const inCompare = compare.includes(v.id)
   return (
     <Card variant="framed" as="article" className="rise flex flex-col" style={{ animationDelay: `${Math.min(rank, 8) * 40}ms` }}>
       <div className="flex items-center justify-between gap-2 px-4 pb-2 pt-3">
@@ -447,16 +459,19 @@ export function ResultCard({ m, rank }: { m: Match; rank: number }) {
               {car.name}
             </Link>
             <p className="text-sm font-medium text-fg tabular-nums">
-              {lakh(car.price[0])} – {lakh(car.price[1])} <span className="font-normal text-fg-secondary">ex-showroom</span>
+              {car.price[0] === car.price[1] ? lakh(car.price[0]) : `${lakh(car.price[0])} – ${lakh(car.price[1])}`} <span className="font-normal text-fg-secondary">ex-showroom</span>
             </p>
           </div>
           <div className="grid grid-cols-2 gap-x-3 gap-y-1.5">
             <Spec icon={FuelIcon}>{car.fuels.join(' / ')}</Spec>
-            <Spec icon={GaugeUpIcon}>{mil ? `${mil} ${fuel === 'Electric' ? 'km range' : fuel === 'CNG' ? 'km/kg' : 'kmpl'}` : '—'}</Spec>
-            <Spec icon={SeatIcon}>{car.seats} seats</Spec>
-            <Spec icon={ShieldCheckIcon}>{car.ncap ? `${car.ncap}-star NCAP` : `${car.airbags} airbags`}</Spec>
+            <Spec icon={GaugeUpIcon}>{claimedFor(car, v)}</Spec>
+            <Spec icon={SeatIcon}>{v.seats ? `${v.seats} seats` : seatLabel(car)}</Spec>
+            <Spec icon={ShieldCheckIcon}>{car.ncap ? `${car.ncap}-star NCAP` : car.airbags ? `${car.airbags} airbags` : 'Not tested'}</Spec>
           </div>
-          {(m.has.length > 0 || m.missing.length > 0) && (
+          <p className="text-sm text-fg-secondary">
+            Variant to pick: <Link to={`/car/${car.slug}?v=${v.id}`} className="font-semibold text-fg transition-colors duration-200 hover:text-accent-600">{v.name}</Link>, <span className="tabular-nums">{lakh(v.price)}</span>
+          </p>
+          {m.has.length + m.missing.length + m.some.length + m.unsure.length > 0 && (
             <div className="flex flex-wrap gap-1">
               {m.has.map((h) => (
                 <span key={h} className="inline-flex items-center gap-1 rounded-chip bg-status-success px-1.5 py-0.5 text-xs font-medium text-status-success-text">
@@ -470,17 +485,25 @@ export function ResultCard({ m, rank }: { m: Match; rank: number }) {
                   No {h.replace(/^[A-Z](?=[a-z])/, (x) => x.toLowerCase())}
                 </span>
               ))}
+              {m.some.map((h) => (
+                <span key={h} className="inline-flex items-center rounded-chip bg-status-warning px-1.5 py-0.5 text-xs font-medium text-status-warning-text">
+                  {h}: on some variants
+                </span>
+              ))}
+              {m.unsure.map((h) => (
+                <span key={h} className="inline-flex items-center rounded-chip bg-sunken px-1.5 py-0.5 text-xs text-fg-secondary">
+                  {h}: not confirmed
+                </span>
+              ))}
             </div>
           )}
           <div className="mt-auto flex gap-2 pt-1">
-            <Link to={`/car/${car.slug}`} className="btn-primary !min-h-9 flex-1 text-sm">
+            <Link to={`/car/${car.slug}?v=${v.id}`} className="btn-primary !min-h-9 flex-1 text-sm">
               View car
             </Link>
-            {v0 && (
-              <Button variant={inCompare ? 'secondary' : 'tertiary'} size="sm" leadingIcon={GitCompareIcon} onPress={() => toggleCompare(v0.id)}>
-                {inCompare ? 'Added' : 'Compare'}
-              </Button>
-            )}
+            <Button variant={inCompare ? 'secondary' : 'tertiary'} size="sm" leadingIcon={GitCompareIcon} onPress={() => toggleCompare(v.id)}>
+              {inCompare ? 'Added' : 'Compare'}
+            </Button>
           </div>
         </div>
       </div>

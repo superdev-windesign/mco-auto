@@ -26,7 +26,7 @@ import { emi, onRoad, ownership, realMileage, defaultFuelPrice, type Variant } f
 import { inr, lakh } from '../lib/format'
 import { findVariant, variants, useCars, useTitle } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
-import { claimed, specGroups, type SpecValue } from '../lib/specs'
+import { claimedFor, specGroups, type SpecValue } from '../lib/specs'
 import { update, useDB } from '../lib/store'
 
 export const POPULAR_PAIRS: [string, string][] = [
@@ -128,7 +128,7 @@ export default function Compare() {
     sections.push({
       title: 'Mileage or range',
       rows: [
-        { label: 'Claimed', values: data.map((d) => claimed(d.car, d.variant.fuel)) },
+        { label: 'Claimed', values: data.map((d) => claimedFor(d.car, d.variant)) },
       ],
     })
     sections.push({
@@ -154,7 +154,7 @@ export default function Compare() {
       title: 'Body & safety rating',
       rows: [
         { label: 'Body type', values: data.map((d) => d.specs[1].rows[0][1]) },
-        { label: 'Seating', values: data.map((d) => d.car.seats), best: 'max', fmt: (v) => `${v} seats` },
+        { label: 'Seating', values: data.map((d) => d.variant.seats ?? d.car.seats), best: 'max', fmt: (v) => `${v} seats` },
         { label: 'NCAP rating', values: data.map((d) => d.car.ncap), best: 'max', fmt: (v) => (v ? `${v} star` : 'Not tested') },
       ],
     })
@@ -354,7 +354,7 @@ export default function Compare() {
               })}
             </table>
           </div>
-          <p className="mt-3 text-sm text-fg-secondary">Prices are indicative ex-showroom figures; on-road figures are estimates for {st.name}.</p>
+          <p className="mt-3 text-sm text-fg-secondary">Prices are indicative ex-showroom figures; on-road figures are estimates for {st.name}. A dash means we could not confirm it. “Some variants” means the car offers it, so ask the dealer from which variant.</p>
         </>
       )}
 

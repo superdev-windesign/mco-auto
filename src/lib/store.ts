@@ -1,6 +1,7 @@
 // A tiny reactive store persisted to localStorage. It stands in for a backend in
 // this build: every read/write goes through the functions below, so swapping it
 // for real API calls later only touches this file.
+import { seatsOf, variantsOf } from './calc'
 import { useSyncExternalStore } from 'react'
 import { SEED_CARS, type CarModel, type Fuel } from '../data/cars'
 import { ARTICLES, type Article } from '../data/news'
@@ -118,19 +119,8 @@ function seed(): DB {
       { id: 'l2', type: 'quote', name: 'Sana Sheikh', phone: '97xxxxxx08', city: 'Pune', car: 'hyundai-creta', status: 'contacted', created: '2026-11-25T15:40:00.000Z' },
       { id: 'l3', type: 'loan', name: 'Prakash N.', phone: '99xxxxxx77', city: 'Bengaluru', car: 'mahindra-xuv-3xo', message: 'Loan for ₹8 lakh, 5 years', status: 'new', created: '2026-11-24T09:05:00.000Z' },
     ],
-    reports: [
-      { id: 'r1', car: 'maruti-swift', fuel: 'Petrol', city: 16.2, highway: 22.8, kms: 8400, note: 'Mostly Delhi traffic with AC on.', name: 'Ankit', status: 'approved', created: '2026-11-20T00:00:00.000Z' },
-      { id: 'r2', car: 'tata-nexon-ev', fuel: 'Electric', city: 320, highway: 285, kms: 15200, note: 'Long Range, Eco mode in city.', name: 'Meera', status: 'approved', created: '2026-11-18T00:00:00.000Z' },
-      { id: 'r3', car: 'hyundai-creta', fuel: 'Petrol', city: 11.4, highway: 16.9, kms: 5100, note: 'IVT, Bengaluru traffic.', name: 'Karthik', status: 'pending', created: '2026-11-26T00:00:00.000Z' },
-    ],
-    priceLog: [
-      { id: 'p1', car: 'maruti-e-vitara', from: [0, 0], to: [17.5, 26], date: '2026-11-26', kind: 'LAUNCH' },
-      { id: 'p2', car: 'tata-sierra', from: [0, 0], to: [11.49, 21.29], date: '2026-11-25', kind: 'LAUNCH' },
-      { id: 'p3', car: 'hyundai-venue', from: [7.94, 13.62], to: [7.94, 15.69], date: '2026-11-24', kind: 'FACELIFT' },
-      { id: 'p4', car: 'toyota-innova-hycross', from: [19.77, 30.98], to: [19.94, 31.34], date: '2026-11-22', kind: 'PRICE' },
-      { id: 'p5', car: 'tata-nexon', from: [7.99, 15.99], to: [7.99, 15.8], date: '2026-11-08', kind: 'PRICE' },
-      { id: 'p6', car: 'skoda-octavia-rs', from: [0, 0], to: [44, 46], date: '2026-11-10', kind: 'LAUNCH' },
-    ],
+    reports: [],
+    priceLog: [],
     notices: [],
     recent: [],
     compare: [],
@@ -175,7 +165,14 @@ function load(): DB {
       if (d.v === VERSION) {
         const s = d as Stored
         for (const u of s.users) if (u.id === 'admin') u.email = 'admin@example.com'
-        return { ...s, cars: applyEdits(SEED_CARS, s.cars), news: applyEdits(ARTICLES, s.news) }
+        // Earlier builds shipped made-up owner reports (r1 to r3) and price changes (p1 to p6). Drop them from saved data too.
+        return {
+          ...s,
+          reports: s.reports.filter((r) => !/^r\d$/.test(r.id)),
+          priceLog: s.priceLog.filter((x) => !/^p\d$/.test(x.id)),
+          cars: applyEdits(SEED_CARS, s.cars),
+          news: applyEdits(ARTICLES, s.news),
+        }
       }
     }
   } catch {
@@ -327,14 +324,19 @@ export function matchesQuery(c: CarModel, query: string) {
   const seats = Number(p.get('seats') || 0)
   const trans = p.get('trans')
   const q = (p.get('q') || '').toLowerCase()
-  if (fuel && !fuel.split(',').some((f) => c.fuels.includes(f as Fuel))) return false
   if (body && !body.split(',').includes(c.body)) return false
   if (brand && !brand.split(',').includes(c.brand)) return false
-  if (trans === 'auto' && !c.trans.some((t) => t !== 'Manual')) return false
-  if (trans === 'manual' && !c.trans.includes('Manual')) return false
-  if (min && c.price[1] < min) return false
-  if (max && c.price[0] > max) return false
-  if (seats && c.seats < seats) return false
+  // One real variant has to meet the fuel, gearbox, price and seats together.
+  const fuels = fuel ? fuel.split(',') : null
+  const fits = variantsOf(c).some(
+    (v) =>
+      (!fuels || fuels.includes(v.fuel)) &&
+      (!trans || (trans === 'auto') === (v.trans !== 'Manual')) &&
+      (!min || v.price >= min) &&
+      (!max || v.price <= max) &&
+      (!seats || Math.max(...(v.seats ? [v.seats] : seatsOf(c))) >= seats),
+  )
+  if (!fits) return false
   if (q && !`${c.name} ${c.brand} ${c.body}`.toLowerCase().includes(q)) return false
   return true
 }

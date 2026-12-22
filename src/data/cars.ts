@@ -2,6 +2,8 @@
 // checked against CarDekho's brand price lists on 2026-12-21 (some of those lists were from October 2026).
 // Edit them from the Admin panel; edits are logged as price changes.
 
+import CATALOGUE from './catalogue.json'
+
 export type Fuel = 'Petrol' | 'Diesel' | 'CNG' | 'Electric' | 'Hybrid'
 export type Trans = 'Manual' | 'AMT' | 'CVT' | 'DCT' | 'Automatic'
 export type Body = 'hatchback' | 'sedan' | 'compact-suv' | 'suv' | 'muv' | 'coupe' | 'pickup'
@@ -11,6 +13,28 @@ export interface OwnerMileage {
   city: number
   highway: number
   reports: number
+}
+
+/** Equipment we look up for every car. Anything not listed for a car is "not confirmed", never guessed. */
+export type FeatureKey =
+  | 'sunroof' | 'panoramic_sunroof' | 'adas' | 'camera_360' | 'rear_camera' | 'ventilated_seats' | 'powered_driver_seat'
+  | 'wireless_aa_cp' | 'wireless_charger' | 'auto_climate' | 'rear_ac_vents' | 'push_start' | 'cruise' | 'hud' | 'digital_cluster'
+  | 'connected_car' | 'branded_audio' | 'esc' | 'tpms' | 'isofix' | 'led_headlamps' | 'alloy_wheels' | 'awd_4x4'
+
+/** Where a feature starts: the index in `trims` of the lowest variant that has it. */
+export const NOT_OFFERED = -1
+export const SOME_VARIANTS = 99
+
+export interface VariantRow {
+  name: string
+  fuel: Fuel
+  trans: Trans
+  price: number // ex-showroom Delhi, lakh
+  trim: number // index in `trims`
+  seats?: number // when it differs within the model
+  claimed?: number // kmpl, km/kg or km range of this variant
+  battery?: number // kWh
+  awd?: boolean // set when only some variants drive all four wheels
 }
 
 export interface CarModel {
@@ -25,13 +49,20 @@ export interface CarModel {
   engine: string
   power: string
   torque: string
-  seats: number
-  airbags: number
+  seats: number // the most you can have
+  seatOptions?: number[] // when the model is sold with different layouts
+  airbags: number // on the best-equipped variant
+  airbagsStd?: number // on every variant
   ncap: number // 0 = not tested
   boot: number
   dims: [number, number, number, number] // L, W, H, wheelbase (mm)
   gc: number // ground clearance mm
-  trims: string[]
+  trims: string[] // low to high
+  variants?: VariantRow[]
+  features?: Partial<Record<FeatureKey, number>>
+  screen?: number // biggest touchscreen, inches
+  battery?: number // kWh of the pack that gives the claimed range
+  checked?: string // YYYY-MM of the source prices
   colours: [string, string][]
   launched: string // YYYY-MM
   status: Status
@@ -177,12 +208,33 @@ const seeds: Seed[] = [
   { slug: 'hyundai-ioniq-p', brand: 'hyundai', name: 'Ioniq P', body: 'compact-suv', fuels: ['Electric'], trans: ['Automatic'], price: [9.79, 12.99], mileage: { Electric: 400 }, engine: 'Approx. 40 kWh battery', power: 'TBA', torque: 'TBA', seats: 5, airbags: 0, ncap: 0, boot: 0, dims: [4000, 1790, 1620, 2580], gc: 190, trims: ['Standard'], colours: ['white', 'grey', 'blue'], launched: '2027-01', status: 'upcoming', expected: 'Jan 2027', pros: ['Locally built battery pack expected', 'Small-SUV EV for the masses'], cons: ['Details unconfirmed'], rivals: ['tata-nexon-ev', 'tata-punch-ev'] },
 ]
 
-export const SEED_CARS: CarModel[] = seeds.map((s) => ({
+const older: CarModel[] = seeds.map((s) => ({
   ...s,
-  status: s.status ?? (s.launched >= '2025-10' ? 'new' : 'live'),
+  status: s.status ?? 'live',
   colours: col(...s.colours),
-  warranty: s.warranty ?? (s.fuels.includes('Electric') ? '3 yr / 1,25,000 km; battery 8 yr / 1,60,000 km' : '3 yr / 1,00,000 km standard'),
+  warranty: s.warranty ?? '',
 }))
+
+// The researched catalogue comes first. Our own road estimate, and a figure the research did not find, come from the older list.
+const facts = CATALOGUE as unknown as CarModel[]
+const oldBySlug = new Map(older.map((c) => [c.slug, c]))
+const researched = facts.map((c): CarModel => {
+  const old = oldBySlug.get(c.slug)
+  if (!old) return c
+  return {
+    ...c,
+    owner: old.owner,
+    boot: c.boot || old.boot,
+    gc: c.gc || old.gc,
+    dims: c.dims[0] ? c.dims : old.dims,
+    torque: c.torque || old.torque,
+    power: c.power || old.power,
+    mileage: Object.keys(c.mileage).length ? c.mileage : old.mileage,
+  }
+})
+const known = new Set(facts.map((c) => c.slug))
+
+export const SEED_CARS: CarModel[] = [...researched, ...older.filter((c) => !known.has(c.slug))]
 
 export const BODY_LABEL: Record<Body, string> = {
   hatchback: 'Hatchback',

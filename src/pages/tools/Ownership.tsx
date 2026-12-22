@@ -36,8 +36,8 @@ function defaults(cars: CarModel[], slug: string | null): Opt[] {
   const ev = cars.find((x) => x.slug === 'tata-nexon-ev')
   if (!n || !ev) return [{ id: variants(cars[0])[0].id }]
   return [
-    { id: variants(n).find((v) => v.fuel === 'Petrol' && v.trans === 'Manual')!.id },
-    { id: variants(n).find((v) => v.fuel === 'CNG')?.id ?? variants(n)[1].id },
+    { id: (variants(n).find((v) => v.fuel === 'Petrol' && v.trans === 'Manual') ?? variants(n)[0]).id },
+    { id: variants(n).find((v) => v.fuel === 'CNG')?.id ?? variants(n).slice(-1)[0].id },
     { id: variants(ev)[0].id },
   ]
 }

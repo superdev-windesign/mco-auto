@@ -165,10 +165,20 @@ const KIND: Record<PriceChange['kind'], [string, ChipColor]> = {
   FACELIFT: ['Facelift', 'purple'],
   DISCONTINUED: ['Discontinued', 'gray'],
 }
+/** A full date, or just the month when that is all the maker gave. */
+const day = (d: string) => (d.length > 7 ? fmtDate(d) : monthLabel(d))
+
 export function PriceChanges() {
   useTitle('Car price changes')
-  const log = useDB((d) => d.priceLog)
+  const changes = useDB((d) => d.priceLog)
   const cars = useCars()
+  // Launches come from the catalogue itself; price changes are logged when a price is edited.
+  const log = useMemo<PriceChange[]>(() => {
+    const logged = new Set(changes.filter((x) => x.kind === 'LAUNCH').map((x) => x.car))
+    const since = `${new Date().getFullYear() - 1}-01`
+    const launches = cars.filter((c) => c.status !== 'upcoming' && c.launched >= since && !logged.has(c.slug))
+    return [...changes, ...launches.map((c) => ({ id: `launch-${c.slug}`, car: c.slug, from: [0, 0] as [number, number], to: c.price, date: c.launched, kind: 'LAUNCH' as const }))]
+  }, [changes, cars])
   const [kind, setKind] = useState<PriceChange['kind'] | ''>('')
   const [brand, setBrand] = useState('')
   const list = useMemo(
@@ -180,7 +190,7 @@ export function PriceChanges() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['News', '/news'], ['Price changes']]} />
       <h1 className="text-3xl font-semibold sm:text-4xl">Price changes</h1>
-      <p className="mt-2 text-fg-secondary">Every launch, price hike, price cut and discontinuation we track, newest first. Shortlist a car to get an alert when its price drops.</p>
+      <p className="mt-2 text-fg-secondary">New launches with today's prices, and every price change we log from now on. Shortlist a car to get an alert when its price drops.</p>
       <div className="mt-4 flex flex-wrap items-center gap-2">
         {(['', 'PRICE', 'LAUNCH', 'FACELIFT', 'DISCONTINUED'] as const).map((k) => (
           <Pill key={k} on={kind === k} onClick={() => setKind(k)}>{k ? k[0] + k.slice(1).toLowerCase() : 'All'}</Pill>
@@ -223,14 +233,14 @@ export function PriceChanges() {
                           <CarPic car={c} className="h-12 w-[76px] shrink-0 max-sm:h-10 max-sm:w-16" sizes="80px" />
                           <span>
                             {brandBySlug(c.brand)?.name} {c.name}
-                            <span className="mt-0.5 block text-xs font-normal text-fg-secondary sm:hidden">{fmtDate(p.date)}</span>
+                            <span className="mt-0.5 block text-xs font-normal text-fg-secondary sm:hidden">{day(p.date)}</span>
                           </span>
                         </Link>
                       ) : (
                         p.car
                       )}
                     </td>
-                    <td className="whitespace-nowrap max-sm:hidden">{fmtDate(p.date)}</td>
+                    <td className="whitespace-nowrap max-sm:hidden">{day(p.date)}</td>
                     <td className="max-sm:hidden">
                       <span className="flex flex-wrap items-center gap-1.5">{chips}</span>
                     </td>

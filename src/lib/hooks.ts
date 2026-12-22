@@ -3,15 +3,7 @@ import { useDB } from './store'
 import { variantsOf, type Variant } from './calc'
 import type { CarModel } from '../data/cars'
 
-const vCache = new WeakMap<CarModel, Variant[]>()
-export function variants(m: CarModel) {
-  let v = vCache.get(m)
-  if (!v) {
-    v = variantsOf(m)
-    vCache.set(m, v)
-  }
-  return v
-}
+export const variants = variantsOf
 
 export const useCars = () => useDB((d) => d.cars)
 export const useStateCode = () => useDB((d) => d.stateCode)

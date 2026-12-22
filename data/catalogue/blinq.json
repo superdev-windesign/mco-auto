@@ -1,0 +1,175 @@
+[
+ {
+  "slug": "blinq-ryde",
+  "brand": "blinq",
+  "brand_name": "Blinq",
+  "name": "Ryde",
+  "status": "unsure",
+  "launched": "2026-03",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   4.5,
+   5.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 250
+  },
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Family",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 4.5,
+    "seats": 5
+   },
+   {
+    "name": "Fleets",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 5.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Sober Green",
+   "Amber-Orange",
+   "Mocha Dust",
+   "Rosso",
+   "Gunmetal",
+   "Metallic Yellow",
+   "Alpine",
+   "Blur Black",
+   "Mehendi",
+   "Lunar Silver"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/blinq/ryde",
+   "https://news24online.com/auto/250-km-range-full-charge-in-5-minutes-and-price-from-rs-4-50-lakh-this-is-the-most-affordable-electric-car-in-india/920024/"
+  ],
+  "unsure_reason": "Gurugram startup EV with battery swapping, reported launched 3 Mar 2026; specs on CarDekho are sparse, no official site or delivery report checked, and one of the two versions is a fleet version."
+ }
+]

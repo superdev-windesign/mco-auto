@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Accordion, AccordionItem, ArrowRightIcon, Button, CalculatorIcon, CheckIcon, Chip, IconButton, LinkIcon, MinusIcon, PlusIcon, ProgressBar } from '@agenticuix/react'
 import { brandBySlug } from '../data/brands'
-import { BODY_LABEL, FUEL_UNIT, type CarModel, type Fuel } from '../data/cars'
+import { BODY_LABEL, FUEL_UNIT, type CarModel, type Fuel, NOT_OFFERED } from '../data/cars'
 import { stateByCode } from '../data/states'
 import Gallery from '../components/Gallery'
 import { colourImages, imagesFor, smallSrc } from '../components/CarPic'
@@ -11,7 +11,7 @@ import CityLinks from '../components/CityLinks'
 import { Pill, SelectBox, TextBox, Tick } from '../components/form'
 import { BrandLogo, Breadcrumb, CarCard, Check, Faq, NcapChip, StateSelect, StatusBadge, TableCard, WishButton } from '../components/ui'
 import { EmiCalc, LeadModal, OnRoadTable, waLink } from '../components/widgets'
-import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant } from '../lib/calc'
+import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant, seatLabel, seatsOf } from '../lib/calc'
 import { fmtDate, inr, lakh, priceRange } from '../lib/format'
 import { variants, useCar, useCars, useTitle } from '../lib/hooks'
 import { mcoScore, safetyScore, spaceScore, effScore } from '../lib/score'
@@ -207,11 +207,10 @@ export default function CarDetail() {
     n.set('v', id)
     setSp(n, { replace: true })
   }
-  const features = v ? featureList(car, v) : []
-  const prevFeatures = (x: Variant, i: number, arr: Variant[]) => {
-    if (i === 0) return featureList(car, x).slice(0, 4)
-    const before = new Set(featureList(car, arr[i - 1]))
-    return featureList(car, x).filter((f) => !before.has(f)).slice(0, 4)
+  /** What this variant has that the trim below it does not. */
+  const adds = (x: Variant) => {
+    const below = x.trim > 0 ? new Set(featureList(car, { ...x, trim: x.trim - 1 })) : null
+    return featureList(car, x).filter((f) => !below?.has(f)).slice(0, 4)
   }
   const fuelSummary = car.fuels.map((f) => `${f}${car.mileage[f] ? ` (${claimed(car, f)})` : ''}`).join(', ')
 
@@ -258,7 +257,7 @@ export default function CarDetail() {
               <Chip variant="compact" color="gray">{BODY_LABEL[car.body]}</Chip>
               <Chip variant="compact" color="gray">{car.fuels.join(', ')}</Chip>
               <Chip variant="compact" color="gray">{car.trans.join(', ')}</Chip>
-              <Chip variant="compact" color="gray">{car.seats} seats</Chip>
+              <Chip variant="compact" color="gray">{seatLabel(car)}</Chip>
             </div>
             {upcoming && (
               <p className="mt-4 rounded-tile border border-line bg-surface p-4 text-sm text-fg">
@@ -365,12 +364,12 @@ export default function CarDetail() {
                           </tr>
                         </thead>
                         <tbody>
-                          {list.map((x, i) => (
+                          {list.map((x) => (
                             <tr key={x.id} className={x.id === v?.id ? 'is-on' : ''}>
                               <td>
                                 <button type="button" className="text-start font-semibold transition-colors duration-200 hover:text-accent-700" onClick={() => { selectVariant(x.id); go('price') }}>{x.name}</button>
                               </td>
-                              <td className="text-sm !text-fg-secondary max-md:hidden">{prevFeatures(x, i, list).join(', ') || 'Same features, other gearbox or fuel'}</td>
+                              <td className="text-sm !text-fg-secondary max-md:hidden">{adds(x).join(', ') || '—'}</td>
                               <td className="num max-sm:hidden">{lakh(x.price)}</td>
                               <td className="num font-semibold">
                                 {lakh(onRoad(x.price, x.fuel, code).total / 100000)}
@@ -425,6 +424,7 @@ export default function CarDetail() {
                 ))}
               </Accordion>
             </div>
+            {!upcoming && <p className="mt-3 text-sm text-fg-secondary">A dash means we could not confirm it. “Some variants” means the car offers it, so ask the dealer from which variant.</p>}
           </section>
 
           {/* Colours */}
@@ -461,7 +461,7 @@ export default function CarDetail() {
             <h2 className="h-sec">{upcoming ? 'What we know so far' : 'Our verdict'}</h2>
             <div className="card mt-5 p-5 sm:p-6">
               <p className="text-lg leading-relaxed">
-                The {b.name} {car.name} is a {car.seats}-seat {BODY_LABEL[car.body].replace(/^[A-Z](?=[a-z])/, (x) => x.toLowerCase())} {upcoming ? 'expected at about' : 'priced'} {priceRange(car.price)} ex-showroom, offered with {fuelSummary}.
+                The {b.name} {car.name} is a {seatsOf(car).join(' or ')}-seat {BODY_LABEL[car.body].replace(/^[A-Z](?=[a-z])/, (x) => x.toLowerCase())} {upcoming ? 'expected at about' : 'priced'} {priceRange(car.price)} ex-showroom, offered with {fuelSummary}.
                 {car.ncap ? ` It carries a ${car.ncap}-star crash-test rating.` : upcoming ? '' : ' It has not been crash-tested in its current form.'}
                 {rivals.length ? ` Its main rivals are the ${rivals.slice(0, 3).map((r) => r.name).join(', ')}.` : ''}
               </p>
@@ -533,7 +533,7 @@ export default function CarDetail() {
                   ...(car.mileage[car.fuels[0]] ? [[`What is the mileage of the ${car.name}?`, `Claimed: ${fuelSummary}. These are lab figures, so expect less on real roads.`] as [string, string]] : []),
                   [`Which fuel and gearbox options does the ${car.name} get?`, `Fuel: ${car.fuels.join(', ')}. Transmission: ${car.trans.join(', ')}.`],
                   [`What are the ${car.name}'s rivals?`, rivals.length ? `The ${rivals.map((r) => `${brandBySlug(r.brand)?.name} ${r.name}`).join(', ')}.` : 'It has few direct rivals in India.'],
-                  ...(upcoming ? [[`When will the ${car.name} launch in India?`, `We expect it around ${car.expected}. The date can change until ${b.name} confirms it.`] as [string, string]] : [[`How safe is the ${car.name}?`, `${car.ncap ? `${car.ncap}-star NCAP rating, ` : 'Not yet crash-tested, '}with up to ${car.airbags} airbags${features.includes('Level-2 ADAS') ? ' and Level-2 ADAS on top variants' : ''}.`] as [string, string]]),
+                  ...(upcoming ? [[`When will the ${car.name} launch in India?`, `We expect it around ${car.expected}. The date can change until ${b.name} confirms it.`] as [string, string]] : [[`How safe is the ${car.name}?`, `${car.ncap ? `${car.ncap}-star NCAP rating, ` : 'Not yet crash-tested, '}with up to ${car.airbags} airbags${car.features?.adas !== undefined && car.features.adas !== NOT_OFFERED ? ' and ADAS on some variants' : ''}.`] as [string, string]]),
                 ]}
               />
             </div>

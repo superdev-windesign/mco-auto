@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react'
+import { seatLabel } from '../lib/calc'
 import { Link } from 'react-router-dom'
 import {
   Accordion,
@@ -154,7 +155,7 @@ export function CarCard({ car }: { car: CarModel }) {
         <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-2 border-t border-line pt-3">
           <Fact icon={FuelIcon} title={car.fuels.join(', ')}>{car.fuels.join(', ')}</Fact>
           <Fact icon={GaugeUpIcon}>{upcoming ? gears : mil ? `${mil} ${FUEL_UNIT[f]}` : gears}</Fact>
-          <Fact icon={SeatIcon}>{car.seats} seats</Fact>
+          <Fact icon={SeatIcon}>{seatLabel(car)}</Fact>
           <Fact icon={ShieldCheckIcon}>{car.airbags ? `${car.airbags} airbags` : 'Airbags TBA'}</Fact>
         </div>
         <div className="mt-3 flex items-center justify-between gap-2">

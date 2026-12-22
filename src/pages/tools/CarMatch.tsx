@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { seatsOf, type Variant } from '../../lib/calc'
 import { Link } from 'react-router-dom'
 import { brandBySlug } from '../../data/brands'
 import { BODY_LABEL, type CarModel, type Fuel } from '../../data/cars'
@@ -36,6 +37,13 @@ const PRIORITIES: [Priority, string, IconType, Hue][] = [
 
 const RESALE_BRANDS = ['maruti-suzuki', 'toyota', 'hyundai', 'mahindra', 'honda', 'tata']
 const power = (c: CarModel) => Math.max(...(c.power.match(/\d+/g) ?? ['80']).map(Number).filter((n) => n < 1200))
+
+/** Whether one real variant meets the seats, fuel, gearbox and budget together. */
+const suits = (c: CarModel, v: Variant, a: Answers, budget: number) =>
+  v.price <= budget &&
+  Math.max(...(v.seats ? [v.seats] : seatsOf(c))) >= Math.min(a.people, 7) &&
+  (a.fuel === 'any' || v.fuel === a.fuel) &&
+  (a.gearbox === 'any' || (a.gearbox === 'auto') === (v.trans !== 'Manual'))
 
 function score(c: CarModel, a: Answers) {
   const reasons: [number, string][] = []
@@ -111,12 +119,7 @@ export default function CarMatch() {
     if (!done) return []
     const pool = cars.filter((c) => {
       if (c.status === 'upcoming') return false
-      if (c.price[0] > a.budget * 1.03) return false
-      if (c.seats < Math.min(a.people, 7)) return false
-      if (a.fuel !== 'any' && !c.fuels.includes(a.fuel)) return false
-      if (a.gearbox === 'auto' && !c.trans.some((t) => t !== 'Manual')) return false
-      if (a.gearbox === 'manual' && !c.trans.includes('Manual')) return false
-      return true
+      return variants(c).some((v) => suits(c, v, a, a.budget * 1.03))
     })
     const scored = pool.map((c) => ({ c, ...score(c, a) })).sort((x, y) => y.s - x.s)
     const top = scored[0]?.s ?? 1
@@ -240,7 +243,7 @@ export default function CarMatch() {
                 <h2 className="mt-6 text-2xl font-semibold">Your top {results.length} matches</h2>
                 <ol className="mt-4 grid gap-4">
                   {results.map(({ c, reasons, pct }, i) => {
-                    const v = variants(c).filter((x) => x.price <= a.budget && (a.fuel === 'any' || x.fuel === a.fuel) && (a.gearbox !== 'auto' || x.trans !== 'Manual')).pop()
+                    const v = variants(c).filter((x) => suits(c, x, a, a.budget)).pop()
                     return (
                       <li key={c.slug} className={`card overflow-hidden ${i === 0 ? '!border-accent-600' : ''}`}>
                         <div className="grid gap-4 p-4 sm:grid-cols-[260px_minmax(0,1fr)] sm:p-5">

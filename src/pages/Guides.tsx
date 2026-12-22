@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { seatLabel } from '../lib/calc'
 import { Link, useParams } from 'react-router-dom'
 import { brandBySlug } from '../data/brands'
 import { ARTICLE_GUIDES, BEST_LISTS, PDI, sortList } from '../data/guides'
@@ -161,7 +162,7 @@ export function GuidePage() {
                 <CarPic car={c} className="aspect-[16/10] w-full" sizes="220px" />
                 <div className="min-w-0">
                   <p className="text-lg font-semibold transition-colors duration-200 group-hover:text-accent-700">{brandBySlug(c.brand)?.name} {c.name}</p>
-                  <p className="mt-0.5 text-sm text-fg-secondary">{BODY_LABEL[c.body]}, {c.fuels.join(', ')}, {c.seats} seats</p>
+                  <p className="mt-0.5 text-sm text-fg-secondary">{BODY_LABEL[c.body]}, {c.fuels.join(', ')}, {seatLabel(c)}</p>
                   <div className="mt-2 flex flex-wrap items-center gap-1.5">
                     {c.ncap > 0 && <Chip variant="compact" color="lime">{c.ncap}-star NCAP</Chip>}
                     <Chip variant="compact" color="gray" className="!h-auto max-w-full !whitespace-normal py-px text-start">{list.metric ? list.metric(c) : c.pros[0]}</Chip>
