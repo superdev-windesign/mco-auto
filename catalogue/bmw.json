@@ -1,0 +1,4788 @@
+[
+ {
+  "slug": "bmw-m5",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "M5",
+  "status": "live",
+  "launched": "2024-11",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   211.5,
+   211.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Hybrid": 49.75
+  },
+  "engine": "4395 cc, 8-cyl",
+  "power": "717 bhp",
+  "torque": "1000 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4983,
+   1903,
+   1469,
+   null
+  ],
+  "gc": 115,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 211.5,
+    "seats": 5,
+    "mileage": 49.75
+   }
+  ],
+  "colours": [
+   "Sophisto Grey Brilliant Effect Metallic",
+   "Fire Red Metallic",
+   "Individual Frozen Deep Grey Metallic",
+   "Individual Storm Bay Metallic",
+   "M Isle Of Man Green Metallic",
+   "M Carbon Black Metallic",
+   "M Brooklyn Grey Metallic",
+   "Alpine White Solid",
+   "M Marina Bay Blue Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-m4-competition",
+   "bmw-7-series",
+   "bmw-i7",
+   "bmw-x6",
+   "bmw-xm"
+  ],
+  "pros": [
+   "Serious performance, up to 717 bhp",
+   "Strong hybrid with a claimed 49.75 kmpl",
+   "Ventilated seats and a head-up display on offer"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice",
+   "Low 115 mm ground clearance needs care over speed breakers"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/m5",
+   "https://www.cardekho.com/overview/BMW_M5/BMW_M5_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-m2",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "M2",
+  "status": "live",
+  "launched": "2023-05",
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   106.5,
+   166.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": {
+   "Petrol": 10.19
+  },
+  "engine": "2993 cc, 6-cyl",
+  "power": "473-523 bhp",
+  "torque": "600-650 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": 390,
+  "dims": [
+   4461,
+   1854,
+   1410,
+   2693
+  ],
+  "gc": 119,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Coupe"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Coupe",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 106.5,
+    "seats": 4,
+    "mileage": 10.19
+   },
+   {
+    "name": "Coupe Manual",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 106.5,
+    "seats": 4,
+    "mileage": 10.19
+   },
+   {
+    "name": "CS",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 166.0,
+    "seats": 4,
+    "mileage": 10.19
+   }
+  ],
+  "colours": [
+   "Brooklyn Grey Metallic",
+   "Skyscraper Grey Metallic",
+   "Fire Red Metallic",
+   "M Sao Paulo Yellow Solid",
+   "M Zandvoort Blue Solid",
+   "Portimao Blue Metallic",
+   "Alpine White Solid",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "bmw-x5",
+   "volvo-xc90",
+   "audi-q8",
+   "audi-sq8"
+  ],
+  "pros": [
+   "Serious performance, up to 523 bhp",
+   "ADAS driver aids and a 360-degree camera",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Low 119 mm ground clearance needs care over speed breakers",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/m2",
+   "https://www.cardekho.com/overview/BMW_M2/BMW_M2_Coupe.htm",
+   "https://www.cardekho.com/overview/BMW_M2/BMW_M2_Coupe_Manual.htm",
+   "https://www.cardekho.com/overview/BMW_M2/BMW_M2_CS.htm"
+  ]
+ },
+ {
+  "slug": "bmw-x1",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "X1",
+  "status": "live",
+  "launched": "2023-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   52.9,
+   52.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 16.35
+  },
+  "engine": "1499 cc, 3-cyl",
+  "power": "134.1 bhp",
+  "torque": "230 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.7,
+  "ncap": null,
+  "boot": 500,
+  "dims": [
+   4447,
+   1821,
+   1598,
+   2670
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "sDrive18i M Sport",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 52.9,
+    "seats": 5,
+    "mileage": 16.35
+   }
+  ],
+  "colours": [
+   "Space Silver Metallic",
+   "Cape York Green Metallic",
+   "M Portimao Blau Metallic",
+   "Alpine White Solid",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "audi-q3",
+   "bmw-x1-lwb",
+   "mini-countryman-jcw",
+   "toyota-fortuner-legender",
+   "mercedes-benz-gla"
+  ],
+  "pros": [
+   "Big 500-litre boot",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Three-cylinder engine in a luxury car"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/x1",
+   "https://www.cardekho.com/overview/BMW_X1/BMW_X1_sDrive18i_M_Sport.htm"
+  ]
+ },
+ {
+  "slug": "bmw-x7",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "X7",
+  "status": "live",
+  "launched": "2023-06",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   125.81,
+   138.6
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6
+  ],
+  "mileage": {
+   "Petrol": 11.29,
+   "Diesel": 14.31
+  },
+  "engine": "2998 cc, 6-cyl / 2993 cc, 6-cyl",
+  "power": "335.2-375.5 bhp",
+  "torque": "520-700 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5181,
+   2000,
+   1835,
+   3105
+  ],
+  "gc": 220,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "xDrive40d Design Pure Excellence"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive40i M Sport Signature",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 125.81,
+    "seats": 6,
+    "mileage": 11.29
+   },
+   {
+    "name": "xDrive40d Design Pure Excellence",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 132.2,
+    "seats": 6,
+    "mileage": 14.31
+   },
+   {
+    "name": "xDrive40i M Sport",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 134.9,
+    "seats": 6,
+    "mileage": 11.29
+   },
+   {
+    "name": "xDrive40d M Sport",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 138.6,
+    "seats": 6,
+    "mileage": 14.31
+   }
+  ],
+  "colours": [
+   "Mineral White Metallic",
+   "Tanzanite Blue Metallic",
+   "M Carbon Black Metallic",
+   "Dravit Grey Metallic",
+   "Sparkling Copper Grey Metallic",
+   "Dravite Grey Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "land-rover-defender",
+   "mercedes-benz-gls",
+   "porsche-macan",
+   "land-rover-range-rover-sport",
+   "audi-q8"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "Up to 9 airbags",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/x7",
+   "https://www.cardekho.com/overview/BMW_X7/BMW_X7_xDrive40i_M_Sport_Signature.htm",
+   "https://www.cardekho.com/overview/BMW_X7/BMW_X7_xDrive40d_Design_Pure_Excellence.htm",
+   "https://www.cardekho.com/overview/BMW_X7/BMW_X7_xDrive40i_M_Sport.htm",
+   "https://www.cardekho.com/overview/BMW_X7/BMW_X7_xDrive40d_M_Sport.htm"
+  ]
+ },
+ {
+  "slug": "bmw-m4-competition",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "M4 Competition",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   162.9,
+   162.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": {
+   "Petrol": 9.7
+  },
+  "engine": "2993 cc, 6-cyl",
+  "power": "503 bhp",
+  "torque": "650 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": 440,
+  "dims": [
+   4794,
+   1887,
+   1393,
+   2857
+  ],
+  "gc": 120,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 162.9,
+    "seats": 4,
+    "mileage": 9.7
+   }
+  ],
+  "colours": [
+   "Skyscraper Grey Metallic",
+   "M Toronto Red Metallic",
+   "Tanzanite Blue Metallic",
+   "M Portimao Blau Metallic",
+   "M Sao Paulo Yellow Solid",
+   "M Isle Of Man Green Metallic",
+   "M Brooklyn Grey Metallic",
+   "Dravit Grey Metallic",
+   "Aventurine Red Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-m5",
+   "bmw-m4-cs",
+   "land-rover-range-rover-sport",
+   "bmw-7-series",
+   "mercedes-benz-gls"
+  ],
+  "pros": [
+   "Serious performance, up to 503 bhp",
+   "Ventilated seats and a head-up display on offer"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Low 120 mm ground clearance needs care over speed breakers",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/m4-competition",
+   "https://www.cardekho.com/overview/BMW_M4_Competition/BMW_M4_Competition_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-x5",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "X5",
+  "status": "live",
+  "launched": "2023-07",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   96.9,
+   113.4
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 12,
+   "Diesel": 12
+  },
+  "engine": "2998 cc, 6-cyl / 2993 cc, 6-cyl",
+  "power": "281.7-375.5 bhp",
+  "torque": "520-650 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 645,
+  "dims": [
+   4922,
+   2004,
+   1745,
+   2975
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "xDrive40i xLine"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "xDrive40i M Sport"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive40i xLine",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 96.9,
+    "seats": 5,
+    "mileage": 12.0
+   },
+   {
+    "name": "xDrive30d xLine",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 98.9,
+    "seats": 5,
+    "mileage": 12.0
+   },
+   {
+    "name": "xDrive40i M Sport",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 111.4,
+    "seats": 5,
+    "mileage": 12.0
+   },
+   {
+    "name": "xDrive30d M Sport",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 113.4,
+    "seats": 5,
+    "mileage": 12.0
+   }
+  ],
+  "colours": [
+   "Skyscraper Grey Metallic",
+   "Individual Tanzanite Blue",
+   "Mineral White Metallic",
+   "M Carbon Black Metallic",
+   "M Brooklyn Grey Metallic",
+   "Black Sapphire Metallic",
+   "Blue Ridge Mountain Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "audi-q7",
+   "mercedes-benz-glc",
+   "mercedes-benz-gle",
+   "land-rover-defender",
+   "bmw-x3"
+  ],
+  "pros": [
+   "Big 645-litre boot",
+   "Premium branded sound system",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "No ADAS driver aids",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/x5",
+   "https://www.cardekho.com/overview/BMW_X5/BMW_X5_xDrive40i_xLine.htm",
+   "https://www.cardekho.com/overview/BMW_X5/BMW_X5_xDrive30d_xLine.htm",
+   "https://www.cardekho.com/overview/BMW_X5/BMW_X5_xDrive40i_M_Sport.htm",
+   "https://www.cardekho.com/overview/BMW_X5/BMW_X5_xDrive30d_M_Sport.htm"
+  ]
+ },
+ {
+  "slug": "bmw-m340i",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "M340i",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   77.8,
+   77.8
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 13.02
+  },
+  "engine": "2998 cc, 6-cyl",
+  "power": "368.8 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": 480,
+  "dims": [
+   4709,
+   1827,
+   1442,
+   null
+  ],
+  "gc": 130,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "M340i xDrive",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 77.8,
+    "seats": 5,
+    "mileage": 13.02
+   }
+  ],
+  "colours": [
+   "Fire Red Metallic",
+   "Mineral White Metallic",
+   "Tanzanite Blue Metallic",
+   "Dravit Grey Metallic",
+   "Arctic Race Blue Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-5-series",
+   "mercedes-benz-e-class",
+   "audi-a6",
+   "mercedes-benz-c-class",
+   "bmw-i4"
+  ],
+  "pros": [
+   "Premium branded sound system",
+   "Large 14.9-inch touchscreen"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/3-series",
+   "https://www.cardekho.com/overview/BMW_3_Series/BMW_3_Series_M340i_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-z4",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "Z4",
+  "status": "unsure",
+  "unsure_reason": "BMW is ending Z4 production globally. CarDekho and Autocar India (May 2026) still list it; the BMW India site did not load, so it could not be checked.",
+  "launched": "2023-05",
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   90.5,
+   95.2
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   2
+  ],
+  "mileage": null,
+  "engine": "2998 cc, 6-cyl",
+  "power": "335 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 4,
+  "airbags_max": 4,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": 281,
+  "dims": [
+   4324,
+   1864,
+   1304,
+   2740
+  ],
+  "gc": 114,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "M40i",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 90.5,
+    "seats": 2
+   },
+   {
+    "name": "M40i Pure Impulse AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 91.7,
+    "seats": 2
+   },
+   {
+    "name": "M40i Pure Impulse",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 95.2,
+    "seats": 2
+   }
+  ],
+  "colours": [
+   "Skyscraper Grey Metallic",
+   "Alpine White",
+   "M Portimao Blau Metallic",
+   "Portimao Blue Metallic",
+   "San Francisco Red Metallic",
+   "Thundernight Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mg-motor-mg-cyberster",
+   "mercedes-benz-e-class",
+   "audi-q7",
+   "bmw-x3",
+   "bmw-x5"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Small 281-litre boot",
+   "Low 114 mm ground clearance needs care over speed breakers",
+   "Seats only 2"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/z4",
+   "https://www.cardekho.com/overview/BMW_Z4/BMW_Z4_M40i.htm",
+   "https://www.cardekho.com/overview/BMW_Z4/BMW_Z4_M40i_Pure_Impulse_AT.htm",
+   "https://www.cardekho.com/overview/BMW_Z4/BMW_Z4_M40i_Pure_Impulse.htm"
+  ]
+ },
+ {
+  "slug": "bmw-x3",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "X3",
+  "status": "live",
+  "launched": "2025-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   69.9,
+   78.2
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 14.61,
+   "Diesel": 17.86
+  },
+  "engine": "1998 cc, 4-cyl / 1995 cc, 4-cyl",
+  "power": "187-255 bhp",
+  "torque": "310-400 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4755,
+   null,
+   null,
+   null
+  ],
+  "gc": 204,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "xDrive 30 M Sport Pro"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "xDrive 30 M Sport Pro"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive 20 M Sport",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 69.9,
+    "seats": 5,
+    "mileage": 13.38
+   },
+   {
+    "name": "xDrive 30 M Sport Pro",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 76.9,
+    "seats": 5,
+    "mileage": 14.61
+   },
+   {
+    "name": "xDrive 20d M Sport",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 78.2,
+    "seats": 5,
+    "mileage": 17.86
+   }
+  ],
+  "colours": [
+   "Tanzanite Blue Metallic",
+   "M Brooklyn Grey Metallic",
+   "Alpine White Solid",
+   "Dune Grey Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "audi-q5",
+   "land-rover-range-rover-velar",
+   "mercedes-benz-glc",
+   "volvo-xc60",
+   "land-rover-range-rover-evoque"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera",
+   "Large 14.9-inch touchscreen"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/x3",
+   "https://www.cardekho.com/overview/BMW_X3/BMW_X3_xDrive_20_M_Sport.htm",
+   "https://www.cardekho.com/overview/BMW_X3/BMW_X3_xDrive_30_M_Sport_Pro.htm",
+   "https://www.cardekho.com/overview/BMW_X3/BMW_X3_xDrive_20d_M_Sport.htm"
+  ]
+ },
+ {
+  "slug": "bmw-5-series",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "5 Series",
+  "status": "live",
+  "launched": "2024-07",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   77.0,
+   77.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 15.7
+  },
+  "engine": "1998 cc, 4-cyl",
+  "power": "255 bhp",
+  "torque": "400 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 500,
+  "dims": [
+   5165,
+   2156,
+   1518,
+   3105
+  ],
+  "gc": 158,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "530Li",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 77.0,
+    "seats": 5,
+    "mileage": 15.7
+   }
+  ],
+  "colours": [
+   "Mineral White Metallic",
+   "Oxide Grey Metallic",
+   "M Carbon Black Metallic",
+   "Phytonic Blue Metallic",
+   "Sparkling Copper Grey Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-e-class",
+   "audi-a6",
+   "bmw-m340i",
+   "mg-motor-mg-cyberster",
+   "audi-q7"
+  ],
+  "pros": [
+   "Big 500-litre boot",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/5-series",
+   "https://www.cardekho.com/overview/BMW_5_Series/BMW_5_Series_530Li.htm"
+  ]
+ },
+ {
+  "slug": "bmw-7-series",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "7 Series",
+  "status": "live",
+  "launched": "2026-09",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   195.0,
+   195.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "2998 cc, 6-cyl",
+  "power": "394 bhp",
+  "torque": "540 Nm",
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": 17.9,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "740",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 195.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Mineral White Metallic",
+   "Oxide Grey Metallic",
+   "M Carbon Black Metallic",
+   "Individual Tanzanite Blue Metallic",
+   "VANCOUVER GREEN"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-s-class",
+   "bmw-i7",
+   "bmw-m5",
+   "bmw-m4-competition",
+   "bmw-x6"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "Large 17.9-inch touchscreen"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/7-series",
+   "https://www.cardekho.com/overview/BMW_7_Series/BMW_7_Series_740.htm"
+  ]
+ },
+ {
+  "slug": "bmw-m440i",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "M440i",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   110.65,
+   110.65
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "2998 cc, 6-cyl",
+  "power": "369 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": 385,
+  "dims": [
+   4770,
+   1852,
+   1394,
+   2851
+  ],
+  "gc": 126,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive Convertible",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 110.65,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Brooklyn Grey",
+   "Arctic Race Blue",
+   "Mineral White",
+   "Portimao Blue",
+   "Cape York Green",
+   "Black Sapphire",
+   "Fire Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "audi-q8",
+   "bmw-x5",
+   "volvo-xc90",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Premium branded sound system",
+   "Large 14.9-inch touchscreen"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Low 126 mm ground clearance needs care over speed breakers",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/m440i",
+   "https://www.cardekho.com/overview/BMW_M440i/BMW_M440i_xDrive_Convertible.htm"
+  ]
+ },
+ {
+  "slug": "bmw-i7",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "i7",
+  "status": "live",
+  "launched": "2026-09",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   195.0,
+   265.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 728
+  },
+  "engine": "112.5 kWh battery",
+  "power": "449-671 bhp",
+  "torque": "660-1100 Nm",
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": 17.9,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "50 xDrive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 195.0,
+    "seats": 5,
+    "battery": 112.5,
+    "range": 728
+   },
+   {
+    "name": "M70 xDrive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 265.0,
+    "seats": 5,
+    "battery": 112.5,
+    "range": 686
+   }
+  ],
+  "colours": [
+   "Mineral White Metallic",
+   "Oxide Grey Metallic",
+   "Vancouver Green Metallic Sapphire Black Metallic",
+   "Dravit Grey Metallic",
+   "Dravit Grey With Oxide Grey Metallic",
+   "Aventurine Red Metallic",
+   "Vancouver Green Metallic",
+   "Frozen Tanzanite Blue Metallic With Dual Tone",
+   "Black Sapphire Metallic",
+   "Oxide Grey Metallic With Sapphire Black Metallic",
+   "Sapphire Black Metallic With Oxide Grey Metallic",
+   "Aventurine Red Metallic Sapphire Black Metallic",
+   "Tanzanite Blue Metallic",
+   "Frozen Tanzanite Blue Metallic",
+   "Frozen Deep Grey Metallic",
+   "M Carbon Black Metallic",
+   "M Brooklyn Grey Metallic",
+   "Dravit Grey Metallic With Sapphire Black Metallic",
+   "Tanzanite Blue Metallic Sapphire Black Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-7-series",
+   "denza-z9-gt",
+   "maserati-grecale-electric",
+   "porsche-cayenne-electric",
+   "porsche-taycan"
+  ],
+  "pros": [
+   "Claimed range of up to 728 km",
+   "Serious performance, up to 671 bhp",
+   "Ventilated seats and a head-up display on offer"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/i7",
+   "https://www.cardekho.com/overview/BMW_i7/BMW_i7_50_xDrive.htm",
+   "https://www.cardekho.com/overview/BMW_i7/BMW_i7_M70_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-x6",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "X6",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   177.9,
+   177.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 8.06
+  },
+  "engine": "4395 cc, 8-cyl",
+  "power": "523 bhp",
+  "torque": "750 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "M60i xDrive",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 177.9,
+    "seats": 5,
+    "mileage": 8.06
+   }
+  ],
+  "colours": [
+   "Mineral White Metallic",
+   "M Isle Of Man Green Metallic",
+   "M Brooklyn Grey Metallic",
+   "Manhattan Metallic",
+   "Aventurine Red Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 523 bhp",
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Thirsty: about 8.06 kmpl claimed"
+  ],
+  "sources": [
+   "https://www.cardekho.com/carmodels/BMW/BMW_X6",
+   "https://www.cardekho.com/overview/BMW_X6/BMW_X6_M60i_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-ix1",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "iX1 LWB",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   54.7,
+   54.7
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 531
+  },
+  "engine": "66.4 kWh battery",
+  "power": "204 bhp",
+  "torque": "250 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 10.7,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4616,
+   1845,
+   1612,
+   2800
+  ],
+  "gc": 170,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "LWB",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 54.7,
+    "seats": 5,
+    "battery": 66.4,
+    "range": 531
+   }
+  ],
+  "colours": [
+   "Skyscraper Grey Metallic",
+   "Mineral White Metallic",
+   "Carbon Black Metallic",
+   "Portimao Blue Metallic",
+   "Sparkling Copper Grey Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "kia-ev6",
+   "tesla-model-y",
+   "bmw-x1",
+   "audi-q5",
+   "volvo-ex30"
+  ],
+  "pros": [
+   "Claimed range of up to 531 km",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/ix1",
+   "https://www.cardekho.com/overview/BMW_iX1/BMW_iX1_LWB.htm"
+  ]
+ },
+ {
+  "slug": "bmw-xm",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "XM",
+  "status": "live",
+  "launched": "2022-12",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   254.55,
+   254.55
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "4395 cc, 8-cyl",
+  "power": "643.7 bhp",
+  "torque": "800 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": 390,
+  "dims": [
+   5155,
+   2000,
+   1745,
+   null
+  ],
+  "gc": 140,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 254.55,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Mineral White Metallic",
+   "M-Toronto-Red-Metallic",
+   "Cape York Green Metallic",
+   "M-Marina-Bay-Blue-Metallic",
+   "Individual Dravit Grey Metallic",
+   "M Carbon Black Metallic",
+   "Black Sapphire Metallic"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 643.7 bhp",
+   "Ventilated seats and a head-up display on offer",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/xm",
+   "https://www.cardekho.com/overview/BMW_XM/BMW_XM_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-x1-lwb",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "X1 LWB",
+  "status": "live",
+  "launched": "2026-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   49.9,
+   49.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 15.5
+  },
+  "engine": "1499 cc, 3-cyl",
+  "power": "154.2 bhp",
+  "torque": "230 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 10.7,
+  "ncap": null,
+  "boot": 540,
+  "dims": [
+   4616,
+   2104,
+   1641,
+   2800
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "sDrive18Li M Sport",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 49.9,
+    "seats": 5,
+    "mileage": 15.5
+   }
+  ],
+  "colours": [
+   "Skyscraper Grey Metallic",
+   "Mineral White Metallic",
+   "M Carbon Black Metallic",
+   "Night Dusk Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x1",
+   "audi-q3",
+   "toyota-fortuner",
+   "jsw-combat",
+   "toyota-camry"
+  ],
+  "pros": [
+   "Big 540-litre boot",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Three-cylinder engine in a luxury car"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/x1-lwb",
+   "https://www.cardekho.com/overview/BMW_X1_LWB/BMW_X1_LWB_sDrive18Li_M_Sport.htm"
+  ]
+ },
+ {
+  "slug": "bmw-i4",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "i4",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   72.5,
+   77.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 590
+  },
+  "engine": "70.2 kWh battery / 83.9 kWh battery",
+  "power": "335.2 bhp",
+  "torque": "430 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": 470,
+  "dims": [
+   4783,
+   2073,
+   1448,
+   2741
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "eDrive35 M Sport"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "eDrive35 M Sport",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 72.5,
+    "seats": 5,
+    "battery": 70.2,
+    "range": 483
+   },
+   {
+    "name": "eDrive40 M Sport",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 77.5,
+    "seats": 5,
+    "battery": 83.9,
+    "range": 590
+   }
+  ],
+  "colours": [
+   "Brooklyn Grey Metallic",
+   "Mineral White",
+   "Portimao Blue Metallic",
+   "Black Sapphire"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-m340i",
+   "mini-cooper-se",
+   "denza-d9",
+   "mercedes-benz-glc-electric",
+   "bmw-i5-lwb"
+  ],
+  "pros": [
+   "Claimed range of up to 590 km",
+   "Premium branded sound system",
+   "Large 14.9-inch touchscreen"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/i4",
+   "https://www.cardekho.com/overview/BMW_i4/BMW_i4_eDrive35_M_Sport.htm",
+   "https://www.cardekho.com/overview/BMW_i4/BMW_i4_eDrive40_M_Sport.htm"
+  ]
+ },
+ {
+  "slug": "bmw-2-series-gran-coupe",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "2 Series Gran Coupe",
+  "status": "live",
+  "launched": "2025-10",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   45.8,
+   48.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 16.35
+  },
+  "engine": "1499 cc, 3-cyl",
+  "power": "154 bhp",
+  "torque": "230 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.7,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4546,
+   1800,
+   1445,
+   2670
+  ],
+  "gc": 165,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "218 M Sport",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 45.8,
+    "seats": 5,
+    "mileage": 16.35
+   },
+   {
+    "name": "218 M Sport Pro",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 48.9,
+    "seats": 5,
+    "mileage": 16.35
+   }
+  ],
+  "colours": [
+   "Brooklyn Grey Metallic",
+   "Alpine White",
+   "Portimao Blue Metallic",
+   "Black Sapphire"
+  ],
+  "warranty": null,
+  "rivals": [
+   "kia-sorento",
+   "force-urbania",
+   "byd-atto-3",
+   "byd-seal"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Three-cylinder engine in a luxury car",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/2-series-gran-coupe",
+   "https://www.cardekho.com/overview/BMW_2_Series_Gran_Coupe/BMW_2_Series_Gran_Coupe_218_M_Sport.htm",
+   "https://www.cardekho.com/overview/BMW_2_Series_Gran_Coupe/BMW_2_Series_Gran_Coupe_218_M_Sport_Pro.htm"
+  ]
+ },
+ {
+  "slug": "bmw-i5-lwb",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "i5 LWB",
+  "status": "live",
+  "launched": "2026-09",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   79.6,
+   79.6
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 669
+  },
+  "engine": "81.6 kWh battery",
+  "power": "268 bhp",
+  "torque": "410 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5175,
+   2156,
+   1520,
+   3105
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "eDrive35L M Sport",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 79.6,
+    "seats": 5,
+    "battery": 81.6,
+    "range": 669
+   },
+   {
+    "name": "First Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 79.6,
+    "seats": 5,
+    "battery": 81.6,
+    "range": 669
+   }
+  ],
+  "colours": [
+   "Mineral White Metallic",
+   "Oxide Grey Metallic",
+   "M Carbon Black Metallic",
+   "Phytonic Blue Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "bmw-x5",
+   "volvo-xc90"
+  ],
+  "pros": [
+   "Claimed range of up to 669 km",
+   "Ventilated seats on offer"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/i5-lwb",
+   "https://www.cardekho.com/overview/BMW_i5_LWB/BMW_i5_LWB_eDrive35L_M_Sport.htm",
+   "https://www.cardekho.com/overview/BMW_i5_LWB/BMW_i5_LWB_First_Edition.htm"
+  ]
+ },
+ {
+  "slug": "bmw-m8-coupe-competition",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "M8 Coupe Competition",
+  "status": "unsure",
+  "unsure_reason": "BMW ended M8 Coupe production globally in 2025 (bmwblog, Dec 2025). CarDekho still lists only the 50 Jahre M Edition; the BMW India site did not load, so it could not be checked.",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   238.4,
+   238.4
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 8.7
+  },
+  "engine": "4395 cc, 8-cyl",
+  "power": "616.9 bhp",
+  "torque": "750 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": 420,
+  "dims": [
+   4867,
+   2137,
+   1362,
+   3003
+  ],
+  "gc": 130,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "50 Jahre M Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 238.4,
+    "seats": 5,
+    "mileage": 8.7
+   }
+  ],
+  "colours": [
+   "Brooklyn Grey Metallic",
+   "Skyscraper Grey Metallic",
+   "Tanzanite Blue Metallic",
+   "Dravit Grey Metallic",
+   "Daytona Beach Blue Uni",
+   "Aventurine Red Metallic",
+   "Marina Bay Blue Metallic",
+   "Black Sapphire Metallic",
+   "Man Green Metallic"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 616.9 bhp",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice",
+   "Thirsty: about 8.7 kmpl claimed"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/m8-coupe-competition",
+   "https://www.cardekho.com/overview/BMW_M8_Coupe_Competition/BMW_M8_Coupe_Competition_50_Jahre_M_Edition.htm"
+  ]
+ },
+ {
+  "slug": "bmw-3-series",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "3 Series Gran Limousine",
+  "status": "live",
+  "launched": "2023-01",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   60.6,
+   64.2
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 15.39,
+   "Diesel": 19.61
+  },
+  "engine": "1998 cc, 4-cyl",
+  "power": "187.7-258 bhp",
+  "torque": "400 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": 480,
+  "dims": [
+   4823,
+   1827,
+   1441,
+   null
+  ],
+  "gc": 136,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "330Li M Sport 50 Jahre Edition"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "330Li M Sport 50 Jahre Edition"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "330Li M Sport 50 Jahre Edition"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "330Li M Sport 50 Jahre Edition"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "330Li M Sport 50 Jahre Edition"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "330Li M Sport 50 Jahre Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 60.6,
+    "seats": 5,
+    "mileage": 15.39
+   },
+   {
+    "name": "320Ld M Sport Pro",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 61.5,
+    "seats": 5,
+    "mileage": 19.61
+   },
+   {
+    "name": "330Li M Sport",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 62.7,
+    "seats": 5,
+    "mileage": 15.39
+   },
+   {
+    "name": "320Ld M Sport",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 64.2,
+    "seats": 5,
+    "mileage": 19.61
+   }
+  ],
+  "colours": [
+   "Carbon Black",
+   "Mineral White",
+   "Portimao Blue",
+   "Skyscraper Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "honda-zr-v",
+   "bmw-x1-lwb",
+   "volvo-ex40",
+   "bmw-2-series-gran-coupe",
+   "toyota-fortuner-legender"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "Large 14.9-inch touchscreen"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/3-series-long-wheelbase",
+   "https://www.cardekho.com/overview/BMW_3_Series_Long_Wheelbase/BMW_3_Series_Long_Wheelbase_330Li_M_Sport_50_Jahre_Edition.htm",
+   "https://www.cardekho.com/overview/BMW_3_Series_Long_Wheelbase/BMW_3_Series_Long_Wheelbase_320Ld_M_Sport_Pro.htm",
+   "https://www.cardekho.com/overview/BMW_3_Series_Long_Wheelbase/BMW_3_Series_Long_Wheelbase_330Li_M_Sport.htm",
+   "https://www.cardekho.com/overview/BMW_3_Series_Long_Wheelbase/BMW_3_Series_Long_Wheelbase_320Ld_M_Sport.htm"
+  ]
+ },
+ {
+  "slug": "bmw-ix",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "iX",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   139.5,
+   139.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 575
+  },
+  "engine": "111.5 kWh battery",
+  "power": "516.3 bhp",
+  "torque": "765 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": 500,
+  "dims": [
+   4953,
+   2230,
+   1695,
+   3014
+  ],
+  "gc": 202,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive50",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 139.5,
+    "seats": 5,
+    "battery": 111.5,
+    "range": 575
+   }
+  ],
+  "colours": [
+   "Oxide Grey Metallic",
+   "Individual Storm Bay Metallic",
+   "Mineral White",
+   "Phytonic Blue",
+   "Sophisto Grey Brilliant Effect",
+   "Aventurine Red Metallic",
+   "Black Sapphire"
+  ],
+  "warranty": null,
+  "rivals": [
+   "denza-z9-gt",
+   "volvo-ex90",
+   "mercedes-benz-eqs-suv",
+   "porsche-cayenne-electric",
+   "porsche-taycan"
+  ],
+  "pros": [
+   "Claimed range of up to 575 km",
+   "Serious performance, up to 516.3 bhp",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/ix",
+   "https://www.cardekho.com/overview/BMW_iX/BMW_iX_xDrive50.htm"
+  ]
+ },
+ {
+  "slug": "bmw-i5",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "i5",
+  "status": "live",
+  "launched": "2024-04",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   119.5,
+   119.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 516
+  },
+  "engine": "83.9 kWh battery",
+  "power": "592.7 bhp",
+  "torque": "795 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 490,
+  "dims": [
+   5060,
+   2156,
+   1505,
+   2995
+  ],
+  "gc": 136,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "M60 xDrive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 119.5,
+    "seats": 5,
+    "battery": 83.9,
+    "range": 516
+   }
+  ],
+  "colours": [
+   "Brooklyn Grey Metallic",
+   "Mineral White Metallic",
+   "Oxide Grey Metallic",
+   "Tanzanite Blue Metallic",
+   "DRAGON-FIRE-RED-METALLIC",
+   "Cape York Green Metallic",
+   "Carbon Black Metallic",
+   "Phytonic Blue Metallic",
+   "FROZEN-DEEP-GREY-METALLIC",
+   "Sophisto Grey Brilliant Effect",
+   "Black Sapphire",
+   "Frozen Pure Grey Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "denza-d9",
+   "volvo-ex90",
+   "mg-motor-mg-cyberster",
+   "mg-motor-mg-m9",
+   "lexus-es-500e"
+  ],
+  "pros": [
+   "Claimed range of up to 516 km",
+   "Serious performance, up to 592.7 bhp"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/i5",
+   "https://www.cardekho.com/overview/BMW_i5/BMW_i5_M60_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-m4-cs",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "M4 CS",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   178.8,
+   178.8
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "2993 cc, 6-cyl",
+  "power": "543 bhp",
+  "torque": "650 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.9,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4794,
+   1887,
+   1393,
+   2857
+  ],
+  "gc": 120,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "xDrive",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 178.8,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "M Brooklyn Grey Metallic",
+   "Individual Riviera Blue",
+   "Black Sapphire Metallic",
+   "Individual Frozen Isle Of Man Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-m4-competition",
+   "bmw-m5",
+   "land-rover-range-rover-sport",
+   "bmw-7-series",
+   "mercedes-benz-gls"
+  ],
+  "pros": [
+   "Serious performance, up to 543 bhp",
+   "Ventilated seats on offer",
+   "Large 14.9-inch touchscreen"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Low 120 mm ground clearance needs care over speed breakers",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/bmw/m4-cs",
+   "https://www.cardekho.com/overview/BMW_M4_CS/BMW_M4_CS_xDrive.htm"
+  ]
+ },
+ {
+  "slug": "bmw-3-series-new-gen",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "3 Series (new generation)",
+  "status": "upcoming",
+  "expected": "2027-04",
+  "expected_note": "CarDekho estimate (Apr 15, 2027), expected price about Rs 62 Lakh; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": "2998 cc",
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/bmw/3-series-2027"
+  ]
+ },
+ {
+  "slug": "bmw-i3",
+  "brand": "bmw",
+  "brand_name": "BMW",
+  "name": "i3",
+  "status": "upcoming",
+  "expected": "2027-04",
+  "expected_note": "CarDekho estimate (Apr 15, 2027), expected price about Rs 70 Lakh; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/bmw/i3-2027"
+  ]
+ }
+]

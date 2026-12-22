@@ -1,0 +1,1114 @@
+[
+ {
+  "slug": "mini-cooper-se",
+  "brand": "mini",
+  "brand_name": "MINI",
+  "name": "Cooper SE",
+  "status": "new",
+  "launched": "2026-11",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   53.9,
+   56.4
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": {
+   "Electric": 402
+  },
+  "engine": "54.2 kWh battery",
+  "power": "218 bhp",
+  "torque": "330 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 9.45,
+  "ncap": null,
+  "boot": 210,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Electric",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 53.9,
+    "seats": 4,
+    "battery": 54.2,
+    "range": 402
+   },
+   {
+    "name": "Paul Smith Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 56.4,
+    "seats": 4,
+    "battery": 54.2,
+    "range": 402
+   }
+  ],
+  "colours": [
+   "Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tesla-roadster",
+   "byd-sealion-7",
+   "hyundai-ioniq-5",
+   "mercedes-benz-cla-electric",
+   "tesla-model-y-l"
+  ],
+  "pros": [
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Small 210-litre boot",
+   "Claimed range of 402 km is modest for the price",
+   "Seats only 4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mini/cooper-se",
+   "https://www.cardekho.com/overview/Mini_Cooper_SE/Mini_Cooper_SE_Electric.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_SE/Mini_Cooper_SE_Paul_Smith_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mini-cooper-convertible",
+  "brand": "mini",
+  "brand_name": "MINI",
+  "name": "Cooper Convertible",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   59.0,
+   62.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "1998 cc, 4-cyl",
+  "power": "201 bhp",
+  "torque": "300 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 9.44,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   3821,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "S",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 59.0,
+    "seats": 4
+   },
+   {
+    "name": "JCW Pack",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 61.5,
+    "seats": 4
+   },
+   {
+    "name": "Paul Smith Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 61.5,
+    "seats": 4
+   },
+   {
+    "name": "Stardust Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 62.9,
+    "seats": 4
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "honda-zr-v",
+   "bmw-x1-lwb",
+   "volvo-ex40",
+   "bmw-2-series-gran-coupe",
+   "toyota-fortuner-legender"
+  ],
+  "pros": [
+   "Premium branded sound system",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Seats only 4",
+   "Only 2 airbags listed"
+  ],
+  "sources": [
+   "https://www.cardekho.com/carmodels/Mini/Mini_Cooper_Convertible",
+   "https://www.cardekho.com/overview/Mini_Cooper_Convertible/Mini_Cooper_Convertible_S.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_Convertible/Mini_Cooper_Convertible_JCW_Pack.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_Convertible/Mini_Cooper_Convertible_Paul_Smith_Edition.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_Convertible/Mini_Cooper_Convertible_Stardust_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mini-cooper-s",
+  "brand": "mini",
+  "brand_name": "MINI",
+  "name": "Cooper S",
+  "status": "live",
+  "launched": "2024-07",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   44.45,
+   58.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "1998 cc, 4-cyl",
+  "power": "201 bhp",
+  "torque": "300 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 9.4,
+  "ncap": null,
+  "boot": 210,
+  "dims": [
+   3876,
+   1744,
+   1432,
+   2495
+  ],
+  "gc": 146,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Victory Edition"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Victory Edition"
+   },
+   "adas": {
+    "has": true,
+    "from": "JCW Pack"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "JCW Pack"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "JCW Pack"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "STD"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "STD",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 44.45,
+    "seats": 4
+   },
+   {
+    "name": "Classic Pack",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 50.4,
+    "seats": 4
+   },
+   {
+    "name": "Favoured Pack",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 53.25,
+    "seats": 4
+   },
+   {
+    "name": "JCW Pack",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 55.15,
+    "seats": 4
+   },
+   {
+    "name": "Oxford Edition",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 55.5,
+    "seats": 4
+   },
+   {
+    "name": "Paul Smith Edition",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 55.75,
+    "seats": 4
+   },
+   {
+    "name": "Victory Edition",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 57.5,
+    "seats": 4
+   },
+   {
+    "name": "GP Inspired Edition",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 58.9,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "MELTING-SILVER-III",
+   "Blazing Blue White Roof",
+   "ICY-SUNSHINE-BLUE",
+   "British Racing Green Black Roof",
+   "Sunny Side Yellow Black Roof",
+   "Nanuq White",
+   "OCEAN WAVE GREEN",
+   "Midnight Black",
+   "Chilli Red Black Roof",
+   "INDIGO-SUNSET-BLUE"
+  ],
+  "warranty": null,
+  "rivals": [
+   "volkswagen-golf-gti",
+   "jsw-combat",
+   "toyota-camry",
+   "skoda-kodiaq",
+   "audi-q3"
+  ],
+  "pros": [
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Small 210-litre boot",
+   "Seats only 4",
+   "Only 2 airbags listed"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mini/cooper-s",
+   "https://www.cardekho.com/overview/Mini_Cooper_S/Mini_Cooper_S_STD.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_S/Mini_Cooper_S_Classic_Pack.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_S/Mini_Cooper_S_Favoured_Pack.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_S/Mini_Cooper_S_JCW_Pack.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_S/Mini_Cooper_S_Oxford_Edition.htm",
+   "https://www.cardekho.com/overview/Mini_Cooper_S/Mini_Cooper_S_Paul_Smith_Edition.htm"
+  ]
+ },
+ {
+  "slug": "mini-countryman-c",
+  "brand": "mini",
+  "brand_name": "MINI",
+  "name": "Countryman C",
+  "status": "live",
+  "launched": "2026-06",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   47.5,
+   47.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 15.92
+  },
+  "engine": "1499 cc",
+  "power": "154.2 bhp",
+  "torque": "240 Nm",
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 505,
+  "dims": [
+   4447,
+   1843,
+   1661,
+   2692
+  ],
+  "gc": 190,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Std",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 47.5,
+    "seats": 5,
+    "mileage": 15.92
+   }
+  ],
+  "colours": [
+   "Chilli Red",
+   "SMOKEY GREEN",
+   "British Racing Green",
+   "Nanuq White",
+   "SLATE BLUE"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x1",
+   "jsw-combat",
+   "toyota-camry",
+   "skoda-kodiaq",
+   "audi-q3"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "Big 505-litre boot"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mini/countryman-c",
+   "https://www.cardekho.com/overview/Mini_Countryman_C/Mini_Countryman_C_Std.htm"
+  ]
+ },
+ {
+  "slug": "mini-countryman-jcw",
+  "brand": "mini",
+  "brand_name": "MINI",
+  "name": "Countryman JCW",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   66.15,
+   66.15
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1998 cc, 4-cyl",
+  "power": "296 bhp",
+  "torque": "400 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4299,
+   1822,
+   1557,
+   2620
+  ],
+  "gc": 149,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "JCW",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 66.15,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "British Racing Green",
+   "Legend Grey",
+   "Midnight Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x1",
+   "mg-motor-mg-cyberster",
+   "mercedes-benz-e-class",
+   "bmw-x3",
+   "kia-ev6"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mini/countryman",
+   "https://www.cardekho.com/overview/Mini_Countryman/Mini_Countryman_JCW.htm"
+  ]
+ },
+ {
+  "slug": "mini-countryman-electric",
+  "brand": "mini",
+  "brand_name": "MINI",
+  "name": "Countryman Electric",
+  "status": "live",
+  "launched": "2024-07",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   55.65,
+   60.7
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 462
+  },
+  "engine": "66.4 kWh battery",
+  "power": "313 bhp",
+  "torque": "494 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 460,
+  "dims": [
+   4445,
+   2069,
+   1635,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "S",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 55.65,
+    "seats": 5,
+    "battery": 66.4,
+    "range": 462
+   },
+   {
+    "name": "Favoured Pack",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 60.7,
+    "seats": 5,
+    "battery": 66.4,
+    "range": 462
+   }
+  ],
+  "colours": [
+   "Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "honda-zr-v",
+   "bmw-x1-lwb",
+   "volvo-ex40",
+   "bmw-2-series-gran-coupe",
+   "toyota-fortuner-legender"
+  ],
+  "pros": [
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Only 2 airbags listed",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mini/countryman-electric",
+   "https://www.cardekho.com/overview/Mini_Countryman_Electric/Mini_Countryman_Electric_S.htm",
+   "https://www.cardekho.com/overview/Mini_Countryman_Electric/Mini_Countryman_Electric_Favoured_Pack.htm"
+  ]
+ }
+]
