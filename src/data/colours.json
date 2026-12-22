@@ -1,0 +1,28 @@
+{
+  "honda-alpha": {
+    "credit": "Image: Honda Cars India",
+    "licence": "Manufacturer image, rights with Honda",
+    "colours": [
+      {"file": "nordic-forest-pearl", "name": "Nordic Forest Pearl", "hex": "#3f7681"},
+      {"file": "radiant-red-metallic", "name": "Radiant Red Metallic", "hex": "#a5122f"},
+      {"file": "obsidian-blue-pearl", "name": "Obsidian Blue Pearl", "hex": "#0f3a86"},
+      {"file": "moonlit-white-pearl", "name": "Moonlit White Pearl", "hex": "#eef0f2"},
+      {"file": "white-black-roof", "name": "Moonlit White Pearl with black roof", "hex": "#eef0f2", "roof": "#17191d"},
+      {"file": "lunar-silver-metallic", "name": "Lunar Silver Metallic", "hex": "#a3a9a9"},
+      {"file": "meteoroid-gray-metallic", "name": "Meteoroid Gray Metallic", "hex": "#5c5c69"},
+      {"file": "crystal-black-pearl", "name": "Crystal Black Pearl", "hex": "#1c2129"}
+    ]
+  },
+  "honda-city": {
+    "credit": "Image: Honda Cars India",
+    "licence": "Manufacturer image, rights with Honda",
+    "colours": [
+      {"file": "radiant-red-metallic", "name": "Radiant Red Metallic", "hex": "#a3141c"},
+      {"file": "obsidian-blue-pearl", "name": "Obsidian Blue Pearl", "hex": "#2b3a80"},
+      {"file": "platinum-white-pearl", "name": "Platinum White Pearl", "hex": "#eeeef4"},
+      {"file": "lunar-silver-metallic", "name": "Lunar Silver Metallic", "hex": "#a9a5ab"},
+      {"file": "meteoroid-gray-metallic", "name": "Meteoroid Gray Metallic", "hex": "#4b4b4d"},
+      {"file": "crystal-black-pearl", "name": "Crystal Black Pearl", "hex": "#1b1c1e"}
+    ]
+  }
+}

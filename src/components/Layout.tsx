@@ -356,7 +356,7 @@ function Footer() {
       </div>
       <div className="border-t border-line">
         <div className="wrap grid gap-2 py-6 text-xs leading-relaxed">
-          <p>Prices are indicative ex-showroom figures. On-road prices are estimates that vary by state, city and dealer, so please confirm with an authorised dealer before buying. Motor Cosmo is independent and not affiliated with any carmaker. Brand names and logos belong to their owners. Car photos are used under their stated licences, with the credit on each image; backgrounds are removed from some of them.</p>
+          <p>Prices are indicative ex-showroom figures. On-road prices are estimates that vary by state, city and dealer, so please confirm with an authorised dealer before buying. Motor Cosmo is independent and not affiliated with any carmaker. Brand names and logos belong to their owners. Car images belong to the carmaker or photographer credited on each one; backgrounds are removed from some of them.</p>
           <p>© 2026 Motor Cosmo. All rights reserved.</p>
         </div>
       </div>

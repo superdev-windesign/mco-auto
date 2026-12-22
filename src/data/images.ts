@@ -2,7 +2,10 @@
 // Only CC0 / public domain / CC BY / CC BY-SA files from Wikimedia Commons. Show the credit line near each photo.
 // First item per slug is the best hero. Models with no entry: show the drawn placeholder.
 
-export interface CarImage { src: string; kind: 'hero'|'exterior'|'side'|'rear'|'interior'|'cutout'; alt: string; credit: string; license: string; source: string }
+/** One paint. `roof` is set on two-tone cars. */
+export interface CarColour { file: string; name: string; hex: string; roof?: string }
+
+export interface CarImage { src: string; kind: 'hero'|'exterior'|'side'|'rear'|'interior'|'cutout'; alt: string; credit: string; license: string; source: string; colour?: CarColour }
 
 export const CAR_IMAGES: Record<string, CarImage[]> = {
   'maruti-swift': [
@@ -263,12 +266,6 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/honda-amaze/exterior.webp", "kind": "exterior", "alt": "Honda Amaze exterior", "credit": "Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_68.jpg"},
     {"src": "/cars/honda-amaze/cutout.webp", "kind": "cutout", "alt": "Honda Amaze with the background removed", "credit": "Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_68.jpg"},
   ],
-  'honda-city': [
-    {"src": "/cars/honda-city/hero.webp", "kind": "hero", "alt": "Honda City exterior view", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Honda_City_GN2_FL_1.5_E_Lunar_Silver_Metallic.jpg"},
-    {"src": "/cars/honda-city/exterior.webp", "kind": "exterior", "alt": "Honda City exterior", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:PIMS_2024_-_Honda_City_1.5_RS_test_drive_unit.jpg"},
-    {"src": "/cars/honda-city/rear.webp", "kind": "rear", "alt": "Honda City rear view", "credit": "Photo: © M 93, CC BY-SA 3.0 de, via Wikimedia Commons", "license": "CC BY-SA 3.0 de", "source": "https://commons.wikimedia.org/wiki/File:Honda_City_1.5_i-VTEC_V_(VIII,_Facelift)_%E2%80%93_h_22032025.jpg"},
-    {"src": "/cars/honda-city/cutout.webp", "kind": "cutout", "alt": "Honda City with the background removed", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Honda_City_GN2_FL_1.5_E_Lunar_Silver_Metallic.jpg"},
-  ],
   'honda-elevate': [
     {"src": "/cars/honda-elevate/hero.webp", "kind": "hero", "alt": "Honda Elevate exterior view", "credit": "Photo: Hulchul TV, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_Elevate_VX_(India)_front_view.jpg"},
     {"src": "/cars/honda-elevate/exterior-4.webp", "kind": "exterior", "alt": "Honda Elevate (sold in Japan as the WR-V) exterior view", "credit": "Photo: Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Honda_WR-V_Z%2B_(5BA-DG5).jpg"},
@@ -473,10 +470,6 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/kia-ev6/rear.webp", "kind": "rear", "alt": "Kia EV6 GT-Line rear view", "credit": "Photo: © M 93, CC BY-SA 3.0 de, via Wikimedia Commons", "license": "CC BY-SA 3.0 de", "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_GT-line_(Facelift)_%E2%80%93_h_27072025.jpg"},
     {"src": "/cars/kia-ev6/interior.webp", "kind": "interior", "alt": "Kia EV6 GT-Line interior and dashboard", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_GT-Line_interior.jpg"},
     {"src": "/cars/kia-ev6/cutout.webp", "kind": "cutout", "alt": "Kia EV6 GT-Line with the background removed", "credit": "Photo: © M 93, CC BY-SA 3.0 de, via Wikimedia Commons (background removed)", "license": "CC BY-SA 3.0 de", "source": "https://commons.wikimedia.org/wiki/File:Kia_EV6_GT-line_(Facelift)_%E2%80%93_f_27072025.jpg"},
-  ],
-  'honda-alpha': [
-    {"src": "/cars/honda-alpha/hero.webp", "kind": "hero", "alt": "Honda 0 Alpha prototype, the show car behind the Alpha", "credit": "Photo: TTTNIS, CC0, via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Honda_0_%CE%B1_Prototype.jpg"},
-    {"src": "/cars/honda-alpha/cutout.webp", "kind": "cutout", "alt": "Honda 0 Alpha prototype, the show car behind the Alpha with the background removed", "credit": "Photo: TTTNIS, CC0, via Wikimedia Commons (background removed)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Honda_0_%CE%B1_Prototype.jpg"},
   ],
   'hyundai-creta-electric': [
     {"src": "/cars/hyundai-creta-electric/hero.webp", "kind": "hero", "alt": "Hyundai Creta Electric exterior view", "credit": "Photo: Avante2025, CC BY 4.0, via Wikimedia Commons", "license": "CC BY 4.0", "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_Electric_SU2_EV_PE_(1).jpg"},

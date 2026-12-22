@@ -1,19 +1,33 @@
 import { useState } from 'react'
 import type { CarModel } from '../data/cars'
-import { CAR_IMAGES, type CarImage } from '../data/images'
+import COLOURS from '../data/colours.json'
+import { CAR_IMAGES, type CarColour, type CarImage } from '../data/images'
 import { BrandMark } from './BrandMark'
 
 /** Cars whose licensed photos show the version before the latest facelift. The gallery says so. */
 export const EARLIER_VERSION = new Set(['tata-nexon', 'tata-nexon-ev', 'tata-punch', 'tata-altroz', 'hyundai-alcazar', 'jeep-compass', 'mahindra-bolero'])
 
-/** Cars where the photo is of the show car, because no free photo of the final one exists yet. */
-export const PROTOTYPE = new Set(['honda-alpha'])
-
 /** Every photo has a 640px copy next to it, for cards and thumbnails. */
 export const smallSrc = (src: string) => src.replace(/\.webp$/, '-640.webp')
 
+/** The car in each of its paints, background removed. The first one stands for the car across the site. */
+export function colourImages(slug: string): CarImage[] {
+  const set = (COLOURS as Record<string, { credit: string; licence: string; colours: CarColour[] }>)[slug]
+  return (set?.colours ?? []).map((c) => ({
+    src: `/cars/${slug}/colour-${c.file}.webp`,
+    kind: 'cutout',
+    alt: `Car in ${c.name}`,
+    credit: set.credit,
+    license: set.licence,
+    source: '',
+    colour: c,
+  }))
+}
+
 export function imagesFor(slug: string): CarImage[] {
-  return CAR_IMAGES[slug] ?? []
+  const paints = colourImages(slug)
+  const rest = CAR_IMAGES[slug] ?? []
+  return paints.length ? [...paints, ...rest.filter((i) => i.kind !== 'cutout')] : rest
 }
 
 /** Best picture for a car: the cut-out (whole car, no background), else the first outside photo. */
@@ -61,7 +75,7 @@ export default function CarPic({
         src={img.src}
         srcSet={`${smallSrc(img.src)} 640w, ${img.src} 1400w`}
         sizes={sizes}
-        alt={img.alt}
+        alt={img.colour ? `${car.name} in ${img.colour.name}` : img.alt}
         title={img.credit}
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"

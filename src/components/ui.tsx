@@ -22,7 +22,7 @@ import { BODY_LABEL, FUEL_UNIT, type CarModel } from '../data/cars'
 import { STATES } from '../data/states'
 import { lakh } from '../lib/format'
 import { setStateCode, toggleWish, useDB, useUser } from '../lib/store'
-import CarPic, { PROTOTYPE } from './CarPic'
+import CarPic from './CarPic'
 import { SelectBox } from './form'
 import type { IconType } from './IconTile'
 
@@ -144,7 +144,6 @@ export function CarCard({ car }: { car: CarModel }) {
         <div className="absolute left-3.5 top-3.5 z-10"><StatusBadge car={car} /></div>
         <div className="absolute right-3.5 top-3.5 z-10"><WishButton slug={car.slug} /></div>
         <CarPic car={car} className="aspect-[16/10] w-full" />
-        {PROTOTYPE.has(car.slug) && <span className="absolute bottom-3 left-3.5 rounded-chip bg-surface px-2 py-0.5 text-xs text-fg-secondary">Prototype shown</span>}
       </div>
       <div className="flex flex-1 flex-col px-4 pb-4 pt-2">
         <p className="truncate text-[13px] text-fg-secondary">{b?.name}</p>

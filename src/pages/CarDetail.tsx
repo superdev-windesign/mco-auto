@@ -5,7 +5,7 @@ import { brandBySlug } from '../data/brands'
 import { BODY_LABEL, FUEL_UNIT, type CarModel, type Fuel } from '../data/cars'
 import { stateByCode } from '../data/states'
 import Gallery from '../components/Gallery'
-import { imagesFor } from '../components/CarPic'
+import { colourImages, imagesFor, smallSrc } from '../components/CarPic'
 import CarPic from '../components/CarPic'
 import CityLinks from '../components/CityLinks'
 import { Pill, SelectBox, TextBox, Tick } from '../components/form'
@@ -189,6 +189,7 @@ export default function CarDetail() {
   const [group, setGroup] = useState('')
   if (!car || !b) return <NotFound />
   const upcoming = car.status === 'upcoming'
+  const paints = colourImages(car.slug)
   const v = vs.find((x) => x.id === sp.get('v')) ?? vs[0]
   const st = stateByCode(code)
   const or = onRoad(v?.price ?? car.price[0], v?.fuel ?? car.fuels[0], code)
@@ -429,6 +430,19 @@ export default function CarDetail() {
           {/* Colours */}
           {!upcoming && <section id="colours" className="scroll-mt-36">
             <h2 className="h-sec">{car.name} colours</h2>
+            {paints.length > 0 ? (
+              <ul className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {paints.map((p) => (
+                  <li key={p.src} className="card p-1.5">
+                    <span className="well relative isolate block aspect-[16/10] overflow-hidden rounded-tile">
+                      <span className="car-shadow absolute inset-x-[9%] bottom-[12%] -z-10 h-[9%]" aria-hidden />
+                      <img src={smallSrc(p.src)} alt={`${car.name} in ${p.colour!.name}`} loading="lazy" className="absolute inset-x-[6%] bottom-[15%] h-[75%] w-[88%] object-contain object-bottom" />
+                    </span>
+                    <span className="block px-2 pb-1.5 pt-2 text-sm font-medium">{p.colour!.name}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : (
             <ul className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
               {car.colours.map(([n, c]) => (
                 <li key={n} className="card flex items-center gap-3 p-3">
@@ -437,6 +451,7 @@ export default function CarDetail() {
                 </li>
               ))}
             </ul>
+            )}
           </section>}
 
           {!upcoming && <MileageBlock car={car} />}
