@@ -13,7 +13,7 @@ npm run build      # production build in dist/
 npm run preview    # serve the build locally
 ```
 
-Demo admin login: `admin@mcoauto.in` / `admin123`
+Sign-in, enquiries and the admin panel need the API: `GOOGLE_CLIENT_ID=... ADMIN_EMAILS=... node server/index.mjs`, then open the site through a proxy that sends `/api` to it (see `server/README.md`). Without it the rest of the site works.
 
 ## Feature list
 
@@ -39,7 +39,7 @@ Demo admin login: `admin@mcoauto.in` / `admin123`
 2. **Ownership cost calculator**: compare up to 3 cars or fuel types over 3/5/7 years (fuel/charging, service, insurance, tyres, depreciation, resale), with editable mileage and fuel price and a break-even answer.
 3. **My Garage accounts with price-drop alerts**: sign up / sign in, shortlist cars, save searches, bell notifications when a shortlisted car or saved search gets cheaper, enquiry tracking, mileage report status, profile and password.
 4. **Test drive booking, best-price quote, loan enquiry and WhatsApp enquiry**: lead forms on every car page and tool, with validation and pre-filled WhatsApp messages.
-5. **Admin panel**: dashboard, add/edit/delete cars, one-click price updates (logged to price changes and triggering alerts), news editor, leads pipeline with status and CSV copy, mileage-report moderation that updates owner averages, user roles, demo reset.
+5. **Admin panel**: dashboard, add/edit/delete cars, one-click price updates (logged to price changes and triggering alerts), news editor, leads pipeline with status and CSV copy, mileage-report moderation, comparison reports people downloaded, users. Car and news edits are a preview in the admin's own browser; the data files are the source.
 
 Bonus: global search with suggestions, recently viewed cars, compare tray, EMI affordability check with year-by-year repayment, owner mileage submissions.
 
@@ -57,8 +57,9 @@ src/
 ## Before going live
 
 - **Data**: `data/catalogue/<brand>.json` holds the research for every car on sale in India (variants, ex-showroom prices, equipment, sources), collected in December 2026. `npm run catalogue` turns it into `src/data/catalogue.json` and prints what is still unconfirmed; the site shows such gaps as "not confirmed". Prices change often, so check them before a real launch. News and sales figures are demo content. Edit through the Admin panel or in these files.
-- **Backend**: users, leads and edits are stored in the visitor's browser (`src/lib/store.ts`). For production, point the functions in that file to a real API and database (for example Supabase, Firebase or a Node/Postgres API) and use proper server-side auth. Pages don't need to change.
-- **Demo login**: `/login` shows a sample admin account. Remove it when there is a real backend.
+- **Backend**: `server/index.mjs` keeps accounts, shortlists, enquiries, mileage reports and comparison reports in SQLite. `src/lib/store.ts` and `src/lib/api.ts` talk to it. Setup and safety notes are in `server/README.md`.
+- **Comparison report**: `src/report/ComparisonReport.tsx` makes the PDF in the visitor's browser after they sign in with Google. It uses the same numbers as the Compare page (`src/lib/compare.ts`).
+- **WhatsApp**: the buttons show once `WA_NUMBER` in `src/components/widgets.tsx` holds the business number.
 - **Contact details**: set the real WhatsApp number in `src/components/widgets.tsx` (`WA_NUMBER`) and the email in the footer and contact page.
 - **Images**: car pictures in `public/cars` come from each carmaker's own website or press site, with the background and floor shadow removed. They stay the property of the carmaker, who is credited next to each picture. `src/data/colours.json` lists the colours of a car (`colour-<name>.webp`, the first one stands for the car across the site); cars with one picture use `cutout.webp` in `src/data/images.ts`. `public/cars/manifest.csv` has the source of every file. A few cars still use a free-licence photo, and cars without any picture show the brand logo.
 - **Routing**: uses hash URLs so it works on any static host. Switch to `BrowserRouter` in `src/main.tsx` if your host supports SPA rewrites and you want clean URLs for SEO.

@@ -1342,5 +1342,285 @@
       {"file": "diamond-black-crystal", "name": "Diamond Black Crystal", "hex": "#2a2a2a"},
       {"file": "rocky-mountain", "name": "Rocky Mountain", "hex": "#42403b"}
     ]
+  },
+  "force-gurkha": {
+    "credit": "Image: Force Motors",
+    "licence": "Manufacturer image, rights with Force Motors",
+    "colours": [
+      {"file": "red", "name": "Red", "hex": "#c81e1e"},
+      {"file": "black", "name": "Black", "hex": "#1b1c1f"},
+      {"file": "green", "name": "Green", "hex": "#3c4632"},
+      {"file": "white", "name": "White", "hex": "#eceeef"}
+    ]
+  },
+  "force-gurkha-5-door": {
+    "credit": "Image: Force Motors",
+    "licence": "Manufacturer image, rights with Force Motors",
+    "colours": [
+      {"file": "green", "name": "Green", "hex": "#3c4632"},
+      {"file": "black", "name": "Black", "hex": "#1b1c1f"},
+      {"file": "red", "name": "Red", "hex": "#c81e1e"},
+      {"file": "white", "name": "White", "hex": "#eceeef"}
+    ]
+  },
+  "skoda-kodiaq": {
+    "credit": "Image: Skoda",
+    "licence": "Manufacturer image, rights with Skoda",
+    "colours": [
+      {"file": "bronx-gold", "name": "Bronx Gold", "hex": "#ba9932"},
+      {"file": "race-blue", "name": "Race Blue", "hex": "#225eb5"},
+      {"file": "magic-black", "name": "Magic Black", "hex": "#1f201f"},
+      {"file": "moon-white", "name": "Moon White", "hex": "#f4f4f4"},
+      {"file": "graphite-grey", "name": "Graphite Grey", "hex": "#7f7f7f"}
+    ]
+  },
+  "volkswagen-tayron": {
+    "credit": "Image: Volkswagen",
+    "licence": "Manufacturer image, rights with Volkswagen",
+    "colours": [
+      {"file": "ultra-violet-metallic", "name": "Ultra Violet Metallic", "hex": "#333a5a"},
+      {"file": "grenadilla-black-metallic", "name": "Grenadilla Black Metallic", "hex": "#1e232a"},
+      {"file": "oryx-white-mother-of-pearl-effect", "name": "Oryx White Mother of Pearl Effect", "hex": "#d7dddf"},
+      {"file": "dolphin-grey-metallic", "name": "Dolphin Grey Metallic", "hex": "#697178"},
+      {"file": "oyster-silver-metallic", "name": "Oyster Silver Metallic", "hex": "#bcccd6"},
+      {"file": "cipressino-green-metallic", "name": "Cipressino Green Metallic", "hex": "#525c56"},
+      {"file": "nightshade-blue-metallic", "name": "Nightshade Blue Metallic", "hex": "#396378"}
+    ]
+  },
+  "jsw-combat": {
+    "credit": "Image: JSW Motors",
+    "licence": "Manufacturer image, rights with JSW Motors",
+    "colours": [
+      {"file": "nilgiri-green", "name": "Nilgiri Green", "hex": "#5f695e"},
+      {"file": "kinnaur-silver", "name": "Kinnaur Silver", "hex": "#696967"},
+      {"file": "tawang-white", "name": "Tawang White", "hex": "#ffffff"},
+      {"file": "arakan-black", "name": "Arakan Black", "hex": "#000000"},
+      {"file": "nubra-grey", "name": "Nubra Grey", "hex": "#4a4b50"}
+    ]
+  },
+  "mg-majestor": {
+    "credit": "Image: MG",
+    "licence": "Manufacturer image, rights with MG",
+    "colours": [
+      {"file": "pearl-white", "name": "Pearl White", "hex": "#e9eaeb"},
+      {"file": "concrete-grey", "name": "Concrete Grey", "hex": "#9ca0a2"},
+      {"file": "metal-ash", "name": "Metal Ash", "hex": "#5c6265"},
+      {"file": "metal-black", "name": "Metal Black", "hex": "#2e3234"}
+    ]
+  },
+  "volkswagen-golf-gti": {
+    "credit": "Image: Volkswagen",
+    "licence": "Manufacturer image, rights with Volkswagen",
+    "colours": [
+      {"file": "kings-red-premium-metallic-with-black-roof", "name": "Kings Red Premium Metallic with black roof", "hex": "#c25f66", "roof": "#17191d"},
+      {"file": "moonstone-grey", "name": "Moonstone Grey", "hex": "#828a98"}
+    ]
+  },
+  "kia-carens": {
+    "credit": "Image: Kia",
+    "licence": "Manufacturer image, rights with Kia",
+    "colours": [
+      {"file": "imperial-blue", "name": "Imperial Blue", "hex": "#2d3557"},
+      {"file": "aurora-black-pearl", "name": "Aurora Black Pearl", "hex": "#333333"},
+      {"file": "clear-white", "name": "Clear White", "hex": "#eceeef"}
+    ]
+  },
+  "kia-carens-clavis-ev": {
+    "credit": "Image: Kia",
+    "licence": "Manufacturer image, rights with Kia",
+    "colours": [
+      {"file": "pewter-olive", "name": "Pewter Olive", "hex": "#485448"},
+      {"file": "ivory-silver-matte", "name": "Ivory Silver Matte", "hex": "#bdbcb5"},
+      {"file": "imperial-blue", "name": "Imperial Blue", "hex": "#484b66"},
+      {"file": "glacier-white-pearl", "name": "Glacier White Pearl", "hex": "#eceeef"},
+      {"file": "gravity-grey", "name": "Gravity Grey", "hex": "#585a5c"},
+      {"file": "aurora-black-pearl", "name": "Aurora Black Pearl", "hex": "#2a2a2a"},
+      {"file": "dark-gun-metal", "name": "Dark Gun Metal", "hex": "#5f5f5f"}
+    ]
+  },
+  "kia-syros-ev": {
+    "credit": "Image: Kia",
+    "licence": "Manufacturer image, rights with Kia",
+    "colours": [
+      {"file": "frost-blue", "name": "Frost Blue", "hex": "#688697"},
+      {"file": "ivory-silver-matte", "name": "Ivory Silver Matte", "hex": "#d1d0cd"},
+      {"file": "gravity-grey", "name": "Gravity Grey", "hex": "#535353"},
+      {"file": "glacier-white-pearl", "name": "Glacier White Pearl", "hex": "#eaeaea"},
+      {"file": "ivory-silver-gloss", "name": "Ivory Silver Gloss", "hex": "#b1b1ac"},
+      {"file": "aurora-black-pearl", "name": "Aurora Black Pearl", "hex": "#3b3c3b"},
+      {"file": "magma-red", "name": "Magma Red", "hex": "#631315"},
+      {"file": "pewter-olive", "name": "Pewter Olive", "hex": "#535c48"},
+      {"file": "matte-graphite", "name": "Matte Graphite", "hex": "#595b5d"}
+    ]
+  },
+  "kia-sorento": {
+    "credit": "Image: Kia",
+    "licence": "Manufacturer image, rights with Kia",
+    "colours": [
+      {"file": "magma-red", "name": "Magma Red", "hex": "#721920"},
+      {"file": "imperial-blue", "name": "Imperial Blue", "hex": "#2b314f"},
+      {"file": "dark-gun-metal", "name": "Dark Gun Metal", "hex": "#525457"},
+      {"file": "gravity-gray", "name": "Gravity Gray", "hex": "#4c5052"},
+      {"file": "pewter-olive", "name": "Pewter Olive", "hex": "#3a4337"},
+      {"file": "aurora-black-pearl", "name": "Aurora Black Pearl", "hex": "#2c2c2c"},
+      {"file": "ivory-silver-gloss", "name": "Ivory Silver Gloss", "hex": "#b8b8b6"},
+      {"file": "glacier-white-pearl", "name": "Glacier White Pearl", "hex": "#eceeef"}
+    ]
+  },
+  "kia-carnival": {
+    "credit": "Image: Kia",
+    "licence": "Manufacturer image, rights with Kia",
+    "colours": [
+      {"file": "fusion-black", "name": "Fusion Black", "hex": "#2a2a2a"},
+      {"file": "glacier-white-pearl", "name": "Glacier White Pearl", "hex": "#eceeef"}
+    ]
+  },
+  "kia-ev9": {
+    "credit": "Image: Kia",
+    "licence": "Manufacturer image, rights with Kia",
+    "colours": [
+      {"file": "ocean-blue", "name": "Ocean Blue", "hex": "#3a81cb"},
+      {"file": "aurora-black-pearl", "name": "Aurora Black Pearl", "hex": "#26272a"},
+      {"file": "snow-white-pearl", "name": "Snow White Pearl", "hex": "#dcdedc"},
+      {"file": "panthera-metal", "name": "Panthera Metal", "hex": "#6b7176"},
+      {"file": "pebble-gray", "name": "Pebble Gray", "hex": "#9fa3a8"}
+    ]
+  },
+  "hyundai-bayon": {
+    "credit": "Image: Hyundai",
+    "licence": "Manufacturer image, rights with Hyundai",
+    "colours": [
+      {"file": "classy-blue", "name": "Classy Blue", "hex": "#44516f"},
+      {"file": "fiery-red", "name": "Fiery Red", "hex": "#ae414c"},
+      {"file": "atlas-white", "name": "Atlas White", "hex": "#eceeef"},
+      {"file": "ecotronic-grey", "name": "Ecotronic Grey", "hex": "#4c4c4e"},
+      {"file": "golden-bronze", "name": "Golden Bronze", "hex": "#a49891"},
+      {"file": "titanium-black", "name": "Titanium Black", "hex": "#26272a"},
+      {"file": "titanium-black-matte", "name": "Titanium Black Matte", "hex": "#25272a"},
+      {"file": "classy-blue-matte", "name": "Classy Blue Matte", "hex": "#31435b"},
+      {"file": "fiery-red-with-titanium-black-roof", "name": "Fiery Red with titanium black roof", "hex": "#ae414c", "roof": "#17191d"},
+      {"file": "atlas-white-with-titanium-black-roof", "name": "Atlas White with titanium black roof", "hex": "#eceeef", "roof": "#17191d"}
+    ]
+  },
+  "hyundai-creta-n-line": {
+    "credit": "Image: Hyundai",
+    "licence": "Manufacturer image, rights with Hyundai",
+    "colours": [
+      {"file": "thunder-blue-with-abyss-black-roof", "name": "Thunder Blue with abyss black roof", "hex": "#23439a", "roof": "#17191d"},
+      {"file": "abyss-black", "name": "Abyss Black", "hex": "#292a2a"},
+      {"file": "atlas-white", "name": "Atlas White", "hex": "#eceeef"},
+      {"file": "titan-grey", "name": "Titan Grey", "hex": "#909090"},
+      {"file": "shadow-grey", "name": "Shadow Grey", "hex": "#535353"},
+      {"file": "atlas-white-with-abyss-black-roof", "name": "Atlas White with abyss black roof", "hex": "#eceeef", "roof": "#17191d"}
+    ]
+  },
+  "hyundai-venue-n-line": {
+    "credit": "Image: Hyundai",
+    "licence": "Manufacturer image, rights with Hyundai",
+    "colours": [
+      {"file": "dragon-red", "name": "Dragon Red", "hex": "#a03838"},
+      {"file": "hazel-blue", "name": "Hazel Blue", "hex": "#848b95"},
+      {"file": "titan-grey", "name": "Titan Grey", "hex": "#717172"},
+      {"file": "atlas-white", "name": "Atlas White", "hex": "#eceeef"},
+      {"file": "titanium-black", "name": "Titanium Black", "hex": "#2a2a2a"},
+      {"file": "hazel-blue-with-titanium-black-roof", "name": "Hazel Blue with titanium black roof", "hex": "#848b95", "roof": "#17191d"},
+      {"file": "dragon-red-with-titanium-black-roof", "name": "Dragon Red with titanium black roof", "hex": "#a03838", "roof": "#17191d"},
+      {"file": "atlas-white-with-titanium-black-roof", "name": "Atlas White with titanium black roof", "hex": "#eceeef", "roof": "#17191d"}
+    ]
+  },
+  "hyundai-i20-n-line": {
+    "credit": "Image: Hyundai",
+    "licence": "Manufacturer image, rights with Hyundai",
+    "colours": [
+      {"file": "thunder-blue-with-black-roof", "name": "Thunder Blue with black roof", "hex": "#1c2c78", "roof": "#17191d"},
+      {"file": "titanium-black", "name": "Titanium Black", "hex": "#2a2a2a"},
+      {"file": "titan-grey", "name": "Titan Grey", "hex": "#4e4f51"},
+      {"file": "starry-night", "name": "Starry Night", "hex": "#233750"},
+      {"file": "atlas-white", "name": "Atlas White", "hex": "#eceeef"}
+    ]
+  },
+  "hyundai-ioniq-5": {
+    "credit": "Image: Hyundai",
+    "licence": "Manufacturer image, rights with Hyundai",
+    "colours": [
+      {"file": "titan-grey", "name": "Titan Grey", "hex": "#555656"},
+      {"file": "gravity-gold-matte", "name": "Gravity Gold Matte", "hex": "#b0aca5"},
+      {"file": "midnight-black-pearl", "name": "Midnight Black Pearl", "hex": "#363636"},
+      {"file": "optic-white", "name": "Optic White", "hex": "#eceeef"}
+    ]
+  },
+  "renault-duster": {
+    "credit": "Image: Renault",
+    "licence": "Manufacturer image, rights with Renault",
+    "colours": [
+      {"file": "sunset-red", "name": "Sunset Red", "hex": "#8d3334"},
+      {"file": "moonlight-silver", "name": "Moonlight Silver", "hex": "#959494"},
+      {"file": "mountain-jade-green", "name": "Mountain Jade Green", "hex": "#3f4e32"},
+      {"file": "river-blue", "name": "River Blue", "hex": "#33405c"},
+      {"file": "stealth-black", "name": "Stealth Black", "hex": "#2a2a2a"},
+      {"file": "pearl-white", "name": "Pearl White", "hex": "#eceeef"},
+      {"file": "mountain-jade-green-with-stealth-black-roof", "name": "Mountain Jade Green with stealth black roof", "hex": "#3f4e32", "roof": "#17191d"},
+      {"file": "river-blue-with-stealth-black-roof", "name": "River Blue with stealth black roof", "hex": "#33405c", "roof": "#17191d"},
+      {"file": "sunset-red-with-stealth-black-roof", "name": "Sunset Red with stealth black roof", "hex": "#8d3334", "roof": "#17191d"},
+      {"file": "pearl-white-with-stealth-black-roof", "name": "Pearl White with stealth black roof", "hex": "#eceeef", "roof": "#17191d"}
+    ]
+  },
+  "renault-kwid": {
+    "credit": "Image: Renault",
+    "licence": "Manufacturer image, rights with Renault",
+    "colours": [
+      {"file": "zanskar-blue", "name": "Zanskar Blue", "hex": "#2d6178"},
+      {"file": "moonlight-silver", "name": "Moonlight Silver", "hex": "#c7c7c0"},
+      {"file": "outback-bronze", "name": "Outback Bronze", "hex": "#565548"},
+      {"file": "fiery-red", "name": "Fiery Red", "hex": "#9e3838"},
+      {"file": "ice-cool-white", "name": "Ice Cool White", "hex": "#ecefec"},
+      {"file": "zanskar-blue-with-mystery-black-roof", "name": "Zanskar Blue with mystery black roof", "hex": "#2d6178", "roof": "#17191d"},
+      {"file": "ice-cool-white-with-mystery-black-roof", "name": "Ice Cool White with mystery black roof", "hex": "#ecefec", "roof": "#17191d"},
+      {"file": "fiery-red-with-mystery-black-roof", "name": "Fiery Red with mystery black roof", "hex": "#9e3838", "roof": "#17191d"},
+      {"file": "moonlight-silver-with-mystery-black-roof", "name": "Moonlight Silver with mystery black roof", "hex": "#c7c7c0", "roof": "#17191d"}
+    ]
+  },
+  "nissan-tekton": {
+    "credit": "Image: Nissan",
+    "licence": "Manufacturer image, rights with Nissan",
+    "colours": [
+      {"file": "flare-garnet-red", "name": "Flare Garnet Red", "hex": "#7d1424"},
+      {"file": "onyx-black", "name": "Onyx Black", "hex": "#15171a"},
+      {"file": "indigo-blue", "name": "Indigo Blue", "hex": "#16245a"},
+      {"file": "moonbow-grey", "name": "Moonbow Grey", "hex": "#3f4a5c"},
+      {"file": "blade-silver", "name": "Blade Silver", "hex": "#a9b0b8"},
+      {"file": "pearl-white", "name": "Pearl White", "hex": "#eceeef"}
+    ]
+  },
+  "nissan-gravite": {
+    "credit": "Image: Nissan",
+    "licence": "Manufacturer image, rights with Nissan",
+    "colours": [
+      {"file": "blade-silver", "name": "Blade Silver", "hex": "#828687"},
+      {"file": "storm-white", "name": "Storm White", "hex": "#eceeef"},
+      {"file": "forest-green", "name": "Forest Green", "hex": "#4d6164"}
+    ]
+  },
+  "vinfast-vf6": {
+    "credit": "Image: VinFast",
+    "licence": "Manufacturer image, rights with VinFast",
+    "colours": [
+      {"file": "infinity-blanc", "name": "Infinity Blanc", "hex": "#e5e5e5"},
+      {"file": "jet-black", "name": "Jet Black", "hex": "#2b2d2d"},
+      {"file": "solar-ruby", "name": "Solar Ruby", "hex": "#db212b"},
+      {"file": "urban-mint", "name": "Urban Mint", "hex": "#7d8477"},
+      {"file": "zenith-grey", "name": "Zenith Grey", "hex": "#969899"}
+    ]
+  },
+  "vinfast-vf7": {
+    "credit": "Image: VinFast",
+    "licence": "Manufacturer image, rights with VinFast",
+    "colours": [
+      {"file": "infinity-blanc", "name": "Infinity Blanc", "hex": "#dddddd"},
+      {"file": "jet-black", "name": "Jet Black", "hex": "#1d1d1d"},
+      {"file": "solar-ruby", "name": "Solar Ruby", "hex": "#ad000f"},
+      {"file": "urban-mint", "name": "Urban Mint", "hex": "#79846c"},
+      {"file": "zenith-grey", "name": "Zenith Grey", "hex": "#828486"}
+    ]
   }
 }

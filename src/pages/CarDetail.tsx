@@ -10,7 +10,7 @@ import CarPic from '../components/CarPic'
 import CityLinks from '../components/CityLinks'
 import { Pill, SelectBox, TextBox, Tick } from '../components/form'
 import { BrandLogo, Breadcrumb, CarCard, Check, Faq, NcapChip, StateSelect, StatusBadge, TableCard, WishButton } from '../components/ui'
-import { EmiCalc, LeadModal, OnRoadTable, waLink } from '../components/widgets'
+import { EmiCalc, LeadModal, OnRoadTable, WA_NUMBER, waLink } from '../components/widgets'
 import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant, seatLabel } from '../lib/calc'
 import { fmtDate, inr, lakh, priceRange } from '../lib/format'
 import { variants, useCar, useCars, useTitle } from '../lib/hooks'
@@ -45,18 +45,30 @@ function MileageBlock({ car }: { car: CarModel }) {
   const [sent, setSent] = useState(false)
   const [f, setF] = useState({ fuel: car.fuels[0] as Fuel, city: '', highway: '', kms: '', note: '', name: user?.name ?? '' })
   const [err, setErr] = useState('')
+  const [busy, setBusy] = useState(false)
   const ev = f.fuel === 'Electric'
   const unit = FUEL_UNIT[f.fuel]
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (busy) return
     const city = parseFloat(f.city)
     const hw = parseFloat(f.highway)
     const lim = ev ? [50, 900] : f.fuel === 'CNG' ? [8, 45] : [4, 40]
     if (!(city >= lim[0] && city <= lim[1]) || !(hw >= lim[0] && hw <= lim[1])) return setErr(`Enter realistic values between ${lim[0]} and ${lim[1]} ${unit}.`)
+    const kms = parseInt(f.kms.replace(/\D/g, ''))
+    if (!(kms > 0)) return setErr('Please add how many km the car has been driven.')
     if (!f.name.trim()) return setErr('Please add your name.')
-    addReport({ car: car.slug, fuel: f.fuel, city, highway: hw, kms: parseInt(f.kms) || 0, note: f.note.trim(), name: f.name.trim() })
-    setSent(true)
-    setOpen(false)
+    setErr('')
+    setBusy(true)
+    try {
+      await addReport({ car: car.slug, fuel: f.fuel, city, highway: hw, kms, note: f.note.trim(), name: f.name.trim() })
+      setSent(true)
+      setOpen(false)
+    } catch (x) {
+      setErr((x as Error).message)
+    } finally {
+      setBusy(false)
+    }
   }
   return (
     <section id="mileage" className="scroll-mt-36">
@@ -128,7 +140,7 @@ function MileageBlock({ car }: { car: CarModel }) {
           <TextBox label="Kilometres driven" inputMode="numeric" value={f.kms} onChange={(e) => setF({ ...f, kms: e.target.value })} />
           <TextBox label="Notes (optional)" value={f.note} onChange={(e) => setF({ ...f, note: e.target.value })} placeholder="AC on, mostly traffic" />
           {err && <p className="text-sm font-medium text-status-danger-text sm:col-span-2" role="alert">{err}</p>}
-          <button className="btn-primary sm:col-span-2">Submit report</button>
+          <button className="btn-primary sm:col-span-2" disabled={busy}>{busy ? 'Sending...' : 'Submit report'}</button>
         </form>
       )}
     </section>
@@ -301,9 +313,9 @@ export default function CarDetail() {
               <div className="mt-5 grid grid-cols-2 gap-2">
                 <Button variant="primary" onPress={() => setLead('quote')}>{upcoming ? 'Tell me at launch' : 'Get best price'}</Button>
                 {!upcoming && <Button variant="secondary" onPress={() => setLead('test-drive')}>Book test drive</Button>}
-                <a className="btn-wa" href={waLink(`Hi Motor Cosmo, ${upcoming ? `please tell me when the ${b.name} ${car.name} launches` : `I want the best price for ${b.name} ${car.name}${v ? ' ' + v.name : ''}`} in ${st.name}.`)} target="_blank" rel="noreferrer">
+                {WA_NUMBER && <a className="btn-wa" href={waLink(`Hi Motor Cosmo, ${upcoming ? `please tell me when the ${b.name} ${car.name} launches` : `I want the best price for ${b.name} ${car.name}${v ? ' ' + v.name : ''}`} in ${st.name}.`)} target="_blank" rel="noreferrer">
                   WhatsApp
-                </a>
+                </a>}
                 {v && (
                   <Button className={upcoming ? 'col-span-2' : ''} variant="secondary" leadingIcon={compareIds.includes(v.id) ? CheckIcon : PlusIcon} onPress={() => toggleCompare(v.id)}>
                     {compareIds.includes(v.id) ? 'In compare' : 'Compare'}
@@ -580,7 +592,7 @@ export default function CarDetail() {
             <div className="mt-4 grid gap-2">
               <Button variant="primary" onPress={() => setLead('quote')}>{upcoming ? 'Tell me at launch' : 'Get best price'}</Button>
               {!upcoming && <Button variant="secondary" onPress={() => setLead('test-drive')}>Book test drive</Button>}
-              <button type="button" className="btn-wa" onClick={() => setLead('whatsapp')}>WhatsApp us</button>
+              {WA_NUMBER && <button type="button" className="btn-wa" onClick={() => setLead('whatsapp')}>WhatsApp us</button>}
             </div>
           </div>
         </aside>

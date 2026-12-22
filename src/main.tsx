@@ -17,11 +17,14 @@ import { GuidePage, GuidesList } from './pages/Guides'
 import CarMatch from './pages/tools/CarMatch'
 import Ownership from './pages/tools/Ownership'
 import EmiTool from './pages/tools/Emi'
-import { Login, Signup } from './pages/account/Auth'
+import { Login } from './pages/account/Auth'
 import Account from './pages/account/Account'
 import Admin from './pages/admin/Admin'
 import { About, Contact, Privacy } from './pages/Static'
 import NotFound from './pages/NotFound'
+import { loadAccount } from './lib/store'
+
+void loadAccount()
 
 // HashRouter keeps every page working on any static host (and inside the preview).
 createRoot(document.getElementById('root')!).render(
@@ -49,7 +52,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/tools/ownership-cost" element={<Ownership />} />
           <Route path="/tools/emi" element={<EmiTool />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/signup" element={<Signup />} />
+          <Route path="/signup" element={<Login />} />
           <Route path="/account" element={<Account />} />
           <Route path="/admin" element={<Admin />} />
           <Route path="/about" element={<About />} />

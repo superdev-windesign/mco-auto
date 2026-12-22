@@ -14,7 +14,10 @@ export function safetyScore(c: CarModel) {
 }
 
 export function spaceScore(c: CarModel) {
-  return Math.min(1, ((c.dims[3] - 2000) / 1000) * 0.5 + (Math.min(c.boot, 600) / 600) * 0.3 + (Math.min(c.seats, 7) / 7) * 0.2)
+  // A size we could not confirm (0) counts as typical, so it neither helps nor hurts the car.
+  const wheelbase = c.dims[3] || c.dims[0] * 0.6 || 2650
+  const boot = c.boot || 400
+  return Math.min(1, ((wheelbase - 2000) / 1000) * 0.5 + (Math.min(boot, 600) / 600) * 0.3 + (Math.min(c.seats, 7) / 7) * 0.2)
 }
 
 function valueScore(c: CarModel) {

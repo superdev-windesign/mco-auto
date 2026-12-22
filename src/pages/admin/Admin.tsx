@@ -1,20 +1,22 @@
-import { useMemo, useState } from 'react'
+import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../../data/brands'
 import { BODY_LABEL, type Body, type CarModel, type Fuel, type Status, type Trans } from '../../data/cars'
 import { bodyToText, textToBody, type Article, type NewsCat } from '../../data/news'
-import { Button, Chip, PlusIcon, ProgressBar, Tab, TabList, Tabs, type ChipColor } from '@agenticuix/react'
+import { Button, Chip, PlusIcon, ProgressBar, Skeleton, Tab, TabList, Tabs, type ChipColor } from '@agenticuix/react'
 import CarPic from '../../components/CarPic'
 import { SelectBox, TextArea, TextBox, Tick } from '../../components/form'
 import { Empty, Modal, TableCard } from '../../components/ui'
 import { fmtDate, lakh, slugify } from '../../lib/format'
-import { useCars, useTitle } from '../../lib/hooks'
-import { deleteCar, resetDemo, update, upsertCar, useDB, useUser, type Lead, type LeadStatus } from '../../lib/store'
+import { findVariant, useCars, useTitle } from '../../lib/hooks'
+import { api } from '../../lib/api'
+import { deleteCar, resetEdits, update, upsertCar, useDB, useUser, type ComparisonReport, type Lead, type LeadStatus, type MileageReport, type User } from '../../lib/store'
 
 const TABS: [string, string][] = [
   ['dashboard', 'Dashboard'],
   ['cars', 'Cars & prices'],
   ['leads', 'Leads'],
+  ['comparisons', 'Comparison reports'],
   ['reports', 'Mileage reports'],
   ['news', 'News'],
   ['users', 'Users'],
@@ -26,6 +28,23 @@ const LEAD_STATUS: LeadStatus[] = ['new', 'contacted', 'scheduled', 'closed']
 const CATS: NewsCat[] = ['Launch', 'Price update', 'Facelift', 'Sales', 'EV', 'Spy shots', 'Upcoming', 'Tips']
 
 const TONE: Record<string, ChipColor> = { live: 'gray', new: 'blue', upcoming: 'purple', pending: 'yellow', approved: 'lime', rejected: 'rose' }
+
+interface AdminData {
+  users: User[]
+  leads: Lead[]
+  reports: MileageReport[]
+  comparisons: (ComparisonReport & { name: string; email: string })[]
+}
+interface AdminCtx extends AdminData {
+  setLead: (id: string, status: LeadStatus) => void
+  setReport: (id: string, status: 'approved' | 'rejected') => void
+}
+const AdminContext = createContext<AdminCtx>(null!)
+const useAdmin = () => useContext(AdminContext)
+
+function LocalNote() {
+  return <p className="mb-4 rounded-tile border border-line bg-sunken p-3 text-sm text-fg-secondary">Edits here show only in your own browser, so you can check them first. Visitors see them after the next website update.</p>
+}
 
 function Stat({ label, value, sub, to }: { label: string; value: string | number; sub?: string; to?: string }) {
   const inner = (
@@ -40,10 +59,7 @@ function Stat({ label, value, sub, to }: { label: string; value: string | number
 
 function Dashboard() {
   const cars = useCars()
-  const leads = useDB((d) => d.leads)
-  const reports = useDB((d) => d.reports)
-  const users = useDB((d) => d.users)
-  const log = useDB((d) => d.priceLog)
+  const { leads, reports, users, comparisons } = useAdmin()
   const byType = leads.reduce<Record<string, number>>((a, l) => ((a[l.type] = (a[l.type] ?? 0) + 1), a), {})
   const maxT = Math.max(1, ...Object.values(byType))
   const carLeads = leads.reduce<Record<string, number>>((a, l) => (l.car ? ((a[l.car] = (a[l.car] ?? 0) + 1), a) : a), {})
@@ -54,8 +70,8 @@ function Dashboard() {
         <Stat label="Cars listed" value={cars.length} sub={`${cars.filter((c) => c.status === 'upcoming').length} upcoming`} to="/admin?tab=cars" />
         <Stat label="New leads" value={leads.filter((l) => l.status === 'new').length} sub={`${leads.length} total`} to="/admin?tab=leads" />
         <Stat label="Reports to review" value={reports.filter((r) => r.status === 'pending').length} to="/admin?tab=reports" />
-        <Stat label="Registered users" value={users.filter((u) => u.role === 'user').length} to="/admin?tab=users" />
-        <Stat label="Price changes logged" value={log.length} to="/price-changes" />
+        <Stat label="Registered users" value={users.length} to="/admin?tab=users" />
+        <Stat label="Comparison reports" value={comparisons.length} to="/admin?tab=comparisons" />
       </div>
       <div className="grid gap-4 lg:grid-cols-2">
         <div className="card p-5">
@@ -242,6 +258,7 @@ function CarsTab() {
 
 function LeadsTable({ leads }: { leads: Lead[] }) {
   const cars = useCars()
+  const { setLead } = useAdmin()
   if (!leads.length) return <p className="mt-3 text-sm text-fg-secondary">No leads match.</p>
   return (
     <TableCard className="mt-3" minWidth={860}>
@@ -253,11 +270,11 @@ function LeadsTable({ leads }: { leads: Lead[] }) {
             <tr key={l.id}>
               <td className="whitespace-nowrap text-sm text-fg-secondary">{fmtDate(l.created)}</td>
               <td className="font-semibold capitalize">{l.type.replace('-', ' ')}</td>
-              <td className="text-sm"><b>{l.name}</b><span className="block text-fg-secondary">{l.phone}{l.city ? `, ${l.city}` : ''}</span></td>
+              <td className="text-sm"><b>{l.name}</b><span className="block text-fg-secondary">{[l.phone, l.email, l.city].filter(Boolean).join(', ')}</span></td>
               <td className="text-sm">{cars.find((c) => c.slug === l.car)?.name ?? '—'}{l.variant && <span className="block text-xs text-fg-secondary">{l.variant}</span>}</td>
               <td className="text-sm">{l.date ? `${l.date}, ${l.slot}` : l.message ?? '—'}</td>
               <td>
-                <SelectBox className="!w-48" value={l.status} onChange={(e) => update((d) => void (d.leads.find((x) => x.id === l.id)!.status = e.target.value as LeadStatus))} aria-label={`Status for ${l.name}`}>
+                <SelectBox className="!w-48" value={l.status} onChange={(e) => setLead(l.id, e.target.value as LeadStatus)} aria-label={`Status for ${l.name}`}>
                   {LEAD_STATUS.map((s) => <option key={s} value={s}>{s}</option>)}
                 </SelectBox>
               </td>
@@ -269,15 +286,16 @@ function LeadsTable({ leads }: { leads: Lead[] }) {
 }
 
 function LeadsTab() {
-  const leads = useDB((d) => d.leads)
+  const { leads } = useAdmin()
   const cars = useCars()
   const [type, setType] = useState('')
   const [status, setStatus] = useState('')
   const [copied, setCopied] = useState(false)
   const list = leads.filter((l) => (!type || l.type === type) && (!status || l.status === status))
   const csv = useMemo(() => {
-    const esc = (s: string) => `"${s.replace(/"/g, '""')}"`
-    return ['created,type,name,phone,city,car,variant,date,slot,message,status', ...list.map((l) => [l.created, l.type, l.name, l.phone, l.city ?? '', cars.find((c) => c.slug === l.car)?.name ?? '', l.variant ?? '', l.date ?? '', l.slot ?? '', l.message ?? '', l.status].map((x) => esc(String(x))).join(','))].join('\n')
+    // A leading = + - @ would run as a formula in Excel, so it gets a quote mark in front.
+    const esc = (s: string) => `"${s.replace(/^[=+\-@\t]/, "'$&").replace(/"/g, '""')}"`
+    return ['created,type,name,phone,email,city,car,variant,date,slot,message,status', ...list.map((l) => [l.created, l.type, l.name, l.phone, l.email ?? '', l.city ?? '', cars.find((c) => c.slug === l.car)?.name ?? '', l.variant ?? '', l.date ?? '', l.slot ?? '', l.message ?? '', l.status].map((x) => esc(String(x))).join(','))].join('\n')
   }, [list, cars])
   return (
     <div>
@@ -305,23 +323,30 @@ function LeadsTab() {
   )
 }
 
-function ReportsTab() {
-  const reports = useDB((d) => d.reports)
+function ComparisonsTab() {
+  const { comparisons } = useAdmin()
   const cars = useCars()
-  const act = (id: string, status: 'approved' | 'rejected') =>
-    update((d) => {
-      const r = d.reports.find((x) => x.id === id)!
-      const wasApproved = r.status === 'approved'
-      r.status = status
-      if (status === 'approved' && !wasApproved) {
-        const c = d.cars.find((x) => x.slug === r.car)
-        if (c && r.fuel === c.fuels[0]) {
-          const o = c.owner ?? { city: 0, highway: 0, reports: 0 }
-          const n = o.reports + 1
-          c.owner = { city: Math.round(((o.city * o.reports + r.city) / n) * 10) / 10, highway: Math.round(((o.highway * o.reports + r.highway) / n) * 10) / 10, reports: n }
-        }
-      }
-    })
+  if (!comparisons.length) return <Empty title="No comparison reports yet">People show up here when they download a report from the compare page.</Empty>
+  return (
+    <TableCard minWidth={760}>
+      <thead><tr><th>When</th><th>Person</th><th>Cars compared</th><th>State</th></tr></thead>
+      <tbody>
+        {comparisons.map((c) => (
+          <tr key={c.id}>
+            <td className="whitespace-nowrap text-sm text-fg-secondary">{fmtDate(c.created)}</td>
+            <td className="text-sm"><b>{c.name}</b><span className="block text-fg-secondary">{c.email}</span></td>
+            <td className="text-sm">{c.variants.map((id) => findVariant(cars, id)?.car.name ?? '—').join(' vs ')}</td>
+            <td className="text-sm">{c.state || '—'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </TableCard>
+  )
+}
+
+function ReportsTab() {
+  const { reports, setReport: act } = useAdmin()
+  const cars = useCars()
   if (!reports.length) return <Empty title="No reports yet" />
   return (
     <div>
@@ -345,7 +370,7 @@ function ReportsTab() {
           ))}
         </tbody>
       </TableCard>
-      <p className="mt-3 text-sm text-fg-secondary">Approving a report for the car's main fuel updates its owner-reported average on the car page.</p>
+      <p className="mt-3 text-sm text-fg-secondary">An approved report shows on the car's page for everyone.</p>
     </div>
   )
 }
@@ -421,8 +446,7 @@ function NewsTab() {
 }
 
 function UsersTab() {
-  const users = useDB((d) => d.users)
-  const me = useUser()
+  const { users } = useAdmin()
   return (
     <TableCard minWidth={860}>
         <thead><tr><th>Name</th><th>Email</th><th>Mobile</th><th>City</th><th className="num">Shortlist</th><th className="num">Saved searches</th><th>Joined</th><th>Role</th></tr></thead>
@@ -431,16 +455,13 @@ function UsersTab() {
             <tr key={u.id}>
               <td className="font-semibold">{u.name}</td>
               <td className="text-sm">{u.email}</td>
-              <td className="text-sm">{u.phone}</td>
+              <td className="text-sm">{u.phone || '—'}</td>
               <td className="text-sm">{u.city || '—'}</td>
               <td className="num">{u.wishlist.length}</td>
               <td className="num">{u.saved.length}</td>
               <td className="text-sm text-fg-secondary">{fmtDate(u.created)}</td>
               <td>
-                <SelectBox className="!w-48" value={u.role} disabled={u.id === me?.id} onChange={(e) => update((d) => void (d.users.find((x) => x.id === u.id)!.role = e.target.value as 'user' | 'admin'))} aria-label={`Role for ${u.name}`}>
-                  <option value="user">User</option>
-                  <option value="admin">Admin</option>
-                </SelectBox>
+<Chip variant="compact" color={u.role === 'admin' ? 'purple' : 'gray'} className="capitalize">{u.role}</Chip>
               </td>
             </tr>
           ))}
@@ -454,19 +475,19 @@ function SettingsTab() {
   return (
     <div className="grid max-w-2xl gap-4">
       <div className="card p-5">
-        <h3 className="text-lg font-semibold">Data storage in this build</h3>
-        <p className="mt-1 text-sm text-fg-secondary">This version stores cars, users, leads and reports in the browser so the whole site works without a server. All reads and writes go through one file (src/lib/store.ts), so it can be connected to a real database and API without touching the pages.</p>
+        <h3 className="text-lg font-semibold">Where data is kept</h3>
+        <p className="mt-1 text-sm text-fg-secondary">Accounts, enquiries, comparison reports and mileage reports are saved on your server. Admins are set in the server's settings, by Google account.</p>
       </div>
       <div className="card p-5">
-        <h3 className="text-lg font-semibold">Reset demo data</h3>
-        <p className="mt-1 text-sm text-fg-secondary">Restores the original catalogue, news and sample leads, and signs everyone out on this browser.</p>
+        <h3 className="text-lg font-semibold">Undo my edits</h3>
+        <p className="mt-1 text-sm text-fg-secondary">Puts the cars, prices and articles in this browser back to what visitors see.</p>
         {confirm ? (
           <div className="mt-3 flex gap-2">
-            <Button variant="primary" onPress={() => { resetDemo(); setConfirm(false) }}>Yes, reset everything</Button>
+            <Button variant="primary" onPress={() => { resetEdits(); setConfirm(false) }}>Yes, undo them</Button>
             <Button variant="secondary" onPress={() => setConfirm(false)}>Cancel</Button>
           </div>
         ) : (
-          <Button variant="secondary" className="mt-3" onPress={() => setConfirm(true)}>Reset demo data</Button>
+          <Button variant="secondary" className="mt-3" onPress={() => setConfirm(true)}>Undo my edits</Button>
         )}
       </div>
     </div>
@@ -478,13 +499,32 @@ export default function Admin() {
   const user = useUser()
   const [sp, setSp] = useSearchParams()
   const tab = sp.get('tab') || 'dashboard'
-  if (!user || user.role !== 'admin')
+  const isAdmin = user?.role === 'admin'
+  const [data, setData] = useState<AdminData | null>(null)
+  const [err, setErr] = useState('')
+  useEffect(() => {
+    if (isAdmin) api<AdminData>('GET', '/admin/all').then(setData, (e: Error) => setErr(e.message))
+  }, [isAdmin])
+  const ctx = useMemo<AdminCtx | null>(() => {
+    if (!data) return null
+    // The table changes at once; if the server says no, it goes back and says why.
+    const send = (path: string, id: string, status: string, next: AdminData) => {
+      setData(next)
+      setErr('')
+      api('PATCH', path, { id, status }).catch((e: Error) => { setData(data); setErr(e.message) })
+    }
+    return {
+      ...data,
+      setLead: (id, status) => send('/admin/lead', id, status, { ...data, leads: data.leads.map((l) => (l.id === id ? { ...l, status } : l)) }),
+      setReport: (id, status) => send('/admin/mileage', id, status, { ...data, reports: data.reports.map((r) => (r.id === id ? { ...r, status } : r)) }),
+    }
+  }, [data])
+  if (!isAdmin)
     return (
       <div className="wrap py-16">
         <Empty title="Admin access only">
           <p>Sign in with an admin account to manage cars, prices, news and leads.</p>
           <Link to="/login?next=/admin" className="btn-primary mt-4">Sign in as admin</Link>
-          <p className="mt-2 text-sm">Demo: admin@example.com with password admin123</p>
         </Empty>
       </div>
     )
@@ -505,15 +545,18 @@ export default function Admin() {
         </TabList>
       </Tabs>
       <div className="mt-6">
-        <div className="min-w-0">
+        {err && <p className="mb-4 text-sm font-medium text-status-danger-text" role="alert">{err}</p>}
+        {!ctx && !err && <Skeleton className="h-64 w-full" />}
+        {ctx && <AdminContext value={ctx}><div className="min-w-0">
           {tab === 'dashboard' && <Dashboard />}
-          {tab === 'cars' && <CarsTab />}
+          {tab === 'cars' && <><LocalNote /><CarsTab /></>}
           {tab === 'leads' && <LeadsTab />}
+          {tab === 'comparisons' && <ComparisonsTab />}
           {tab === 'reports' && <ReportsTab />}
-          {tab === 'news' && <NewsTab />}
+          {tab === 'news' && <><LocalNote /><NewsTab /></>}
           {tab === 'users' && <UsersTab />}
           {tab === 'settings' && <SettingsTab />}
-        </div>
+        </div></AdminContext>}
       </div>
     </div>
   )

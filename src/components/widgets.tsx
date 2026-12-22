@@ -9,8 +9,9 @@ import { addLead, useDB, useUser, type LeadType } from '../lib/store'
 import { Pill, RangeBox, SelectBox, TextArea, TextBox } from './form'
 import { Modal, TableCard } from './ui'
 
-// WhatsApp number shown across the site. Replace with the real business number.
-export const WA_NUMBER = '919000000000'
+// The business WhatsApp number, with 91 in front and digits only. Until it is set, the site shows no
+// WhatsApp buttons.
+export const WA_NUMBER: string = ''
 
 export function waLink(text: string) {
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`
@@ -119,6 +120,7 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
   const user = useUser()
   const [done, setDone] = useState(false)
   const [err, setErr] = useState('')
+  const [busy, setBusy] = useState(false)
   const [f, setF] = useState({ name: user?.name ?? '', phone: user?.phone ?? '', city: user?.city ?? '', date: '', slot: 'Morning', message: '' })
   const minDate = useMemo(() => new Date(Date.now() + 86400000).toISOString().slice(0, 10), [])
   const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value })
@@ -127,13 +129,22 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
     setErr('')
     onClose()
   }
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (busy) return
     if (f.name.trim().length < 2) return setErr('Please enter your name.')
     if (!/^[6-9]\d{9}$/.test(f.phone.replace(/\D/g, '').slice(-10))) return setErr('Please enter a valid 10-digit mobile number.')
     if (type === 'test-drive' && !f.date) return setErr('Please pick a date.')
-    addLead({ type, name: f.name.trim(), phone: f.phone.trim(), city: f.city.trim(), car: car?.slug, variant, date: f.date || undefined, slot: type === 'test-drive' ? f.slot : undefined, message: f.message.trim() || undefined })
-    setDone(true)
+    setErr('')
+    setBusy(true)
+    try {
+      await addLead({ type, name: f.name.trim(), phone: f.phone.trim(), city: f.city.trim(), car: car?.slug, variant, date: f.date || undefined, slot: type === 'test-drive' ? f.slot : undefined, message: f.message.trim() || undefined })
+      setDone(true)
+    } catch (x) {
+      setErr((x as Error).message)
+    } finally {
+      setBusy(false)
+    }
   }
   const waText = `Hi Motor Cosmo, I'm interested in the ${car ? car.name : 'a car'}${variant ? ' (' + variant + ')' : ''}. Name: ${f.name}. City: ${f.city}.`
   return (
@@ -143,7 +154,7 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
           <FeaturedIcon icon={CheckIcon} color="success" size="lg" />
           <p className="text-lg font-semibold">Request received</p>
           <p className="text-fg-secondary">
-            A dealer partner will call you on {f.phone}.
+            We will call you on {f.phone}.
             {type === 'test-drive' && ` Your preferred slot is ${f.date}, ${f.slot.toLowerCase()}.`}
           </p>
           {type === 'whatsapp' && (
@@ -151,7 +162,7 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
               Open WhatsApp chat
             </a>
           )}
-          {user ? <Link className="link" to="/account" onClick={close}>Track it in My Garage</Link> : <p className="text-sm text-fg-secondary"><Link className="link" to="/signup" onClick={close}>Create an account</Link> to track your requests.</p>}
+          {user ? <Link className="link" to="/account" onClick={close}>Track it in My Garage</Link> : <p className="text-sm text-fg-secondary"><Link className="link" to="/login" onClick={close}>Sign in with Google</Link> before your next request to track it in My Garage.</p>}
           <Button variant="secondary" onPress={close}>Close</Button>
         </div>
       ) : (
@@ -173,8 +184,8 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
           )}
           {(type === 'contact' || type === 'loan' || type === 'quote') && <TextArea label={type === 'loan' ? 'Loan amount and tenure (optional)' : 'Message (optional)'} value={f.message} onChange={set('message')} />}
           {err && <p className="text-sm font-medium text-status-danger-text" role="alert">{err}</p>}
-          <button className={type === 'whatsapp' ? 'btn-wa' : 'btn-primary'}>{type === 'whatsapp' ? 'Continue to WhatsApp' : 'Submit request'}</button>
-          <p className="text-sm text-fg-secondary">By submitting, you agree to be contacted by Motor Cosmo and its dealer partners about this enquiry.</p>
+          <button className={type === 'whatsapp' ? 'btn-wa' : 'btn-primary'} disabled={busy}>{busy ? 'Sending...' : type === 'whatsapp' ? 'Continue to WhatsApp' : 'Submit request'}</button>
+          <p className="text-sm text-fg-secondary">By submitting, you agree that Motor Cosmo, or a dealer for this car, may contact you about this enquiry.</p>
         </form>
       )}
     </Modal>

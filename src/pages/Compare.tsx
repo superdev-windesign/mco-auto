@@ -4,29 +4,25 @@ import {
   Button,
   CarIcon,
   CheckIcon,
+  ClipboardCheckIcon,
   Chip,
   CloseButton,
   CopyIcon,
-  LuggageIcon,
-  PiggyBankIcon,
+  DownloadIcon,
   PlusIcon,
-  RupeeCircleIcon,
-  ShieldStarIcon,
-  TrophyIcon,
 } from '@agenticuix/react'
 import { BRANDS, brandBySlug } from '../data/brands'
-import { FUEL_UNIT, type CarModel } from '../data/cars'
-import { stateByCode } from '../data/states'
+import type { CarModel } from '../data/cars'
 import CarPic from '../components/CarPic'
 import { SelectBox, Tick } from '../components/form'
 import PairGrid from '../components/PairGrid'
-import IconTile, { type Hue, type IconType } from '../components/IconTile'
+import ReportModal from '../components/ReportModal'
+import IconTile from '../components/IconTile'
 import { Breadcrumb, Check, StateSelect } from '../components/ui'
-import { emi, onRoad, ownership, realMileage, defaultFuelPrice, type Variant } from '../lib/calc'
-import { inr, lakh } from '../lib/format'
+import type { Variant } from '../lib/calc'
+import { cellText, compareCars, isBest, same, winnerText } from '../lib/compare'
+import { lakh } from '../lib/format'
 import { findVariant, variants, useCars, useTitle } from '../lib/hooks'
-import { mcoScore } from '../lib/score'
-import { claimedFor, specGroups, type SpecValue } from '../lib/specs'
 import { update, useDB } from '../lib/store'
 
 export const POPULAR_PAIRS: [string, string][] = [
@@ -72,8 +68,6 @@ function Picker({ onPick, onCancel }: { onPick: (id: string) => void; onCancel?:
   )
 }
 
-type Row = { label: string; values: (SpecValue | number)[]; best?: 'min' | 'max'; fmt?: (v: number) => string }
-
 export default function Compare() {
   const cars = useCars()
   const code = useDB((d) => d.stateCode)
@@ -84,6 +78,7 @@ export default function Compare() {
   const [highlight, setHighlight] = useState(true)
   const [adding, setAdding] = useState(false)
   const [copied, setCopied] = useState(false)
+  const [report, setReport] = useState(false)
 
   // Resolve initial ids from /compare/a-vs-b or ?v=
   const ids = useMemo(() => {
@@ -107,88 +102,7 @@ export default function Compare() {
     nav(`/compare?v=${next.join(',')}`, { replace: !!sp.get('v') })
   }
 
-  const st = stateByCode(code)
-  const data = items.map(({ car, variant }) => {
-    const o = onRoad(variant.price, variant.fuel, code)
-    const own = ownership({ onRoad: o.total, fuel: variant.fuel, mileage: realMileage(car, variant.fuel, variant), kmPerYear: 12000, years: 5, fuelPrice: defaultFuelPrice(variant.fuel) })
-    return { car, variant, o, own, specs: specGroups(car, variant) }
-  })
-
-  const sections: { title: string; rows: Row[] }[] = []
-  if (data.length) {
-    sections.push({
-      title: 'Price',
-      rows: [
-        { label: 'Ex-showroom', values: data.map((d) => d.variant.price * 100000), best: 'min', fmt: inr },
-        { label: `On-road (${st.name})`, values: data.map((d) => d.o.total), best: 'min', fmt: inr },
-        { label: 'EMI (20% down, 9%, 5 yr)', values: data.map((d) => Math.round(emi(d.o.total * 0.8, 9, 60))), best: 'min', fmt: (v) => inr(v) + '/mo' },
-        { label: 'Cosmo score', values: data.map((d) => (d.car.status === 'upcoming' ? 0 : mcoScore(d.car))), best: 'max', fmt: (v) => (v ? `${v}/10` : 'Not rated yet') },
-      ],
-    })
-    sections.push({
-      title: 'Mileage or range',
-      rows: [
-        { label: 'Claimed', values: data.map((d) => claimedFor(d.car, d.variant)) },
-      ],
-    })
-    sections.push({
-      title: '5-year ownership cost, 12,000 km a year',
-      rows: [
-        { label: 'Real-road figure used', values: data.map((d) => `${realMileage(d.car, d.variant.fuel, d.variant)} ${d.variant.fuel === 'Electric' ? 'km per unit' : FUEL_UNIT[d.variant.fuel]}`) },
-        { label: 'Fuel / charging', values: data.map((d) => d.own.fuelCost), best: 'min', fmt: inr },
-        { label: 'Service', values: data.map((d) => d.own.service), best: 'min', fmt: inr },
-        { label: 'Insurance', values: data.map((d) => d.own.insurance), best: 'min', fmt: inr },
-        { label: 'Depreciation', values: data.map((d) => d.own.depreciation), best: 'min', fmt: inr },
-        { label: 'Total cost to own', values: data.map((d) => d.own.total), best: 'min', fmt: inr },
-        { label: 'Cost per km', values: data.map((d) => Math.round(d.own.perKm * 10) / 10), best: 'min', fmt: (v) => `₹${v.toFixed(1)}` },
-      ],
-    })
-    const titles = [...new Set(data.flatMap((d) => d.specs.map((g) => g.title)))].filter((t) => t !== 'Price & basics')
-    for (const t of titles) {
-      const labels = [...new Set(data.flatMap((d) => (d.specs.find((g) => g.title === t)?.rows ?? []).map(([l]) => l)))]
-      sections.push({
-        title: t,
-        rows: labels.map((label) => ({ label, values: data.map((d) => d.specs.find((g) => g.title === t)?.rows.find(([l]) => l === label)?.[1] ?? '—') })),
-      })
-    }
-    sections.splice(1, 0, {
-      title: 'Body & safety rating',
-      rows: [
-        { label: 'Body type', values: data.map((d) => d.specs[1].rows[0][1]) },
-        { label: 'Seating', values: data.map((d) => d.variant.seats ?? d.car.seats), best: 'max', fmt: (v) => `${v} seats` },
-        { label: 'NCAP rating', values: data.map((d) => d.car.ncap), best: 'max', fmt: (v) => (v ? `${v} star` : 'No rating found') },
-      ],
-    })
-  }
-
-  const same = (r: Row) => r.values.every((v) => String(v) === String(r.values[0]))
-  const bestIdx = (r: Row) => {
-    if (!r.best || data.length < 2) return -1
-    const nums = r.values.map(Number)
-    if (nums.some(isNaN) || same(r)) return -1
-    const target = r.best === 'min' ? Math.min(...nums.filter((n) => n > 0)) : Math.max(...nums)
-    return nums.indexOf(target)
-  }
-  const cellBest = (r: Row, i: number) => {
-    if (!highlight || data.length < 2) return false
-    if (typeof r.values[i] === 'boolean') return r.values[i] === true && !same(r)
-    return bestIdx(r) === i
-  }
-
-  const pick = (fn: (d: (typeof data)[number]) => number, mode: 'min' | 'max') => {
-    if (data.length < 2) return null
-    const sorted = [...data].sort((a, b) => (mode === 'min' ? fn(a) - fn(b) : fn(b) - fn(a)))
-    return fn(sorted[0]) === fn(sorted[1]) ? null : sorted[0]
-  }
-  const quick = data.length >= 2
-    ? [
-        ['Lowest on-road price', RupeeCircleIcon, 'yellow', pick((d) => d.o.total, 'min')],
-        ['Cheapest to run over 5 years', PiggyBankIcon, 'pink', pick((d) => d.own.running, 'min')],
-        ['Best safety rating', ShieldStarIcon, 'lime', pick((d) => d.car.ncap, 'max')],
-        ['Most space', LuggageIcon, 'orange', pick((d) => d.car.dims[3] + d.car.boot, 'max')],
-        ['Highest Cosmo score', TrophyIcon, 'violet', pick((d) => mcoScore(d.car), 'max')],
-      ] as [string, IconType, Hue, (typeof data)[number] | null][]
-    : []
+  const { state: st, data, sections, quick } = useMemo(() => compareCars(items, code), [ids.join(','), code, cars]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div className="wrap py-8">
@@ -218,6 +132,7 @@ export default function Compare() {
               {copied ? 'Link copied' : 'Copy link'}
             </Button>
           )}
+          {items.length >= 2 && <Button variant="primary" leadingIcon={DownloadIcon} onPress={() => setReport(true)}>Get comparison report</Button>}
         </div>
       </div>
 
@@ -290,7 +205,7 @@ export default function Compare() {
                   <IconTile icon={icon} hue={hue} size="sm" />
                   <div className="min-w-0">
                     <p className="text-sm text-fg-secondary">{k}</p>
-                    <p className="mt-0.5 font-semibold">{d?.car.name ?? 'No clear winner'}</p>
+                    <p className="mt-0.5 font-semibold">{winnerText(d)}</p>
                   </div>
                 </li>
               ))}
@@ -334,14 +249,14 @@ export default function Compare() {
                       <tr key={s.title + r.label}>
                         <td className="is-label">{r.label}</td>
                         {r.values.map((v, i) => {
-                          const best = cellBest(r, i)
+                          const best = highlight && isBest(r, i)
                           return (
                             <td key={i} className={`break-words tabular-nums ${best ? 'is-best' : ''}`}>
                               {typeof v === 'boolean' ? (
                                 <Check on={v} />
                               ) : (
                                 <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1">
-                                  {typeof v === 'number' && r.fmt ? r.fmt(v) : String(v)}
+                                  {cellText(r, v)}
                                   {best && <Chip variant="compact" color="lime">Best</Chip>}
                                 </span>
                               )}
@@ -356,6 +271,16 @@ export default function Compare() {
             </table>
           </div>
           <p className="mt-3 text-sm text-fg-secondary">Prices are indicative ex-showroom figures; on-road figures are estimates for {st.name}. A dash means we could not confirm it. “Some variants” means the car offers it, so ask the dealer from which variant.</p>
+
+          <section className="card mt-10 grid items-center gap-5 p-5 sm:grid-cols-[auto_1fr_auto] sm:p-6">
+            <IconTile icon={ClipboardCheckIcon} hue="lime" size="lg" />
+            <div>
+              <h2 className="text-xl font-semibold">Take this comparison with you</h2>
+              <p className="mt-1 text-balance text-fg-secondary">A free PDF with prices, EMI, 5-year cost, specs, pros and cons, and a checklist for the showroom.</p>
+            </div>
+            <Button variant="primary" leadingIcon={DownloadIcon} onPress={() => setReport(true)}>Get comparison report</Button>
+          </section>
+          <ReportModal open={report} onClose={() => setReport(false)} items={items} stateCode={code} />
         </>
       )}
 

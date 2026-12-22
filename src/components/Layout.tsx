@@ -40,7 +40,7 @@ import CarPic from './CarPic'
 import { Segments } from './form'
 import IconTile, { type Hue, type IconType } from './IconTile'
 import { BrandLogo, StateSelect } from './ui'
-import { waLink } from './widgets'
+import { WA_NUMBER, waLink } from './widgets'
 
 export const INSTAGRAM = 'https://www.instagram.com/motorcosmo7/'
 
@@ -333,7 +333,7 @@ function Footer() {
           <p className="mt-4 max-w-sm text-sm leading-relaxed">Variant prices, state-wise on-road estimates, honest comparisons and five-year ownership costs, so you pick the right car once.</p>
           <div className="mt-5 flex flex-wrap items-center gap-2">
             <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="btn-ghost text-sm">@motorcosmo7 on Instagram</a>
-            <a href={waLink('Hi Motor Cosmo, I need help choosing a car.')} target="_blank" rel="noreferrer" className="btn-ghost text-sm">WhatsApp us</a>
+            {WA_NUMBER && <a href={waLink('Hi Motor Cosmo, I need help choosing a car.')} target="_blank" rel="noreferrer" className="btn-ghost text-sm">WhatsApp us</a>}
           </div>
           <div className="mt-5">
             <LanguageSwitch />
