@@ -374,4 +374,73 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
   'ferrari-296-gtb': [
     {"src": "/cars/ferrari-296-gtb/cutout.webp", "kind": "cutout", "alt": "296 GTB, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-IN/auto/296-gtb"},
   ],
+  'ferrari-849-testarossa': [
+    {"src": "/cars/ferrari-849-testarossa/cutout.webp", "kind": "cutout", "alt": "849 Testarossa, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-IN/auto/849-testarossa"},
+  ],
+  'ferrari-amalfi-spider': [
+    {"src": "/cars/ferrari-amalfi-spider/cutout.webp", "kind": "cutout", "alt": "Amalfi Spider, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-EN/auto/ferrari-amalfi-spider"},
+  ],
+  'lamborghini-revuelto': [
+    {"src": "/cars/lamborghini-revuelto/cutout.webp", "kind": "cutout", "alt": "Revuelto, front three-quarter view", "credit": "Image: Lamborghini", "license": "Manufacturer image, rights with Lamborghini", "source": "https://www.lamborghini.com/en-en/models/revuelto"},
+  ],
+  'land-rover-discovery': [
+    {"src": "/cars/land-rover-discovery/cutout.webp", "kind": "cutout", "alt": "Discovery, front three-quarter view", "credit": "Image: Land Rover", "license": "Manufacturer image, rights with Land Rover", "source": "https://www.landrover.in/discovery/discovery/index.html"},
+  ],
+  'land-rover-range-rover': [
+    {"src": "/cars/land-rover-range-rover/cutout.webp", "kind": "cutout", "alt": "Range Rover, front three-quarter view", "credit": "Image: Land Rover", "license": "Manufacturer image, rights with Land Rover", "source": "https://www.landrover.in/range-rover/range-rover/index.html"},
+  ],
+  'lotus-eletre': [
+    {"src": "/cars/lotus-eletre/cutout.webp", "kind": "cutout", "alt": "Eletre, front three-quarter view", "credit": "Image: Lotus", "license": "Manufacturer image, rights with Lotus", "source": "https://www.lotuscars.com/en-IN/eletre"},
+  ],
+  'lotus-emira': [
+    {"src": "/cars/lotus-emira/cutout.webp", "kind": "cutout", "alt": "Emira, front three-quarter view", "credit": "Image: Lotus", "license": "Manufacturer image, rights with Lotus", "source": "https://www.lotuscars.com/en-IN/emira"},
+  ],
+  'porsche-cayenne-coupe': [
+    {"src": "/cars/porsche-cayenne-coupe/cutout.webp", "kind": "cutout", "alt": "Cayenne Coupe, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/press-kits/cayenne.html"},
+  ],
+  'porsche-macan': [
+    {"src": "/cars/porsche-macan/cutout.webp", "kind": "cutout", "alt": "Macan, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/2021/products/porsche-new-macan-models-25177.html"},
+  ],
+  'porsche-panamera': [
+    {"src": "/cars/porsche-panamera/cutout.webp", "kind": "cutout", "alt": "Panamera, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/2024/products/porsche-new-panamera-e-hybrid-variants-35285.html"},
+  ],
+  'rolls-royce-cullinan': [
+    {"src": "/cars/rolls-royce-cullinan/cutout.webp", "kind": "cutout", "alt": "Cullinan, front three-quarter view", "credit": "Image: Rolls-Royce", "license": "Manufacturer image, rights with Rolls-Royce", "source": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-cullinan-series-ii-a-bold-evolution-of-the-worlds-pre-eminent-super-luxury-suv"},
+  ],
+  'rolls-royce-phantom': [
+    {"src": "/cars/rolls-royce-phantom/cutout.webp", "kind": "cutout", "alt": "Phantom, front three-quarter view", "credit": "Image: Rolls-Royce", "license": "Manufacturer image, rights with Rolls-Royce", "source": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-phantom-100-years-of-perfection"},
+  ],
+  'maserati-grancabrio': [
+    {"src": "/cars/maserati-grancabrio/cutout.webp", "kind": "cutout", "alt": "GranCabrio, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Maserati_GranCabrio_II_IMG_6154.jpg"},
+  ],
+  'maserati-granturismo': [
+    {"src": "/cars/maserati-granturismo/cutout.webp", "kind": "cutout", "alt": "GranTurismo, front three-quarter view", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2024_Maserati_GranTurismo_Trofeo_in_Grigio_Cangiante,_front_right.jpg"},
+  ],
+  'maserati-granturismo-folgore': [
+    {"src": "/cars/maserati-granturismo-folgore/cutout.webp", "kind": "cutout", "alt": "GranTurismo Folgore, front three-quarter view", "credit": "Photo: MrWalkr, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Maserati_GranTurismo_Folgore.jpg"},
+  ],
+  'maserati-grecale': [
+    {"src": "/cars/maserati-grecale/cutout.webp", "kind": "cutout", "alt": "Grecale, front three-quarter view", "credit": "Photo: Mr.choppers, CC BY-SA 3.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Maserati_Grecale_Modena_in_Bianco,_front_right.jpg"},
+  ],
+  'maserati-grecale-folgore': [
+    {"src": "/cars/maserati-grecale-folgore/cutout.webp", "kind": "cutout", "alt": "Grecale Folgore, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2026_Maserati_Grecale_Folgore_Auto_Zuerich_2026_IMG_8832.jpg"},
+  ],
+  'maserati-gt2-stradale': [
+    {"src": "/cars/maserati-gt2-stradale/cutout.webp", "kind": "cutout", "alt": "GT2 Stradale, front three-quarter view", "credit": "Photo: Mr.choppers, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2025_Maserati_MC20_GT2_Stradale_in_Nero_Essenza,_front_left.jpg"},
+  ],
+  'maserati-mcpura': [
+    {"src": "/cars/maserati-mcpura/cutout.webp", "kind": "cutout", "alt": "MCPura, front three-quarter view", "credit": "Photo: Calreyn88, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Maserati_MCPura_2025_1.jpg"},
+  ],
+  'mclaren-750s': [
+    {"src": "/cars/mclaren-750s/cutout.webp", "kind": "cutout", "alt": "750S, front three-quarter view", "credit": "Photo: MrWalkr, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:McLaren_750S.jpg"},
+  ],
+  'mclaren-artura': [
+    {"src": "/cars/mclaren-artura/cutout.webp", "kind": "cutout", "alt": "Artura, front three-quarter view", "credit": "Photo: Mr.choppers, CC BY-SA 3.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:2023_McLaren_Artura_in_Supernova_Silver,_front_left.jpg"},
+  ],
+  'mclaren-gts': [
+    {"src": "/cars/mclaren-gts/cutout.webp", "kind": "cutout", "alt": "GTS, front three-quarter view", "credit": "Photo: Calreyn88, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:McLaren_GTS_2025_2.jpg"},
+  ],
+  'bmw-2-series-gran-coupe': [
+    {"src": "/cars/bmw-2-series-gran-coupe/cutout.webp", "kind": "cutout", "alt": "2 Series Gran Coupe, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/leave-boring-behind-the-new-bmw-2-series-gran-coupe-launched-in-india/"},
+  ],
 }
