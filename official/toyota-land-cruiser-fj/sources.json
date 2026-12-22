@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://global.toyota/en/newsroom/toyota/44331143.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "smoky-blue.webp",
+   "name": "Smoky Blue",
+   "swatch": "#547284",
+   "image": "https://global.toyota/pages/news/images/2026/05/14/1330/rendition/20260514_01_07_W610_H407.jpg"
+  },
+  {
+   "file": "platinum-white-pearl-mica.webp",
+   "name": "Platinum White Pearl Mica",
+   "swatch": "#d7dadd",
+   "image": "https://global.toyota/pages/news/images/2026/05/14/1330/rendition/20260514_01_08_W610_H407.jpg"
+  },
+  {
+   "file": "ash.webp",
+   "name": "Ash",
+   "swatch": "#52585f",
+   "image": "https://global.toyota/pages/news/images/2026/05/14/1330/rendition/20260514_01_09_W610_H407.jpg"
+  },
+  {
+   "file": "attitude-black-mica.webp",
+   "name": "Attitude Black Mica",
+   "swatch": "#030405",
+   "image": "https://global.toyota/pages/news/images/2026/05/14/1330/rendition/20260514_01_10_W610_H407.jpg"
+  },
+  {
+   "file": "oxide-bronze-metallic.webp",
+   "name": "Oxide Bronze Metallic",
+   "swatch": "#777157",
+   "image": "https://global.toyota/pages/news/images/2026/05/14/1330/rendition/20260514_01_11_W610_H407.jpg"
+  }
+ ],
+ "notes": "Not sold in India. toyota.jp/landcruiserfj builds its colour/360 view in the browser by tinting a single uncoloured layer (640x480), so there is no official per-colour render file there. These are the five studio photos (one per body colour, same front three-quarter pose facing left, white background) from Toyota's global newsroom launch release (May 14, 2026), at the largest size shown on the page (610x407). Larger originals sit behind the newsroom's download terms (editorial / non-commercial use only), which were not accepted. Colour names are Toyota's names for the five monotone colours (toyota.jp lists them in Japanese); colours were matched to photos by eye and against toyota.jp's own hex values, which are used as swatches."
+}

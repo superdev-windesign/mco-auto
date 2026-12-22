@@ -1,0 +1,66 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "cafe-white.webp",
+   "name": "Cafe White",
+   "swatch": "#cbc9c6",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/cafe-white.webp"
+  },
+  {
+   "file": "enticing-silver.webp",
+   "name": "Enticing Silver",
+   "swatch": "#646569",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/enticing-silver.webp"
+  },
+  {
+   "file": "gaming-grey.webp",
+   "name": "Gaming Grey",
+   "swatch": "#2d2d30",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/gaming-grey.webp"
+  },
+  {
+   "file": "sportin-red.webp",
+   "name": "Sportin Red",
+   "swatch": "#6d2829",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/sporting-red.webp"
+  },
+  {
+   "file": "midnight-black.webp",
+   "name": "Midnight Black",
+   "swatch": "#272727",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/midnight-black.webp"
+  },
+  {
+   "file": "cave-black.webp",
+   "name": "Cave Black",
+   "swatch": "#2a251f",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/cave-black.webp"
+  },
+  {
+   "file": "cafe-white-with-midnight-black.webp",
+   "name": "Cafe White",
+   "roof": "Midnight Black",
+   "swatch": "#8a8987",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/cafe-white-midnight-black.webp"
+  },
+  {
+   "file": "sportin-red-with-midnight-black.webp",
+   "name": "Sportin Red",
+   "roof": "Midnight Black",
+   "swatch": "#613232",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/sporting-red-midnight-black.webp"
+  },
+  {
+   "file": "enticing-silver-with-midnight-black.webp",
+   "name": "Enticing Silver",
+   "roof": "Midnight Black",
+   "swatch": "#6c6d72",
+   "image": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/enticing-silver-midnight.webp"
+  }
+ ],
+ "notes": "Colour picker images from the Hyryder page (Monotone and Dualtone tabs); only one pose offered: front three-quarter facing RIGHT; largest size served is 1190x430. Dual tones are listed on the page as 'Dualtone <body> X Midnight Black'. Speedy Blue and Speedy Blue X Midnight Black images still exist in the slider, but their swatches are commented out of the page, so they are not on offer and were left out."
+}

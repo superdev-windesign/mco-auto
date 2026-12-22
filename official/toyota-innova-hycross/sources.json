@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/innova/",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "blackish-ageha-glass-flake.webp",
+   "name": "Blackish Ageha Glass Flake",
+   "swatch": "#1b2030",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-blackish-ageha-1600x910.webp"
+  },
+  {
+   "file": "attitude-black-mica.webp",
+   "name": "Attitude Black Mica",
+   "swatch": "#17181a",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-attitude-black-1600x910.webp"
+  },
+  {
+   "file": "silver-metallic.webp",
+   "name": "Silver Metallic",
+   "swatch": "#b8bcc2",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-silver-metallic-1600x910.webp"
+  },
+  {
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "swatch": "#ecebe6",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-platinum-white-pearl-1600x910.webp"
+  },
+  {
+   "file": "super-white.webp",
+   "name": "Super White",
+   "swatch": "#ffffff",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-super-white-1600x910.webp"
+  }
+ ],
+ "notes": "Colour picker on the Innova HyCross page (5 colours listed). Files are named 1600x910 but the CDN serves them at only 580x330, white background (not transparent), front three-quarter facing RIGHT. No larger version found on the page."
+}

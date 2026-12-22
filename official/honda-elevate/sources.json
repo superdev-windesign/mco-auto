@@ -1,0 +1,72 @@
+{
+ "brand_credit": "Honda",
+ "page": "https://www.hondacarindia.com/honda-elevate",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "swatch": "#ffffff",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/platinum_white_pearl/Elevate_360_D_36_Platinum_White_Pearl_v2_00.png"
+  },
+  {
+   "file": "lunar-silver-metallic.webp",
+   "name": "Lunar Silver Metallic",
+   "swatch": "#afafae",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/lunar_silver_metallic/Elevate_360_D_36_Lunar_Silver_Metallic_v2_00.png"
+  },
+  {
+   "file": "meteoroid-gray-metallic.webp",
+   "name": "Meteoroid Gray Metallic",
+   "swatch": "#535c61",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/meteoroid_gray_metallic/Elevate_360_D_36_Meteoroid_Gray_Metallic_v2_00.png"
+  },
+  {
+   "file": "obsidian-blue-pearl.webp",
+   "name": "Obsidian Blue Pearl",
+   "swatch": "#424f83",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/obsidian_blue_pearl/Elevate_360_D_36_Obsidian_Blue_Pearl_v2_00.png"
+  },
+  {
+   "file": "radiant-red-metallic.webp",
+   "name": "Radiant Red Metallic",
+   "swatch": "#ed121b",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/radiant_red_metallic/Elevate_360_D_36_Radiant_Red_Metallic_v2_00.png"
+  },
+  {
+   "file": "crystal-black-pearl.webp",
+   "name": "Crystal Black Pearl",
+   "swatch": "#000000",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/crystal_black_pearl/Elevate_360_D_36_Crystal_Black_Pearl_v2_00.png"
+  },
+  {
+   "file": "nordic-forest-pearl.webp",
+   "name": "Nordic Forest Pearl",
+   "swatch": "#3a645f",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/nordic_forest_pearl/Elevate_360_D_36_Nordic_Forest_Pearl_v2_00.png"
+  },
+  {
+   "file": "platinum-white-pearl-with-crystal-black-pearl-roof-with-crystal-black-pearl.webp",
+   "name": "Platinum White Pearl with Crystal Black Pearl Roof",
+   "roof": "Crystal Black Pearl",
+   "swatch": "#ffffff",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/platinum_white_pearl_with_crystal_black_pearl_roof/Elevate_360_D_36_Platinum_White_Pearl_Dual_v2_00.png"
+  },
+  {
+   "file": "radiant-red-metallic-with-crystal-black-pearl-roof-with-crystal-black-pearl.webp",
+   "name": "Radiant Red Metallic with Crystal Black Pearl Roof",
+   "roof": "Crystal Black Pearl",
+   "swatch": "#ed121b",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/radiant_red_metallic_with_crystal_black_pearl_roof/Elevate_360_D_36_Radiant_Red_Metallic_Dual_v2_00.png"
+  },
+  {
+   "file": "nordic-forest-pearl-with-crystal-black-pearl-roof-with-crystal-black-pearl.webp",
+   "name": "Nordic Forest Pearl with Crystal Black Pearl Roof",
+   "roof": "Crystal Black Pearl",
+   "swatch": "#3a645f",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/exterior/nordic_forest_pearl_with_crystal_black_pearl_roof/Elevate_360_D_36_Nordic_Forest_Pearl_Dual_v2_00.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data (Next.js page payload, 36-frame 'v2' spin set); frame 00 (front three-quarter, facing left) for every colour. 2026 'All-New Elevate'. All 10 colours on the page have renders."
+}
