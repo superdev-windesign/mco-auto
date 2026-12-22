@@ -114,7 +114,7 @@ function MileageBlock({ car }: { car: CarModel }) {
         <p className="mt-4 rounded-tile bg-status-success p-4 text-sm font-medium text-status-success-text">Thanks! Your report is pending review and will appear once approved.</p>
       ) : (
         <Button variant="secondary" className="mt-4" onPress={() => setOpen(!open)} aria-expanded={open}>
-          {open ? 'Cancel' : `Own a ${car.name}? Add your mileage`}
+          {open ? 'Cancel' : `Own ${/^[AEIO]/.test(car.name) ? 'an' : 'a'} ${car.name}? Add your mileage`}
         </Button>
       )}
       {open && (
