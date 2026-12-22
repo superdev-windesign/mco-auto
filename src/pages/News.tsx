@@ -2,7 +2,8 @@ import { useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { brandBySlug, BRANDS } from '../data/brands'
 import type { NewsCat } from '../data/news'
-import CarPic from '../components/CarPic'
+import ArticleBody from '../components/ArticleBody'
+import ArticleImage from '../components/ArticleImage'
 import { Breadcrumb, CarCard, Empty } from '../components/ui'
 import { fmtDate, lakh, monthLabel } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
@@ -15,7 +16,6 @@ const PER_PAGE = 9
 export function NewsList() {
   useTitle('Car news')
   const news = useDB((d) => d.news)
-  const cars = useCars()
   const [sp, setSp] = useSearchParams()
   const cat = sp.get('cat') || ''
   const q = (sp.get('q') || '').toLowerCase()
@@ -56,15 +56,11 @@ export function NewsList() {
       {!shown.length && <div className="mt-6"><Empty title="No articles found">Try another category or search.</Empty></div>}
       {lead && (
         <Link to={`/news/${lead.slug}`} className="card group mt-6 grid overflow-hidden md:grid-cols-2">
-          <div className="relative min-h-52 bg-paper">
-            {(() => {
-              const c = cars.find((x) => x.slug === lead.cars[0])
-              return c ? <CarPic car={c} eager rounded={false} className="absolute inset-0 h-full w-full" /> : null
-            })()}
-            <span className="absolute left-4 top-4 z-10 rounded-md bg-brand px-2 py-0.5 text-xs font-bold text-white">{lead.cat}</span>
+          <div className="relative aspect-video bg-paper">
+            <ArticleImage article={lead} eager className="absolute inset-0 h-full w-full" />
           </div>
           <div className="p-6">
-            <p className="text-sm text-fg-secondary">{fmtDate(lead.date)} · {lead.author}</p>
+            <p className="text-sm text-fg-secondary"><span className="font-semibold text-brand">{lead.cat}</span> · {fmtDate(lead.date)} · {lead.author}</p>
             <h2 className="mt-2 text-2xl font-semibold leading-tight group-hover:text-brand sm:text-3xl">{lead.title}</h2>
             <p className="mt-3 text-fg-secondary">{lead.summary}</p>
             <p className="mt-4 font-semibold text-brand">Read full story →</p>
@@ -73,15 +69,13 @@ export function NewsList() {
       )}
       <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {rest.map((n) => {
-          const c = cars.find((x) => x.slug === n.cars[0])
           return (
             <Link key={n.slug} to={`/news/${n.slug}`} className="card group overflow-hidden">
-              <div className="relative h-32 bg-paper">
-                {c && <CarPic car={c} rounded={false} className="absolute inset-0 h-full w-full" />}
-                <span className="absolute left-3 top-3 z-10 rounded-md bg-ink px-2 py-0.5 text-[11px] font-bold text-white">{n.cat}</span>
+              <div className="relative aspect-video bg-paper">
+                <ArticleImage article={n} className="absolute inset-0 h-full w-full" />
               </div>
               <div className="p-4">
-                <p className="text-xs text-fg-secondary">{fmtDate(n.date)}</p>
+                <p className="text-xs text-fg-secondary"><span className="font-semibold text-brand">{n.cat}</span> · {fmtDate(n.date)}</p>
                 <h3 className="mt-1 font-bold leading-snug group-hover:text-brand">{n.title}</h3>
                 <p className="mt-2 line-clamp-3 text-sm text-fg-secondary">{n.summary}</p>
               </div>
@@ -111,7 +105,6 @@ export function NewsArticle() {
   useTitle(n?.title ?? 'Article not found')
   if (!n) return <NotFound />
   const related = n.cars.map((s) => cars.find((c) => c.slug === s)).filter(Boolean)
-  const lead = related[0]
   const more = news.filter((x) => x.slug !== n.slug).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4)
   return (
     <article className="wrap py-8">
@@ -138,16 +131,9 @@ export function NewsArticle() {
             {copied ? 'Copied' : 'Copy link'}
           </button>
         </div>
-        {lead && (
-          <div className="mt-6">
-            <CarPic car={lead} eager showCredit className="aspect-[16/9] w-full" />
-          </div>
-        )}
+        <ArticleImage article={n} eager showCredit className="mt-6 aspect-[16/9] w-full" rounded />
         <p className="mt-6 text-lg font-semibold leading-relaxed text-ink-2">{n.summary}</p>
-        <div className="mt-4 grid gap-4 text-[17px] leading-relaxed">
-          {n.body.map((p, i) => <p key={i}>{p}</p>)}
-        </div>
-        <p className="mt-6 rounded-xl bg-paper p-3 text-xs text-fg-secondary">Sample article written for the MCO Auto demo. Editors can replace it from Admin › News.</p>
+        <ArticleBody article={n} />
       </div>
       {related.length > 0 && (
         <section className="mt-12">

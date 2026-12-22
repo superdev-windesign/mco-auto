@@ -3,7 +3,7 @@
 // for real API calls later only touches this file.
 import { useSyncExternalStore } from 'react'
 import { SEED_CARS, type CarModel, type Fuel } from '../data/cars'
-import { SEED_NEWS, type Article } from '../data/news'
+import { ARTICLES, type Article } from '../data/news'
 
 export type Role = 'user' | 'admin'
 export interface User {
@@ -96,7 +96,7 @@ export interface DB {
 }
 
 const KEY = 'mco-auto-db'
-const VERSION = 3
+const VERSION = 4
 
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4)
 export { uid }
@@ -107,7 +107,7 @@ function seed(): DB {
   return {
     v: VERSION,
     cars: SEED_CARS,
-    news: SEED_NEWS,
+    news: ARTICLES,
     users: [
       // Demo admin. Password: admin123 (hashed below on first load).
       { id: 'admin', name: 'MCO Admin', email: 'admin@mcoauto.in', phone: '9000000000', city: 'Delhi', pass: '240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9', role: 'admin', created: '2026-11-01T00:00:00.000Z', wishlist: [], saved: [] },
@@ -139,12 +139,43 @@ function seed(): DB {
   }
 }
 
+// Cars and articles ship with the build, so only admin changes to them are stored.
+// Returning visitors then always see the latest prices and articles.
+interface Edits<T> {
+  changed: T[]
+  removed: string[]
+}
+type Stored = Omit<DB, 'cars' | 'news'> & { cars: Edits<CarModel>; news: Edits<Article> }
+
+function editsOf<T extends { slug: string }>(list: T[], base: T[]): Edits<T> {
+  const original = new Map(base.map((x) => [x.slug, JSON.stringify(x)]))
+  const kept = new Set(list.map((x) => x.slug))
+  return {
+    changed: list.filter((x) => original.get(x.slug) !== JSON.stringify(x)),
+    removed: base.filter((x) => !kept.has(x.slug)).map((x) => x.slug),
+  }
+}
+
+function applyEdits<T extends { slug: string }>(base: T[], { changed, removed }: Edits<T>): T[] {
+  const bySlug = new Map(changed.map((x) => [x.slug, x]))
+  const known = new Set(base.map((x) => x.slug))
+  return [
+    ...changed.filter((x) => !known.has(x.slug)),
+    ...base.filter((x) => !removed.includes(x.slug)).map((x) => bySlug.get(x.slug) ?? x),
+  ]
+}
+
 function load(): DB {
   try {
     const raw = localStorage.getItem(KEY)
     if (raw) {
-      const d = JSON.parse(raw) as DB
-      if (d.v === VERSION) return d
+      const d = JSON.parse(raw) as Stored | DB
+      // Version 3 stored full copies of both lists: keep the account data, take the lists from the build.
+      if (d.v === 3) return { ...(d as DB), v: VERSION, cars: SEED_CARS, news: ARTICLES }
+      if (d.v === VERSION) {
+        const s = d as Stored
+        return { ...s, cars: applyEdits(SEED_CARS, s.cars), news: applyEdits(ARTICLES, s.news) }
+      }
     }
   } catch {
     /* storage unavailable */
@@ -157,7 +188,8 @@ const listeners = new Set<() => void>()
 
 function persist() {
   try {
-    localStorage.setItem(KEY, JSON.stringify(db))
+    const stored: Stored = { ...db, cars: editsOf(db.cars, SEED_CARS), news: editsOf(db.news, ARTICLES) }
+    localStorage.setItem(KEY, JSON.stringify(stored))
   } catch {
     /* ignore quota / privacy mode */
   }

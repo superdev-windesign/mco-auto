@@ -3,6 +3,12 @@ import type { CarModel } from '../data/cars'
 import { CAR_IMAGES, type CarImage } from '../data/images'
 import CarArt from './CarArt'
 
+/** Cars whose licensed photos show the version before the latest facelift. The gallery says so. */
+export const EARLIER_VERSION = new Set(['tata-nexon', 'tata-nexon-ev', 'tata-punch', 'tata-altroz', 'hyundai-alcazar', 'jeep-compass'])
+
+/** Every photo has a 640px copy next to it, for cards and thumbnails. */
+export const smallSrc = (src: string) => src.replace(/\.webp$/, '-640.webp')
+
 export function imagesFor(slug: string): CarImage[] {
   return CAR_IMAGES[slug] ?? []
 }
@@ -25,6 +31,7 @@ export default function CarPic({
   rounded = true,
   showCredit = false,
   eager = false,
+  sizes = '(min-width: 1024px) 300px, 45vw',
 }: {
   car: CarModel
   className?: string
@@ -32,6 +39,7 @@ export default function CarPic({
   rounded?: boolean
   showCredit?: boolean
   eager?: boolean
+  sizes?: string
 }) {
   const img = heroImage(car.slug, prefer)
   const [failed, setFailed] = useState(false)
@@ -46,6 +54,8 @@ export default function CarPic({
     <figure className={`${/\babsolute\b/.test(className) ? '' : 'relative'} overflow-hidden ${cut ? 'bg-gradient-to-b from-sunken to-surface' : 'bg-sunken'} ${rounded ? 'rounded-tile' : ''} ${className}`}>
       <img
         src={img.src}
+        srcSet={`${smallSrc(img.src)} 640w, ${img.src} 1600w`}
+        sizes={sizes}
         alt={img.alt}
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"

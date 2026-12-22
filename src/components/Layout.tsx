@@ -27,8 +27,6 @@ const NAV: [string, string][] = [
   ['Compare', '/compare'],
   ['On-road price', '/on-road-price'],
   ['News', '/news'],
-  ['Sales report', '/sales-report'],
-  ['Guides', '/guides'],
 ]
 
 const TOOLS: [string, string, string][] = [
@@ -36,6 +34,7 @@ const TOOLS: [string, string, string][] = [
   ['EMI calculator', '/tools/emi', 'Monthly EMI for any car and loan'],
   ['Ownership cost', '/tools/ownership-cost', '5-year cost: fuel, service, insurance, resale'],
   ['On-road price', '/on-road-price', 'Exact road tax for your state'],
+  ['Buying guides', '/guides', 'Best-car lists and how-to guides'],
   ['PDI checklist', '/guides/car-pdi-checklist', 'Tick-box checklist for delivery day'],
 ]
 
@@ -335,7 +334,7 @@ function CompareTray() {
 function Footer() {
   const t = useT()
   const cols: [string, [string, string][]][] = [
-    ['Explore', [['New cars', '/cars'], ['Just launched', '/cars?status=new'], ['Upcoming cars', '/cars?status=upcoming'], ['Car finder', '/#finder'], ['On-road prices', '/on-road-price'], ['Compare cars', '/compare'], ['Sales report', '/sales-report'], ['Price changes', '/price-changes']]],
+    ['Explore', [['New cars', '/cars'], ['Just launched', '/cars?status=new'], ['Upcoming cars', '/cars?status=upcoming'], ['Car finder', '/#finder'], ['On-road prices', '/on-road-price'], ['Compare cars', '/compare'], ['Price changes', '/price-changes']]],
     ['Tools & guides', [['Car Match quiz', '/tools/car-match'], ['EMI calculator', '/tools/emi'], ['Ownership cost', '/tools/ownership-cost'], ['Buying guides', '/guides'], ['PDI checklist', '/guides/car-pdi-checklist'], ['Car news', '/news']]],
     ['MCO Auto', [['About us', '/about'], ['Contact us', '/contact'], ['Privacy policy', '/privacy'], ['My Garage', '/account'], ['Admin', '/admin']]],
   ]

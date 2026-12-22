@@ -2,13 +2,11 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../data/brands'
 import { FUEL_UNIT, type CarModel } from '../data/cars'
-import { salesFor, SALES_MONTHS } from '../data/sales'
 import { stateByCode } from '../data/states'
 import CarPic from '../components/CarPic'
-import CarArt from '../components/CarArt'
 import { Breadcrumb, Check, StateSelect } from '../components/ui'
 import { emi, onRoad, ownership, realMileage, defaultFuelPrice, type Variant } from '../lib/calc'
-import { inr, lakh, num } from '../lib/format'
+import { inr, lakh } from '../lib/format'
 import { findVariant, variants, useCars, useTitle } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
 import { specGroups, type SpecValue } from '../lib/specs'
@@ -63,7 +61,7 @@ export default function Compare() {
   const cars = useCars()
   const code = useDB((d) => d.stateCode)
   const { pair } = useParams()
-  const [sp, setSp] = useSearchParams()
+  const [sp] = useSearchParams()
   const nav = useNavigate()
   const [hideCommon, setHideCommon] = useState(false)
   const [highlight, setHighlight] = useState(true)
@@ -92,14 +90,11 @@ export default function Compare() {
     nav(`/compare?v=${next.join(',')}`, { replace: !!sp.get('v') })
   }
 
-  const month = SALES_MONTHS[0]
-  const sales = useMemo(() => salesFor(cars, month), [cars, month])
-
   const st = stateByCode(code)
   const data = items.map(({ car, variant }) => {
     const o = onRoad(variant.price, variant.fuel, code)
     const own = ownership({ onRoad: o.total, fuel: variant.fuel, mileage: realMileage(car, variant.fuel), kmPerYear: 12000, years: 5, fuelPrice: defaultFuelPrice(variant.fuel) })
-    return { car, variant, o, own, specs: specGroups(car, variant), units: sales.find((s) => s.slug === car.slug)?.units ?? 0 }
+    return { car, variant, o, own, specs: specGroups(car, variant) }
   })
 
   const sections: { title: string; rows: Row[] }[] = []
@@ -111,7 +106,6 @@ export default function Compare() {
         { label: `On-road (${st.name})`, values: data.map((d) => d.o.total), best: 'min', fmt: inr },
         { label: 'EMI (20% down, 9%, 5 yr)', values: data.map((d) => Math.round(emi(d.o.total * 0.8, 9, 60))), best: 'min', fmt: (v) => inr(v) + '/mo' },
         { label: 'MCO score', values: data.map((d) => mcoScore(d.car)), best: 'max', fmt: (v) => `${v}/10` },
-        { label: `Sales, last month`, values: data.map((d) => d.units), best: 'max', fmt: (v) => (v ? num(v) + ' units' : '—') },
       ],
     })
     sections.push({
@@ -168,13 +162,13 @@ export default function Compare() {
   const pick = (fn: (d: (typeof data)[number]) => number, mode: 'min' | 'max') => {
     if (data.length < 2) return null
     const sorted = [...data].sort((a, b) => (mode === 'min' ? fn(a) - fn(b) : fn(b) - fn(a)))
-    return sorted[0]
+    return fn(sorted[0]) === fn(sorted[1]) ? null : sorted[0]
   }
   const quick = data.length >= 2
     ? [
         ['Lowest on-road price', pick((d) => d.o.total, 'min')],
         ['Cheapest to run (5 yr)', pick((d) => d.own.running, 'min')],
-        ['Best safety rating', pick((d) => d.car.ncap * 10 + d.car.airbags, 'max')],
+        ['Best safety rating', pick((d) => d.car.ncap, 'max')],
         ['Most space', pick((d) => d.car.dims[3] + d.car.boot, 'max')],
         ['Highest MCO score', pick((d) => mcoScore(d.car), 'max')],
       ] as [string, (typeof data)[number] | null][]
@@ -214,11 +208,11 @@ export default function Compare() {
       </div>
 
       {/* Slots */}
-      <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className={`mt-6 grid grid-cols-2 gap-3 ${items.length === 2 ? 'lg:grid-cols-[1fr_1fr_220px]' : 'lg:grid-cols-4'}`}>
         {items.map(({ car, variant }, i) => (
           <div key={variant.id} className="card relative p-3">
             <button className="absolute right-2 top-2 grid h-8 w-8 place-items-center rounded-full bg-paper text-sm hover:bg-line" aria-label={`Remove ${car.name}`} onClick={() => setIds(items.filter((_, j) => j !== i).map((x) => x.variant.id))}>✕</button>
-            <CarPic car={car} prefer="cutout" className="mb-2 aspect-[16/10] w-full" />
+            <CarPic car={car} prefer="cutout" sizes="(min-width: 1024px) 480px, 45vw" className="mb-2 aspect-[16/10] w-full" />
             <p className="text-xs font-semibold uppercase text-fg-secondary">{brandBySlug(car.brand)?.name}</p>
             <Link to={`/car/${car.slug}`} className="font-bold hover:text-brand">{car.name}</Link>
             <select
@@ -255,11 +249,11 @@ export default function Compare() {
               {quick.map(([k, d]) => (
                 <div key={k} className="rounded-2xl bg-surface p-3">
                   <dt className="text-xs text-fg-secondary">{k}</dt>
-                  <dd className="mt-0.5 font-bold">{d?.car.name}</dd>
+                  <dd className="mt-0.5 font-bold">{d?.car.name ?? 'No clear winner'}</dd>
                 </div>
               ))}
             </dl>
-            <p className="mt-3 text-sm text-fg-secondary">Higher sales show what buyers prefer, not which car is better. Test-drive your top two before deciding.</p>
+            <p className="mt-3 text-sm text-fg-secondary">Based on the variants picked above. Test-drive your top two before deciding.</p>
           </div>
 
           <div className="mt-6 flex flex-wrap gap-4">
@@ -272,10 +266,10 @@ export default function Compare() {
           </div>
 
           <div className="mt-4 overflow-x-auto rounded-surface border border-line lg:overflow-visible">
-            <table className="tbl min-w-[640px]">
+            <table className={`tbl table-fixed ${data.length > 2 ? 'min-w-[640px]' : 'max-sm:text-xs max-sm:[&_td]:px-2 max-sm:[&_th]:px-2'}`}>
               <thead className="sticky top-0 z-10 shadow-[0_1px_0_var(--color-line)] lg:top-[100px]">
                 <tr>
-                  <th className="w-[26%]">Spec</th>
+                  <th className={data.length > 2 ? 'w-[26%]' : 'w-[30%] sm:w-[26%]'}>Spec</th>
                   {data.map((d) => (
                     <th key={d.variant.id} className="!bg-surface">
                       <CarPic car={d.car} prefer="cutout" className="mb-1 aspect-[16/9] w-full max-w-[160px]" />
@@ -297,7 +291,7 @@ export default function Compare() {
                       <tr key={s.title + r.label} className={highlight && !same(r) ? 'bg-brand-soft/30' : ''}>
                         <td className="text-fg-secondary">{r.label}</td>
                         {r.values.map((v, i) => (
-                          <td key={i} className={`${cellBest(r, i) ? 'bg-status-success/50 font-semibold text-good' : ''} tabular-nums transition-colors duration-200`}>
+                          <td key={i} className={`break-words ${cellBest(r, i) ? 'bg-status-success/50 font-semibold text-good' : ''} tabular-nums transition-colors duration-200`}>
                             {typeof v === 'boolean' ? <Check on={v} /> : typeof v === 'number' && r.fmt ? r.fmt(v) : String(v)}
                             {cellBest(r, i) && typeof v !== 'boolean' && <span className="ml-1.5 rounded-chip bg-surface px-1 text-[10px] font-medium text-good">Best</span>}
                           </td>

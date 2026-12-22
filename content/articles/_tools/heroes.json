@@ -1,0 +1,17 @@
+{
+  "car-price-hike-january-2027-all-brands": {
+    "kind": "bars", "title": "January 2027 price hike", "sub": "Highest increase announced, by brand", "suffix": "%",
+    "rows": [["MG", 5], ["Mahindra", 3.5], ["Renault", 3.5], ["Citroen", 3], ["BMW", 3], ["Kia", 2], ["Jeep", 2]],
+    "foot": "Tata: up to ₹35,000. Maruti and Hyundai: up to ₹30,000."
+  },
+  "year-end-hatchback-discounts-december-2026": {
+    "kind": "bars", "title": "Hatchback offers, December 2026", "sub": "Highest benefit reported, in ₹", "suffix": "",
+    "rows": [["Tata Tiago EV", 175000], ["Tata Altroz", 95000], ["Grand i10 Nios", 85000], ["Maruti Wagon R", 64500], ["Maruti Swift", 50000], ["Renault Kwid", 40000], ["Maruti Baleno", 25000]],
+    "foot": "Includes exchange and corporate offers. Varies by city, variant and dealer."
+  },
+  "electric-suv-launches-january-2027": {
+    "kind": "timeline", "title": "Electric SUVs due in January 2027", "sub": "Expected prices, ex-showroom",
+    "rows": [["11 Jan", "Mahindra Beacon", "₹25–35 lakh", "Official debut date"], ["~13 Jan", "Tata Safari EV", "₹20–32 lakh", "Date not official"], ["~16 Jan", "Hyundai Ioniq P", "₹9.8–13 lakh", "Date not official"]],
+    "foot": "All prices are estimates until the companies announce them."
+  }
+}

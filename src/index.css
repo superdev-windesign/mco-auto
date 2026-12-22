@@ -55,6 +55,13 @@ page follows the system without per-page colour code.
   --text-6xl--line-height: 1;
 }
 
+/* Wide children (tables, photo strips) scroll inside a grid instead of widening the page on phones. */
+@layer base {
+  .grid > * {
+    min-width: 0;
+  }
+}
+
 :root {
   color-scheme: light;
 }

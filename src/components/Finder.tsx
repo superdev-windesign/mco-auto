@@ -78,7 +78,7 @@ export const QUIZ_FEATURES: { id: FeatureId; label: string; test: (c: CarModel) 
 ]
 
 export const BUDGET_MIN = 3
-export const BUDGET_MAX = 100
+export const BUDGET_MAX = 50
 export const EMPTY_ANSWERS: Answers = { bodies: [], fuels: [], seats: [], features: [], budget: [BUDGET_MIN, 25] }
 
 function seatOk(c: CarModel, s: SeatChoice[]) {
@@ -98,7 +98,7 @@ export function matchCars(cars: CarModel[], a: Answers): Match[] {
   const out: Match[] = []
   for (const c of cars) {
     if (c.status === 'upcoming') continue
-    if (c.price[0] > hi || c.price[1] < lo) continue
+    if ((hi < BUDGET_MAX && c.price[0] > hi) || c.price[1] < lo) continue // the top of the slider means "this much or more"
     if (a.bodies.length && !a.bodies.includes(c.body)) continue
     if (a.fuels.length && !c.fuels.some((f) => a.fuels.includes(f))) continue
     if (!seatOk(c, a.seats)) continue
@@ -259,7 +259,7 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
             step={1}
             value={a.budget}
             onChange={(v) => set('budget', [v[0], v[1]] as [number, number])}
-            formatValue={(v) => (v >= BUDGET_MAX ? '₹1 Cr+' : `₹${v} L`)}
+            formatValue={(v) => (v >= BUDGET_MAX ? `₹${BUDGET_MAX} L+` : `₹${v} L`)}
           />
           <div className="mt-6 flex flex-wrap gap-2">
             {(
@@ -387,7 +387,7 @@ export function Filters({ a, onChange }: { a: Answers; onChange: (a: Answers) =>
             step={1}
             value={a.budget}
             onChange={(v) => set('budget', [v[0], v[1]] as [number, number])}
-            formatValue={(v) => (v >= BUDGET_MAX ? '₹1 Cr+' : `₹${v} L`)}
+            formatValue={(v) => (v >= BUDGET_MAX ? `₹${BUDGET_MAX} L+` : `₹${v} L`)}
           />
         </div>
       </FilterRow>
@@ -468,6 +468,15 @@ export function Results({ a, onChange, onRestart }: { a: Answers; onChange: (a: 
   const cars = useCars()
   const list = useMemo(() => matchCars(cars, a), [cars, a])
   const [showAll, setShowAll] = useState(false)
+  // On phones the filters start folded, so the matching cars are visible straight away.
+  const [open, setOpen] = useState(() => window.matchMedia('(min-width: 768px)').matches)
+  const chosen = [
+    ...a.bodies.map((b) => BODY_LABEL[b]),
+    ...a.fuels.map((f) => (f === 'Electric' ? 'EV' : f)),
+    ...QUIZ_SEATS.filter((s) => a.seats.includes(s.id)).map((s) => s.label),
+    ...QUIZ_FEATURES.filter((f) => a.features.includes(f.id)).map((f) => f.label),
+    `₹${a.budget[0]}–${a.budget[1] >= BUDGET_MAX ? `${BUDGET_MAX}+` : a.budget[1]} lakh`,
+  ]
   const shown = showAll ? list : list.slice(0, 9)
   return (
     <div className="grid gap-6">
@@ -477,14 +486,23 @@ export function Results({ a, onChange, onRestart }: { a: Answers; onChange: (a: 
             <p className="flex items-center gap-2 font-semibold text-fg">
               <SlidersIcon className="size-4 text-accent-600" aria-hidden /> Your choices
             </p>
-            <p className="text-sm text-fg-secondary">Tap any choice to change it. Results update instantly.</p>
+            <p className="text-sm text-fg-secondary">Change anything here. Results update instantly.</p>
           </div>
-          <Button variant="secondary" size="sm" onPress={onRestart}>
-            Start the quiz again
-          </Button>
+          <div className="flex gap-2">
+            <Button variant="secondary" size="sm" aria-expanded={open} onPress={() => setOpen((o) => !o)}>
+              {open ? 'Hide filters' : 'Edit filters'}
+            </Button>
+            <Button variant="secondary" size="sm" onPress={onRestart}>
+              Restart quiz
+            </Button>
+          </div>
         </div>
         <div className="rounded-[calc(var(--radius-surface)-5px)] bg-surface px-5 pb-2">
-          <Filters a={a} onChange={onChange} />
+          {open ? (
+            <Filters a={a} onChange={onChange} />
+          ) : (
+            <p className="py-3 text-sm font-medium text-fg">{chosen.join(' · ')}</p>
+          )}
         </div>
       </Card>
       <div className="flex flex-wrap items-end justify-between gap-2">
@@ -526,11 +544,13 @@ export default function Finder() {
   const [answers, setAnswers] = useState<Answers | null>(null)
   const [quizKey, setQuizKey] = useState(0)
   return answers ? (
-    <Results a={answers} onChange={setAnswers} onRestart={() => (setAnswers(null), setQuizKey((k) => k + 1))} />
+    <div id="finder-results" className="scroll-mt-24">
+      <Results a={answers} onChange={setAnswers} onRestart={() => (setAnswers(null), setQuizKey((k) => k + 1))} />
+    </div>
   ) : (
     <Quiz key={quizKey} initial={EMPTY_ANSWERS} onDone={(a) => {
       setAnswers(a)
-      requestAnimationFrame(() => document.getElementById('finder')?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+      requestAnimationFrame(() => document.getElementById('finder-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
     }} />
   )
 }

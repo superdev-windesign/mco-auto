@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../../data/brands'
 import { BODY_LABEL, type Body, type CarModel, type Fuel, type Status, type Trans } from '../../data/cars'
-import type { Article, NewsCat } from '../../data/news'
+import { bodyToText, textToBody, type Article, type NewsCat } from '../../data/news'
 import { Empty, Modal } from '../../components/ui'
 import { fmtDate, lakh, slugify } from '../../lib/format'
 import { useCars, useTitle } from '../../lib/hooks'
@@ -362,7 +362,8 @@ function ReportsTab() {
 
 function NewsEditor({ a, onClose }: { a: Article | null; onClose: () => void }) {
   const cars = useCars()
-  const [f, setF] = useState<Article>(() => structuredClone(a ?? { slug: '', title: '', date: new Date().toISOString().slice(0, 10), cat: 'Launch', summary: '', body: [''], cars: [], author: 'MCO Desk' }))
+  const [f, setF] = useState<Article>(() => structuredClone(a ?? { slug: '', title: '', date: new Date().toISOString().slice(0, 10), cat: 'Launch', summary: '', body: [], cars: [], author: 'MCO Desk' }))
+  const [text, setText] = useState(() => bodyToText(f.body))
   const [err, setErr] = useState('')
   const save = () => {
     if (f.title.trim().length < 8) return setErr('Write a headline of at least 8 characters.')
@@ -370,7 +371,7 @@ function NewsEditor({ a, onClose }: { a: Article | null; onClose: () => void }) 
     const slug = f.slug || slugify(f.title).slice(0, 80)
     update((d) => {
       const i = d.news.findIndex((x) => x.slug === (a?.slug ?? slug))
-      const item = { ...f, slug, body: f.body.filter((p) => p.trim()) }
+      const item = { ...f, slug, body: textToBody(text) }
       if (i >= 0) d.news[i] = item
       else d.news.unshift(item)
     })
@@ -386,7 +387,7 @@ function NewsEditor({ a, onClose }: { a: Article | null; onClose: () => void }) 
           <label><span className="label">Author</span><input className="input" value={f.author} onChange={(e) => setF({ ...f, author: e.target.value })} /></label>
         </div>
         <label><span className="label">Summary</span><textarea className="input min-h-20 py-2" value={f.summary} onChange={(e) => setF({ ...f, summary: e.target.value })} /></label>
-        <label><span className="label">Body (blank line between paragraphs)</span><textarea className="input min-h-40 py-2" value={f.body.join('\n\n')} onChange={(e) => setF({ ...f, body: e.target.value.split(/\n\s*\n/) })} /></label>
+        <label><span className="label">Body (blank line between paragraphs)</span><textarea className="input min-h-40 py-2" value={text} onChange={(e) => setText(e.target.value)} /></label>
         <label><span className="label">Related cars</span>
           <select className="input min-h-28" multiple value={f.cars} onChange={(e) => setF({ ...f, cars: [...e.target.selectedOptions].map((o) => o.value) })}>
             {cars.map((c) => <option key={c.slug} value={c.slug}>{brandBySlug(c.brand)?.name} {c.name}</option>)}

@@ -1,35 +1,23 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useRef } from 'react'
+import { Link } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../data/brands'
-import { BODY_LABEL, type Body, type Fuel } from '../data/cars'
-import { salesFor, SALES_MONTHS } from '../data/sales'
-import { stateByCode } from '../data/states'
+import { BODY_LABEL, type Body } from '../data/cars'
+import ArticleImage from '../components/ArticleImage'
 import CarArt from '../components/CarArt'
 import CarPic, { heroImage } from '../components/CarPic'
 import Finder from '../components/Finder'
 import { PlayCircleIcon } from '@agenticuix/react'
 import { BrandBadge, CarCard, SectionHead } from '../components/ui'
-import { emi, onRoad } from '../lib/calc'
-import { fmtDate, inr, lakh, monthLabel, num } from '../lib/format'
+import { fmtDate, lakh } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { useT } from '../lib/i18n'
-import { matchesQuery, useDB } from '../lib/store'
+import { useDB } from '../lib/store'
 import { POPULAR_PAIRS } from './Compare'
 import { BEST_LISTS } from '../data/guides'
 
-const BUDGETS: [string, number, number][] = [
-  ['Under ₹5 L', 0, 5],
-  ['₹5–8 L', 5, 8],
-  ['₹8–12 L', 8, 12],
-  ['₹12–16 L', 12, 16],
-  ['₹16–25 L', 16, 25],
-  ['₹25–50 L', 25, 50],
-  ['₹50 L+', 50, 0],
-]
-const FUELS: Fuel[] = ['Petrol', 'Diesel', 'CNG', 'Electric', 'Hybrid']
 const BODIES: Body[] = ['hatchback', 'sedan', 'compact-suv', 'suv', 'muv']
 
-const HERO_CARS = ['hyundai-creta', 'mahindra-thar-roxx', 'tata-nexon', 'maruti-fronx']
+const HERO_CARS = ['hyundai-creta', 'mahindra-thar-roxx', 'tata-sierra', 'maruti-fronx']
 
 function Hero() {
   const cars = useCars()
@@ -122,18 +110,17 @@ function ChannelSection() {
 
 function ToolsStrip() {
   const tools: [string, string, string][] = [
-    ['Car Match quiz', '/tools/car-match', 'Get 5 picks for your needs'],
     ['On-road price', '/on-road-price', 'Road tax for your state'],
     ['EMI calculator', '/tools/emi', 'Plan your monthly budget'],
     ['Compare cars', '/compare', 'Up to 4 variants side by side'],
     ['Ownership cost', '/tools/ownership-cost', 'Petrol vs CNG vs EV, 5 years'],
-    ['Sales report', '/sales-report', 'What India bought last month'],
+    ['Buying guides', '/guides', 'Best-car lists by budget'],
   ]
   return (
     <section className="wrap">
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-6">
-        {tools.map(([l, to, d], i) => (
-          <Link key={to} to={to} className={`card p-4 transition hover:-translate-y-0.5 hover:border-ink ${i === 0 ? '!border-brand bg-brand-soft' : ''}`}>
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-5">
+        {tools.map(([l, to, d]) => (
+          <Link key={to} to={to} className="card p-4 transition hover:-translate-y-0.5 hover:border-ink">
             <p className="font-display font-semibold">{l}</p>
             <p className="mt-1 text-sm text-fg-secondary">{d}</p>
           </Link>
@@ -148,7 +135,6 @@ function NewsRail() {
   const news = useDB((d) => d.news)
   const ref = useRef<HTMLDivElement>(null)
   const scroll = (dir: number) => ref.current?.scrollBy({ left: dir * ref.current.clientWidth * 0.8, behavior: 'smooth' })
-  const cars = useCars()
   return (
     <section className="wrap band">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
@@ -169,58 +155,19 @@ function NewsRail() {
         }}
       >
         {news.slice(0, 10).map((n) => {
-          const car = cars.find((c) => c.slug === n.cars[0])
           return (
             <Link key={n.slug} to={`/news/${n.slug}`} className="card group w-[290px] overflow-hidden sm:w-[320px]">
-              <div className="relative h-36 bg-paper">
-                {car ? <CarPic car={car} rounded={false} className="absolute inset-0 h-full w-full" /> : <div className="grid h-full place-items-center font-display text-3xl font-semibold text-line">MCO</div>}
-                <span className="absolute left-3 top-3 z-10 rounded-md bg-ink px-2 py-0.5 text-[11px] font-bold text-white">{n.cat}</span>
+              <div className="relative aspect-video bg-paper">
+                <ArticleImage article={n} className="absolute inset-0 h-full w-full" />
               </div>
               <div className="p-4">
-                <p className="text-xs text-fg-secondary">{fmtDate(n.date)}</p>
+                <p className="text-xs text-fg-secondary"><span className="font-semibold text-brand">{n.cat}</span> · {fmtDate(n.date)}</p>
                 <h3 className="mt-1 font-bold leading-snug group-hover:text-brand">{n.title}</h3>
                 <p className="mt-2 line-clamp-2 text-sm text-fg-secondary">{n.summary}</p>
               </div>
             </Link>
           )
         })}
-      </div>
-    </section>
-  )
-}
-
-function SalesBanner() {
-  const cars = useCars()
-  const month = SALES_MONTHS[0]
-  const rows = useMemo(() => salesFor(cars, month).slice(0, 5), [cars, month])
-  const max = rows[0]?.units ?? 1
-  return (
-    <section className="bg-paper">
-      <div className="wrap band grid items-center gap-8 lg:grid-cols-[1fr_1.2fr]">
-        <div>
-          <p className="font-semibold text-brand">Sales report · {monthLabel(month)}</p>
-          <h2 className="h-sec mt-1">{cars.find((c) => c.slug === rows[0]?.slug)?.name} was India's best-seller last month</h2>
-          <p className="mt-2 text-fg-secondary">Model-wise and brand-wise rankings, EVs, SUVs, hatchbacks, sedans and MPVs, with year-on-year change.</p>
-          <Link to="/sales-report" className="btn-dark mt-5">Open full sales report</Link>
-        </div>
-        <div className="card p-5">
-          {rows.map((r, i) => {
-            const c = cars.find((x) => x.slug === r.slug)!
-            return (
-              <div key={r.slug} className="grid grid-cols-[28px_minmax(0,1fr)_80px] items-center gap-3 py-2">
-                <span className="font-display text-lg font-semibold text-fg-secondary">{i + 1}</span>
-                <div>
-                  <p className="text-sm font-semibold">{brandBySlug(c.brand)?.name} {c.name}</p>
-                  <div className="mt-1 h-2.5 rounded-full bg-paper">
-                    <div className="h-full rounded-full bg-brand" style={{ width: `${(r.units / max) * 100}%` }} />
-                  </div>
-                </div>
-                <span className="num text-sm font-bold">{num(r.units)}</span>
-              </div>
-            )
-          })}
-          <p className="mt-2 text-xs text-fg-secondary">Demo figures for the prototype. Connect real data from Admin before launch.</p>
-        </div>
       </div>
     </section>
   )
@@ -263,29 +210,6 @@ function Rail({ title, sub, link, status }: { title: string; sub: string; link: 
             <CarCard car={c} />
           </div>
         ))}
-      </div>
-    </section>
-  )
-}
-
-function MatchPromo() {
-  return (
-    <section className="wrap">
-      <div className="text-fg grid items-center gap-6 overflow-hidden rounded-3xl border border-accent-100 bg-accent-50 p-6 sm:p-10 md:grid-cols-[1.2fr_1fr]">
-        <div>
-          <p className="font-semibold text-fg-secondary">New on MCO Auto</p>
-          <h2 className="mt-1 text-3xl font-semibold sm:text-4xl">Car Match: answer 6 questions, get your top 5 cars</h2>
-          <p className="mt-3 max-w-lg text-fg-secondary">Budget, family size, daily running, city or highway, fuel and what matters most. We score every car in our catalogue and explain why each one fits.</p>
-          <Link to="/tools/car-match" className="btn mt-5 bg-white text-ink hover:bg-paper">Start Car Match</Link>
-        </div>
-        <ol className="grid gap-2 text-sm">
-          {['Budget up to ₹12 lakh', '5 people, weekend trips', '50 km a day, mostly city', 'Safety matters most'].map((s, i) => (
-            <li key={s} className="flex items-center gap-3 rounded-xl bg-white/12 px-4 py-3" style={{ background: 'rgba(255,255,255,.12)' }}>
-              <span className="grid h-7 w-7 place-items-center rounded-full bg-white font-bold text-brand">{i + 1}</span>
-              {s}
-            </li>
-          ))}
-        </ol>
       </div>
     </section>
   )
@@ -346,21 +270,22 @@ function PopularCompare() {
     <section className="wrap band">
       <SectionHead title={t('Popular comparisons')} link="/compare" />
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {POPULAR_PAIRS.slice(0, 9).map(([a, b]) => {
+        {POPULAR_PAIRS.slice(0, 6).map(([a, b]) => {
           const A = cars.find((c) => c.slug === a)
           const B = cars.find((c) => c.slug === b)
           if (!A || !B) return null
           return (
-            <Link key={a + b} to={`/compare/${a}-vs-${b}`} className="card flex items-center gap-3 p-4 transition hover:border-ink">
-              <div className="min-w-0 flex-1">
-                <p className="truncate font-bold">{A.name}</p>
-                <p className="text-xs text-fg-secondary tabular-nums">{lakh(A.price[0])}+</p>
+            <Link key={a + b} to={`/compare/${a}-vs-${b}`} className="card group relative p-2 transition hover:border-ink">
+              <div className="grid grid-cols-2 gap-2">
+                {[A, B].map((c) => (
+                  <div key={c.slug} className="min-w-0">
+                    <CarPic car={c} className="aspect-[4/3] w-full" />
+                    <p className="mt-2 truncate px-1 font-bold group-hover:text-brand" title={c.name}>{c.name}</p>
+                    <p className="truncate px-1 pb-1 text-xs text-fg-secondary tabular-nums">from {lakh(c.price[0])}</p>
+                  </div>
+                ))}
               </div>
-              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-brand text-xs font-semibold text-white">VS</span>
-              <div className="min-w-0 flex-1 text-right">
-                <p className="truncate font-bold">{B.name}</p>
-                <p className="text-xs text-fg-secondary tabular-nums">{lakh(B.price[0])}+</p>
-              </div>
+              <span className="absolute left-1/2 top-[34%] grid h-9 w-9 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-brand text-xs font-semibold text-white ring-4 ring-surface">VS</span>
             </Link>
           )
         })}
@@ -411,17 +336,16 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <div className="h-8" />
       <ToolsStrip />
+      <PopularCompare />
       <ChannelSection />
       <NewsRail />
-      <SalesBanner />
-      <BrandsGrid />
       <Rail title={t('Just launched')} sub="Launched in the last few weeks, with full variant prices." link="/cars?status=new" status="new" />
-      <MatchPromo />
-      <Rail title={t('Upcoming')} sub="Expected launches with estimated prices. Shortlist one to get an alert at launch." link="/cars?status=upcoming" status="upcoming" />
-      <BestLists />
       <BodyTypes />
-      <PopularCompare />
+      <Rail title={t('Upcoming')} sub="Expected launches with estimated prices. Shortlist one to get an alert at launch." link="/cars?status=upcoming" status="upcoming" />
+      <BrandsGrid />
+      <BestLists />
       <Ctas />
       <Recent />
     </>

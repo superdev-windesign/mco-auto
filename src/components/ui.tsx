@@ -7,7 +7,6 @@ import { lakh } from '../lib/format'
 import { setStateCode, toggleWish, useDB, useUser } from '../lib/store'
 import CarPic from './CarPic'
 import { SeatIcon, ShieldCheckIcon } from '@agenticuix/react'
-import CarArt from './CarArt'
 
 export function BrandBadge({ slug, size = 44 }: { slug: string; size?: number }) {
   const b = brandBySlug(slug)

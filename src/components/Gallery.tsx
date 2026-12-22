@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Button, CameraIcon, ChevronLeftIcon, ChevronRightIcon } from '@agenticuix/react'
 import type { CarModel } from '../data/cars'
-import { imagesFor } from './CarPic'
+import { EARLIER_VERSION, imagesFor, smallSrc } from './CarPic'
 
 const KIND_LABEL: Record<string, string> = {
   hero: 'Exterior',
@@ -37,6 +37,7 @@ export default function Gallery({ car }: { car: CarModel }) {
       <img key={img.src} src={img.src} alt={img.alt} className={`rise h-full w-full ${cut || full ? 'object-contain' : 'object-cover'} ${cut ? 'p-[5%]' : ''}`} />
       <span className="absolute left-3 top-3 rounded-chip bg-surface/85 px-2 py-0.5 text-xs font-medium text-fg-secondary backdrop-blur">
         {KIND_LABEL[img.kind] ?? 'Photo'} · {i + 1}/{n}
+        {EARLIER_VERSION.has(car.slug) && ' · Earlier version shown'}
       </span>
       {n > 1 && (
         <>
@@ -57,7 +58,7 @@ export default function Gallery({ car }: { car: CarModel }) {
     <div className="grid gap-2">
       {main}
       <div className="flex items-center gap-2">
-        <div className="scroll-x !gap-2 !pb-1 flex-1">
+        <div className="scroll-x !gap-2 !pb-1 min-w-0 flex-1">
           {all.map((p, k) => (
             <button
               key={p.src}
@@ -67,7 +68,7 @@ export default function Gallery({ car }: { car: CarModel }) {
               aria-pressed={k === i}
               className={`h-14 w-20 overflow-hidden rounded-[10px] border-2 bg-sunken transition-[border-color,opacity] duration-200 ${k === i ? 'border-accent-600' : 'border-transparent opacity-70 hover:opacity-100'}`}
             >
-              <img src={p.src} alt="" loading="lazy" className={`h-full w-full ${p.kind === 'cutout' ? 'object-contain p-1' : 'object-cover'}`} />
+              <img src={smallSrc(p.src)} alt="" loading="lazy" className={`h-full w-full ${p.kind === 'cutout' ? 'object-contain p-1' : 'object-cover'}`} />
             </button>
           ))}
         </div>

@@ -1,0 +1,48 @@
+{
+  "slug": "electric-suv-launches-january-2027",
+  "title": "Three electric SUVs are due in January 2027. Should you wait for one?",
+  "date": "2026-12-21",
+  "cat": "Upcoming",
+  "author": "MCO Desk",
+  "summary": "Mahindra Beacon, Tata Safari EV and Hyundai Ioniq P: what is confirmed, what is only expected, and who should hold off buying.",
+  "cars": ["hyundai-ioniq-p", "tata-safari", "mahindra-xev-9e", "tata-nexon-ev"],
+  "tags": ["EV", "upcoming", "January 2027"],
+  "hero": {
+    "src": "articles/electric-suv-launches-january-2027/hero.webp",
+    "alt": "Timeline of electric SUVs due in January 2027: Mahindra Beacon on 11 January, Tata Safari EV around 13 January, Hyundai Ioniq P around 16 January",
+    "credit": "Graphic: MCO Auto"
+  },
+  "body": [
+    { "type": "p", "text": "January could bring three very different electric SUVs to India within a week. Two are large family cars with three rows. The third is a small city EV that could be Hyundai's cheapest." },
+    { "type": "p", "text": "Only one of the three dates is official so far, so we have kept confirmed facts and estimates apart." },
+    { "type": "table", "head": ["Car", "Date", "Expected price (ex-showroom)", "Best suited to"], "rows": [
+      ["Mahindra Beacon", "11 January (official debut)", "₹25 to 35 lakh", "Big families, long trips"],
+      ["Tata Safari EV", "January, possibly the 13th", "₹20 to 32 lakh", "Families who want 6 or 7 seats"],
+      ["Hyundai Ioniq P", "Around 16 January, not official", "₹9.8 to 13 lakh", "City use, first EV"]
+    ] },
+    { "type": "h2", "text": "Mahindra Beacon" },
+    { "type": "p", "text": "Confirmed: this is the production version of the BE.07 concept. It is over 4.7 metres long, has three rows with seven seats, and debuts in Udaipur on 11 January as Mahindra's flagship electric SUV." },
+    { "type": "p", "text": "Expected: battery options of 59, 70 and 79 kWh, shared with the XEV 9S. Price, bookings and deliveries have not been announced, so a January debut does not mean a January delivery." },
+    { "type": "h2", "text": "Tata Safari EV" },
+    { "type": "p", "text": "Tata has not shared specifications. Reports point to the Harrier EV's platform, with 65 and 75 kWh batteries and a choice of rear or all-wheel drive. The Harrier EV claims up to 627 km with the larger battery. A heavier three-row car may manage less." },
+    { "type": "h2", "text": "Hyundai Ioniq P" },
+    { "type": "p", "text": "It will sit below the Creta Electric and take on the Tata Nexon EV and Mahindra XUV 3XO EV. It will be built in Tamil Nadu, and Hyundai has confirmed Level 2 driver assistance. A 42 kWh battery is expected, with a larger one also reported. Prices may only come in February." },
+    { "type": "h2", "text": "Should you wait?" },
+    { "type": "list", "items": [
+      "Wait if you need seven seats and want an EV. You will have two new choices to compare within weeks.",
+      "Wait if your budget is ₹10 to 13 lakh and your driving is mostly in the city. Even if you do not buy the Ioniq P, it may push rivals to sharpen their offers.",
+      "Do not wait if you need a car before February. Early deliveries of new models often take time."
+    ] },
+    { "type": "verdict", "text": "Waiting three or four weeks makes sense for seven-seat EV buyers and small-EV buyers. For everyone else, the EVs already on sale are a safer choice than an estimate." },
+    { "type": "faq", "items": [
+      { "q": "Which of the three will be the cheapest?", "a": "The Hyundai Ioniq P, by a wide margin, if current estimates of about ₹9.8 lakh hold." },
+      { "q": "Are these prices final?", "a": "No. All three are estimates from media reports. We will update this page when the companies announce prices." }
+    ] }
+  ],
+  "sources": [
+    { "name": "AutoPunditz", "url": "https://www.autopunditz.com/post/mahindra-beacon-electric-suv-revealed-global-debut-january-11-2027" },
+    { "name": "CarToq", "url": "https://www.cartoq.com/car-news/tata-safari-ev-mahindra-beacon-hyundai-ioniq-p-january-2027/" },
+    { "name": "RushLane", "url": "https://www.rushlane.com/tata-safari-ev-launch-expected-in-jan-2027-details-12559734.html" },
+    { "name": "Autocar India", "url": "https://www.autocarindia.com/car-news/upcoming-hyundai-launches-and-debuts-in-2027-441632" }
+  ]
+}
