@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Audi",
+ "page": "https://www.audi.com/en/images/album/audi-a4-sedan-until-2024-1439",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "district-green-metallic.webp",
+   "name": "District Green Metallic",
+   "pose": "left",
+   "image": "https://uploads.audi.com/system/production/media/114018/images/61f3c2510b948483f89a8c588fa0c04be3caf0ea/A226712_large.jpeg?1731490562"
+  },
+  {
+   "file": "district-green-metallic.webp",
+   "name": "District Green Metallic",
+   "pose": "right",
+   "image": "https://uploads.audi.com/system/production/media/114010/images/2b377842dcaa55eab967c8861c433539d1d3ad9d/A226704_large.jpeg?1731490598"
+  }
+ ],
+ "notes": "Audi MediaCenter album 'Audi A4 Sedan (until 2024)', B9 facelift 2019-2024, which is the A4 still sold in India. Outdoor scenes (sunset coast / plateau). Files are JPEG served as .jpeg, saved with .jpg. District Green may not be offered in India."
+}

@@ -1,0 +1,24 @@
+{
+ "brand_credit": "Audi",
+ "page": "https://www.audi.com/en/images/album/audi-q3-suv-2867",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "sage-green.webp",
+   "name": "Sage green",
+   "image": "https://uploads.audi.com/system/production/media/127904/images/6cb40c3a8ac854c4961c72429fbb803e418a27fe/A250800_large.jpg?1748436327"
+  },
+  {
+   "file": "sage-green.webp",
+   "name": "Sage green",
+   "image": "https://uploads.audi.com/system/production/media/127895/images/957c20c3791cbf52ae3475f678271487efdd3f95/A250791_large.jpg?1748436325"
+  },
+  {
+   "file": "progressive-red.webp",
+   "name": "Progressive red",
+   "image": "https://uploads.audi.com/system/production/media/128811/images/ca32c9bee6115bcda9a53972be713e3cebd3b60d/A251611_large.jpg?1758810970"
+  }
+ ],
+ "notes": "Audi MediaCenter (audi-mediacenter.com now redirects to audi.com/en/images). Third-generation Q3 SUV, launched in India 16 Oct 2026. sage-green = dark grey studio; sage-green-2 = outdoor scene; progressive-red = outdoor scene (Scotland), car smaller in frame. Colour names from Audi captions; not checked against the India colour list."
+}

@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/a8f59617-0078-4f79-a45e-4529bd498567",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "pose": "left",
+   "image": "https://static.media.mercedes-benz.com/public/images/769/76974927-8313-45bb-8483-7e823884d15e/76974927-8313-45bb-8483-7e823884d15e.jpg?sv=2017-11-09&sr=b&se=2027-12-17T09:20:53Z&sp=r&sig=0lsYUP0p4x2AX%2FqEKrXop8Gtt5%2B17s6xMJEECDGfBEU%3D"
+  },
+  {
+   "file": "photo-2.webp",
+   "name": "",
+   "pose": "right",
+   "image": "https://static.media.mercedes-benz.com/public/images/d19/d199db89-515f-45c9-970b-7b82b553bac9/d199db89-515f-45c9-970b-7b82b553bac9.jpg?sv=2017-11-09&sr=b&se=2027-12-17T09:20:53Z&sp=r&sig=bqDW%2F2tzcL1rEQ2BFRRrigfWw7fHy8GfoCZ51%2FWuvjc%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com), 'Pictures of the new C-Class Saloon' (W206, 2021). India sells W206 saloon; the Aug 2026 facelift and the 2026 electric C-Class were not used. Matt grey AMG Line car with German plates, outdoor architectural scene. Image URLs are signed links from the site's public file API (expire 2027)."
+}
