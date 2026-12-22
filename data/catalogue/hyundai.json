@@ -2140,7 +2140,7 @@
   "airbags_std": 6,
   "airbags_max": 6,
   "ncap": null,
-  "boot": null,
+  "boot": 433,
   "dims": [
    4330,
    1790,
@@ -3254,7 +3254,7 @@
   "airbags_std": 6,
   "airbags_max": 6,
   "ncap": null,
-  "boot": null,
+  "boot": 180,
   "dims": [
    4560,
    1800,

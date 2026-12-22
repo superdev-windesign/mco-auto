@@ -37,7 +37,7 @@
    "adult": 5,
    "child": 5
   },
-  "boot": null,
+  "boot": 587,
   "dims": [
    4655,
    1835,
@@ -1499,7 +1499,7 @@
   "airbags_max": 6,
   "touchscreen_inch": 10.1,
   "ncap": null,
-  "boot": null,
+  "boot": 488,
   "dims": [
    4323,
    1809,

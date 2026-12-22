@@ -183,4 +183,28 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
   'bmw-x6': [
     {"src": "/cars/bmw-x6/cutout.webp", "kind": "cutout", "alt": "X6, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-beast-the-new-bmw-x6-m60i-xdrive-launched-in-india/"},
   ],
+  'bmw-xm': [
+    {"src": "/cars/bmw-xm/cutout.webp", "kind": "cutout", "alt": "XM, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-first-ever-bmw-xm-label-arrives-in-india/"},
+  ],
+  'mini-cooper-s': [
+    {"src": "/cars/mini-cooper-s/cutout.webp", "kind": "cutout", "alt": "Cooper S, front three-quarter view", "credit": "Image: MINI", "license": "Manufacturer image, rights with MINI", "source": "https://newsroom.bmwgroup.com/apac/en-in/modern-digital-and-unmistakable-the-new-mini-family-debuts-in-india-with-charismatic-simplicity/"},
+  ],
+  'mini-countryman-c': [
+    {"src": "/cars/mini-countryman-c/cutout.webp", "kind": "cutout", "alt": "Countryman C, front three-quarter view", "credit": "Image: MINI", "license": "Manufacturer image, rights with MINI", "source": "https://newsroom.bmwgroup.com/apac/en-in/modern-digital-and-unmistakable-the-new-mini-family-debuts-in-india-with-charismatic-simplicity/"},
+  ],
+  'mini-countryman-jcw': [
+    {"src": "/cars/mini-countryman-jcw/cutout.webp", "kind": "cutout", "alt": "Countryman JCW, front three-quarter view", "credit": "Image: MINI", "license": "Manufacturer image, rights with MINI", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-most-powerful-mini-ever-the-new-mini-john-cooper-works-countryman-all4-launched-in-india/"},
+  ],
+  'vinfast-limo-green': [
+    {"src": "/cars/vinfast-limo-green/cutout.webp", "kind": "cutout", "alt": "Limo Green, front three-quarter view", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:VinFast_Limo_Green_Limo_Silver_01.jpg"},
+  ],
+  'volvo-ex30': [
+    {"src": "/cars/volvo-ex30/cutout.webp", "kind": "cutout", "alt": "EX30, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_DSC_2725.jpg"},
+  ],
+  'volvo-ex90': [
+    {"src": "/cars/volvo-ex90/cutout.webp", "kind": "cutout", "alt": "EX90, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX90_IAA_2025_DSC_1520.jpg"},
+  ],
+  'volvo-xc90': [
+    {"src": "/cars/volvo-xc90/cutout.webp", "kind": "cutout", "alt": "XC90, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_autoMOBIL_T%C3%BCbingen_2025_DSC_2767.jpg"},
+  ],
 }

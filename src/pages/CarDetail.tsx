@@ -399,7 +399,7 @@ export default function CarDetail() {
               </div>
               <div className="card mt-4 flex flex-wrap items-center justify-between gap-3 p-4">
                 <p className="font-medium">{compareIds.length} of 4 selected{inCompare.length ? `, ${inCompare.length} of this car` : ''}</p>
-                <Link to={`/compare?v=${compareIds.join(',')}`} className={`btn-primary ${compareIds.length < 2 ? 'pointer-events-none opacity-60' : ''}`}>Compare now</Link>
+                {compareIds.length < 2 ? <button type="button" className="btn-primary" disabled>Compare now</button> : <Link to={`/compare?v=${compareIds.join(',')}`} className="btn-primary">Compare now</Link>}
               </div>
             </section>
           )}

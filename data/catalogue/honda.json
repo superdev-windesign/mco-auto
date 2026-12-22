@@ -42,7 +42,7 @@
       3995,
       1733,
       1500,
-      null
+      2470
     ],
     "gc": 172,
     "features": {
@@ -437,7 +437,7 @@
       4594,
       1748,
       1489,
-      null
+      2600
     ],
     "gc": null,
     "features": {
@@ -658,7 +658,12 @@
     "airbags_max": 6,
     "ncap": null,
     "boot": 458,
-    "dims": null,
+    "dims": [
+      4312,
+      1790,
+      1650,
+      2650
+    ],
     "gc": 220,
     "features": {
       "sunroof": {
@@ -1063,7 +1068,12 @@
     "airbags_max": 6,
     "ncap": null,
     "boot": 548,
-    "dims": null,
+    "dims": [
+      4359,
+      1810,
+      1585,
+      2660
+    ],
     "gc": null,
     "features": {
       "sunroof": {

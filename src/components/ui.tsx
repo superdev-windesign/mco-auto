@@ -66,7 +66,8 @@ export function SectionHead({ title, sub, link, linkText = 'View all', action }:
 export function TableCard({ children, className = '', minWidth }: { children: ReactNode; className?: string; minWidth?: number }) {
   return (
     <div className={`card overflow-hidden ${className}`}>
-      <div className="relative overflow-x-auto">
+      {/* Focusable, so the keyboard can scroll a wide table too. */}
+      <div className="relative overflow-x-auto" tabIndex={0} role="group" aria-label="Table">
         <table className="bui-table" style={minWidth ? { minWidth } : undefined}>
           {children}
         </table>

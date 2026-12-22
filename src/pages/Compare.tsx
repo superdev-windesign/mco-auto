@@ -132,7 +132,7 @@ export default function Compare() {
               {copied ? 'Link copied' : 'Copy link'}
             </Button>
           )}
-          {items.length >= 2 && <Button variant="primary" leadingIcon={DownloadIcon} onPress={() => setReport(true)}>Get comparison report</Button>}
+          {items.length >= 2 && <Button variant="primary" className="max-sm:flex-1" leadingIcon={DownloadIcon} onPress={() => setReport(true)}>Get comparison report</Button>}
         </div>
       </div>
 
