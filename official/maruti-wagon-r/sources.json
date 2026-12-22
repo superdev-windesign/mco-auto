@@ -1,0 +1,65 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.marutisuzuki.com/arena/wagon-r",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "solid-white.webp",
+   "name": "Solid White",
+   "swatch": "#b7b7b7",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/solid-white_v1/WagonR_360_White_00005.png"
+  },
+  {
+   "file": "metallic-silky-silver.webp",
+   "name": "Metallic Silky Silver",
+   "swatch": "#737373",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/metallic-silky-silver_v1/WagonR_360_Silver_00005.png"
+  },
+  {
+   "file": "metallic-magma-grey.webp",
+   "name": "Metallic Magma Grey",
+   "swatch": "#2b2c31",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/magma-grey_v1/WagonR_360_Grey_00005.png"
+  },
+  {
+   "file": "pearl-metallic-gallant-red.webp",
+   "name": "Pearl Metallic Gallant Red",
+   "swatch": "#d2232b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/pearl-metallic-gallant-red_v1/2025.04.06_07.58.29_WagonR_360_Red_PathTracer_0005.png"
+  },
+  {
+   "file": "pearl-metallic-nutmeg-brown.webp",
+   "name": "Pearl Metallic Nutmeg Brown",
+   "swatch": "#54473c",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/pearl-metallic-nutmeg-brown_v1/WagonR_360_Brown_00005.png"
+  },
+  {
+   "file": "pearl-metallic-poolside-blue.webp",
+   "name": "Pearl Metallic Poolside Blue",
+   "swatch": "#1188c5",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/pearl-metallic-poolside-blue_v1/WagonR_360_Blue_00005.png"
+  },
+  {
+   "file": "prime-gallant-red-bluish-black-with-bluish-black.webp",
+   "name": "Prime gallant red + Bluish black",
+   "roof": "Bluish Black",
+   "swatch": "#d2232b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/roof-pearl-bluish-black-_v2/WagonR_360_RedBluishBlack_00005.png"
+  },
+  {
+   "file": "pearl-bluish-black-pearl-magma-grey-with-pearl-bluish-black.webp",
+   "name": "Pearl Bluish Black + Pearl Magma Grey",
+   "roof": "Pearl Bluish Black",
+   "swatch": "#464848",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/pearl-bluish-black--mettalic-with-magma-grey/WagonR_360_GreyBluishBlack_00005.png"
+  },
+  {
+   "file": "pearl-bluish-black.webp",
+   "name": "Pearl Bluish Black",
+   "swatch": "#141414",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/wagonr/images/spinset360/pearl-bluish-black-_v1/WagonR_360_BluishBlack_00005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360, frame 05. Site lists the grey/black dual tone as 'Pearl Bluish Black + Pearl Magma Grey'; the render shows a Magma Grey body with a Bluish Black roof, so the file is named that way. Gallant Red render is from a newer render set (slightly different lighting), same pose."
+}

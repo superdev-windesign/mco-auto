@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.nexaexperience.com/baleno",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nexa-blue.webp",
+   "name": "Nexa Blue",
+   "swatch": "#001e5b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/360-spin-set/blue/BALENO_360_STUDIO_Blue_005.png"
+  },
+  {
+   "file": "grandeur-grey.webp",
+   "name": "Grandeur Grey",
+   "swatch": "#303030",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/360-spin-set/grey/BALENO_360_STUDIO_MagmaGrey_005.png"
+  },
+  {
+   "file": "arctic-white.webp",
+   "name": "Arctic White",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/360-spin-set/white/BALENO_360_STUDIO_White_02_005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#464d50",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/360-spin-set/silver/BALENO_360_STUDIO_Silver_02_005.png"
+  },
+  {
+   "file": "opulent-red.webp",
+   "name": "Opulent Red",
+   "swatch": "#870001",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/360-spin-set/red/BALENO_360_STUDIO_Red_005.png"
+  },
+  {
+   "file": "enigmatic-teal-green.webp",
+   "name": "Enigmatic Teal Green",
+   "swatch": "#069494",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/360-spin-set/teal/BALENO_360_STUDIO_Teal_005.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#181c28",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/newbaleno/360-spin-set/bluish-black/BALENO_360_STUDIO_BLACK_005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360, frame 05 (the page's default frame). All 7 colours on the site have renders. Grandeur Grey and Bluish Black look close in the renders."
+}

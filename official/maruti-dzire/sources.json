@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.marutisuzuki.com/arena/dzire",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "gallant-red.webp",
+   "name": "Gallant Red",
+   "swatch": "#d2232b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/images/spinset360/GallantRed/2025.05.20_15.04.35_Dzire_360_Red_00005.png"
+  },
+  {
+   "file": "alluring-blue.webp",
+   "name": "Alluring Blue",
+   "swatch": "#415159",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/images/spinset360/alluring-blue/2025.03.24_19.03.09_Dzire_360_Blue_PathTracer_0005.png"
+  },
+  {
+   "file": "nutmeg-brown.webp",
+   "name": "Nutmeg Brown",
+   "swatch": "#54473c",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/images/spinset360/nutmeg-brown/2025.03.24_19.24.56_Dzire_360_Brown_PathTracer_0005.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#141414",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/images/spinset360/bluish-black/2025.03.24_19.14.28_Dzire_360_BluishBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "pearl-arctic-white.webp",
+   "name": "Pearl Arctic White",
+   "swatch": "#f3f3f3",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/images/spinset360/pearl-arctic-white/2025.03.24_20.10.25_Dzire_360_White_PathTracer_0005.png"
+  },
+  {
+   "file": "magma-grey.webp",
+   "name": "Magma Grey",
+   "swatch": "#2b2c31",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/images/spinset360/magma-grey/2025.03.24_19.36.38_Dzire_360_Grey_PathTracer_0005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#737373",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/dzire/images/spinset360/splendid-silver/2025.03.24_19.58.34_Dzire_360_Silver_PathTracer_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360, frame 05. New-generation Dzire. All 7 colours have renders."
+}

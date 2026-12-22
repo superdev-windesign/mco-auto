@@ -1,0 +1,73 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.nexaexperience.com/e-vitara",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "land-breeze-green-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Land Breeze Green with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#4b4b3f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/land-breeze-green-black/AR_BP_NEXA_E_VITARA_2024_DT_GREEN_00065.png"
+  },
+  {
+   "file": "opulent-red-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Opulent Red with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/opulent-red-black/AR_BP_NEXA_E_VITARA_2024_DT_RED_00065.png"
+  },
+  {
+   "file": "arctic-white-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Arctic White with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/white-black/AR_BP_NEXA_E_VITARA_2024_DT_WHITE_00065.png"
+  },
+  {
+   "file": "splendid-silver-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Splendid Silver with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/splendid-silver-black/AR_BP_NEXA_E_VITARA_2024_DT_SILVER_00065.png"
+  },
+  {
+   "file": "opulent-red.webp",
+   "name": "Opulent Red",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/opulent-red/AR_BP_NEXA_E_VITARA_2024_ST_RED_00065.png"
+  },
+  {
+   "file": "celestial-blue.webp",
+   "name": "Celestial Blue",
+   "swatch": "#1e2b71",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/celestial-blue/AR_BP_NEXA_E_VITARA_ST_BLUE_00065.png"
+  },
+  {
+   "file": "arctic-white.webp",
+   "name": "Arctic White",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/white/AR_BP_NEXA_E_VITARA_2024_ST_WHITE_00065.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/splendid-silver/AR_BP_NEXA_E_VITARA_2024_ST_SILVER_00065.png"
+  },
+  {
+   "file": "grandeur-grey.webp",
+   "name": "Grandeur Grey",
+   "swatch": "#464848",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/granduer-grey/AR_BP_NEXA_E_VITARA_2024_ST_GRAY_00065.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#181c28",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/ev/in/en/assets/cars/e-vitara/spin_set_v1/bluish-black/AR_BP_NEXA_E_VITARA_2024_ST_BLACK_00065.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360. The page's default frame (13) faces right, so frame 65 is used for every colour (front three-quarter, facing left). All 10 colours have renders."
+}

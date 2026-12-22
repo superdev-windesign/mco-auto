@@ -1,0 +1,66 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.marutisuzuki.com/arena/brezza",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "sizzling-red-with-bluish-black-4-roof-with-bluish-black.webp",
+   "name": "Sizzling Red with Bluish Black 4 roof",
+   "roof": "Bluish Black",
+   "swatch": "#990000",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/sizzling_red---bluish-black-v2/BB_0005.png"
+  },
+  {
+   "file": "pearl-arctic-white-with-bluish-black-4-roof-with-bluish-black.webp",
+   "name": "Pearl Arctic White with Bluish Black 4 Roof",
+   "roof": "Bluish Black",
+   "swatch": "#a0a19b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/pearl-arctic-white---bluish-black-v2/PAWBB_0005.png"
+  },
+  {
+   "file": "lustrous-beige-with-bluish-black-4-roof-with-bluish-black.webp",
+   "name": "Lustrous Beige with Bluish Black 4 roof",
+   "roof": "Bluish Black",
+   "swatch": "#9f957a",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/lustrous-beige-blusih-black-v2/LBBB_0005.png"
+  },
+  {
+   "file": "pearl-arctic-white.webp",
+   "name": "Pearl Arctic White",
+   "swatch": "#f3f3f3",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/pearl-arctic-white-v2/PAW_0005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#a5afb1",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/splendid-silver-v2/SS_0005.png"
+  },
+  {
+   "file": "magma-gray.webp",
+   "name": "Magma Gray",
+   "swatch": "#555347",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/magma-grey-v2/MG_0005.png"
+  },
+  {
+   "file": "vivacious-orange.webp",
+   "name": "Vivacious Orange",
+   "swatch": "#732708",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/vivacious-orange_v2/VO_0005.png"
+  },
+  {
+   "file": "lustrous-beige.webp",
+   "name": "Lustrous Beige",
+   "swatch": "#9f957a",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/lustrous-beige/LB_0005.png"
+  },
+  {
+   "file": "pearl-bluish-black.webp",
+   "name": "Pearl Bluish Black",
+   "swatch": "#0c0d11",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/brezza/images/spinset360/pearl-bluish-black-v2/PBB_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360, frame 05. The feed also lists Sizzling Red (single tone, WAA), but the site's own 360-view code hides it on the Brezza page, so it is left out. Site names carry an internal '4' ('Pearl Bluish Black 4', 'Bluish Black 4 roof'); file names drop it."
+}

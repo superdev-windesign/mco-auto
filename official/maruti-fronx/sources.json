@@ -1,0 +1,72 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.nexaexperience.com/fronx",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nexa-blue-celestial.webp",
+   "name": "NEXA Blue (Celestial)",
+   "swatch": "#163472",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/nexa_blue_celestial/images_27_05/2025.05.26_11.42.51_Fronx_360_Blue_PathTracer_0005.png"
+  },
+  {
+   "file": "arctic-white.webp",
+   "name": "Arctic White",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/artic_white/2025.03.13_06.10.30_Fronx_360_White_PathTracer_0005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/splendid_silver/2025.03.13_05.52.41_Fronx_360_Silver_PathTracer_0005.png"
+  },
+  {
+   "file": "grandeur-grey.webp",
+   "name": "Grandeur Grey",
+   "swatch": "#464848",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/grandeur_grey/2025.03.13_05.26.01_Fronx_360_Grey_PathTracer_0005.png"
+  },
+  {
+   "file": "earthen-brown.webp",
+   "name": "Earthen Brown",
+   "swatch": "#95897b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/earthen_brown/2025.03.13_05.08.17_Fronx_360_Brown_PathTracer_0005.png"
+  },
+  {
+   "file": "opulent-red.webp",
+   "name": "Opulent Red",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/opulent_red/2025.03.13_05.34.54_Fronx_360_Red_PathTracer_0005.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#171717",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/bluish_black/2025.03.13_04.59.26_Fronx_360_BluishBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "earthen-brown-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Earthen Brown with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#95897b",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/earthen_brown_with_bluish_black_roof/2025.03.13_05.17.06_Fronx_360_BrownBluishBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "splendid-silver-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Splendid Silver with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/splendid_silver_bluish_black_roof/2025.03.13_06.01.39_Fronx_360_SilverBluishBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "opulent-red-black-with-black.webp",
+   "name": "Opulent Red + Black",
+   "roof": "Black",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/fronx/360_view_images/opulent_red_and_black/2025.03.13_05.43.48_Fronx_360_RedBlack_PathTracer_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360, frame 05. All 10 colours have renders. Renders have a cool/blue studio tint (Grandeur Grey and Splendid Silver look bluish)."
+}

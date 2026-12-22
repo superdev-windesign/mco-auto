@@ -1,0 +1,53 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.nexaexperience.com/jimny",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "kinetic-yellow-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Kinetic Yellow with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#e1ed4d",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/360_view_images/v2/kinetic-yellow/2025.03.18_18.51.41_Jimny_360_YellowBluishBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "sizzling-red-with-bluish-black-roof-with-bluish-black.webp",
+   "name": "Sizzling Red with Bluish Black Roof",
+   "roof": "Bluish Black",
+   "swatch": "#b21511",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/360_view_images/v2/sizzling-red-bluish-black/2025.03.18_18.33.43_Jimny_360_RedBluishBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "sizzling-red.webp",
+   "name": "Sizzling Red",
+   "swatch": "#b21511",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/360_view_images/v2/sizzling-red/2025.03.18_18.24.38_Jimny_360_Red_PathTracer_0005.png"
+  },
+  {
+   "file": "granite-gray.webp",
+   "name": "Granite Gray",
+   "swatch": "#494a4e",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/360_view_images/v2/granite-gray/2025.03.18_18.14.38_Jimny_360_Grey_PathTracer_0005.png"
+  },
+  {
+   "file": "nexa-blue.webp",
+   "name": "NEXA Blue",
+   "swatch": "#163472",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/360_view_images/nexa-blue/images_27_05/2025.05.26_14.20.56_Jimny_360_Blue_PathTracer_0005.png"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#040720",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/360_view_images/v2/bluish-black/2025.03.18_18.03.47_Jimny_360_BluishBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "pearl-arctic-white.webp",
+   "name": "Pearl Arctic White",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/jimny/360_view_images/v2/pearl-arctic-white/2025.03.18_18.42.38_Jimny_360_White_PathTracer_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360, frame 05. Sizzling Red (single tone) render sits about 80px left of the others in the frame (same angle and size)."
+}

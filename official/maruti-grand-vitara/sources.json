@@ -1,0 +1,72 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.nexaexperience.com/grand-vitara",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nexa-blue.webp",
+   "name": "NEXA Blue",
+   "swatch": "#163472",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/nexa_blue/2025.04.01_02.22.34_GV_360_Blue_PathTracer_0005.png"
+  },
+  {
+   "file": "arctic-white.webp",
+   "name": "Arctic White",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/arctic_white/2025.04.01_04.04.04_GV_360_White_PathTracer_0005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/splendid_silver/2025.04.01_03.45.19_GV_360_Silver_PathTracer_0005.png"
+  },
+  {
+   "file": "grandeur-grey.webp",
+   "name": "Grandeur Grey",
+   "swatch": "#464848",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/grandeur_grey/2025.04.01_03.17.32_GV_360_Grey_PathTracer_0005.png"
+  },
+  {
+   "file": "chestnut-brown.webp",
+   "name": "Chestnut Brown",
+   "swatch": "#35312e",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/chestnut_brown/2025.04.01_03.08.11_GV_360_Brown_PathTracer_0005.png"
+  },
+  {
+   "file": "opulent-red.webp",
+   "name": "Opulent Red",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/opulent_red/2025.04.01_03.26.43_GV_360_Red_PathTracer_0005.png"
+  },
+  {
+   "file": "midnight-black.webp",
+   "name": "Midnight Black",
+   "swatch": "#171717",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/midnight_black/2025.04.01_02.59.01_GV_360_Black_PathTracer_0005.png"
+  },
+  {
+   "file": "arctic-white-black-with-black.webp",
+   "name": "Arctic White+Black",
+   "roof": "Black",
+   "swatch": "#f9f9f9",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/white-black-v2/2025.04.09_16.26.35_GV_360_WhiteBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "splendid-silver-black-with-black.webp",
+   "name": "Splendid Silver+Black",
+   "roof": "Black",
+   "swatch": "#b6babd",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/silver-black-v2/2025.04.09_16.20.59_GV_360_SilverBlack_PathTracer_0005.png"
+  },
+  {
+   "file": "opulent-red-black-with-black.webp",
+   "name": "Opulent Red+Black",
+   "roof": "Black",
+   "swatch": "#ac0f0f",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/nexa/in/en/assets/cars/grand-vitara/sigma/360_images/red-black-v2/2025.04.09_16.15.04_GV_360_RedBlack_PathTracer_0005.png"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data feed (graphql CarDetailsByVariantPath); full-size PNG from prod-nexa.marutisuzuki.com spinset360, frame 05. Renders are dark: Grandeur Grey looks almost black and Splendid Silver looks dark grey in the official spin set."
+}
