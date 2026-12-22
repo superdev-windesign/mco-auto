@@ -390,7 +390,7 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/land-rover-range-rover/cutout.webp", "kind": "cutout", "alt": "Range Rover, front three-quarter view", "credit": "Image: Land Rover", "license": "Manufacturer image, rights with Land Rover", "source": "https://www.landrover.in/range-rover/range-rover/index.html"},
   ],
   'lotus-eletre': [
-    {"src": "/cars/lotus-eletre/cutout.webp", "kind": "cutout", "alt": "Eletre, front three-quarter view", "credit": "Image: Lotus", "license": "Manufacturer image, rights with Lotus", "source": "https://www.lotuscars.com/en-IN/eletre"},
+    {"src": "/cars/lotus-eletre/cutout.webp", "kind": "cutout", "alt": "Eletre, front three-quarter view", "credit": "Image: Lotus", "license": "Manufacturer image, rights with Lotus", "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre"},
   ],
   'lotus-emira': [
     {"src": "/cars/lotus-emira/cutout.webp", "kind": "cutout", "alt": "Emira, front three-quarter view", "credit": "Image: Lotus", "license": "Manufacturer image, rights with Lotus", "source": "https://www.lotuscars.com/en-IN/emira"},
@@ -442,5 +442,11 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
   ],
   'bmw-2-series-gran-coupe': [
     {"src": "/cars/bmw-2-series-gran-coupe/cutout.webp", "kind": "cutout", "alt": "2 Series Gran Coupe, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/leave-boring-behind-the-new-bmw-2-series-gran-coupe-launched-in-india/"},
+  ],
+  'aston-martin-dbx': [
+    {"src": "/cars/aston-martin-dbx/cutout.webp", "kind": "cutout", "alt": "DBX 707, front three-quarter view", "credit": "Image: Aston Martin", "license": "Manufacturer image, rights with Aston Martin", "source": "https://www.astonmartin.com/en/models/dbx707"},
+  ],
+  'land-rover-range-rover-sport': [
+    {"src": "/cars/land-rover-range-rover-sport/cutout.webp", "kind": "cutout", "alt": "Range Rover Sport, front three-quarter view", "credit": "Image: Land Rover", "license": "Manufacturer image, rights with Land Rover", "source": "https://www.landrover.in/range-rover/range-rover-sport/index.html"},
   ],
 }
