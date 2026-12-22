@@ -1,0 +1,1574 @@
+[
+ {
+  "slug": "skoda-kylaq",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Kylaq",
+  "status": "live",
+  "launched": "2024-11",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   7.59,
+   13.09
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.31
+  },
+  "engine": "999 cc 3 cyl",
+  "power": "114 bhp",
+  "torque": "178 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.07,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 446,
+  "dims": [
+   3995,
+   1783,
+   1619,
+   2566
+  ],
+  "gc": 189,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Classic Plus"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Signature Plus"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Prestige"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Prestige Plus"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Signature Plus"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Sportline"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Signature"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Signature Plus"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Classic Plus"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Signature Plus"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Signature"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Classic",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.59,
+    "seats": 5
+   },
+   {
+    "name": "Classic Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.29,
+    "seats": 5
+   },
+   {
+    "name": "Classic Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 9.29,
+    "seats": 5
+   },
+   {
+    "name": "Signature",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.49,
+    "seats": 5
+   },
+   {
+    "name": "Signature AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 10.49,
+    "seats": 5
+   },
+   {
+    "name": "Signature Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.79,
+    "seats": 5
+   },
+   {
+    "name": "Sportline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.35,
+    "seats": 5
+   },
+   {
+    "name": "Signature Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 11.79,
+    "seats": 5
+   },
+   {
+    "name": "Prestige",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.85,
+    "seats": 5
+   },
+   {
+    "name": "Prestige Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.09,
+    "seats": 5
+   },
+   {
+    "name": "Sportline AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 12.35,
+    "seats": 5
+   },
+   {
+    "name": "Prestige AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 12.85,
+    "seats": 5
+   },
+   {
+    "name": "Prestige Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 13.09,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Brilliant Silver",
+   "Lava Blue",
+   "Cappuccino Beige",
+   "Carbon Steel",
+   "Deep Black",
+   "Steel Grey",
+   "Candy White",
+   "Cherry Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-nexon",
+   "maruti-brezza",
+   "hyundai-venue",
+   "kia-sonet",
+   "mahindra-xuv-3xo",
+   "kia-syros"
+  ],
+  "pros": [
+   "5-star Bharat NCAP for adults and children",
+   "Punchy 1.0 TSI turbo petrol with 6 airbags as standard",
+   "Ventilated front seats on upper trims"
+  ],
+  "cons": [
+   "Petrol only, no CNG or diesel",
+   "No ADAS or 360 camera",
+   "Rear seat space is tight for three"
+  ],
+  "sources": [
+   "https://www.cardekho.com/skoda/kylaq"
+  ]
+ },
+ {
+  "slug": "skoda-slavia",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Slavia",
+  "status": "new",
+  "launched": "2026-10",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   10.0,
+   18.84
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.76
+  },
+  "engine": "1498 cc 4 cyl / 999 cc 3 cyl",
+  "power": "114 bhp / 147.5 bhp",
+  "torque": "178 Nm / 250 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.1,
+  "ncap": null,
+  "boot": 521,
+  "dims": [
+   4552,
+   1752,
+   1507,
+   2651
+  ],
+  "gc": 179,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Classic Plus"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Signature"
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "Classic Plus"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Classic",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5
+   },
+   {
+    "name": "Classic Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.99,
+    "seats": 5
+   },
+   {
+    "name": "Classic Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 12.49,
+    "seats": 5
+   },
+   {
+    "name": "Signature",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.94,
+    "seats": 5
+   },
+   {
+    "name": "Sportline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.34,
+    "seats": 5
+   },
+   {
+    "name": "Signature AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.94,
+    "seats": 5
+   },
+   {
+    "name": "Sportline AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.34,
+    "seats": 5
+   },
+   {
+    "name": "Prestige",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.89,
+    "seats": 5
+   },
+   {
+    "name": "Prestige AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 16.89,
+    "seats": 5
+   },
+   {
+    "name": "Monte Carlo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.29,
+    "seats": 5
+   },
+   {
+    "name": "Prestige DSG",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.59,
+    "seats": 5
+   },
+   {
+    "name": "Monte Carlo DSG",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.84,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Brilliant Silver",
+   "Lava Blue",
+   "Cappuccino Beige",
+   "Arctic Silver",
+   "Carbon Steel",
+   "Deep Black",
+   "Shimla Green",
+   "Steel Grey",
+   "Candy White",
+   "Cherry Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "volkswagen-virtus",
+   "honda-city",
+   "hyundai-verna"
+  ],
+  "pros": [
+   "Facelift adds 360 camera, rear seat massage and an 8-speed automatic for the 1.0 TSI",
+   "Big 521-litre boot",
+   "Strong 1.5 TSI option"
+  ],
+  "cons": [
+   "Still no ADAS",
+   "Variant-wise feature split not fully published on CarDekho"
+  ],
+  "sources": [
+   "https://www.cardekho.com/skoda/slavia",
+   "https://www.cars24.com/news/auto/2026-skoda-slavia-facelift-launched-in-india-new-gearbox-features-more/"
+  ],
+  "note": "Facelift launched 6 Oct 2026. CarDekho variant pages for the facelift are thin, so several features are null; 360 camera and ventilated seats confirmed by news but the first variant differs between sources."
+ },
+ {
+  "slug": "skoda-kushaq",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Kushaq",
+  "status": "live",
+  "launched": "2026-03",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   10.69,
+   19.19
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.66
+  },
+  "engine": "1498 cc 4 cyl / 999 cc 3 cyl",
+  "power": "114 bhp / 147.5 bhp",
+  "torque": "178 Nm / 250 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.1,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 385,
+  "dims": [
+   4229,
+   1760,
+   1612,
+   2651
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "1.0L Prestige"
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "1.0L Signature"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "1.0L Prestige"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "1.0L Prestige"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "1.0L Signature"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "1.0L Signature"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "1.0L Signature"
+   },
+   "cruise": {
+    "has": true,
+    "from": "1.0L Classic Plus AT"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "1.0L Signature"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "1.0L Signature"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "1.0L Classic Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.69,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Classic Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 13.04,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Signature",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.69,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Sportline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.89,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Signature AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.69,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Sportline AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.89,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Prestige",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.94,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Prestige AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.79,
+    "seats": 5
+   },
+   {
+    "name": "1.0L Monte Carlo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.09,
+    "seats": 5
+   },
+   {
+    "name": "1.5L Prestige DSG",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.99,
+    "seats": 5
+   },
+   {
+    "name": "1.5L Monte Carlo DSG",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.19,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Brilliant Silver",
+   "Lava Blue",
+   "Cappuccino Beige",
+   "Carbon Steel",
+   "Deep Black",
+   "Shimla Green",
+   "Steel Grey",
+   "Candy White",
+   "Cherry Red"
+  ],
+  "warranty": "4 yr / 1,00,000 km (extendable to 6 yr)",
+  "rivals": [
+   "volkswagen-taigun",
+   "hyundai-creta",
+   "kia-seltos",
+   "maruti-grand-vitara",
+   "honda-elevate"
+  ],
+  "pros": [
+   "5-star Global NCAP",
+   "Facelift adds panoramic sunroof and an 8-speed automatic",
+   "Choice of 1.0 and 1.5 TSI"
+  ],
+  "cons": [
+   "No ADAS or 360 camera",
+   "Smaller boot (385 L) than rivals"
+  ],
+  "sources": [
+   "https://www.cardekho.com/skoda/kushaq",
+   "https://www.autocarindia.com/car-news/skoda-launches-kushaq-facelift-at-rs-10-69-lakh-439233"
+  ]
+ },
+ {
+  "slug": "skoda-kodiaq",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Kodiaq",
+  "status": "live",
+  "launched": "2025-04",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   36.99,
+   46.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5,
+   7
+  ],
+  "mileage": {
+   "Petrol": 14.86
+  },
+  "engine": "1984 cc 4 cyl",
+  "power": "201 bhp",
+  "torque": "320 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 13.0,
+  "ncap": null,
+  "boot": 786,
+  "dims": [
+   4758,
+   1864,
+   1679,
+   2791
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "Sportline"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Sportline"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Selection L&K"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Lounge",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 36.99,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Sportline",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 44.99,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Selection L&K",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 46.99,
+    "seats": [
+     5,
+     7
+    ]
+   }
+  ],
+  "colours": [
+   "Moon White",
+   "Bronx Gold",
+   "Graphite Grey",
+   "Magic Black",
+   "Race Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "volkswagen-tayron",
+   "toyota-fortuner",
+   "jeep-meridian",
+   "mg-majestor"
+  ],
+  "pros": [
+   "Standard 4x4 and 2.0 TSI petrol",
+   "Huge boot in 5-seat mode",
+   "9 airbags"
+  ],
+  "cons": [
+   "Petrol only",
+   "ADAS only from Sportline"
+  ],
+  "sources": [
+   "https://www.cardekho.com/skoda/kodiaq"
+  ]
+ },
+ {
+  "slug": "skoda-octavia-rs",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Octavia RS",
+  "status": "live",
+  "launched": "2025-10",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   56.69,
+   56.69
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {},
+  "engine": "1984 cc 4 cyl",
+  "power": "261.5 bhp",
+  "torque": "370 Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "touchscreen_inch": 12.9,
+  "ncap": null,
+  "boot": 600,
+  "dims": [
+   4709,
+   1829,
+   1457,
+   2677
+  ],
+  "gc": 128,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "STD",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 56.69,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Mamba Green",
+   "Magic Black",
+   "Velvet Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "volkswagen-golf-gti"
+  ],
+  "pros": [
+   "261 bhp 2.0 TSI",
+   "Loaded single trim with ADAS, HUD and 10 airbags",
+   "Practical liftback boot"
+  ],
+  "cons": [
+   "Imported in limited numbers",
+   "Low 128 mm ground clearance"
+  ],
+  "sources": [
+   "https://www.cardekho.com/skoda/octavia-rs"
+  ]
+ },
+ {
+  "slug": "skoda-kodiaq-rs",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Kodiaq RS",
+  "status": "live",
+  "launched": "2026-07",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   66.99,
+   66.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {},
+  "engine": "1984 cc 4 cyl",
+  "power": null,
+  "torque": null,
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 12.9,
+  "ncap": null,
+  "boot": 281,
+  "dims": [
+   4761,
+   1864,
+   1682,
+   2789
+  ],
+  "gc": 194,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "RS",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 66.99,
+    "seats": 7
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "volkswagen-tayron",
+   "skoda-kodiaq",
+   "jeep-wrangler"
+  ],
+  "pros": [
+   "Most powerful Skoda SUV in India",
+   "Standard AWD",
+   "Fully loaded"
+  ],
+  "cons": [
+   "Limited batch (first 50 units)",
+   "Costs about Rs 20 lakh more than Kodiaq"
+  ],
+  "sources": [
+   "https://www.cardekho.com/skoda/kodiaq-rs",
+   "https://www.autocarindia.com/car-news/skoda-kodiaq-rs-launched-at-rs-66-99-lakh-440102"
+  ],
+  "note": "Launched 2-3 Jul 2026 as a fully imported limited batch. Power and torque not listed on CarDekho; reports quote about 265 hp."
+ },
+ {
+  "slug": "skoda-elroq",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Elroq",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027",
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": null,
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": {},
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/skoda/elroq",
+   "https://www.autocarindia.com/car-news/skoda-india-to-bring-evs-as-limited-imports-next-year-440528"
+  ],
+  "note": "Skoda India committed to launch the Elroq by 2027; no price or date yet."
+ },
+ {
+  "slug": "skoda-epiq",
+  "brand": "skoda",
+  "brand_name": "Skoda",
+  "name": "Epiq",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027",
+  "body": "compact-suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": null,
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": {},
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/skoda/epiq",
+   "https://www.autocarindia.com/car-news/skoda-india-to-bring-evs-as-limited-imports-next-year-440528"
+  ],
+  "note": "Not firmly confirmed: Autocar India says Epiq is 'on the cards' for India; CarDekho estimates Jan 2027."
+ }
+]

@@ -1,0 +1,865 @@
+[
+ {
+  "slug": "volkswagen-virtus",
+  "brand": "volkswagen",
+  "brand_name": "Volkswagen",
+  "name": "Virtus",
+  "status": "live",
+  "launched": "2022-06",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "DCT",
+   "Manual"
+  ],
+  "price": [
+   10.71,
+   19.2
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 20.19
+  },
+  "engine": "1498 cc 4 cyl / 999 cc 3 cyl",
+  "power": "113 bhp / 147.5 bhp",
+  "torque": "178 Nm / 250 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.1,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 521,
+  "dims": [
+   4561,
+   1752,
+   1507,
+   2651
+  ],
+  "gc": 179,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Highline"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Topline ES"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Topline ES"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Highline"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Highline"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Highline"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Highline"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Comfortline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.71,
+    "seats": 5
+   },
+   {
+    "name": "Highline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.51,
+    "seats": 5
+   },
+   {
+    "name": "Highline Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.91,
+    "seats": 5
+   },
+   {
+    "name": "GT Line",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.35,
+    "seats": 5
+   },
+   {
+    "name": "Highline AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.71,
+    "seats": 5
+   },
+   {
+    "name": "Highline Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.0,
+    "seats": 5
+   },
+   {
+    "name": "Topline ES",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.16,
+    "seats": 5
+   },
+   {
+    "name": "GT Line AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.25,
+    "seats": 5
+   },
+   {
+    "name": "Topline AT ES",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 16.35,
+    "seats": 5
+   },
+   {
+    "name": "GT Plus DSG ES",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.85,
+    "seats": 5
+   },
+   {
+    "name": "Anniversary Edition",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.2,
+    "seats": 5
+   },
+   {
+    "name": "GT Plus Sport DSG",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.2,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Lava Blue",
+   "Carbon Steel Grey Matte",
+   "Carbon Steel Grey",
+   "Deep Black Pearl",
+   "Reflex Silver",
+   "Candy White",
+   "Wild Cherry Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "skoda-slavia",
+   "honda-city",
+   "hyundai-verna"
+  ],
+  "pros": [
+   "5-star Global NCAP",
+   "1.5 TSI with DSG is quick",
+   "Large 521 L boot"
+  ],
+  "cons": [
+   "No ADAS on the current car",
+   "Facelift due Jan 2027, so current stock may be discounted"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volkswagen/virtus",
+   "https://www.autocarindia.com/cars/volkswagen/virtus-facelift"
+  ],
+  "note": "Facelift (ADAS, 360 camera, 8-speed AT) revealed 11 Dec 2026 with bookings open; prices and deliveries from Jan 2027. Data here is the current on-sale car."
+ },
+ {
+  "slug": "volkswagen-taigun",
+  "brand": "volkswagen",
+  "brand_name": "Volkswagen",
+  "name": "Taigun",
+  "status": "live",
+  "launched": "2026-04",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic",
+   "DCT",
+   "Manual"
+  ],
+  "price": [
+   11.0,
+   19.47
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.98
+  },
+  "engine": "1498 cc 4 cyl / 999 cc 3 cyl",
+  "power": "114 bhp / 148 bhp",
+  "torque": "178 Nm / 250 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.1,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 385,
+  "dims": [
+   4221,
+   1760,
+   1612,
+   2651
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Topline"
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Highline"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Topline"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Topline"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Highline"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Highline AT"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Topline"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Highline Plus"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Comfortline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.0,
+    "seats": 5
+   },
+   {
+    "name": "Highline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.0,
+    "seats": 5
+   },
+   {
+    "name": "Highline AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.1,
+    "seats": 5
+   },
+   {
+    "name": "Highline Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.42,
+    "seats": 5
+   },
+   {
+    "name": "GT Line",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.72,
+    "seats": 5
+   },
+   {
+    "name": "Highline Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.57,
+    "seats": 5
+   },
+   {
+    "name": "GT Line AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.87,
+    "seats": 5
+   },
+   {
+    "name": "Topline",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.22,
+    "seats": 5
+   },
+   {
+    "name": "Topline AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.38,
+    "seats": 5
+   },
+   {
+    "name": "GT Plus Chrome DSG",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.17,
+    "seats": 5
+   },
+   {
+    "name": "GT Plus Sport DSG",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 19.47,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Wild Cherry Red Metallic",
+   "Lava Blue Metallic",
+   "Carban Steel Matte",
+   "Carbon Steel Grey Metallic",
+   "Deep Black Pearl",
+   "Steel Grey",
+   "Candy White",
+   "Avocado Pearl Effect",
+   "Reflex Silver Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "skoda-kushaq",
+   "hyundai-creta",
+   "kia-seltos",
+   "honda-elevate"
+  ],
+  "pros": [
+   "5-star Global NCAP",
+   "Panoramic sunroof on Topline",
+   "Strong 1.5 TSI with DSG"
+  ],
+  "cons": [
+   "No ADAS",
+   "385 L boot is small for the class"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volkswagen/taigun"
+  ]
+ },
+ {
+  "slug": "volkswagen-tayron",
+  "brand": "volkswagen",
+  "brand_name": "Volkswagen",
+  "name": "Tayron",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   41.99,
+   47.74
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5,
+   7
+  ],
+  "mileage": {},
+  "engine": "1984 cc 4 cyl",
+  "power": "201.2 bhp",
+  "torque": "320 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 15.0,
+  "ncap": {
+   "agency": "Euro NCAP",
+   "adult": 5,
+   "child": null
+  },
+  "boot": 885,
+  "dims": [
+   4792,
+   1853,
+   1666,
+   2789
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "R-Line"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "R-Line"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "R-Line"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Life",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 41.99,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "R-Line",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 47.74,
+    "seats": [
+     5,
+     7
+    ]
+   }
+  ],
+  "colours": [
+   "Nightshade Blue Metallic",
+   "Ultra Violet Metallic",
+   "Oryx White Mother Of Pearl Effect",
+   "Grenadilla Black Metallic",
+   "Oyster Silver Metallic",
+   "Dolphin Grey Metallic",
+   "Cipressino Green Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "skoda-kodiaq",
+   "toyota-fortuner",
+   "jeep-meridian"
+  ],
+  "pros": [
+   "7 seats with 4Motion AWD",
+   "Level 2 ADAS and 15-inch screen",
+   "HUD on R-Line"
+  ],
+  "cons": [
+   "Petrol only",
+   "Pricey next to Kodiaq"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volkswagen/tayron"
+  ],
+  "note": "Locally assembled Tayron R-Line went on sale in 2026 (exact month not confirmed); a lower Life trim is also listed."
+ },
+ {
+  "slug": "volkswagen-golf-gti",
+  "brand": "volkswagen",
+  "brand_name": "Volkswagen",
+  "name": "Golf GTI",
+  "status": "live",
+  "launched": "2025-05",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   50.91,
+   50.91
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {},
+  "engine": "1984 cc 4 cyl",
+  "power": "261 bhp",
+  "torque": "370 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.9,
+  "ncap": null,
+  "boot": 380,
+  "dims": [
+   4289,
+   1789,
+   1471,
+   2627
+  ],
+  "gc": 136,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "2.0 TSI",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 50.91,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Oryx White Premium Mother Of Pearl Black",
+   "Grenadilla Black Metallic",
+   "Moonstone Grey Black",
+   "Kings Red Premium Metallic Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "skoda-octavia-rs",
+   "mini-cooper"
+  ],
+  "pros": [
+   "261 bhp hot hatch",
+   "ADAS and panoramic sunroof",
+   "Iconic badge"
+  ],
+  "cons": [
+   "Imported in small batches",
+   "Expensive for a hatchback"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volkswagen/golf-gti"
+  ]
+ }
+]
