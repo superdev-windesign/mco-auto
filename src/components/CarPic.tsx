@@ -4,9 +4,6 @@ import COLOURS from '../data/colours.json'
 import { CAR_IMAGES, type CarColour, type CarImage } from '../data/images'
 import { BrandMark } from './BrandMark'
 
-/** Cars whose licensed photos show the version before the latest facelift. The gallery says so. */
-export const EARLIER_VERSION = new Set(['hyundai-alcazar', 'jeep-compass', 'mahindra-bolero'])
-
 /** Every photo has a 640px copy next to it, for cards and thumbnails. */
 export const smallSrc = (src: string) => src.replace(/\.webp$/, '-640.webp')
 
@@ -38,8 +35,8 @@ export function heroImage(slug: string, prefer: 'cutout' | 'photo' = 'cutout'): 
 }
 
 /**
- * The whole car, never cropped, standing on the floor of its frame. Uses the licensed photo with
- * its background removed; cars with no photo yet show the maker's logo.
+ * The whole car, never cropped, standing on the floor of its frame. Uses the carmaker's picture
+ * with its background removed; cars with no picture yet show the maker's logo.
  */
 export default function CarPic({
   car,

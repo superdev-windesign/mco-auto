@@ -3,7 +3,7 @@ import { Dialog, ExpandIcon, IconButton, ChevronLeftIcon, ChevronRightIcon, Moda
 import type { CarModel } from '../data/cars'
 import type { CarColour } from '../data/images'
 import { Radio, RadioGroup } from 'react-aria-components'
-import { EARLIER_VERSION, imagesFor, smallSrc } from './CarPic'
+import { imagesFor, smallSrc } from './CarPic'
 
 const KIND_LABEL: Record<string, string> = {
   hero: 'Exterior',
@@ -66,8 +66,7 @@ export default function Gallery({ car }: { car: CarModel }) {
   const caption = (
     <p className="flex flex-wrap justify-between gap-x-4 gap-y-1 px-1 text-xs text-fg-secondary">
       <span>
-        {img.colour ? img.colour.name : `${KIND_LABEL[img.kind] ?? 'Photo'}, ${i + 1 - paints.length} of ${photos.length}`}
-        {!img.colour && EARLIER_VERSION.has(car.slug) && '. Earlier version shown'}
+        {img.colour ? img.colour.name : `${KIND_LABEL[img.kind] ?? 'Photo'}${photos.length > 1 ? `, ${i + 1 - paints.length} of ${photos.length}` : ''}`}
       </span>
       {img.source ? (
         <a href={img.source} target="_blank" rel="noreferrer" className="min-w-0 max-w-full truncate transition-colors duration-200 hover:text-fg" title={`${img.credit} (${img.license})`}>

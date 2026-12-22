@@ -13,10 +13,10 @@ export type Segment = Body | 'Electric'
 const LINE_UP: { slug: string; segment: Segment; word: string; label: string }[] = [
   { slug: 'kia-seltos', segment: 'suv', word: 'SUV', label: 'SUV' },
   { slug: 'maruti-swift', segment: 'hatchback', word: 'HATCH', label: 'Hatchback' },
-  { slug: 'hyundai-verna', segment: 'sedan', word: 'SEDAN', label: 'Sedan' },
+  { slug: 'honda-city', segment: 'sedan', word: 'SEDAN', label: 'Sedan' },
   { slug: 'mahindra-xev-9e', segment: 'Electric', word: 'ELECTRIC', label: 'Electric' },
-  { slug: 'mahindra-xuv-3xo', segment: 'compact-suv', word: 'COMPACT', label: 'Compact SUV' },
-  { slug: 'maruti-ertiga', segment: 'muv', word: 'FAMILY', label: '7-seater' },
+  { slug: 'maruti-brezza', segment: 'compact-suv', word: 'COMPACT', label: 'Compact SUV' },
+  { slug: 'kia-carens', segment: 'muv', word: 'FAMILY', label: '7-seater' },
 ]
 
 const HOLD = 4600
