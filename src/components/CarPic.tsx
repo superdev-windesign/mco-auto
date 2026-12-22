@@ -5,7 +5,7 @@ import { CAR_IMAGES, type CarColour, type CarImage } from '../data/images'
 import { BrandMark } from './BrandMark'
 
 /** Cars whose licensed photos show the version before the latest facelift. The gallery says so. */
-export const EARLIER_VERSION = new Set(['tata-nexon', 'tata-nexon-ev', 'tata-punch', 'tata-altroz', 'hyundai-alcazar', 'jeep-compass', 'mahindra-bolero'])
+export const EARLIER_VERSION = new Set(['tata-nexon-ev', 'tata-punch', 'tata-altroz', 'hyundai-alcazar', 'jeep-compass', 'mahindra-bolero'])
 
 /** Every photo has a 640px copy next to it, for cards and thumbnails. */
 export const smallSrc = (src: string) => src.replace(/\.webp$/, '-640.webp')

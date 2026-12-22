@@ -8,13 +8,6 @@ export interface CarColour { file: string; name: string; hex: string; roof?: str
 export interface CarImage { src: string; kind: 'hero'|'exterior'|'side'|'rear'|'interior'|'cutout'; alt: string; credit: string; license: string; source: string; colour?: CarColour }
 
 export const CAR_IMAGES: Record<string, CarImage[]> = {
-  'maruti-swift': [
-    {"src": "/cars/maruti-swift/hero.webp", "kind": "hero", "alt": "Maruti Suzuki Swift exterior view", "credit": "Photo: Mr.choppers, CC BY-SA 3.0, via Wikimedia Commons", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:2024_Suzuki_Swift_Hybrid_MX_in_Premium_Silver,_front_right.jpg"},
-    {"src": "/cars/maruti-swift/exterior.webp", "kind": "exterior", "alt": "Maruti Suzuki Swift exterior", "credit": "Photo: Cutlass (CC0), via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic,_front_left,_06-06-2025.jpg"},
-    {"src": "/cars/maruti-swift/rear.webp", "kind": "rear", "alt": "Maruti Suzuki Swift rear view", "credit": "Photo: Cutlass (CC0), via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic,_rear_left,_06-06-2025.jpg"},
-    {"src": "/cars/maruti-swift/interior.webp", "kind": "interior", "alt": "Maruti Suzuki Swift interior and dashboard", "credit": "Photo: Suzuki-Ham (CC0), via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_HYBRID_MX_5MT_2023_JAPAN_Interior.jpg"},
-    {"src": "/cars/maruti-swift/cutout.webp", "kind": "cutout", "alt": "Maruti Suzuki Swift with the background removed", "credit": "Photo: Cutlass (CC0), via Wikimedia Commons (background removed)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:2025_Suzuki_Swift_hybrid_in_Flame_Orange_Metallic,_front_left,_06-06-2025.jpg"},
-  ],
   'maruti-baleno': [
     {"src": "/cars/maruti-baleno/hero.webp", "kind": "hero", "alt": "Maruti Suzuki Baleno exterior view", "credit": "Photo: Milind Kwatra, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Baleno_Alpha_(India)_front_view.jpg"},
     {"src": "/cars/maruti-baleno/exterior.webp", "kind": "exterior", "alt": "Maruti Suzuki Baleno exterior", "credit": "Photo: Abdulla Al Muhairi (CC0), via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Baleno_GLX_UAE_01_(cropped).jpg"},
@@ -92,11 +85,6 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/tata-punch-ev/hero.webp", "kind": "hero", "alt": "Tata Punch EV exterior view", "credit": "Photo: VideshiBhaktNRI (CC0), via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Tata_punch.ev.jpg"},
     {"src": "/cars/tata-punch-ev/cutout.webp", "kind": "cutout", "alt": "Tata Punch EV with the background removed", "credit": "Photo: VideshiBhaktNRI (CC0), via Wikimedia Commons (background removed)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Tata_punch.ev.jpg"},
   ],
-  'tata-nexon': [
-    {"src": "/cars/tata-nexon/hero.webp", "kind": "hero", "alt": "Tata Nexon exterior view", "credit": "Photo: Dairokkan9, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Tata_Nexon_XZA%2B_front_view.jpg"},
-    {"src": "/cars/tata-nexon/rear.webp", "kind": "rear", "alt": "Tata Nexon rear view", "credit": "Photo: Dairokkan9, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Tata_Nexon_XZA%2B_rear_view.jpg"},
-    {"src": "/cars/tata-nexon/cutout.webp", "kind": "cutout", "alt": "Tata Nexon with the background removed", "credit": "Photo: Dairokkan9, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Tata_Nexon_XZA%2B_front_view.jpg"},
-  ],
   'tata-nexon-ev': [
     {"src": "/cars/tata-nexon-ev/hero.webp", "kind": "hero", "alt": "Tata Nexon EV exterior view", "credit": "Photo: DriveSpark, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2020_Tata_Nexon_EV_(India)_front_view.png"},
     {"src": "/cars/tata-nexon-ev/cutout.webp", "kind": "cutout", "alt": "Tata Nexon EV with the background removed", "credit": "Photo: DriveSpark, CC BY 3.0, via Wikimedia Commons (background removed)", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2020_Tata_Nexon_EV_(India)_front_view.png"},
@@ -145,13 +133,6 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/mahindra-xuv-3xo/rear.webp", "kind": "rear", "alt": "Mahindra XUV 3XO rear view", "credit": "Photo: LuvsMG481, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2025_Mahindra_XUV_3XO_AX7L_rear.jpg"},
     {"src": "/cars/mahindra-xuv-3xo/cutout.webp", "kind": "cutout", "alt": "Mahindra XUV 3XO with the background removed", "credit": "Photo: LuvsMG481, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2025_Mahindra_XUV_3XO_AX7L_front.jpg"},
   ],
-  'mahindra-xuv700': [
-    {"src": "/cars/mahindra-xuv700/hero.webp", "kind": "hero", "alt": "Mahindra XUV 7XO exterior view", "credit": "Photo: LuvsMG481, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Mahindra_XUV700_AX7L_front.jpg"},
-    {"src": "/cars/mahindra-xuv700/exterior.webp", "kind": "exterior", "alt": "Mahindra XUV 7XO exterior", "credit": "Photo: DriveSpark, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2021_Mahindra_XUV700_2.2_AX7_(India)_front_view.png"},
-    {"src": "/cars/mahindra-xuv700/rear.webp", "kind": "rear", "alt": "Mahindra XUV 7XO rear view", "credit": "Photo: LuvsMG481, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Mahindra_XUV700_AX7L_rear.jpg"},
-    {"src": "/cars/mahindra-xuv700/interior.webp", "kind": "interior", "alt": "Mahindra XUV 7XO interior and dashboard", "credit": "Photo: DriveSpark, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2021_Mahindra_XUV700_2.2_AX7_(India)_interior.png"},
-    {"src": "/cars/mahindra-xuv700/cutout.webp", "kind": "cutout", "alt": "Mahindra XUV 7XO with the background removed", "credit": "Photo: LuvsMG481, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Mahindra_XUV700_AX7L_front.jpg"},
-  ],
   'mahindra-be-6': [
     {"src": "/cars/mahindra-be-6/hero.webp", "kind": "hero", "alt": "Mahindra BE 6 exterior view", "credit": "Photo: Cppfront (CC0), via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Mahindra_BE6_pic_1_(cropped).jpg"},
     {"src": "/cars/mahindra-be-6/exterior.webp", "kind": "exterior", "alt": "Mahindra BE 6 exterior", "credit": "Photo: SerChevalerie, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Mahindra_BE_6_Batman_Edition.jpg"},
@@ -194,13 +175,6 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/hyundai-venue/hero.webp", "kind": "hero", "alt": "Hyundai Venue exterior view", "credit": "Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_09.jpg"},
     {"src": "/cars/hyundai-venue/exterior.webp", "kind": "exterior", "alt": "Hyundai Venue exterior", "credit": "Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_07.jpg"},
     {"src": "/cars/hyundai-venue/cutout.webp", "kind": "cutout", "alt": "Hyundai Venue with the background removed", "credit": "Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_07.jpg"},
-  ],
-  'hyundai-creta': [
-    {"src": "/cars/hyundai-creta/hero.webp", "kind": "hero", "alt": "Hyundai Creta exterior view", "credit": "Photo: CARS WORLD Kannada, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png"},
-    {"src": "/cars/hyundai-creta/exterior.webp", "kind": "exterior", "alt": "Hyundai Creta exterior", "credit": "Photo: Chanokchon, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Creta_Alpha.jpg"},
-    {"src": "/cars/hyundai-creta/exterior-2.webp", "kind": "exterior", "alt": "Hyundai Creta exterior", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_SU2_PE_1.5_Premium_Slate_Blue_Pearl_03.jpg"},
-    {"src": "/cars/hyundai-creta/rear.webp", "kind": "rear", "alt": "Hyundai Creta rear view", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_SU2_PE_1.5_Premium_Slate_Blue_Pearl_04.jpg"},
-    {"src": "/cars/hyundai-creta/cutout.webp", "kind": "cutout", "alt": "Hyundai Creta with the background removed", "credit": "Photo: CARS WORLD Kannada, CC BY 3.0, via Wikimedia Commons (background removed)", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png"},
   ],
   'hyundai-alcazar': [
     {"src": "/cars/hyundai-alcazar/hero.webp", "kind": "hero", "alt": "Hyundai Alcazar exterior view", "credit": "Photo: Hindi DriveSpark, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Alcazar_2.0_Signature_(India)_front_view.png"},
@@ -260,11 +234,6 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/toyota-fortuner/rear.webp", "kind": "rear", "alt": "Toyota Fortuner rear view", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Fortuner_2.4_G_4x2_in_Gray_Metallic,_rear_right,_06-27-2024.jpg"},
     {"src": "/cars/toyota-fortuner/interior.webp", "kind": "interior", "alt": "Toyota Fortuner interior and dashboard", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN165_2.4_G_4x2_MT_-_interior_view.jpg"},
     {"src": "/cars/toyota-fortuner/cutout.webp", "kind": "cutout", "alt": "Toyota Fortuner with the background removed", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_GUN165_FL_2.4_V_4x2_Gray_Metallic.jpg"},
-  ],
-  'honda-amaze': [
-    {"src": "/cars/honda-amaze/hero.webp", "kind": "hero", "alt": "Honda Amaze exterior view", "credit": "Photo: Ashwin's Garage, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2024_Honda_Amaze_ZX.png"},
-    {"src": "/cars/honda-amaze/exterior.webp", "kind": "exterior", "alt": "Honda Amaze exterior", "credit": "Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_68.jpg"},
-    {"src": "/cars/honda-amaze/cutout.webp", "kind": "cutout", "alt": "Honda Amaze with the background removed", "credit": "Photo: Gpkp, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_68.jpg"},
   ],
   'honda-elevate': [
     {"src": "/cars/honda-elevate/hero.webp", "kind": "hero", "alt": "Honda Elevate exterior view", "credit": "Photo: Hulchul TV, CC BY 3.0, via Wikimedia Commons", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_Elevate_VX_(India)_front_view.jpg"},

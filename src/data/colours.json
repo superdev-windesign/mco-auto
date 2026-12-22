@@ -24,5 +24,72 @@
       {"file": "meteoroid-gray-metallic", "name": "Meteoroid Gray Metallic", "hex": "#4b4b4d"},
       {"file": "crystal-black-pearl", "name": "Crystal Black Pearl", "hex": "#1b1c1e"}
     ]
+  },
+  "honda-amaze": {
+    "credit": "Image: Honda Cars India",
+    "licence": "Manufacturer image, rights with Honda",
+    "colours": [
+      {"file": "obsidian-blue-pearl", "name": "Obsidian Blue Pearl", "hex": "#384a91"},
+      {"file": "golden-brown-metallic", "name": "Golden Brown Metallic", "hex": "#504a48"},
+      {"file": "lunar-silver-metallic", "name": "Lunar Silver Metallic", "hex": "#a8abb2"},
+      {"file": "meteoroid-grey-metallic", "name": "Meteoroid Grey Metallic", "hex": "#767378"},
+      {"file": "platinum-white-pearl", "name": "Platinum White Pearl", "hex": "#dfe0eb"},
+      {"file": "radiant-red-metallic", "name": "Radiant Red Metallic", "hex": "#df1f32"}
+    ]
+  },
+  "hyundai-creta": {
+    "credit": "Image: Hyundai",
+    "licence": "Manufacturer image, rights with Hyundai",
+    "colours": [
+      {"file": "robust-emerald-pearl", "name": "Robust Emerald Pearl", "hex": "#4c635d"},
+      {"file": "atlas-white-with-titanium-black", "name": "Atlas White with titanium black roof", "hex": "#e3e8ed", "roof": "#17191d"},
+      {"file": "atlas-white", "name": "Atlas White", "hex": "#e7eaef"},
+      {"file": "ecotronic-grey-matte", "name": "Ecotronic Grey Matte", "hex": "#82858b"},
+      {"file": "ecotronic-grey", "name": "Ecotronic Grey", "hex": "#777a7d"},
+      {"file": "king-limited-edition-titanium-black-matte", "name": "King Limited Edition Titanium Black Matte", "hex": "#2f3235"},
+      {"file": "starry-night", "name": "Starry Night", "hex": "#4e5d7c"},
+      {"file": "titanium-black-matte", "name": "Titanium Black Matte", "hex": "#27282a"},
+      {"file": "titanium-black", "name": "Titanium Black", "hex": "#292a2a"}
+    ]
+  },
+  "mahindra-xuv700": {
+    "credit": "Image: Mahindra",
+    "licence": "Manufacturer image, rights with Mahindra",
+    "colours": [
+      {"file": "everest-white-with-stealth-black", "name": "Everest White with stealth black roof", "hex": "#e8e9eb", "roof": "#17191d"},
+      {"file": "everest-white", "name": "Everest White", "hex": "#e8e9eb"},
+      {"file": "galaxy-grey-with-stealth-black", "name": "Galaxy Grey with stealth black roof", "hex": "#696d72", "roof": "#17191d"},
+      {"file": "midnight-black-with-stealth-black", "name": "Midnight Black with stealth black roof", "hex": "#1b212f", "roof": "#17191d"},
+      {"file": "nebula-blue", "name": "Nebula Blue", "hex": "#0a1c32"},
+      {"file": "ruby-velvet", "name": "Ruby Velvet", "hex": "#4a161c"},
+      {"file": "stealth-black", "name": "Stealth Black", "hex": "#2a2929"}
+    ]
+  },
+  "maruti-swift": {
+    "credit": "Image: Maruti Suzuki",
+    "licence": "Manufacturer image, rights with Maruti Suzuki",
+    "colours": [
+      {"file": "luster-blue", "name": "Luster Blue", "hex": "#1438d4"},
+      {"file": "luster-blue-with-bluish-black", "name": "Luster Blue with bluish black roof", "hex": "#1438d4", "roof": "#17191d"},
+      {"file": "magma-grey", "name": "Magma Grey", "hex": "#5b5651"},
+      {"file": "novel-orange", "name": "Novel Orange", "hex": "#d9230f"},
+      {"file": "pearl-arctic-white-with-bluish-black", "name": "Pearl Arctic White with bluish black roof", "hex": "#d2d0ce", "roof": "#17191d"},
+      {"file": "pearl-arctic-white", "name": "Pearl Arctic White", "hex": "#d2d0ce"},
+      {"file": "sizzling-red-with-bluish-black", "name": "Sizzling Red with bluish black roof", "hex": "#d82225", "roof": "#17191d"},
+      {"file": "sizzling-red", "name": "Sizzling Red", "hex": "#db2427"},
+      {"file": "splendid-silver", "name": "Splendid Silver", "hex": "#acbccd"}
+    ]
+  },
+  "tata-nexon": {
+    "credit": "Image: Tata Motors",
+    "licence": "Manufacturer image, rights with Tata Motors",
+    "colours": [
+      {"file": "ocean-blue-with-white", "name": "Ocean Blue with white roof", "hex": "#6da8b2", "roof": "#eef0f2"},
+      {"file": "daytona-grey-with-black", "name": "Daytona Grey with black roof", "hex": "#454749", "roof": "#17191d"},
+      {"file": "grassland-beige-with-black", "name": "Grassland Beige with black roof", "hex": "#9c9981", "roof": "#17191d"},
+      {"file": "pristine-white-with-black", "name": "Pristine White with black roof", "hex": "#e2e2e2", "roof": "#17191d"},
+      {"file": "pure-grey-with-black", "name": "Pure Grey with black roof", "hex": "#b1b1b1", "roof": "#17191d"},
+      {"file": "royal-blue-with-black", "name": "Royal Blue with black roof", "hex": "#273c7c", "roof": "#17191d"}
+    ]
   }
 }
