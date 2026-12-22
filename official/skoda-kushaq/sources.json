@@ -1,0 +1,70 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.co.in/models/kushaq/kushaq",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "shimla-green.webp",
+   "name": "Shimla Green",
+   "swatch": "#425444",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/d2d2/v73/img.0001.jpg"
+  },
+  {
+   "file": "olive-gold.webp",
+   "name": "Olive Gold",
+   "swatch": "#9db200",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/3t3t/v73/img.0001.jpg"
+  },
+  {
+   "file": "lava-blue.webp",
+   "name": "Lava Blue",
+   "swatch": "#1A354A",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/0f0f/v73/img.0001.jpg"
+  },
+  {
+   "file": "cherry-red.webp",
+   "name": "Cherry Red",
+   "swatch": "#87181e",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/2k2k/v73/img.0001.jpg"
+  },
+  {
+   "file": "deep-pearl-black.webp",
+   "name": "Deep Pearl Black",
+   "swatch": "#101010",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/2t2t/v73/img.0001.jpg"
+  },
+  {
+   "file": "carbon-steel.webp",
+   "name": "Carbon Steel",
+   "swatch": "#131317",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/1k1k/v73/img.0001.jpg"
+  },
+  {
+   "file": "carbon-steel-matte.webp",
+   "name": "Carbon Steel Matte",
+   "swatch": "#474749",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/1r1r/v73/img.0001.jpg"
+  },
+  {
+   "file": "steel-grey.webp",
+   "name": "Steel Grey",
+   "swatch": "#A2A49E",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/m3m3/v73/img.0001.jpg"
+  },
+  {
+   "file": "candy-white.webp",
+   "name": "Candy White",
+   "swatch": "#FDFDFC",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/b4b4/v73/img.0001.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pa/pa1/exterior/desktop/day/60993/d2d2/v73/img.0020.jpg"
+  }
+ ],
+ "notes": "skoda-auto.co.in has no colour picker on its model pages. Renders are from Skoda's own colour visualizer used on the global page https://www.skoda-auto.com/models/range/new-kushaq (visualizer.skoda-auto.com, bid 004, slug new-kushaq, model year 2027 facelift, which matches the current India Kushaq with the 8-speed automatic). Frame 1 of 36 for every colour, default 17-inch Radim wheels. JPG 1920x1080 with an outdoor plaza scene, not white or transparent; largest size served. India FAQ lists 8 colours: Carbon Steel, Lava Blue, Deep Black, Candy White, Brilliant Silver, Cherry Red, Shimla Green, Steel Grey. The visualizer has no Brilliant Silver render, and it adds Olive Gold and Carbon Steel Matte, which the India FAQ does not list. 'Deep Pearl Black' is the visualizer name for India's 'Deep Black'. Swatch hex from the visualizer data. The visualizer's interior view is only a 360 panorama (equirectangular), so no interior extra was kept."
+}

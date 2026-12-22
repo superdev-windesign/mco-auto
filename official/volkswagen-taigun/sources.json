@@ -1,0 +1,91 @@
+{
+ "brand_credit": "Volkswagen",
+ "page": "https://www.volkswagen.co.in/en/models/taigun.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "avocado-pearl-effect.webp",
+   "name": "Avocado Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_390e00e064c21f2e01da4b4d4b601aea56ba42f8633dc2d89b3d65d8f44c8a7b/custturntable4/c313e0b01a6363e28c85c84debfa5dbd.png"
+  },
+  {
+   "file": "avocado-pearl-effect-with-deep-black-pearl-effect.webp",
+   "name": "Avocado Pearl Effect",
+   "roof": "Deep Black Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_c92444df7f9bbb396c603904077826beb485d47e80077eba7ef8f6c446cdd824/custturntable4/723bd89c746eb473c552acfeae4247ad.png"
+  },
+  {
+   "file": "wild-cherry-red-metallic.webp",
+   "name": "Wild Cherry Red Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_93417f592460a734af9ab6ab53d95309b85c32b94772903e8d7f090e79624d58/custturntable4/dcdab821139414ecf7de636065884e30.png"
+  },
+  {
+   "file": "wild-cherry-red-metallic-with-deep-black-pearl-effect.webp",
+   "name": "Wild Cherry Red Metallic",
+   "roof": "Deep Black Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_383aec9e11f92c53d5722a497f77f658c1ddf1284d719532977bf576563f4459/custturntable4/8ad33b3a0274acc8d253e18d27b2463d.png"
+  },
+  {
+   "file": "steel-grey-with-deep-black-pearl-effect.webp",
+   "name": "Steel Grey",
+   "roof": "Deep Black Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_b2ff87f40d0a4136fba632cfbdfb915e7c80d97bc745ab07b99436522f8a1c53/custturntable4/0813c2ab90003588d3a2dfd32643da7d.png"
+  },
+  {
+   "file": "steel-grey.webp",
+   "name": "Steel Grey",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_90f9ae52773555113ed286c2e1030621b26ba9f09790c9493bc92c599e26bcb1/custturntable4/8c560318c4d8d8f3c6f3255400194c35.png"
+  },
+  {
+   "file": "lava-blue-metallic.webp",
+   "name": "Lava Blue Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_40da3bfa1197a5ab8361595587049b330f5bdc4c2f555f359f23ec688565fdd9/custturntable4/3698dcfc89c29334d08b83fdcf00059a.png"
+  },
+  {
+   "file": "candy-white.webp",
+   "name": "Candy White",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_c71b7540c79a7e0c449a605a2354fe5a34e2f531e2ad2cf23d09a92aff4c80d3/custturntable4/c561ad63b062fd65df4647c971fc126d.png"
+  },
+  {
+   "file": "candy-white-with-deep-black-pearl-effect.webp",
+   "name": "Candy White",
+   "roof": "Deep Black Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_b3d400b4bd16997fa591ee9b27cd04307af00247ed1003fdf1654bafd0194f37/custturntable4/1ef4e3d4d09ca0c0d71d97106f297a2c.png"
+  },
+  {
+   "file": "deep-black-pearl-effect.webp",
+   "name": "Deep Black Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_c17d02b1060e50af275fe30cd2754610e170490bd0fc08d9a49310fddb23c58e/custturntable4/72e3d043eceb2891b77d02d3d7bdd67c.png"
+  },
+  {
+   "file": "carbon-steel-grey-metallic.webp",
+   "name": "Carbon Steel Grey Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_436c234aa2957379fe82913a35d57475c18ff11b1561f4004b0f0848329e8c57/custturntable4/d526a2073f3b51cf04d73fb940804fac.png"
+  },
+  {
+   "file": "reflex-silver-metallic-with-deep-black-pearl-effect.webp",
+   "name": "Reflex Silver Metallic",
+   "roof": "Deep Black Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_dd52ed99ed70f1776c4b11f24e2842e336684badc5edcf021cda4b7057443c4d/custturntable4/2ad8751e0fba5865c07f1db1126a7b61.png"
+  },
+  {
+   "file": "reflex-silver-metallic.webp",
+   "name": "Reflex Silver Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_0431648ced4d2a065443e7e4c5f9b71db6a0e5e97085c9cbbc0a60672f377378/custturntable4/9b12e1cc4de3d81b716b84f26cd2acc9.png"
+  },
+  {
+   "file": "carbon-steel-grey-matte.webp",
+   "name": "Carbon Steel Grey Matte",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_ab536c1b60aedf4e6fb316f11eaf5a67b74edae0ca983504cc968d91b5c439c1/custturntable4/ba99155e623df4c83da282128d367945.png"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://r-media.volkswagen.com/persisted/d7d79879-8d21-4c7c-a94b-a0d8df816e15/0.0.0/vehicle-mbt/623-2026-MYU/v1_40da3bfa1197a5ab8361595587049b330f5bdc4c2f555f359f23ec688565fdd9/custturntable23/a716fa7ed3aeb926749566a94568eb68.png"
+  }
+ ],
+ "notes": "From the '360 Experience' visualizer on the India Taigun page (media list from the visualizer's own data call, images on r-media.volkswagen.com). Frame folder 4 (the viewer's opening front three-quarter view) for every colour. 1920x1080 with an outdoor seaside scene, not transparent; the CDN serves WebP to browsers, and the same URL returns a 3.5 MB opaque PNG of the same 1920x1080 picture if asked for PNG, so WebP was kept to stay under 25 MB. Single-tone colours are the Topline 1.0 TSI AT render; the five dual-tone colours (black roof, code 2T) and Carbon Steel Grey Matte exist only on the GT Plus Chrome 1.5 TSI DSG render, so those six show GT trim details (badging, wheels). Roof named after code 2T, which the site calls Deep Black Pearl Effect. The site shows colour tiles as images, so no hex swatch. Interior view is only a 360 panorama, so no interior extra. Rear extra is frame 23 in Lava Blue Metallic."
+}

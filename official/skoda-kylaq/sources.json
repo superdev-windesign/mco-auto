@@ -1,0 +1,52 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.co.in/models/kylaq/kylaq",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "olive-gold.webp",
+   "name": "Olive Gold",
+   "swatch": "#9db200",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pc/pc1/exterior/desktop/day/12345/3t3t/ci4/img.0001.jpg"
+  },
+  {
+   "file": "lava-blue.webp",
+   "name": "Lava Blue",
+   "swatch": "#1a354a",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pc/pc1/exterior/desktop/day/12345/0f0f/ci4/img.0001.jpg"
+  },
+  {
+   "file": "tornado-red.webp",
+   "name": "Tornado Red",
+   "swatch": "#9d0000",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pc/pc1/exterior/desktop/day/12345/g2g2/ci4/img.0001.jpg"
+  },
+  {
+   "file": "deep-pearl-black.webp",
+   "name": "Deep Pearl Black",
+   "swatch": "#101010",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pc/pc1/exterior/desktop/day/12345/2t2t/ci4/img.0001.jpg"
+  },
+  {
+   "file": "carbon-steel.webp",
+   "name": "Carbon Steel",
+   "swatch": "#131317",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pc/pc1/exterior/desktop/day/12345/1k1k/ci4/img.0001.jpg"
+  },
+  {
+   "file": "candy-white.webp",
+   "name": "Candy White",
+   "swatch": "#fdfdfc",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pc/pc1/exterior/desktop/day/12345/b4b4/ci4/img.0001.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pc/pc1/exterior/desktop/day/12345/3t3t/ci4/img.0020.jpg"
+  }
+ ],
+ "notes": "skoda-auto.co.in has no colour picker on its model pages (colours sit only behind the encrypted booking flow on buyskodaonline.co.in, not used). Renders are from Skoda's own colour visualizer as used on the global Kylaq page https://www.skoda-auto.com/models/range/kylaq (visualizer.skoda-auto.com, bid 004, slug kylaq, model year 2025, default 17-inch alloys). Frame 1 of 36 for every colour. JPG 1920x1080 with an outdoor plaza scene behind the car, not white or transparent; largest size served. The visualizer names the black 'Deep Pearl Black' (India site says 'Deep Black'). India also sells Brilliant Silver and dual-tone roof combos on some trims; the visualizer has no render for those. Swatch hex from the visualizer data. The visualizer's interior view is only a 360 panorama (equirectangular), so no interior extra was kept."
+}

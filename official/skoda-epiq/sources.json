@@ -1,0 +1,52 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.com/models/range/epiq",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "platinum-white.webp",
+   "name": "Platinum White",
+   "swatch": "#C9CACA",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/px/px1/exterior/desktop/day/60003/3l3l/pj3/img.0001.jpg"
+  },
+  {
+   "file": "jasper-red.webp",
+   "name": "Jasper Red",
+   "swatch": "#780019",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/px/px1/exterior/desktop/day/60003/p8p8/pj3/img.0001.jpg"
+  },
+  {
+   "file": "mystery-black.webp",
+   "name": "Mystery Black",
+   "swatch": "#0F1115",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/px/px1/exterior/desktop/day/60003/2t2t/pj3/img.0001.jpg"
+  },
+  {
+   "file": "marble-grey.webp",
+   "name": "Marble Grey",
+   "swatch": "#C3BFB9",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/px/px1/exterior/desktop/day/60003/6u6u/pj3/img.0001.jpg"
+  },
+  {
+   "file": "pebble-silver.webp",
+   "name": "Pebble Silver",
+   "swatch": "#E2E2DE",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/px/px1/exterior/desktop/day/60003/f0f0/pj3/img.0001.jpg"
+  },
+  {
+   "file": "timiano-green.webp",
+   "name": "Timiano Green",
+   "swatch": "#ACB4A2",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/px/px1/exterior/desktop/day/60003/0b0b/pj3/img.0001.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/px/px1/exterior/desktop/day/60003/3l3l/pj3/img.0020.jpg"
+  }
+ ],
+ "notes": "Not on sale in India and not on skoda-auto.co.in, so taken from the global site's colour visualizer (visualizer.skoda-auto.com, bid 004 en-com, slug epiq, model year 2027, default 19-inch Lark wheels). Frame 1 of 36 for every colour. JPG 1920x1080 with Skoda's outdoor street scene behind the car (colourful walls), not white or transparent; this is the largest size the visualizer serves. Swatch hex is from the visualizer data. Rear extra is frame 20 of the same spin. The visualizer's interior view is only a 360 panorama (equirectangular), so no interior extra was kept."
+}

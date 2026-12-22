@@ -1,0 +1,82 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.co.in/models/slavia/slavia",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "arctic-silver.webp",
+   "name": "Arctic Silver",
+   "swatch": "#b8cccf",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/h6h6/v91/img.0010.jpg"
+  },
+  {
+   "file": "cappuccino-beige.webp",
+   "name": "Cappuccino Beige",
+   "swatch": "#dad6ce",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/4k4k/v91/img.0010.jpg"
+  },
+  {
+   "file": "shimla-green.webp",
+   "name": "Shimla Green",
+   "swatch": "#425444",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/d2d2/v91/img.0010.jpg"
+  },
+  {
+   "file": "lava-blue.webp",
+   "name": "Lava Blue",
+   "swatch": "#1A354A",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/0f0f/v91/img.0010.jpg"
+  },
+  {
+   "file": "cherry-red.webp",
+   "name": "Cherry Red",
+   "swatch": "#87181e",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/2k2k/v91/img.0010.jpg"
+  },
+  {
+   "file": "deep-pearl-black.webp",
+   "name": "Deep Pearl Black",
+   "swatch": "#101010",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/2t2t/v91/img.0010.jpg"
+  },
+  {
+   "file": "carbon-steel.webp",
+   "name": "Carbon Steel",
+   "swatch": "#131317",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/1k1k/v91/img.0010.jpg"
+  },
+  {
+   "file": "carbon-steel-matte.webp",
+   "name": "Carbon Steel Matte",
+   "swatch": "#474749",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/1r1r/v91/img.0010.jpg"
+  },
+  {
+   "file": "steel-grey.webp",
+   "name": "Steel Grey",
+   "swatch": "#A2A49E",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/m3m3/v91/img.0010.jpg"
+  },
+  {
+   "file": "brilliant-silver.webp",
+   "name": "Brilliant Silver",
+   "swatch": "#b5b5b9",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/8e8e/v91/img.0010.jpg"
+  },
+  {
+   "file": "candy-white.webp",
+   "name": "Candy White",
+   "swatch": "#fdfdfc",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/b4b4/v91/img.0010.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/pb/pb2/exterior/desktop/day/60981/h6h6/v91/img.0200.jpg"
+  }
+ ],
+ "notes": "skoda-auto.co.in has no colour picker on its model pages. Renders are from Skoda's own colour visualizer used on the global page https://www.skoda-auto.com/models/range/new-slavia (visualizer.skoda-auto.com, bid 004, slug new-slavia, model year 2027, i.e. 'The new Skoda Slavia' now on the India site). Frame 1 of 36 for every colour, default 16-inch Savio wheels. JPG 1920x1080 with an outdoor house/street scene, not white or transparent; largest size served. India does not publish its Slavia colour list on the model page, so the 11 visualizer colours could not be cross-checked. Swatch hex from the visualizer data. The visualizer's interior view is only a 360 panorama (equirectangular), so no interior extra was kept."
+}

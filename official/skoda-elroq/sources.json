@@ -1,0 +1,70 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.com/models/range/elroq",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "timiano-green.webp",
+   "name": "Timiano Green",
+   "swatch": "#7C8477",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/0b0b/u20/img.0001.jpg"
+  },
+  {
+   "file": "race-blue.webp",
+   "name": "Race Blue",
+   "swatch": "#225EB5",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/8x8x/u20/img.0001.jpg"
+  },
+  {
+   "file": "velvet-red.webp",
+   "name": "Velvet Red",
+   "swatch": "#971514",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/k1k1/u20/img.0001.jpg"
+  },
+  {
+   "file": "black-magic.webp",
+   "name": "Black Magic",
+   "swatch": "#1F201F",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/1z1z/u20/img.0001.jpg"
+  },
+  {
+   "file": "graphite-grey.webp",
+   "name": "Graphite Grey",
+   "swatch": "#7F7F7F",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/5x5x/u20/img.0001.jpg"
+  },
+  {
+   "file": "steel-grey.webp",
+   "name": "Steel Grey",
+   "swatch": "#A2A49E",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/m3m3/u20/img.0001.jpg"
+  },
+  {
+   "file": "smokey-diamond-silver.webp",
+   "name": "Smokey Diamond Silver",
+   "swatch": "#a9acae",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/b3b3/u20/img.0001.jpg"
+  },
+  {
+   "file": "moon-white.webp",
+   "name": "Moon White",
+   "swatch": "#F4F4F4",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/2y2y/u20/img.0001.jpg"
+  },
+  {
+   "file": "energy-blue.webp",
+   "name": "Energy Blue",
+   "swatch": "#2B518D",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/k4k4/u20/img.0001.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/py/pyl/exterior/desktop/day/62002/0b0b/u20/img.0020.jpg"
+  }
+ ],
+ "notes": "Not on sale in India and not on skoda-auto.co.in, so taken from the global site's colour visualizer (visualizer.skoda-auto.com, bid 004 en-com, slug elroq, model year 2026, base Elroq with default 20-inch Vega wheels). Frame 1 of 36 for every colour. JPG 1920x1080 on Skoda's green studio background, not white or transparent; this is the largest size the visualizer serves. Swatch hex is from the visualizer data. Rear extra is frame 20 of the same spin in Timiano Green. The visualizer's interior view is only a 360 panorama (equirectangular), so no interior extra was kept."
+}
