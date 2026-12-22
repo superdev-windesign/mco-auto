@@ -1,45 +1,55 @@
 {
- "brand_credit": "Toyota",
- "page": "https://www.toyotabharat.com/showroom/hilux/",
- "pose": "right",
- "transparent": true,
- "colours": [
-  {
-   "file": "sulphur-metallic.webp",
-   "name": "Sulphur Metallic",
-   "swatch": "#ddb614",
-   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-sulphur-metallic-1349x759.webp"
-  },
-  {
-   "file": "emotional-red.webp",
-   "name": "Emotional Red",
-   "swatch": "#952025",
-   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-emotional-red-1349x759.webp"
-  },
-  {
-   "file": "platinum-pearl-white-metallic.webp",
-   "name": "Platinum Pearl White Metallic",
-   "swatch": "#ddddda",
-   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-platinum-pearl-white-metallic-1349x759.webp"
-  },
-  {
-   "file": "ash.webp",
-   "name": "Ash",
-   "swatch": "#97989a",
-   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-ash-1349x759.webp"
-  },
-  {
-   "file": "super-white.webp",
-   "name": "Super White",
-   "swatch": "#ffffff",
-   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-super-white-1349x759.webp"
-  },
-  {
-   "file": "attitude-black.webp",
-   "name": "Attitude Black",
-   "swatch": "#000000",
-   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-attitude-black-1349x759.webp"
-  }
- ],
- "notes": "Colour configurator on the Hilux page (js/hilux-v1/colors.js), 6 colours with the site's own swatch hex. The site marks 'Sulphur Metallic*' and 'Attitude Black*' with an asterisk (footnote, likely variant-specific); asterisk dropped from the names. New-generation Hilux (TOYOTA lettering above the grille). File names say 1349x759, but the CDN serves them at only 580x330 (checked on static and static3 hosts); no larger version found."
+  "brand_credit": "Toyota",
+  "page": "https://www.toyotabharat.com/showroom/hilux/",
+  "pose": "right",
+  "transparent": true,
+  "colours": [
+    {
+      "file": "sulphur-metallic.webp",
+      "name": "Sulphur Metallic",
+      "swatch": "#ddb614",
+      "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-sulphur-metallic-1349x759.webp"
+    },
+    {
+      "file": "emotional-red.webp",
+      "name": "Emotional Red",
+      "swatch": "#952025",
+      "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-emotional-red-1349x759.webp"
+    },
+    {
+      "file": "platinum-pearl-white-metallic.webp",
+      "name": "Platinum Pearl White Metallic",
+      "swatch": "#ddddda",
+      "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-platinum-pearl-white-metallic-1349x759.webp"
+    },
+    {
+      "file": "ash.webp",
+      "name": "Ash",
+      "swatch": "#97989a",
+      "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-ash-1349x759.webp"
+    },
+    {
+      "file": "super-white.webp",
+      "name": "Super White",
+      "swatch": "#ffffff",
+      "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-super-white-1349x759.webp"
+    },
+    {
+      "file": "attitude-black.webp",
+      "name": "Attitude Black",
+      "swatch": "#000000",
+      "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-attitude-black-1349x759.webp"
+    }
+  ],
+  "notes": "Colour configurator on the Hilux page (js/hilux-v1/colors.js), 6 colours with the site's own swatch hex. The site marks 'Sulphur Metallic*' and 'Attitude Black*' with an asterisk (footnote, likely variant-specific); asterisk dropped from the names. New-generation Hilux (TOYOTA lettering above the grille). File names say 1349x759, but the CDN serves them at only 580x330 (checked on static and static3 hosts); no larger version found.",
+  "extra": [
+    {
+      "file": "hero.webp",
+      "kind": "hero",
+      "note": "Larger front three-quarter picture from the maker's brochure PDF; the colour renders here are small.",
+      "page": "https://www.toyotabharat.com/showroom/hilux/",
+      "image": "https://www.toyotabharat.com/documents/brochures/e-brochure-hilux.pdf",
+      "notes": "Larger picture for the existing toyota-hilux folder (those are 580x330 even though the file names say 1349x759). Embedded image extracted unchanged (5590x3727 JPEG) from page 14 of the official India e-brochure e-brochure-hilux.pdf (12.1 MB) linked on the toyotabharat.com Hilux page. New-generation Hilux, front three-quarter, faces right, climbing rocks so the car is tilted, outdoor scene, no text. Colour read by eye as yellow; matches the site's Sulphur Metallic. The website's own largest scene picture (sec-4x4/bg-base-layer-parallax.webp, 2522x1793) is the same photo."
+    }
+  ]
 }

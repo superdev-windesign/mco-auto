@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Tesla",
+ "page": "https://www.tesla.cn/modely",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model-Y-Toggle-Premium-Localized-Desktop-CN.jpg"
+  }
+ ],
+ "notes": "Picture from Tesla's GLOBAL official site (tesla.cn China Model Y page, image on Tesla's own digitalassets.tesla.com CDN), not the India site: tesla.com/en_in (and every tesla.com region) returns Access Denied to plain requests, and the configurator compositor (static-assets.tesla.com) returns 403, so no colour renders. The source is a 14028x3304 studio banner with the car small in the middle; cropped to the car (3700x1750, JPEG q95). Current (2025 refresh) Model Y Premium, front three-quarter, faces left, near-white studio background with soft grey gradient and floor shadow. Grey paint, official name not shown (looks like Quicksilver or Stealth Grey). China car is left-hand drive; India is right-hand drive, otherwise the exterior looks the same."
+}

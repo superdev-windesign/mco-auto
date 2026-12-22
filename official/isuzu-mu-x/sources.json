@@ -1,39 +1,49 @@
 {
- "brand_credit": "Isuzu",
- "page": "https://www.isuzu.in/mux.html",
- "pose": "right",
- "transparent": true,
- "colours": [
-  {
-   "file": "nautilus-blue.webp",
-   "name": "Nautilus Blue",
-   "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux1.png"
-  },
-  {
-   "file": "red-spinel-mica.webp",
-   "name": "Red Spinel Mica",
-   "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux2.png"
-  },
-  {
-   "file": "silky-white-pearl.webp",
-   "name": "Silky White Pearl",
-   "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux3.png"
-  },
-  {
-   "file": "galena-grey.webp",
-   "name": "Galena Grey",
-   "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux4.png"
-  },
-  {
-   "file": "black-mica.webp",
-   "name": "Black Mica",
-   "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux5.png"
-  },
-  {
-   "file": "silver-metallic.webp",
-   "name": "Silver Metallic",
-   "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux6.png"
-  }
- ],
- "notes": "Round 2. Colour section of the official isuzu.in model page (colour names are the captions under each picture). The site only serves these tiny files: 189x100 PNG with transparency. They are too small for large display; no bigger version is linked anywhere on the page. All colours share the same pose, front three-quarter, car facing right. The site spells the last colour 'Silver Metalic'; written here as Silver Metallic. The page also has a 1533x613 transparent banner (overview/mxu-banner.png, red, in a scene) that was not used because it is a different pose."
+  "brand_credit": "Isuzu",
+  "page": "https://www.isuzu.in/mux.html",
+  "pose": "right",
+  "transparent": true,
+  "colours": [
+    {
+      "file": "nautilus-blue.webp",
+      "name": "Nautilus Blue",
+      "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux1.png"
+    },
+    {
+      "file": "red-spinel-mica.webp",
+      "name": "Red Spinel Mica",
+      "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux2.png"
+    },
+    {
+      "file": "silky-white-pearl.webp",
+      "name": "Silky White Pearl",
+      "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux3.png"
+    },
+    {
+      "file": "galena-grey.webp",
+      "name": "Galena Grey",
+      "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux4.png"
+    },
+    {
+      "file": "black-mica.webp",
+      "name": "Black Mica",
+      "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux5.png"
+    },
+    {
+      "file": "silver-metallic.webp",
+      "name": "Silver Metallic",
+      "image": "https://www.isuzu.in/assets/images/vehicles/mux/colors/mux6.png"
+    }
+  ],
+  "notes": "Round 2. Colour section of the official isuzu.in model page (colour names are the captions under each picture). The site only serves these tiny files: 189x100 PNG with transparency. They are too small for large display; no bigger version is linked anywhere on the page. All colours share the same pose, front three-quarter, car facing right. The site spells the last colour 'Silver Metalic'; written here as Silver Metallic. The page also has a 1533x613 transparent banner (overview/mxu-banner.png, red, in a scene) that was not used because it is a different pose.",
+  "extra": [
+    {
+      "file": "hero.webp",
+      "kind": "hero",
+      "note": "Larger front three-quarter picture from the maker's brochure PDF; the colour renders here are small.",
+      "page": "https://www.isuzu.in/mux.html",
+      "image": "https://www.isuzu.in/assets/brochure/mux.pdf",
+      "notes": "Larger picture for the existing isuzu-mu-x folder (those are 189x100). Taken from page 14 ('Take control') of the official India brochure mux.pdf (4.5 MB) linked on isuzu.in/mux.html; the page image is 1798x1273 with a headline, a man standing at the left and a footnote, so it was cropped to x 335-1640, y 235-1125 (1305x890, JPEG q95). Front three-quarter, faces left, dark modern-building scene. A fingertip of the man's hand is still visible at the very left edge. Colour read by eye as red; matches the site's Red Spinel Mica."
+    }
+  ]
 }

@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Tesla",
+ "page": "https://www.tesla.cn/modely",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model-Y-L-Toggle-Desktop-CN.jpg"
+  }
+ ],
+ "notes": "Picture from Tesla's GLOBAL official site (tesla.cn China Model Y page, Model Y L tab; image on digitalassets.tesla.com), not the India site: tesla.com/en_in returns Access Denied. tesla.cn/modelyl itself is a 404. The source is a 5260x1239 studio banner; cropped to the car (1500x800, JPEG q95). Model Y L (long six-seat version), front three-quarter, faces left, near-white studio background with floor shadow. Light champagne/silver paint, official name not shown. Tesla's own regional pages list the Model Y L for India (6 seats, 3 rows). China car is left-hand drive; India is right-hand drive. A larger scene picture also exists: https://digitalassets.tesla.com/tesla-contents/image/upload/Model-Y-L-Hero-Localized-Desktop-CN.jpg (3370x1430, city road, faces left)."
+}

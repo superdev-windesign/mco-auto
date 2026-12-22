@@ -1,0 +1,34 @@
+{
+ "brand_credit": "VinFast",
+ "page": "https://vinfastauto.com/vn_vi/dat-coc-xe-dien-vf7",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "infinity-blanc.webp",
+   "name": "Infinity Blanc",
+   "image": "https://static-cms-prod.vinfastauto.com/vf7-infinity-blanc.png"
+  },
+  {
+   "file": "jet-black.webp",
+   "name": "Jet Black",
+   "image": "https://static-cms-prod.vinfastauto.com/vf7-jet-black.png"
+  },
+  {
+   "file": "solar-ruby.webp",
+   "name": "Solar Ruby",
+   "image": "https://static-cms-prod.vinfastauto.com/vf7-solar-ruby.png"
+  },
+  {
+   "file": "urban-mint.webp",
+   "name": "Urban Mint",
+   "image": "https://static-cms-prod.vinfastauto.com/vf7-urban-mint.png"
+  },
+  {
+   "file": "zenith-grey.webp",
+   "name": "Zenith Grey",
+   "image": "https://static-cms-prod.vinfastauto.com/vf7-zenith-grey.png"
+  }
+ ],
+ "notes": "Picture from VinFast's GLOBAL official site (vinfastauto.com, Vietnam page), not the India site: vinfastauto.in shows a Cloudflare bot check, so it was not used. Colour-picker renders, 1920x1018 transparent PNG, front three-quarter, car faces right. This is the original VF7 body, which is the one built and sold in India; the Vietnam site now also lists an all-new VF6 (vf6-moi) that was NOT used. Colour names are the Vietnam site's names; the India colour list was not checked and may differ (some colours may not be offered in India)."
+}

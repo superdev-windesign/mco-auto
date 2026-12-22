@@ -1,51 +1,59 @@
 {
- "brand_credit": "Isuzu",
- "page": "https://www.isuzu.in/vcross.html",
- "pose": "right",
- "transparent": false,
- "colours": [
-  {
-   "file": "silky-white-pearl.webp",
-   "name": "Silky White Pearl",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-1.jpg"
-  },
-  {
-   "file": "black-mica.webp",
-   "name": "Black Mica",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-2.jpg"
-  },
-  {
-   "file": "red-spinel-mica.webp",
-   "name": "Red Spinel Mica",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-3.jpg"
-  },
-  {
-   "file": "nautilus-blue.webp",
-   "name": "Nautilus Blue",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-4.jpg"
-  },
-  {
-   "file": "galena-grey.webp",
-   "name": "Galena Grey",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-5.jpg"
-  },
-  {
-   "file": "silver-metallic.webp",
-   "name": "Silver Metallic",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-6.jpg"
-  },
-  {
-   "file": "splash-white.webp",
-   "name": "Splash White",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-7.jpg"
-  }
- ],
- "extra": [
-  {
-   "file": "interior.webp",
-   "kind": "interior",
-   "image": "https://www.isuzu.in/assets/images/vehicles/vcross/interior/interior-top.jpg"
-  }
- ],
- "notes": "Round 2. Colour section of the official isuzu.in model page (colour names are the captions under each picture). The site only serves these tiny files: 200x130 JPG on plain white. They are too small for large display; no bigger version is linked anywhere on the page. All colours share the same pose, a near side view with a slight front three-quarter angle, car facing right. Larger official V-Cross pictures exist on the page (e.g. exterior/image-4.jpg, 3193x2395, red, straight-on front on white) but none is a front three-quarter studio shot."
+  "brand_credit": "Isuzu",
+  "page": "https://www.isuzu.in/vcross.html",
+  "pose": "right",
+  "transparent": false,
+  "colours": [
+    {
+      "file": "silky-white-pearl.webp",
+      "name": "Silky White Pearl",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-1.jpg"
+    },
+    {
+      "file": "black-mica.webp",
+      "name": "Black Mica",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-2.jpg"
+    },
+    {
+      "file": "red-spinel-mica.webp",
+      "name": "Red Spinel Mica",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-3.jpg"
+    },
+    {
+      "file": "nautilus-blue.webp",
+      "name": "Nautilus Blue",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-4.jpg"
+    },
+    {
+      "file": "galena-grey.webp",
+      "name": "Galena Grey",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-5.jpg"
+    },
+    {
+      "file": "silver-metallic.webp",
+      "name": "Silver Metallic",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-6.jpg"
+    },
+    {
+      "file": "splash-white.webp",
+      "name": "Splash White",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/colours/image-7.jpg"
+    }
+  ],
+  "extra": [
+    {
+      "file": "interior.webp",
+      "kind": "interior",
+      "image": "https://www.isuzu.in/assets/images/vehicles/vcross/interior/interior-top.jpg"
+    },
+    {
+      "file": "hero.webp",
+      "kind": "hero",
+      "note": "Larger front three-quarter picture from the maker's brochure PDF; the colour renders here are small.",
+      "page": "https://www.isuzu.in/vcross.html",
+      "image": "https://www.isuzu.in/assets/brochure/v-cross.pdf",
+      "notes": "Larger picture for the existing isuzu-v-cross folder (those are 200x130). Embedded image extracted unchanged (1772x1276 JPEG) from page 4 of the official India brochure v-cross.pdf (6.8 MB) linked on isuzu.in/vcross.html. Front three-quarter, car faces left, outdoor mountain-road scene, no text on the image. Colour read by eye as red; matches the site's Red Spinel Mica."
+    }
+  ],
+  "notes": "Round 2. Colour section of the official isuzu.in model page (colour names are the captions under each picture). The site only serves these tiny files: 200x130 JPG on plain white. They are too small for large display; no bigger version is linked anywhere on the page. All colours share the same pose, a near side view with a slight front three-quarter angle, car facing right. Larger official V-Cross pictures exist on the page (e.g. exterior/image-4.jpg, 3193x2395, red, straight-on front on white) but none is a front three-quarter studio shot."
 }

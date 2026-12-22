@@ -1,0 +1,14 @@
+{
+ "brand_credit": "VinFast",
+ "page": "https://vinfastauto.com/vn_vi/dat-coc-xe-vf-mpv7",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "moonlit-ocean.webp",
+   "name": "Moonlit Ocean",
+   "image": "https://static-cms-prod.vinfastauto.com/statics/car/mpv7/hinh-anh-vinfast-mpv7-hero-banner-desktop.webp"
+  }
+ ],
+ "notes": "Picture from VinFast's GLOBAL official site (vinfastauto.com, Vietnam VF MPV 7 page), not the India site: vinfastauto.in shows a Cloudflare bot check. Cropped from the page's hero banner (5760x2400, two cars) to the blue car only: 2540x1400 WebP, front three-quarter, faces right, outdoor tarmac and sky; its front plate reads 'VF MPV 7'. The Vietnam model has the same name and the same six colours as reported for India (Moonlit Ocean, Solar Ruby, Introspective Brown, Zenith Grey, Infinity Blanc, Jet Black); blue colour name assumed to be Moonlit Ocean. The site also has six transparent colour renders (3600x1910) but they are SIDE PROFILES, not front three-quarter, so they were not saved: https://static-cms-prod.vinfastauto.com/statics/car/mpv7/hinh-anh-vinfast-mpv7-exterior-mau-den-desktop.webp, https://static-cms-prod.vinfastauto.com/statics/car/mpv7/hinh-anh-vinfast-mpv7-exterior-mau-do-desktop.webp, https://static-cms-prod.vinfastauto.com/statics/car/mpv7/hinh-anh-vinfast-mpv7-exterior-mau-nau-desktop.webp, https://static-cms-prod.vinfastauto.com/statics/car/mpv7/hinh-anh-vinfast-mpv7-exterior-mau-trang-desktop.webp, https://static-cms-prod.vinfastauto.com/statics/car/mpv7/hinh-anh-vinfast-mpv7-exterior-mau-xam-desktop.webp, https://static-cms-prod.vinfastauto.com/statics/car/mpv7/hinh-anh-vinfast-mpv7-exterior-mau-xanh-duong-desktop.webp"
+}

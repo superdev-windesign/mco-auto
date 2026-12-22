@@ -1,46 +1,54 @@
 {
- "brand_credit": "Isuzu",
- "page": "https://www.isuzu.in/hilander.html",
- "pose": "right",
- "transparent": true,
- "colours": [
-  {
-   "file": "splash-white.webp",
-   "name": "Splash White",
-   "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilanderwhite.png"
-  },
-  {
-   "file": "silver-metallic.webp",
-   "name": "Silver Metallic",
-   "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilandersilver.png"
-  },
-  {
-   "file": "galena-grey.webp",
-   "name": "Galena Grey",
-   "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/HilanderGret.png"
-  },
-  {
-   "file": "black-mica.webp",
-   "name": "Black Mica",
-   "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilanderblackmica.png"
-  },
-  {
-   "file": "nautilus-blue.webp",
-   "name": "Nautilus Blue",
-   "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilanderblue.png"
-  },
-  {
-   "file": "red-spinel-mica.webp",
-   "name": "Red Spinel Mica",
-   "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilander-redmica.png"
-  }
- ],
- "extra": [
-  {
-   "file": "interior.webp",
-   "kind": "interior",
-   "image": "https://www.isuzu.in/assets/images/vehicles/hilander/interior/top-img.jpeg"
-  }
- ],
- "notes": "Round 2. Colour section of the official isuzu.in model page (colour names are the captions under each picture). The site only serves these tiny files: 200x130 PNG with transparency. They are too small for large display; no bigger version is linked anywhere on the page. All colours share the same pose, a near side view with a slight front three-quarter angle, car facing right."
+  "brand_credit": "Isuzu",
+  "page": "https://www.isuzu.in/hilander.html",
+  "pose": "right",
+  "transparent": true,
+  "colours": [
+    {
+      "file": "splash-white.webp",
+      "name": "Splash White",
+      "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilanderwhite.png"
+    },
+    {
+      "file": "silver-metallic.webp",
+      "name": "Silver Metallic",
+      "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilandersilver.png"
+    },
+    {
+      "file": "galena-grey.webp",
+      "name": "Galena Grey",
+      "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/HilanderGret.png"
+    },
+    {
+      "file": "black-mica.webp",
+      "name": "Black Mica",
+      "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilanderblackmica.png"
+    },
+    {
+      "file": "nautilus-blue.webp",
+      "name": "Nautilus Blue",
+      "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilanderblue.png"
+    },
+    {
+      "file": "red-spinel-mica.webp",
+      "name": "Red Spinel Mica",
+      "image": "https://www.isuzu.in/assets/images/vehicles/hilander/colours/Hilander-redmica.png"
+    }
+  ],
+  "extra": [
+    {
+      "file": "interior.webp",
+      "kind": "interior",
+      "image": "https://www.isuzu.in/assets/images/vehicles/hilander/interior/top-img.jpeg"
+    },
+    {
+      "file": "hero.webp",
+      "kind": "hero",
+      "note": "Larger front three-quarter picture from the maker's brochure PDF; the colour renders here are small.",
+      "page": "https://www.isuzu.in/hilander.html",
+      "image": "https://www.isuzu.in/assets/brochure/hi-lander.pdf",
+      "notes": "Larger picture for the existing isuzu-hi-lander folder (those are 200x130). Taken from page 5 of the official India brochure hi-lander.pdf (8.5 MB) linked on isuzu.in/hilander.html; the page image is 3950x2706 with two feature inset boxes and captions on the left, so it was cropped to the right part (x 1600-3950) to keep only the car: 2350x2706, re-saved as JPEG q95. White car (likely Splash White, not confirmed), front three-quarter from above, faces left, waterfront scene."
+    }
+  ],
+  "notes": "Round 2. Colour section of the official isuzu.in model page (colour names are the captions under each picture). The site only serves these tiny files: 200x130 PNG with transparency. They are too small for large display; no bigger version is linked anywhere on the page. All colours share the same pose, a near side view with a slight front three-quarter angle, car facing right."
 }
