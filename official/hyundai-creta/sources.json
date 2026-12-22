@@ -1,0 +1,54 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/creta/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "atlas-white-with-titanium-black.webp",
+   "name": "Atlas White",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/altas-white-dual-tone/pc/altas-white-dual-tone_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "ecotronic-grey-matte.webp",
+   "name": "Ecotronic Grey Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/titan-grey-matte/pc/titan-grey-matte_5.png"
+  },
+  {
+   "file": "ecotronic-grey.webp",
+   "name": "Ecotronic Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "king-limited-edition-titanium-black-matte.webp",
+   "name": "King Limited Edition Titanium Black Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/king-abyss-black-matte/pc/king-abyss-black-matte_5.png"
+  },
+  {
+   "file": "robust-emerald-pearl.webp",
+   "name": "Robust Emerald Pearl",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/robust-emerald-pearl/pc/robust-emerald-pearl_5.png"
+  },
+  {
+   "file": "starry-night.webp",
+   "name": "Starry Night",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/starry-night/pc/starry-night_5.png"
+  },
+  {
+   "file": "titanium-black-matte.webp",
+   "name": "Titanium Black Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/abyss-black-matte/pc/abyss-black-matte_5.png"
+  },
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/360/abyss-black/pc/abyss-black_5.png"
+  }
+ ]
+}

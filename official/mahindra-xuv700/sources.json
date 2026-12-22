@@ -1,0 +1,56 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/xuv-7xo.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "everest-white-with-stealth-black.webp",
+   "name": "Everest White",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_DT_1366x443_EverestWhite_DT.png"
+  },
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_1366x443_EverestWhite.png"
+  },
+  {
+   "file": "galaxy-grey-with-stealth-black.webp",
+   "name": "Galaxy Grey",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_DT_1366x443_GalaxyGrey_DT.png"
+  },
+  {
+   "file": "galaxy-grey.webp",
+   "name": "Galaxy Grey",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_1366x443_GalaxyGrey.png"
+  },
+  {
+   "file": "midnight-black-with-stealth-black.webp",
+   "name": "Midnight Black",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_DT_1366x443_MidNightBlack_DT.png"
+  },
+  {
+   "file": "midnight-black.webp",
+   "name": "Midnight Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_1366x443_MidNightBlack.png"
+  },
+  {
+   "file": "nebula-blue.webp",
+   "name": "Nebula Blue",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_1366x443_NebulaBlue.png"
+  },
+  {
+   "file": "ruby-velvet.webp",
+   "name": "Ruby Velvet",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_1366x443_RubyVelvet.png"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/X7XO/hires/AX7T_1366x443_StealthBlack.png"
+  }
+ ]
+}

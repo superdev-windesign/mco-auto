@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Honda",
+ "page": "https://www.hondacarindia.com/honda-amaze",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "golden-brown-metallic.webp",
+   "name": "Golden Brown Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360__GOLDEN_BROWN_METALLIC_V-4_p1_00009.png"
+  },
+  {
+   "file": "lunar-silver-metallic.webp",
+   "name": "Lunar Silver Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_LUNAR_SILVER_METALLIC_V-3__00009.png"
+  },
+  {
+   "file": "meteoroid-grey-metallic.webp",
+   "name": "Meteoroid Grey Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_METEROID_GREY_METALLIC_V-3__00009.png"
+  },
+  {
+   "file": "obsidian-blue-pearl.webp",
+   "name": "Obsidian Blue Pearl",
+   "image": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_OBSEDIAN_BLUE_V-3__00009.png"
+  },
+  {
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "image": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_PEARL_WHITE_V-3__00009.png"
+  },
+  {
+   "file": "radiant-red-metallic.webp",
+   "name": "Radiant Red Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_RED_V-3__00009.png"
+  }
+ ],
+ "notes": "3rd generation (Dec 2024). Lunar Silver Metallic has a white background; the other 5 are transparent. Largest size Honda serves is 980x553."
+}

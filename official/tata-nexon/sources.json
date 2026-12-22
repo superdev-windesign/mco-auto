@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/nexon/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "daytona-grey-with-black.webp",
+   "name": "Daytona Grey",
+   "roof": "Black",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/DaytonaGrey-0-18?fmt=png-alpha&scl=1"
+  },
+  {
+   "file": "grassland-beige-with-black.webp",
+   "name": "Grassland Beige",
+   "roof": "Black",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/GrasslandBeige-0-2?fmt=png-alpha&scl=1"
+  },
+  {
+   "file": "ocean-blue-with-white.webp",
+   "name": "Ocean Blue",
+   "roof": "White",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/OceanBlue-0?fmt=png-alpha&scl=1"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/CalguryWhite-0-3?fmt=png-alpha&scl=1"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PureGrey-0-3?fmt=png-alpha&scl=1"
+  },
+  {
+   "file": "royal-blue-with-black.webp",
+   "name": "Royal Blue",
+   "roof": "Black",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/RoyalBlue-0-3?fmt=png-alpha&scl=1"
+  }
+ ]
+}

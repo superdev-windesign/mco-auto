@@ -1,0 +1,56 @@
+{
+ "brand_credit": "Maruti Suzuki",
+ "page": "https://www.marutisuzuki.com/arena/swift",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "luster-blue-with-bluish-black.webp",
+   "name": "Luster Blue",
+   "roof": "Bluish Black",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/bluish_black_v1/SUZUKI_SWIFT_EXT_360_BLUE_BLUISH_BLACK_DUAL_TONE_V-2_revised_00005.png"
+  },
+  {
+   "file": "luster-blue.webp",
+   "name": "Luster Blue",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/blue_v1/SUZUKI_SWIFT_EXT_360_BLUE_V-1_revised_00005.png"
+  },
+  {
+   "file": "magma-grey.webp",
+   "name": "Magma Grey",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/grey_v1/SUZUKI_SWIFT_EXT_360_GREY_V-3_revised_00005.png"
+  },
+  {
+   "file": "novel-orange.webp",
+   "name": "Novel Orange",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/orange_v1/SUZUKI_SWIFT_EXT_360_ORAGNE_V-1_revised_00005.png"
+  },
+  {
+   "file": "pearl-arctic-white-with-bluish-black.webp",
+   "name": "Pearl Arctic White",
+   "roof": "Bluish Black",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/white_bluish_black_v1/SUZUKI_SWIFT_EXT_360_WHITE_BLUISH_BLACK_DUAL_TONE_V-2_revised_00005.png"
+  },
+  {
+   "file": "pearl-arctic-white.webp",
+   "name": "Pearl Arctic White",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/white_v1/SUZUKI_SWIFT_EXT_360_WHITE_V-2_revised_00005.png"
+  },
+  {
+   "file": "sizzling-red-with-bluish-black.webp",
+   "name": "Sizzling Red",
+   "roof": "Bluish Black",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/red_black_dual_tone_v1/SUZUKI_SWIFT_EXT_360_RED_BLUISH_BKACK_DUAL_TONE_V-1_revised_00005.png"
+  },
+  {
+   "file": "sizzling-red.webp",
+   "name": "Sizzling Red",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/sizzling_red_v2/SUZUKI_SWIFT_EXT_360_RED_V-1_revised_00005.png"
+  },
+  {
+   "file": "splendid-silver.webp",
+   "name": "Splendid Silver",
+   "image": "https://prod-nexa.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/swift/images/spinset360/silver_v1/SUZUKI_SWIFT_EXT_360_SILVER_V-4_2_revised_00005.png"
+  }
+ ]
+}
