@@ -207,4 +207,55 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
   'volvo-xc90': [
     {"src": "/cars/volvo-xc90/cutout.webp", "kind": "cutout", "alt": "XC90, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_autoMOBIL_T%C3%BCbingen_2025_DSC_2767.jpg"},
   ],
+  'aston-martin-vantage': [
+    {"src": "/cars/aston-martin-vantage/cutout.webp", "kind": "cutout", "alt": "Vantage, front three-quarter view", "credit": "Image: Aston Martin", "license": "Manufacturer image, rights with Aston Martin", "source": "https://www.astonmartin.com/en/models/vantage-coupe"},
+  ],
+  'denza-d9': [
+    {"src": "/cars/denza-d9/cutout.webp", "kind": "cutout", "alt": "D9, front three-quarter view", "credit": "Image: Denza", "license": "Manufacturer image, rights with Denza", "source": "https://www.denza.com/in/car/d9"},
+  ],
+  'ferrari-12cilindri': [
+    {"src": "/cars/ferrari-12cilindri/cutout.webp", "kind": "cutout", "alt": "12Cilindri, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-EN/auto/ferrari-12cilindri"},
+  ],
+  'ferrari-296-gts': [
+    {"src": "/cars/ferrari-296-gts/cutout.webp", "kind": "cutout", "alt": "296 GTS, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-IN/auto/296-gts"},
+  ],
+  'ferrari-amalfi': [
+    {"src": "/cars/ferrari-amalfi/cutout.webp", "kind": "cutout", "alt": "Amalfi, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-EN/auto/ferrari-amalfi"},
+  ],
+  'ferrari-purosangue': [
+    {"src": "/cars/ferrari-purosangue/cutout.webp", "kind": "cutout", "alt": "Purosangue, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-EN/auto/ferrari-purosangue"},
+  ],
+  'lamborghini-urus': [
+    {"src": "/cars/lamborghini-urus/cutout.webp", "kind": "cutout", "alt": "Urus SE, front three-quarter view", "credit": "Image: Lamborghini", "license": "Manufacturer image, rights with Lamborghini", "source": "https://www.lamborghini.com/en-en/models/urus/urus-se"},
+  ],
+  'land-rover-discovery-sport': [
+    {"src": "/cars/land-rover-discovery-sport/cutout.webp", "kind": "cutout", "alt": "Discovery Sport, front three-quarter view", "credit": "Image: Land Rover", "license": "Manufacturer image, rights with Land Rover", "source": "https://www.landrover.in/discovery/discovery-sport/index.html"},
+  ],
+  'land-rover-range-rover-evoque': [
+    {"src": "/cars/land-rover-range-rover-evoque/cutout.webp", "kind": "cutout", "alt": "Range Rover Evoque, front three-quarter view", "credit": "Image: Land Rover", "license": "Manufacturer image, rights with Land Rover", "source": "https://www.landrover.in/range-rover/range-rover-evoque/index.html"},
+  ],
+  'land-rover-range-rover-velar': [
+    {"src": "/cars/land-rover-range-rover-velar/cutout.webp", "kind": "cutout", "alt": "Range Rover Velar, front three-quarter view", "credit": "Image: Land Rover", "license": "Manufacturer image, rights with Land Rover", "source": "https://www.landrover.in/range-rover/range-rover-velar/index.html"},
+  ],
+  'lotus-emeya': [
+    {"src": "/cars/lotus-emeya/cutout.webp", "kind": "cutout", "alt": "Emeya, front three-quarter view", "credit": "Image: Lotus", "license": "Manufacturer image, rights with Lotus", "source": "https://www.lotuscars.com/en-IN/emeya"},
+  ],
+  'porsche-cayenne': [
+    {"src": "/cars/porsche-cayenne/cutout.webp", "kind": "cutout", "alt": "Cayenne, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/press-kits/cayenne.html"},
+  ],
+  'porsche-cayenne-electric': [
+    {"src": "/cars/porsche-cayenne-electric/cutout.webp", "kind": "cutout", "alt": "Cayenne Electric, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/2026/products/porsche-the-new-cayenne-s-electric-41864.html"},
+  ],
+  'porsche-macan-ev': [
+    {"src": "/cars/porsche-macan-ev/cutout.webp", "kind": "cutout", "alt": "Macan Electric, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan.html"},
+  ],
+  'porsche-taycan': [
+    {"src": "/cars/porsche-taycan/cutout.webp", "kind": "cutout", "alt": "Taycan, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/2026/products/porsche-model-year-innovations-taycan-42641.html"},
+  ],
+  'rolls-royce-ghost': [
+    {"src": "/cars/rolls-royce-ghost/cutout.webp", "kind": "cutout", "alt": "Ghost, front three-quarter view", "credit": "Image: Rolls-Royce", "license": "Manufacturer image, rights with Rolls-Royce", "source": "https://newsroom.rolls-roycemotorcars.com/ghost-series-ii-the-most-advanced-driver-focused-v12-rolls-royce-ever-created/"},
+  ],
+  'rolls-royce-spectre': [
+    {"src": "/cars/rolls-royce-spectre/cutout.webp", "kind": "cutout", "alt": "Spectre, front three-quarter view", "credit": "Image: Rolls-Royce", "license": "Manufacturer image, rights with Rolls-Royce", "source": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-spectre-series-ii-the-relentless-pursuit-of-perfection-continues/"},
+  ],
 }
