@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/carens-clavis/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "ivory-silver-gloss.webp",
+   "name": "Ivory Silver Gloss",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/isg/07-d.png"
+  },
+  {
+   "file": "imperial-blue.webp",
+   "name": "Imperial Blue",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/mpb/07-d.png"
+  },
+  {
+   "file": "pewter-olive.webp",
+   "name": "Pewter Olive",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/ewe/07-d.png"
+  },
+  {
+   "file": "aurora-black-pearl.webp",
+   "name": "Aurora Black Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/abp/07-d.png"
+  },
+  {
+   "file": "gravity-gray.webp",
+   "name": "Gravity Gray",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/kdg/07-d.png"
+  },
+  {
+   "file": "glacier-white-pearl.webp",
+   "name": "Glacier White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/gwp/07-d.png"
+  },
+  {
+   "file": "dark-gun-metal.webp",
+   "name": "Dark Gun Metal",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt204/exterior/k2g/07-d.png"
+  }
+ ],
+ "notes": "Carens Clavis. Official 360 viewer ('clavis'), frame 07 of 36, '-d' size. Dark Gun Metal is from trim tyw7k8g1utt204, the rest from tyw7k8g1utt202. The trim list also shows Clear White, but the 360 viewer has no Clear White render."
+}

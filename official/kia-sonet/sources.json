@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/sonet/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "imperial-blue.webp",
+   "name": "Imperial Blue",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/mpb/07-d.png"
+  },
+  {
+   "file": "gravity-grey.webp",
+   "name": "Gravity Grey",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/kdg/07-d.png"
+  },
+  {
+   "file": "aurora-black-pearl.webp",
+   "name": "Aurora Black Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/abp/07-d.png"
+  },
+  {
+   "file": "glacier-white-pearl.webp",
+   "name": "Glacier White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/gwp/07-d.png"
+  },
+  {
+   "file": "pewter-olive.webp",
+   "name": "Pewter Olive",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/ewe/07-d.png"
+  },
+  {
+   "file": "magma-red.webp",
+   "name": "Magma Red",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/ar2/07-d.png"
+  },
+  {
+   "file": "matte-graphite.webp",
+   "name": "Matte Graphite",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh075/exterior/k2g/07-d.png"
+  }
+ ],
+ "notes": "Official 360 viewer, frame 07 of 36 ('-d' desktop size, largest served). Main trim sxw5k2g1uhh078; Matte Graphite only exists on trim sxw5k2g1uhh075 and was taken from there. The trim list also shows Clear White (lower trims), but the 360 viewer has no Clear White render."
+}

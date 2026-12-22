@@ -1,0 +1,29 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/ev6/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "snow-white-pearl.webp",
+   "name": "Snow White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/swp/15-d.png"
+  },
+  {
+   "file": "wolf-grey.webp",
+   "name": "Wolf Grey",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/klm/15-d.png"
+  },
+  {
+   "file": "aurora-black-pearl.webp",
+   "name": "Aurora Black Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/abp/15-d.png"
+  },
+  {
+   "file": "runway-red.webp",
+   "name": "Runway Red",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/cr5/15-d.png"
+  }
+ ],
+ "notes": "Official 360 viewer, frame 15 of 36 (this model's frame numbering is shifted by 8 against the other Kias; frame 15 gives the same front three-quarter pose), '-d' size, EV6 GT-line. Runway Red is 1422x800, the others 1600x800. Wolf Grey is a light grey and looks close to white in small thumbnails."
+}
