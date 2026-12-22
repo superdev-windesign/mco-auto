@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Lamborghini",
+ "page": "https://www.lamborghini.com/en-en/models/revuelto",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/search/model/2025/revuelto.png"
+  }
+ ],
+ "notes": "Revuelto. No India Lamborghini site; the global lamborghini.com uses this transparent 2000x1200 PNG (orange car, front three-quarter facing left, no shadow) for its model search. The configurator (used for the Temerario) could give colour renders, but one clean picture was enough this round."
+}

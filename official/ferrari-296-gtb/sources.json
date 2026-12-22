@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Ferrari",
+ "page": "https://www.ferrari.com/en-IN/auto/296-gtb",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://cdn.ferrari.com/cms/network/media/img/resize/60d2124fe412d80f87b10001-ferrari-296-gtb_intro_v04"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://cdn.ferrari.com/cms/network/media/img/resize/60d2e5ad3e5563190c9988e3-ferrari-296-gtb-2021-interior-intro-cover-focus-1"
+  }
+ ],
+ "notes": "ferrari.com (en-IN) 296 GTB page intro picture: red car on a dark grey studio background, front three-quarter, nose to the left, slightly high angle. 1920x1080 is the native size on Ferrari's CDN."
+}

@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Lotus",
+ "page": "https://www.lotuscars.com/en-IN/emira",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/c728026bbc254e51a509ae5b498c43f7?v=340c5259"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/5ea4a23ba6874e298bde01b60c1d510e?v=dd3590e8"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/9ece3276e55f43a9a530c9b17c7795e9?v=98e3183f"
+  }
+ ],
+ "notes": "From the lotuscars.com en-IN Emira page: orange Emira parked by the coast at sunset, front three-quarter, nose to the left. 2560x1440 (file named emira420s, the Emira Turbo; served as WebP)."
+}

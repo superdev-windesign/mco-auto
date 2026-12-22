@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Land Rover",
+ "page": "https://www.landrover.in/discovery/discovery/index.html",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l462/27my/international/L46227GL_303105414_001.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l462/27my/international/L46227GL_303105414_036_ALT.jpg"
+  }
+ ],
+ "notes": "From the landrover.in Discovery page (2027 model year imagery). Dark grey Discovery on a beach, front three-quarter, nose to the right, whole car in frame. 2560x1440."
+}

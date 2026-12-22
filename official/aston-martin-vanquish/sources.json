@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Aston Martin",
+ "page": "https://media.astonmartin.com/aston-martin-vanquish-an-icon-returns-to-reign-supreme/",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://media.astonmartin.com/wp-content/uploads/2024/10/47ff1afb2b9c24b0add4a11379886447.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://media.astonmartin.com/wp-content/uploads/2024/10/b00de8d4bbba1727f156ec6d8e803ca5.jpg"
+  }
+ ],
+ "notes": "Aston Martin media site (no login needed for these files), Vanquish launch release (2024). Red Vanquish on a stone plinth in a misty set, front three-quarter, nose to the left. Original is 11669 px, downscaled to 3000. The astonmartin.com Vanquish page only had portrait crops."
+}

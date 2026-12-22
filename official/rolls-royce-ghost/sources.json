@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Rolls-Royce",
+ "page": "https://newsroom.rolls-roycemotorcars.com/ghost-series-ii-the-most-advanced-driver-focused-v12-rolls-royce-ever-created/",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://content.presspage.com/uploads/3244/b6ae605a-a520-4e40-8e32-10beba7301b2/P90572229_highRes_rolls-royce-ghost-se.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://content.presspage.com/uploads/3244/12e0b112-a28d-45ae-98c1-6eb5fa6a7fcc/P90572228_highRes_rolls-royce-ghost-se.jpg"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://content.presspage.com/uploads/3244/ef019e0d-cc47-4860-a19a-0d5c87f58ccf/P90572178_highRes_rolls-royce-ghost-ex.jpg"
+  }
+ ],
+ "notes": "Ghost Series II (2024), from the Rolls-Royce Motor Cars newsroom launch release. Dark blue car in a plain grey studio, front three-quarter, nose to the left. Original is about 10000 px wide, downscaled to 3000. rolls-roycemotorcars.com drops plain page loads (connection reset or timeout), so the official newsroom was used."
+}

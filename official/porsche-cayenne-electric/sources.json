@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Porsche",
+ "page": "https://newsroom.porsche.com/en/2026/products/porsche-the-new-cayenne-s-electric-41864.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=331220&w=6000&h=4000&crop=0&public=1&cs=718b8af417915195"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=331152&w=3000&h=2251&crop=0&public=1&cs=68ca261f8dd0b88f"
+  }
+ ],
+ "notes": "Porsche Newsroom article 'The new Cayenne S Electric' (2026). Outdoor scene on a coastal road, whole car in frame, front three-quarter facing left, car fairly small in the frame. Downscaled to 3000 px wide."
+}

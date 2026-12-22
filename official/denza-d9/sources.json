@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Denza",
+ "page": "https://www.denza.com/in/car/d9",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_studio_textleft_1920x1080.jpg.jpeg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/effortleass_control.jpeg"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/arrow_tail_light.jpeg"
+  }
+ ],
+ "notes": "Denza India site (denza.com/in) D9 page: dark grey D9 MPV in a warm grey studio, front three-quarter, nose to the right, with empty space on the left of the frame (meant for text; no text is in the picture). 1920x1080. A 1000x1000 square studio picture (d9_carimage.jpg, nose to the left) is also on the site."
+}

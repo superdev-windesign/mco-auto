@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Porsche",
+ "page": "https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=289891&w=6000&h=4002&crop=0&public=1&cs=6df4f99178eb6a43"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=268430&w=6000&h=4500&crop=0&public=1&cs=08d53392977b1802"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=289882&w=6000&h=4002&crop=0&public=1&cs=858e34d1fbfc39cc"
+  }
+ ],
+ "notes": "Porsche Newsroom press kit 'The new Porsche Macan' (electric, 2024). Macan 4 in light blue, outdoor road scene, front three-quarter facing left. Downscaled to 3000 px wide."
+}

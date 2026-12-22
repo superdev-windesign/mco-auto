@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Lotus",
+ "page": "https://www.lotuscars.com/en-IN/emeya",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/055e2aca058542f98deec0fc478c3dd4?v=5953f56d"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/9b42b94c0a4a4b96a439dba290e20e96?v=9d068c77"
+  }
+ ],
+ "notes": "From the lotuscars.com en-IN Emeya page: copper-orange Emeya driving on a track, front three-quarter, nose to the left, motion blur. 1920x1080 WebP."
+}

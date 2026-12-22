@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Land Rover",
+ "page": "https://www.landrover.in/discovery/discovery-sport/index.html",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l550/26my/L55026GL_303104697_013.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l550/24my/int/L55024GL_303101775_027_DX_HERO_16_9.jpg"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l550/24my/int/L55024GL_303101775_037.jpg"
+  }
+ ],
+ "notes": "From the landrover.in Discovery Sport page (2026 model year imagery). Dark grey car in a glass-walled room, front three-quarter, nose to the right, whole car in frame. 2560x1440."
+}

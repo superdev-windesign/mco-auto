@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Ferrari",
+ "page": "https://www.ferrari.com/en-IN/auto/296-gts",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://cdn.ferrari.com/cms/network/media/img/resize/625705e47b83f1224e3e9893-ferrari-296-gts-aerodynamics-cover-desk"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://cdn.ferrari.com/cms/network/media/img/resize/62592ef10ef82806f5bf3e58-ferrari-296-gts-design-thumb-focus"
+  }
+ ],
+ "notes": "ferrari.com (en-IN) 296 GTS page: blue car with the roof open on a plain off-white background, front three-quarter, nose to the left, high angle. 1920x1080."
+}

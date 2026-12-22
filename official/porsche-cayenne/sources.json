@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Porsche",
+ "page": "https://newsroom.porsche.com/en/press-kits/cayenne.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=239189&w=6000&h=4000&crop=0&public=1&cs=aafe5ac585521a6d"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=239190&w=6000&h=4004&crop=0&public=1&cs=1f3b0895c7edf0e0"
+  },
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=239197&w=6000&h=4000&crop=0&public=1&cs=1cc196b0efb8f866"
+  }
+ ],
+ "notes": "Porsche Newsroom press kit 'Cayenne' (2023 facelift, E3 II), indoor studio gallery. Cayenne in blue, dark studio, front three-quarter facing left. Downscaled from 6000 px to 3000 px wide. porsche.com/india returns 403 to plain page loads, so the newsroom was used."
+}

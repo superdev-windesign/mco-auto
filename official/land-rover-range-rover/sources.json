@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Land Rover",
+ "page": "https://www.landrover.in/range-rover/range-rover/index.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l460/27my/int/L46027GL_01_L460_27MY_BEV_BGG_EXT_HERO_Front_3_4.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l460/27my/int/L46027GL_303105263_002.jpg"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.landrover.in/content/dam/lrdx/global/l460/27my/int/post-launch/L46027GL_303105263_076.jpg"
+  }
+ ],
+ "notes": "From the landrover.in Range Rover page (2027 model year, L460). The hero front three-quarter (nose to the left) is the Range Rover Electric in dark green, outdoors at dusk, with the whole car in frame. The body is the same as the petrol and diesel Range Rover. 3200x1798. There was no studio colour render on this page; the build-and-price visualiser (used for the Defender) could give colour renders later."
+}

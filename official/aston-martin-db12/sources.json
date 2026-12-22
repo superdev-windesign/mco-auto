@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Aston Martin",
+ "page": "https://www.astonmartin.com/en/models/db12",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.astonmartin.com/-/media/models---db12/aug-2024-updates/scrollable-image-stills---engineering-desktop/engineering_still_desktop_db12_stills_ext_1201_front_7-8_dyn_rgb.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.astonmartin.com/-/media/models---db12/aug-2024-updates/scrollable-image-stills---interior-desktop/interior_still_image_desktop_20240829131206.jpg"
+  }
+ ],
+ "notes": "astonmartin.com DB12 page: green DB12 coupe on a coastal road, front three-quarter ('front 7/8'), nose to the left, road motion blur. 1920x1080."
+}

@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Porsche",
+ "page": "https://newsroom.porsche.com/en/2026/products/porsche-model-year-innovations-taycan-42641.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=333066&w=4176&h=2785&crop=0&public=1&cs=2d250e5b4e6913f9"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=269095&w=6000&h=4500&crop=0&public=1&cs=0f4b60be011803a4"
+  }
+ ],
+ "notes": "Porsche Newsroom article on Taycan model-year updates (2026); Taycan sedan (2024 facelift) in red on a coastal road, front three-quarter facing left, slight motion blur on the road. Interior from the Taycan press kit (2024). Largest size served 4176 px, downscaled to 3000."
+}

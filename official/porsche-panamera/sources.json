@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Porsche",
+ "page": "https://newsroom.porsche.com/en/2024/products/porsche-new-panamera-e-hybrid-variants-35285.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=290416&w=6000&h=4002&crop=0&public=1&cs=75cc796fb82e8fb9"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=290417&w=6000&h=4002&crop=0&public=1&cs=c7b4080fb54d5e4d"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=263946&w=6000&h=4500&crop=0&public=1&cs=b3ef0d56ea8a3671"
+  }
+ ],
+ "notes": "Third-generation Panamera (2024) from the Porsche Newsroom E-Hybrid article: white Panamera driving on a country road, front three-quarter facing left, motion blur on the road only. Rear = Panamera Turbo E-Hybrid studio shot from the press kit. Downscaled to 3000 px wide."
+}

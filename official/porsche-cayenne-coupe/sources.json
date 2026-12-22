@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Porsche",
+ "page": "https://newsroom.porsche.com/en/press-kits/cayenne.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=239209&w=6000&h=4004&crop=0&public=1&cs=1c56f7e62b207d3a"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=239186&w=6000&h=4004&crop=0&public=1&cs=3e3efcdfc14eba9f"
+  }
+ ],
+ "notes": "Porsche Newsroom press kit 'Cayenne' (2023 facelift), indoor studio gallery. Cayenne S Coupe in grey, dark studio, front three-quarter facing left. Downscaled to 3000 px wide. porsche.com/india blocked (403)."
+}

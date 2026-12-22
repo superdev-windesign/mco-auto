@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Denza",
+ "page": "https://www.denza.com/in/car/z9gt",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.denza.com/material/__CN/denza-site/in/z9gt_carimage.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/denza_z9gt_interior_maroon_1920x1080.jpg.jpeg"
+  }
+ ],
+ "notes": "Denza India site (denza.com/in) Z9 GT page: green Z9 GT on a plain light grey studio background, front three-quarter, nose to the left. 1000x1000 is the largest clean studio picture; the 1920x1080 banners are outdoor scenes."
+}

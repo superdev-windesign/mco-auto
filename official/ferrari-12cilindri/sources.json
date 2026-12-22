@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Ferrari",
+ "page": "https://www.ferrari.com/en-EN/auto/ferrari-12cilindri",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://cdn.ferrari.com/cms/network/media/img/resize/6633581757e9750011bc8045-lineup-12cilindri-mob"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://cdn.ferrari.com/cms/network/media/img/resize/662cbfcfa2a99900110abca0-ferrari-12cilindri-interior-intro-desk"
+  }
+ ],
+ "notes": "Transparent cut-out from the ferrari.com model line-up: red 12Cilindri coupe, front three-quarter from a high angle, nose to the right. Small: only 800x600 is served natively (larger sizes are upscaled), so it may need replacing later. The model page's studio pictures are side, top or close crops, and the 'design' colour pictures return errors."
+}

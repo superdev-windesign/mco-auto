@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Ferrari",
+ "page": "https://www.ferrari.com/en-IN/auto/849-testarossa",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://cdn.ferrari.com/cms/network/media/img/resize/68bfef18c155f200205688f5-lineup_849testarossa"
+  }
+ ],
+ "notes": "Transparent cut-out from the ferrari.com model line-up: red 849 Testarossa coupe with a black roof stripe, front three-quarter, nose to the right, with a shadow. 1000x750 is the native size. The colour-picker images on the page are only SVG icons."
+}

@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Lamborghini",
+ "page": "https://www.lamborghini.com/en-en/models/urus/urus-se",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/search/model/2025/urus_se.png"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_2/Urus_03-Interior-H_Card-Hmi_Loop-optim.jpg"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_2/cross-fade/Urus_01-Exterior-H_Card-Rear-last-optim.jpg"
+  }
+ ],
+ "notes": "Urus SE (plug-in hybrid, 2024 onward). No India Lamborghini site; the global lamborghini.com uses this transparent 2000x1200 PNG (orange car, front three-quarter facing left, soft shadow) for its model search. Extras taken from the Urus SE model page; check they show the dashboard and rear before use."
+}

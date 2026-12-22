@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Lotus",
+ "page": "https://www.lotuscars.com/en-IN/eletre",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/06310f82721e461ea0d768bc35cf73cf?v=c7eef606"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/6210f7d06c534c1796601394ced37034?v=f280a8c5"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://wlt-p-001.sitecorecontenthub.cloud/api/public/content/c6ff79e20bec4ea7b4763164ee8f22de?v=2f975727"
+  }
+ ],
+ "notes": "From the lotuscars.com en-IN Eletre page gallery (2026 model year). White Eletre at a wall charger by a concrete wall, front three-quarter, nose to the left. 2560x1440 WebP."
+}
