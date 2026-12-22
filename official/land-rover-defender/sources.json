@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Land Rover",
+ "page": "https://www.landrover.in/defender/defender-110/index.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "fuji-white.webp",
+   "name": "Fuji White",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/exkf/colour/exbse_l663_k26_a-110_a-xdyn-hse-kd_n-1aa_a-gloss_gl_1.jpg?v=4d8hc"
+  },
+  {
+   "file": "santorini-black.webp",
+   "name": "Santorini Black",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/exkf/colour/exbse_l663_k26_a-110_a-xdyn-hse-kd_n-1ag_a-gloss_gl_1.jpg?v=4d8hc"
+  },
+  {
+   "file": "borasco-grey.webp",
+   "name": "Borasco Grey",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/exkf/colour/exbse_l663_k26_a-110_a-xdyn-hse-kd_n-1cn_a-gloss_gl_1.jpg?v=4d8hc"
+  },
+  {
+   "file": "tasman-blue.webp",
+   "name": "Tasman Blue",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/exkf/colour/exbse_l663_k26_a-110_a-xdyn-hse-kd_n-1dl_a-gloss_gl_1.jpg?v=4d8hc"
+  },
+  {
+   "file": "woolstone-green.webp",
+   "name": "Woolstone Green",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/exkf/colour/exbse_l663_k26_a-110_a-xdyn-hse-kd_n-1lq_a-gloss_gl_1.jpg?v=4d8hc"
+  },
+  {
+   "file": "carpathian-grey.webp",
+   "name": "Carpathian Grey",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/exkf/colour/exbse_l663_k26_a-110_a-xdyn-hse-kd_n-1au_a-gloss_gl_1.jpg?v=4d8hc"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/inkf/base/inbse_l663_k26_a-110_a-xdyn-hse-kd_n-304nj_a-7seats_a-d350-110_n-047ax_gl_1.jpg?v=4d8hc"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://assets.config.landrover.com/lr/l663/k26/exkf/colour/exbse_l663_k26_a-110_a-xdyn-hse-kd_n-1aa_a-gloss_gl_3.jpg?v=4d8hc"
+  }
+ ],
+ "notes": "Defender 110 X-Dynamic HSE (Made in India), MY2026 (k26), from the landrover.in 'Build and order' visualiser. The site draws the car on a canvas from layers (body paint jpg + mask, wheels jpg + mask, shadow png, 1920x1080 stage, offsets from the matching .json files on assets.config.landrover.com); these files are that same composite, cropped to the car. The URL given is the paint layer. Only front 3/4 view on offer faces right (frame Front3/4_R). Largest size served: car about 896x569. Santorini Black is listed in the India colour picker but marked 'excluded' for the default Made-in-India HSE; its render exists and was kept. Rear extra = same visualiser, frame 3, Fuji White. Interior extra = interior frame 1 base layer (dashboard)."
+}
