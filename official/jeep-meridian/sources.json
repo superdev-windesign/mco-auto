@@ -1,0 +1,34 @@
+{
+ "brand_credit": "Jeep",
+ "page": "https://www.jeep-india.com/new-jeep-meridian.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "velvet-red.webp",
+   "name": "Velvet Red",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Red.jpg"
+  },
+  {
+   "file": "techno-metallic-green.webp",
+   "name": "Techno Metallic Green",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Green.jpg"
+  },
+  {
+   "file": "magnesio-grey.webp",
+   "name": "Magnesio Grey",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Magnesio-Grey.jpg"
+  },
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Pearl-White.jpg"
+  },
+  {
+   "file": "brilliant-black.webp",
+   "name": "Brilliant Black",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Black.jpg"
+  }
+ ],
+ "notes": "Colour picker images of the Limited (O) trim from jeep-india.com's own AEM DAM, original files, 3001x1251 JPG on plain white, car faces left. The site's colour list for Meridian has these 5 colours (other trims: Longitude, Longitude Plus, Overland, Track/Trail and 85th Anniversary editions repeat the same colours)."
+}

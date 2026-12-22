@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Jeep",
+ "page": "https://www.jeep-india.com/new-compass.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-White.jpg"
+  },
+  {
+   "file": "brilliant-black.webp",
+   "name": "Brilliant Black",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Black.jpg"
+  },
+  {
+   "file": "exotica-red.webp",
+   "name": "Exotica Red",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Red.jpg"
+  },
+  {
+   "file": "magnesio-grey.webp",
+   "name": "Magnesio Grey",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Grey.jpg"
+  },
+  {
+   "file": "techno-metallic-green.webp",
+   "name": "Techno Metallic Green",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Green.jpg"
+  },
+  {
+   "file": "bright-white.webp",
+   "name": "Bright White",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Sports-White.jpg"
+  }
+ ],
+ "notes": "Colour picker ('static configurator') images from jeep-india.com's own AEM DAM, original files (the .img.NNN resize suffix dropped), 1440x600 JPG on plain white, car faces left. Pearl White, Brilliant Black, Exotica Red, Magnesio Grey and Techno Metallic Green are the Limited trim set (black roof); Bright White only exists in the Sport trim set (body-colour roof, plainer bumper), same pose and size. The page also has Trail Edition transparent PNGs (with decals) and Track/Model S edition sets; not used so every colour shows the regular trim. The Sport swatch list calls the grey 'Grigio Magnesio' in one place."
+}

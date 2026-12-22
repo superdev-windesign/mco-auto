@@ -1,0 +1,33 @@
+{
+ "brand_credit": "BYD",
+ "page": "https://bydautoindia.com/bydatto3",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "cosmos-black.webp",
+   "name": "Cosmos Black",
+   "swatch": "#1e2024",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773293630918.png"
+  },
+  {
+   "file": "ski-white.webp",
+   "name": "Ski White",
+   "swatch": "#e9e9ea",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773293694047.png"
+  },
+  {
+   "file": "harbour-grey.webp",
+   "name": "Harbour Grey",
+   "swatch": "#5e636d",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773293669310.png"
+  },
+  {
+   "file": "atlantis-grey.webp",
+   "name": "Atlantis Grey",
+   "swatch": "#273651",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1789966913654.png"
+  }
+ ],
+ "notes": "Colour slider renders from the Atto 3 page on bydautoindia.com (colour list, labels and swatch hex are hard-coded in the site's own JS bundle /static/js/main.cc562d07.js, component BYDATTO_SLIDER), served from BYD India's own asset bucket byd-assets.s3.us-east-2.amazonaws.com/production/uploads/. 1920x1080 PNG with alpha; the car fills only the middle of the canvas (roughly 900px wide), so crop the transparent margin if needed. Car faces right, the only pose offered. Names as the site shows them (COSMOS BLACK, SKI WHITE, HARBOUR GREY, Atlantis Grey)."
+}
