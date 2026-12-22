@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://ev.tata.cars/nexon/ev.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "coorg-clouds-with-black.webp",
+   "name": "Coorg Clouds",
+   "roof": "Black",
+   "swatch": "#9ea1a1",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/CoorgCloud-2-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#e0e0e1",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PristineWhite-2-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "daytona-grey-with-black.webp",
+   "name": "Daytona Grey",
+   "roof": "Black",
+   "swatch": "#494d4e",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/DaytonaGrey-2-6?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "ocean-blue-with-black.webp",
+   "name": "Ocean Blue",
+   "roof": "Black",
+   "swatch": "#679ca4",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/CreativeOcean-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#808484",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PureGrey-2-1?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 2 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. Frame 0 of this 360 is almost head-on, so frame 2 (front three-quarter) is used for every colour. Site labels say 'with Black Roof' (Pristine White says 'with Dual Tone'). Ocean Blue render file is named CreativeOcean."
+}

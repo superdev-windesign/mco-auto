@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://ev.tata.cars/tiago/ev.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "dehradun-dew-with-black.webp",
+   "name": "Dehradun Dew",
+   "roof": "Black",
+   "swatch": "#bacaa5",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/DehradunDew-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "sobo-surge-with-black.webp",
+   "name": "Sobo Surge",
+   "roof": "Black",
+   "swatch": "#ab9a91",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/SoboSurge-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pangong-pulse-with-black.webp",
+   "name": "Pangong Pulse",
+   "roof": "Black",
+   "swatch": "#8ca8b4",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PangongPulse-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#808484",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PureGrey-0-3?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "daytona-grey-with-black.webp",
+   "name": "Daytona Grey",
+   "roof": "Black",
+   "swatch": "#38393b",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/MatheranMonsoon-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#dcdddf",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PrestineWhite-0-5?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. Daytona Grey render file on the CDN is named MatheranMonsoon."
+}

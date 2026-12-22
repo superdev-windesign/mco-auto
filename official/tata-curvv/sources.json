@@ -1,0 +1,43 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/curvv/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#aaabb0",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PureGrey-0-8?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "glossy-carbon-black.webp",
+   "name": "Glossy Carbon Black",
+   "swatch": "#15161a",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/AtlasBlack-0-1?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "nitro-crimson-with-black.webp",
+   "name": "Nitro Crimson",
+   "roof": "Black",
+   "swatch": "#5c121e",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/NitroCrimson-0-5?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#ecedef",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PristineWhite-0-4?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "opera-blue-with-black.webp",
+   "name": "Opera Blue",
+   "roof": "Black",
+   "swatch": "#0061aa",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/OperaBlue-0-2?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. Glossy Carbon Black is single-tone (Dark edition badge on the render)."
+}

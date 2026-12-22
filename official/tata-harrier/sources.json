@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/harrier/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nitro-crimson-with-black.webp",
+   "name": "Nitro Crimson",
+   "roof": "Black",
+   "swatch": "#5c121e",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/NitroCrimson-0-4?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "daytona-grey-with-black.webp",
+   "name": "Daytona Grey",
+   "roof": "Black",
+   "swatch": "#38393b",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/DaytonaGrey-0-22?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "fearless-red-with-black.webp",
+   "name": "Fearless Red",
+   "roof": "Black",
+   "swatch": "#6f1a1c",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/FearlessRed-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#ecedef",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PrestineWhite-0-4?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#8a8b8f",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PureGrey-0-6?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "seaweed-green-with-black.webp",
+   "name": "Seaweed Green",
+   "roof": "Black",
+   "swatch": "#4f5634",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/SeaweedGreen-0-4?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. The page data also holds a 360 set SunlitYellow (label null, no colour button on the page); not downloaded."
+}

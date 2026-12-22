@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://ev.tata.cars/curvv/ev.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nitro-crimson-with-black.webp",
+   "name": "Nitro Crimson",
+   "roof": "Black",
+   "swatch": "#5c121e",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/NitroCrimson-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "virtual-sunrise-with-black.webp",
+   "name": "Virtual Sunrise",
+   "roof": "Black",
+   "swatch": "#8398b4",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/virtualsunrise-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#ffffff",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/prestinewhite-0-1?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#808484",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/puregrey-0-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "empowered-oxide-with-black.webp",
+   "name": "Empowered Oxide",
+   "roof": "Black",
+   "swatch": "#a5a8aa",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/empoweredoxide-0-1?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex."
+}

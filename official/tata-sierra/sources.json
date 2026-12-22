@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/sierra/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "andaman-adventure-with-black.webp",
+   "name": "Andaman Adventure",
+   "roof": "Black",
+   "swatch": "#ed9f01",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/AndamanAdventure-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#e8ebe4",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PrestineWhite-0-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#818585",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/puregrey-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "bengal-rouge-with-black.webp",
+   "name": "Bengal Rouge",
+   "roof": "Black",
+   "swatch": "#6b0000",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/BengalRouge-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "coorg-cloud-with-black.webp",
+   "name": "Coorg Cloud",
+   "roof": "Black",
+   "swatch": "#9ea1a1",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/CoorgCloud-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "munnar-mist-with-black.webp",
+   "name": "Munnar Mist",
+   "roof": "Black",
+   "swatch": "#4a4741",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/MunnarMist-0?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. Site spells 'Prestine White with Dual Tone'; saved as Pristine White."
+}

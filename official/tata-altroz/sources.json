@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/altroz/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "dune-glow-with-black.webp",
+   "name": "Dune Glow",
+   "roof": "Black",
+   "swatch": "#d8caba",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/DuneGlow-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#e0e4dc",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PrestineWhite-0-1?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "royal-blue-with-black.webp",
+   "name": "Royal Blue",
+   "roof": "Black",
+   "swatch": "#00286f",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/RoyalBlue-0-4?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "ember-glow-with-black.webp",
+   "name": "Ember Glow",
+   "roof": "Black",
+   "swatch": "#e72200",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/EmberGlow-0-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#45464b",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/ArcadeGrey-0-2?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. Pure Grey render file is named ArcadeGrey; Ember Glow 360 has 36 frames instead of 37, frame 0 matches the others."
+}

@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/punch/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "cyantafic-with-white.webp",
+   "name": "Cyantafic",
+   "roof": "White",
+   "swatch": "#26ccff",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/Cyantific-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "bengal-rouge-with-white.webp",
+   "name": "Bengal Rouge",
+   "roof": "White",
+   "swatch": "#ff0d33",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/BengalRogue-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "caramel-with-black.webp",
+   "name": "Caramel",
+   "roof": "Black",
+   "swatch": "#e67317",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/Caramel-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "coorg-clouds-with-black.webp",
+   "name": "Coorg Clouds",
+   "roof": "Black",
+   "swatch": "#bccbcd",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/CoorgClouds-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "daytona-grey-with-black.webp",
+   "name": "Daytona Grey",
+   "roof": "Black",
+   "swatch": "#38393b",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/DaytonaGrey-0-23?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#fefefe",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/PrestineWhite-0-5?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. Cyantafic and Bengal Rouge have a white roof (site hex #FEFEFE), the rest a black roof."
+}

@@ -1,0 +1,58 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://ev.tata.cars/punch/ev.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "fearless-yellow-with-black.webp",
+   "name": "Fearless Yellow",
+   "roof": "Black",
+   "swatch": "#ffff00",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/FearlessYellow-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "caramel-with-black.webp",
+   "name": "Caramel",
+   "roof": "Black",
+   "swatch": "#e67317",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/Caramel-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "grey-oxide-with-black.webp",
+   "name": "Grey Oxide",
+   "roof": "Black",
+   "swatch": "#d0d4cf",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/EmpoweredOxide-2-1?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pristine-white-with-black.webp",
+   "name": "Pristine White",
+   "roof": "Black",
+   "swatch": "#e8eae2",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PrestineWhite-2-4?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "supernova-copper-with-black.webp",
+   "name": "Supernova Copper",
+   "roof": "Black",
+   "swatch": "#ca7f6a",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/SupernovaCopper-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "bengal-rouge-with-black.webp",
+   "name": "Bengal Rouge",
+   "roof": "Black",
+   "swatch": "#ff0d33",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/BengalRouge-2?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#808484",
+   "image": "https://s7ap1.scene7.com/is/image/tatapassenger/PureGrey-2-2?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 2 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. Frame 0 of this 360 is almost head-on, so frame 2 (front three-quarter) is used for every colour. Grey Oxide render file is named EmpoweredOxide."
+}

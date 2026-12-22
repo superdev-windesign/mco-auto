@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Tata Motors",
+ "page": "https://tata.cars/safari/ice.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "frost-white-with-black.webp",
+   "name": "Frost White",
+   "roof": "Black",
+   "swatch": "#fefefe",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/FrostWhite-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "cosmic-gold-with-black.webp",
+   "name": "Cosmic Gold",
+   "roof": "Black",
+   "swatch": "#caac7c",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/CosmicGold-0-1?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "royal-blue-with-black.webp",
+   "name": "Royal Blue",
+   "roof": "Black",
+   "swatch": "#172f5e",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/GalacticSapphire-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "daytona-grey-with-black.webp",
+   "name": "Daytona Grey",
+   "roof": "Black",
+   "swatch": "#38393b",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/StardustAsh-0-1?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "supernova-copper-with-black.webp",
+   "name": "Supernova Copper",
+   "roof": "Black",
+   "swatch": "#ca7f6a",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/SupernovaCopper-0?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pure-grey-with-black.webp",
+   "name": "Pure Grey",
+   "roof": "Black",
+   "swatch": "#8a8b8f",
+   "image": "https://s7ap1.scene7.com/is/image/tatamotors/LunarSlate-0?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Colour picker / 360 viewer frame 0 for every colour, from Tata's Scene7 CDN at native size (scl=1, 918x648, PNG with alpha, bfc=off for a true PNG). Site labels end in 'with Dual Tone'; roof colour taken from the site's second swatch hex. Swatch = the site's body hex. The page data also holds a 360 set oberonblack (label null, no colour button on the page); not downloaded. Render files are named after older colour names: Royal Blue=GalacticSapphire, Daytona Grey=StardustAsh, Pure Grey=LunarSlate."
+}
