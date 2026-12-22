@@ -8,8 +8,8 @@ from PIL import Image
 
 TOOLS = pathlib.Path(__file__).resolve().parent
 ROOT = TOOLS.parents[2]
-ACCENT = "#d7262f"  # brand colour, same as --color-brand in src/index.css
-INK, MUTED = "#14161b", "#5c616b"
+ACCENT = "#0a7fb5"  # site accent, see src/index.css
+INK, MUTED = "#0d1b2a", "#5b6675"
 e = html.escape
 
 
