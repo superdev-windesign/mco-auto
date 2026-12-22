@@ -1,0 +1,563 @@
+[
+ {
+  "slug": "force-gurkha",
+  "brand": "force",
+  "brand_name": "Force Motors",
+  "name": "Gurkha",
+  "status": "live",
+  "launched": "2024-05",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   16.68,
+   16.68
+  ],
+  "price_source": "autocarindia Delhi ex-showroom, updated 2026-11-28 (CarDekho figure given by caller: 17.83; cars24 May 2026 revision: 16.31)",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "2596 cc 4-cyl turbo diesel",
+  "power": "140 hp",
+  "torque": "320 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 9,
+  "ncap": null,
+  "boot": 500,
+  "dims": [
+   3965,
+   1865,
+   2080,
+   2400
+  ],
+  "gc": 233,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": false,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": false,
+    "from": null
+   },
+   "auto_climate": {
+    "has": false,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": false,
+    "from": null
+   },
+   "push_start": {
+    "has": false,
+    "from": null
+   },
+   "cruise": {
+    "has": false,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": false,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": false,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "2.6 Diesel MT 4x4",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.68,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Green",
+   "Red",
+   "White",
+   "Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mahindra-thar",
+   "maruti-jimny",
+   "force-gurkha-5-door"
+  ],
+  "pros": [
+   "Proper 4x4 with locking differentials",
+   "233 mm ground clearance and 700 mm wading depth",
+   "Single fully loaded variant, simple to buy"
+  ],
+  "cons": [
+   "Manual only, no automatic or petrol",
+   "Only two airbags and no ESC",
+   "Small dealer and service network"
+  ],
+  "sources": [
+   "https://www.autocarindia.com/cars/force/gurkha-3-door/specifications",
+   "https://www.autocarindia.com/cars/force/gurkha-3-door/price-in-delhi",
+   "https://www.cars24.com/news/auto/force-gurkha-gets-pricier-in-may-2026/",
+   "https://www.autocarindia.com/cars/force/gurkha-3-door/colours"
+  ]
+ },
+ {
+  "slug": "force-gurkha-5-door",
+  "brand": "force",
+  "brand_name": "Force Motors",
+  "name": "Gurkha 5 Door",
+  "status": "live",
+  "launched": "2024-05",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   18.01,
+   18.01
+  ],
+  "price_source": "autocarindia Delhi ex-showroom, updated 2026-12-02 (CarDekho figure given by caller: 17.63; cars24 May 2026 revision: 17.63)",
+  "seats": [
+   7
+  ],
+  "mileage": null,
+  "engine": "2596 cc 4-cyl turbo diesel",
+  "power": "140 hp",
+  "torque": "320 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 9,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4390,
+   1865,
+   2095,
+   2825
+  ],
+  "gc": 233,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": false,
+    "from": null
+   },
+   "auto_climate": {
+    "has": false,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": false,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": false,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "2.6 Diesel MT 4x4",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.01,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Red",
+   "White",
+   "Black",
+   "Green"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mahindra-thar-roxx",
+   "maruti-jimny",
+   "mahindra-scorpio-n",
+   "force-gurkha"
+  ],
+  "pros": [
+   "Seven seats with real off-road 4x4 hardware",
+   "Rear AC vents, TPMS and ISOFIX added over the 3-door",
+   "Long 2825 mm wheelbase"
+  ],
+  "cons": [
+   "Manual only, no automatic",
+   "Only two airbags and no ESC",
+   "Single variant, few comfort features"
+  ],
+  "sources": [
+   "https://www.autocarindia.com/cars/force/gurkha-5-door/specifications",
+   "https://www.autocarindia.com/cars/force/gurkha-5-door/price-in-delhi",
+   "https://www.cardekho.com/force/gurkha-5-door/specs",
+   "https://www.cardekho.com/force/gurkha-5-door/colors",
+   "https://www.cars24.com/news/auto/force-gurkha-gets-pricier-in-may-2026/"
+  ]
+ },
+ {
+  "slug": "force-urbania",
+  "brand": "force",
+  "brand_name": "Force Motors",
+  "name": "Urbania",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   29.51,
+   35.03
+  ],
+  "price_source": "cardekho New Delhi ex-showroom, page seen 2026-12-22",
+  "seats": [
+   10,
+   11,
+   13,
+   14,
+   17
+  ],
+  "mileage": null,
+  "engine": "2596 cc 4-cyl turbo diesel (FM2.6CR ED)",
+  "power": "114 bhp",
+  "torque": "350 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   7010,
+   2095,
+   2550,
+   4400
+  ],
+  "gc": 200,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "3350WB 10Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 29.51,
+    "seats": 10
+   },
+   {
+    "name": "3350WB 11Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 29.51,
+    "seats": 11
+   },
+   {
+    "name": "3615WB 10Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 32.07,
+    "seats": 10
+   },
+   {
+    "name": "3615WB 13Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 32.16,
+    "seats": 13
+   },
+   {
+    "name": "3615WB 14Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 32.16,
+    "seats": 14
+   },
+   {
+    "name": "4400WB 13Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 34.94,
+    "seats": 13
+   },
+   {
+    "name": "4400WB 14Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 34.96,
+    "seats": 14
+   },
+   {
+    "name": "4400WB 17Str",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 35.03,
+    "seats": 17
+   }
+  ],
+  "colours": [
+   "White",
+   "Grey"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Seats up to 17 with individual rear AC vents",
+   "ESC and two airbags on a passenger van",
+   "Three wheelbases to choose from"
+  ],
+  "cons": [
+   "Manual only",
+   "Very large; hard to park in the city",
+   "Sold mainly for shared / fleet use"
+  ],
+  "sources": [
+   "https://www.cardekho.com/force/urbania/specs",
+   "https://www.cardekho.com/force/urbania/price-in-new-delhi",
+   "https://www.cardekho.com/force/urbania/colors"
+  ]
+ }
+]

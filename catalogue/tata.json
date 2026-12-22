@@ -1,0 +1,6266 @@
+[
+ {
+  "slug": "tata-tiago",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Tiago",
+  "status": "live",
+  "launched": "2026-05",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   4.8,
+   8.67
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1.2L 3-cyl petrol, 1199 cc (petrol and CNG)",
+  "power": "74.5 bhp (CNG figure as listed)",
+  "torque": "96.5 Nm (CNG figure as listed)",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": 242,
+  "dims": [
+   3813,
+   1684,
+   1535,
+   2400
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Creative"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Creative Plus"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Pure Plus A"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Creative Plus"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Creative"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Creative"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 4.8,
+    "seats": 5
+   },
+   {
+    "name": "Pure",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.6,
+    "seats": 5
+   },
+   {
+    "name": "Smart CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 5.9,
+    "seats": 5
+   },
+   {
+    "name": "Pure AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 6.0,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.0,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus A",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.61,
+    "seats": 5
+   },
+   {
+    "name": "Pure CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 6.61,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 6.7,
+    "seats": 5
+   },
+   {
+    "name": "Creative",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.11,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus A AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.16,
+    "seats": 5
+   },
+   {
+    "name": "Pure CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 7.16,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.16,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.41,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus A CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.62,
+    "seats": 5
+   },
+   {
+    "name": "Creative AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.66,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 7.71,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.96,
+    "seats": 5
+   },
+   {
+    "name": "Creative CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.12,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus A CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 8.17,
+    "seats": 5
+   },
+   {
+    "name": "Creative CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 8.67,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Pristine White Dual Tone",
+   "Pure Grey Dual Tone",
+   "Pangong Pulse Dual Tone",
+   "SOBO Surge Dual Tone",
+   "Varanasi Vibrance Dual Tone",
+   "Daytona Grey Dual Tone"
+  ],
+  "warranty": null,
+  "rivals": [
+   "maruti-wagon-r",
+   "maruti-swift",
+   "hyundai-grand-i10-nios"
+  ],
+  "pros": [
+   "Six airbags on every variant",
+   "Big 10.25-inch screen and 360 camera on mid trims",
+   "CNG with AMT available"
+  ],
+  "cons": [
+   "Facelift not yet crash-tested",
+   "Only one 1.2L three-cylinder engine",
+   "CNG versions lose most of the boot"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/tiago",
+   "https://www.cardekho.com/tata/tiago/price-in-new-delhi",
+   "https://www.cardekho.com/tata/tiago/specs"
+  ]
+ },
+ {
+  "slug": "tata-tiago-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Tiago EV",
+  "status": "live",
+  "launched": "2026-05",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   6.99,
+   10.19
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 285
+  },
+  "engine": "19.2 kWh / 24 kWh battery",
+  "power": "61 hp (19.2 kWh) / 75 hp (24 kWh)",
+  "torque": "110 Nm (19.2 kWh) / 114 Nm (24 kWh)",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": 240,
+  "dims": [
+   3825,
+   1684,
+   1562,
+   2400
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Creative Plus 24"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Pure Plus 19"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Pure Plus 19"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Creative Plus 24"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "Creative Plus 24"
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "Smart 19"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Creative Plus 24"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Creative Plus 24"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart 19 Medium Range",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 6.99,
+    "seats": 5,
+    "battery": 19.2,
+    "range": 226
+   },
+   {
+    "name": "Pure Plus 19 Medium Range",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 8.74,
+    "seats": 5,
+    "battery": 19.2,
+    "range": 226
+   },
+   {
+    "name": "Pure Plus 24 Long Range",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 9.74,
+    "seats": 5,
+    "battery": 24,
+    "range": 285
+   },
+   {
+    "name": "Creative Plus 24 Long Range",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 10.19,
+    "seats": 5,
+    "battery": 24,
+    "range": 285
+   }
+  ],
+  "colours": [
+   "Dehradun Dew",
+   "Pangong Pulse",
+   "Sobo Surge",
+   "Matheran Monsoon",
+   "Pure Grey",
+   "Pristine White"
+  ],
+  "warranty": "Battery: 15 years (per CarDekho); vehicle warranty not found",
+  "rivals": [
+   "mg-comet-ev",
+   "tata-punch-ev",
+   "tata-tigor-ev"
+  ],
+  "pros": [
+   "Six airbags standard on every variant",
+   "Lowest entry price in Tata's EV range, plus a battery-rental (BaaS) option",
+   "360 camera and big touchscreen on the top variant"
+  ],
+  "cons": [
+   "Short claimed range on the 19.2 kWh pack (226 km MIDC)",
+   "Small 240-litre boot",
+   "Top features only on the top Creative Plus variant"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/tiago-ev/price-in-new-delhi",
+   "https://www.cardekho.com/tata/tiago-ev/specs",
+   "https://www.rushlane.com/new-tata-tiago-ev-variants-wise-features-15-years-warranty-12547724.html",
+   "https://www.autocarindia.com/car-news/2026-tata-tiago-ev-launched-at-rs-699-lakh-439828"
+  ]
+ },
+ {
+  "slug": "tata-altroz",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Altroz",
+  "status": "live",
+  "launched": "2025-05",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol",
+   "Diesel",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT",
+   "DCT"
+  ],
+  "price": [
+   6.0,
+   10.93
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1.2L 3-cyl petrol 1199 cc; 1.5L 4-cyl diesel 1497 cc; 1.2L CNG",
+  "power": "86.8 bhp petrol; 88.8 bhp diesel; 72.5 bhp CNG",
+  "torque": "115 Nm petrol; 200 Nm diesel; 103 Nm CNG",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 210,
+  "dims": [
+   3990,
+   1755,
+   1523,
+   2501
+  ],
+  "gc": 165,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Pure S"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Creative"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Pure"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Creative"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Accomplished S"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Pure"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "Creative"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Accomplished S"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Creative"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Accomplished S"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.0,
+    "seats": 5
+   },
+   {
+    "name": "Pure",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.18,
+    "seats": 5
+   },
+   {
+    "name": "Smart CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.3,
+    "seats": 5
+   },
+   {
+    "name": "Pure S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.48,
+    "seats": 5
+   },
+   {
+    "name": "Pure AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.75,
+    "seats": 5
+   },
+   {
+    "name": "Pure S AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.05,
+    "seats": 5
+   },
+   {
+    "name": "Creative",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.13,
+    "seats": 5
+   },
+   {
+    "name": "Pure CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.23,
+    "seats": 5
+   },
+   {
+    "name": "Pure Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 8.33,
+    "seats": 5
+   },
+   {
+    "name": "Creative S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.48,
+    "seats": 5
+   },
+   {
+    "name": "Pure S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.53,
+    "seats": 5
+   },
+   {
+    "name": "Creative AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.7,
+    "seats": 5
+   },
+   {
+    "name": "Pure AMT CNG",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 8.78,
+    "seats": 5
+   },
+   {
+    "name": "Creative S AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.05,
+    "seats": 5
+   },
+   {
+    "name": "Pure S AMT CNG",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 9.08,
+    "seats": 5
+   },
+   {
+    "name": "Creative CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.18,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.33,
+    "seats": 5
+   },
+   {
+    "name": "Creative S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.53,
+    "seats": 5
+   },
+   {
+    "name": "Creative S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.63,
+    "seats": 5
+   },
+   {
+    "name": "Creative S DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 9.68,
+    "seats": 5
+   },
+   {
+    "name": "Creative AMT CNG",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 9.73,
+    "seats": 5
+   },
+   {
+    "name": "Creative S AMT CNG",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 10.08,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 10.38,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.48,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished S DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 10.53,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus S DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 10.78,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished S AMT CNG",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 10.93,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Ember Glow Dual Tone",
+   "Royal Blue Dual Tone",
+   "Pristine White Dual Tone",
+   "Pure Grey Dual Tone",
+   "Dune Glow Dual Tone"
+  ],
+  "warranty": null,
+  "rivals": [
+   "maruti-baleno",
+   "hyundai-i20",
+   "toyota-glanza"
+  ],
+  "pros": [
+   "Only hatch in its class with petrol, diesel and CNG",
+   "5-star Bharat NCAP",
+   "DCT automatic on offer"
+  ],
+  "cons": [
+   "Boot is small, smaller still with CNG",
+   "Top variants cross Rs 10 lakh"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/altroz",
+   "https://www.cardekho.com/tata/altroz/price-in-new-delhi",
+   "https://www.cardekho.com/tata/altroz/specs"
+  ]
+ },
+ {
+  "slug": "tata-aeris",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Aeris",
+  "status": "new",
+  "launched": "2026-09",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   5.3,
+   9.83
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "CNG": 28.06
+  },
+  "engine": "1.2L 3-cyl petrol, 1199 cc (petrol and CNG)",
+  "power": "86 PS petrol; 75.5 PS CNG",
+  "torque": "113 Nm petrol; 96.5 Nm CNG",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": 419,
+  "dims": [
+   3995,
+   1684,
+   1532,
+   2450
+  ],
+  "gc": 170,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Creative"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Accomplished"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Accomplished"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Creative"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": false,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Accomplished"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Creative"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Creative"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.3,
+    "seats": 5
+   },
+   {
+    "name": "Pure Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.22,
+    "seats": 5
+   },
+   {
+    "name": "Smart CNG MT",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 6.31,
+    "seats": 5
+   },
+   {
+    "name": "Pure Petrol AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 6.77,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.82,
+    "seats": 5
+   },
+   {
+    "name": "Pure CNG MT",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.23,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus Petrol AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.37,
+    "seats": 5
+   },
+   {
+    "name": "Creative Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.57,
+    "seats": 5
+   },
+   {
+    "name": "Pure CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 7.78,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus CNG MT",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.83,
+    "seats": 5
+   },
+   {
+    "name": "Creative Petrol AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.12,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.27,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 8.38,
+    "seats": 5
+   },
+   {
+    "name": "Creative CNG MT",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.58,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Petrol AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.82,
+    "seats": 5
+   },
+   {
+    "name": "Creative CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 9.13,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished CNG MT",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.28,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 9.83,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Nitro Crimson",
+   "Dandeli Drizzle",
+   "Pristine White",
+   "Pure Grey",
+   "Dune Glow",
+   "Daytona Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "maruti-dzire",
+   "hyundai-aura",
+   "honda-amaze"
+  ],
+  "pros": [
+   "Lowest starting price among compact sedans",
+   "Ventilated seats and 360 camera in a sub-4m sedan",
+   "Big 419-litre boot on petrol"
+  ],
+  "cons": [
+   "Not crash-tested yet",
+   "No diesel or turbo engine",
+   "Semi-digital driver display only"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/aeris",
+   "https://www.cardekho.com/tata/aeris/price-in-new-delhi",
+   "https://www.cardekho.com/tata/aeris/specs",
+   "https://www.autocarindia.com/car-news/tata-aeris-launched-at-rs-529-lakh-440848",
+   "https://www.businesstoday.in/auto/story/tata-motors-pv-is-bullish-on-entry-sedans-launches-aeris-at-rs-5-29-lakh-557828-2026-09-25"
+  ]
+ },
+ {
+  "slug": "tata-tigor-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Tigor EV",
+  "status": "unsure",
+  "unsure_reason": "CarDekho (Nov/Dec 2026) still lists it at Rs 12.49-13.75 lakh and Autocar India's page was updated Oct 2026, but tata.cars no longer lists it, Acko Drive marks it discontinued, and one site says the Tigor was replaced by the Aeris in Sep 2026. No dated 2026 source confirms it is still being sold.",
+  "launched": "2021-08",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   12.49,
+   13.75
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 315
+  },
+  "engine": "26 kWh battery",
+  "power": "74 bhp",
+  "torque": "170 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 7,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 4,
+   "child": null
+  },
+  "boot": 316,
+  "dims": [
+   3993,
+   1677,
+   1532,
+   null
+  ],
+  "gc": 172,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "XZ Plus"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "XZ Plus"
+   },
+   "cruise": {
+    "has": true,
+    "from": "XZ Plus"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "XZ Plus"
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": false,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": false,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "XE",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 12.49,
+    "seats": 5,
+    "battery": 26,
+    "range": 315
+   },
+   {
+    "name": "XT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": null,
+    "seats": 5,
+    "battery": 26,
+    "range": 315
+   },
+   {
+    "name": "XZ Plus",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": null,
+    "seats": 5,
+    "battery": 26,
+    "range": 315
+   },
+   {
+    "name": "XZ Plus LUX",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 13.75,
+    "seats": 5,
+    "battery": 26,
+    "range": 315
+   }
+  ],
+  "colours": [
+   "Signature Teal Blue",
+   "Magnetic Red",
+   "Daytona Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-tiago-ev",
+   "tata-punch-ev"
+  ],
+  "pros": [
+   "Only electric compact sedan in its price band",
+   "Usable 316-litre boot"
+  ],
+  "cons": [
+   "Only two airbags and an old 2021 design",
+   "Small 26 kWh battery and slow 18 kW DC charging",
+   "Halogen headlamps and steel wheels"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/tigor-ev",
+   "https://www.autocarindia.com/cars/tata/tigor-ev"
+  ]
+ },
+ {
+  "slug": "tata-punch",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Punch",
+  "status": "live",
+  "launched": "2026-01",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   5.8,
+   10.84
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1.2L 3-cyl petrol 1199 cc; 1.2L turbo-petrol; 1.2L CNG",
+  "power": "88 PS petrol; 120 PS turbo; 73.5 PS CNG",
+  "torque": "115 Nm petrol; 170 Nm turbo; 103 Nm CNG",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": null
+  },
+  "boot": 366,
+  "dims": [
+   3876,
+   1742,
+   1615,
+   null
+  ],
+  "gc": 193,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Pure Plus S"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Adventure"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Accomplished Plus S"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Adventure"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Pure"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Adventure"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Accomplished Plus S"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Accomplished Plus S"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Accomplished"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.8,
+    "seats": 5
+   },
+   {
+    "name": "Pure",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.7,
+    "seats": 5
+   },
+   {
+    "name": "Smart CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 6.9,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.22,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.57,
+    "seats": 5
+   },
+   {
+    "name": "Pure CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.74,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.8,
+    "seats": 5
+   },
+   {
+    "name": "Adventure",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.82,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus S AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.15,
+    "seats": 5
+   },
+   {
+    "name": "Adventure S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.17,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.26,
+    "seats": 5
+   },
+   {
+    "name": "Adventure AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.4,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.52,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.52,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.61,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 8.84,
+    "seats": 5
+   },
+   {
+    "name": "Adventure CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.86,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.1,
+    "seats": 5
+   },
+   {
+    "name": "Adventure S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.21,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.22,
+    "seats": 5
+   },
+   {
+    "name": "Adventure CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 9.44,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.56,
+    "seats": 5
+   },
+   {
+    "name": "Adventure S CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 9.79,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus S AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.8,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus S Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus S CNG AMT",
+    "fuel": "CNG",
+    "trans": "AMT",
+    "price": 10.84,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Coorg Clouds",
+   "Pristine White",
+   "Daytona Grey",
+   "Caramel",
+   "Bengal Rouge",
+   "Cyantafic Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-exter",
+   "nissan-magnite",
+   "renault-kiger"
+  ],
+  "pros": [
+   "New turbo-petrol option",
+   "193 mm ground clearance",
+   "Six airbags, ESC and TPMS from the base variant"
+  ],
+  "cons": [
+   "Turbo only with manual gearbox",
+   "Small boot on CNG"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/punch",
+   "https://www.cardekho.com/tata/punch/price-in-new-delhi"
+  ]
+ },
+ {
+  "slug": "tata-punch-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Punch EV",
+  "status": "live",
+  "launched": "2026-02",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   9.89,
+   13.09
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 468
+  },
+  "engine": "30 kWh / 40 kWh battery",
+  "power": "88 PS (30 kWh) / 129 PS (40 kWh)",
+  "torque": "154 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 366,
+  "dims": [
+   3880,
+   1742,
+   1622,
+   2445
+  ],
+  "gc": 195,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Empowered Plus S 40"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Empowered 40"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Smart Plus 40"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Empowered Plus S 40"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Empowered 40"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Empowered Plus S 40"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "Adventure 40"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Adventure 40"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Empowered 40"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Empowered 40"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Empowered Plus S 40"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Empowered 40"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart 30",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 9.89,
+    "seats": 5,
+    "battery": 30,
+    "range": null
+   },
+   {
+    "name": "Smart Plus 30",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 10.49,
+    "seats": 5,
+    "battery": 30,
+    "range": null
+   },
+   {
+    "name": "Smart Plus 40",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 11.29,
+    "seats": 5,
+    "battery": 40,
+    "range": 468
+   },
+   {
+    "name": "Adventure 40",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 12.04,
+    "seats": 5,
+    "battery": 40,
+    "range": 468
+   },
+   {
+    "name": "Empowered 40",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 12.79,
+    "seats": 5,
+    "battery": 40,
+    "range": 468
+   },
+   {
+    "name": "Empowered Plus S 40",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 13.09,
+    "seats": 5,
+    "battery": 40,
+    "range": 468
+   }
+  ],
+  "colours": [
+   "Supernova Copper",
+   "Bengal Rouge",
+   "Pure Grey",
+   "Pristine White",
+   "Caramel",
+   "Fearless Yellow",
+   "Empowered Oxide"
+  ],
+  "warranty": "Battery: lifetime / unlimited km for first owner (40 kWh); 8 years, extendable by 2 (30 kWh)",
+  "rivals": [
+   "tata-tiago-ev",
+   "tata-nexon-ev",
+   "mahindra-xuv-3xo-ev",
+   "mg-windsor-ev"
+  ],
+  "pros": [
+   "5-star Bharat NCAP rating with six airbags standard",
+   "Bigger batteries in the 2026 update, 468 km claimed on the 40 kWh",
+   "65 kW DC fast charging"
+  ],
+  "cons": [
+   "Sunroof, ventilated seats and LED headlamps only on the top variant",
+   "30 kWh pack limited to the two entry variants",
+   "Real-world range well below the claimed figure"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/punch-ev/price-in-new-delhi",
+   "https://www.cardekho.com/tata/punch-ev/specs",
+   "https://www.autocarindia.com/auto-features/variants-and-features-of-2026-tata-punch-ev-explained-440260",
+   "https://www.drivespark.com/four-wheelers/2026/tata-punch-ev-facelift-launched-at-rs-9-69-lakh-rs-6-49-baas-price-468km-range-082243.html"
+  ]
+ },
+ {
+  "slug": "tata-nexon",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Nexon",
+  "status": "live",
+  "launched": "2023-09",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "Diesel",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT",
+   "DCT"
+  ],
+  "price": [
+   7.45,
+   14.57
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 17.44,
+   "Diesel": 24.08,
+   "CNG": 17.44
+  },
+  "engine": "1.2L 3-cyl turbo-petrol 1199 cc; 1.5L 4-cyl diesel 1497 cc; 1.2L turbo CNG",
+  "power": "120 PS petrol; 115 PS diesel; 100 PS CNG",
+  "torque": "170 Nm petrol; 260 Nm diesel; 170 Nm CNG",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 382,
+  "dims": [
+   3995,
+   1804,
+   1620,
+   null
+  ],
+  "gc": 208,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Smart Plus S"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Pure Plus PS"
+   },
+   "adas": {
+    "has": true,
+    "from": "Fearless Plus A PS"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Creative"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Creative Plus PS"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Creative"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Pure Plus"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure Plus PS"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Fearless Plus PS"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "Creative Plus PS"
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Creative"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.45,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.27,
+    "seats": 5
+   },
+   {
+    "name": "Smart CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.4,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.57,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.97,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.12,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.32,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.32,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.42,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.62,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.62,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.77,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus PS",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.77,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus S AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 10.05,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 10.05,
+    "seats": 5
+   },
+   {
+    "name": "Creative",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.22,
+    "seats": 5
+   },
+   {
+    "name": "Creative CAMO",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.22,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.27,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 10.27,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus PS AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 10.32,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.52,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.57,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus PS CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 10.67,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S CAMO",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.77,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus PS Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.77,
+    "seats": 5
+   },
+   {
+    "name": "Creative AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 10.92,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 10.92,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.97,
+    "seats": 5
+   },
+   {
+    "name": "Creative CAMO AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 11.17,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 11.22,
+    "seats": 5
+   },
+   {
+    "name": "Creative CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 11.27,
+    "seats": 5
+   },
+   {
+    "name": "Creative Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.42,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus PS Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 11.42,
+    "seats": 5
+   },
+   {
+    "name": "Creative DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.47,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S CAMO AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 11.47,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.52,
+    "seats": 5
+   },
+   {
+    "name": "Creative CAMO CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 11.52,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 11.57,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S Dark AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 11.67,
+    "seats": 5
+   },
+   {
+    "name": "Creative CAMO Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.67,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.67,
+    "seats": 5
+   },
+   {
+    "name": "Creative CAMO DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 11.72,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS CAMO",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.77,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S CAMO CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 11.82,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.92,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S CAMO Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.92,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S Dark CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 11.97,
+    "seats": 5
+   },
+   {
+    "name": "Creative Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 12.02,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.12,
+    "seats": 5
+   },
+   {
+    "name": "Creative CAMO Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 12.27,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 12.32,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.47,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS DT CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 12.52,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S CAMO Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 12.57,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS DT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.67,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.67,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS DT DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 12.72,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS CAMO",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.72,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus S Dark Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 12.77,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Red Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.77,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS CAMO CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 12.77,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS Dark CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 12.92,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS CAMO DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 12.97,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.07,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.09,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS DT Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 13.32,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.45,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS DT CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 13.47,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS DT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.62,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Dark CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 13.67,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS CAMO CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 13.72,
+    "seats": 5
+   },
+   {
+    "name": "Creative Plus PS Dark Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 13.72,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Red Dark CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 13.77,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus A PS DT DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.82,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.82,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Red Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.92,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus A PS Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.02,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus A PS CAMO DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.07,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus A PS Red Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.12,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS DT Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 14.27,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Dark Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 14.47,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Plus PS Red Dark Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 14.57,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Pristine White",
+   "Pristine White Dual Tone",
+   "Pure Grey",
+   "Pure Grey Black Roof",
+   "Daytona Grey",
+   "Daytona Grey Dual Tone",
+   "Ocean Blue",
+   "Ocean Blue With White Roof",
+   "Grassland Beige",
+   "Grassland Beige With Black Roof",
+   "Royal Blue",
+   "Royal Blue With Black Roof",
+   "Munnar Mist Dual Tone",
+   "Coorg Clouds Dual Tone",
+   "Atlas Black (Dark Edition)",
+   "Atlas Black Red Dark Edition"
+  ],
+  "warranty": null,
+  "rivals": [
+   "maruti-brezza",
+   "hyundai-venue",
+   "kia-sonet",
+   "mahindra-xuv-3xo",
+   "skoda-kylaq"
+  ],
+  "pros": [
+   "Petrol, diesel and turbo-CNG in one model",
+   "5-star safety from Global and Bharat NCAP",
+   "Huge variant choice with MT, AMT and DCT"
+  ],
+  "cons": [
+   "Variant list is confusing",
+   "Current design dates to 2023, next generation due 2027"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/nexon",
+   "https://www.cardekho.com/tata/nexon/price-in-new-delhi"
+  ]
+ },
+ {
+  "slug": "tata-nexon-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Nexon EV",
+  "status": "live",
+  "launched": "2023-09",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   12.49,
+   17.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 489
+  },
+  "engine": "30 kWh / 45 kWh battery",
+  "power": "127 bhp (30 kWh) / 142 bhp (45 kWh)",
+  "torque": "215 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 350,
+  "dims": [
+   3995,
+   1802,
+   1625,
+   2498
+  ],
+  "gc": 190,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "Empowered Plus A 45"
+   },
+   "camera_360": {
+    "has": true,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Creative Plus MR",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 12.49,
+    "seats": 5,
+    "battery": 30,
+    "range": 275
+   },
+   {
+    "name": "Fearless MR",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 13.29,
+    "seats": 5,
+    "battery": 30,
+    "range": 275
+   },
+   {
+    "name": "Creative 45",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 14.44,
+    "seats": 5,
+    "battery": 45,
+    "range": 489
+   },
+   {
+    "name": "Fearless 45",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 15.44,
+    "seats": 5,
+    "battery": 45,
+    "range": 489
+   },
+   {
+    "name": "Empowered 45",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 16.44,
+    "seats": 5,
+    "battery": 45,
+    "range": 489
+   },
+   {
+    "name": "Empowered Plus A 45",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.79,
+    "seats": 5,
+    "battery": 45,
+    "range": 489
+   },
+   {
+    "name": "Empowered Plus A 45 Dark",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.99,
+    "seats": 5,
+    "battery": 45,
+    "range": 489
+   },
+   {
+    "name": "Empowered Plus A 45 Red Dark",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.99,
+    "seats": 5,
+    "battery": 45,
+    "range": 489
+   }
+  ],
+  "colours": [
+   "Pristine White",
+   "Pure Grey",
+   "Ocean Blue"
+  ],
+  "warranty": "Battery: lifetime (per CarDekho); vehicle warranty not found",
+  "rivals": [
+   "mahindra-xuv-3xo-ev",
+   "mahindra-xuv400",
+   "mg-windsor-ev",
+   "tata-punch-ev",
+   "tata-curvv-ev"
+  ],
+  "pros": [
+   "5-star Bharat NCAP for adults and children",
+   "489 km claimed range on the 45 kWh pack",
+   "Level 2 ADAS, 360 camera and JBL audio on the top trim"
+  ],
+  "cons": [
+   "ADAS only on the most expensive Empowered Plus A trim",
+   "Medium-range 30 kWh versions have much less range",
+   "350-litre boot is average for the price"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/nexon-ev/price-in-new-delhi",
+   "https://www.cardekho.com/tata/nexon-ev/specs",
+   "https://www.carwale.com/tata-cars/nexon-ev/"
+  ]
+ },
+ {
+  "slug": "tata-curvv",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Curvv",
+  "status": "live",
+  "launched": "2024-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "DCT"
+  ],
+  "price": [
+   10.0,
+   19.1
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1.2L turbo-petrol 1199 cc; 1.2L T-GDi Hyperion petrol; 1.5L diesel 1497 cc",
+  "power": "118-120 PS turbo-petrol; 123-125 PS T-GDi; 116 bhp diesel",
+  "torque": "260 Nm diesel (others not listed)",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 500,
+  "dims": [
+   4308,
+   1810,
+   1630,
+   2560
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Accomplished X"
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.0,
+    "seats": 5
+   },
+   {
+    "name": "Pure X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.1,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.9,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Plus Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.1,
+    "seats": 5
+   },
+   {
+    "name": "Pure X DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 12.4,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.4,
+    "seats": 5
+   },
+   {
+    "name": "Creative X Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.01,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Plus DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.2,
+    "seats": 5
+   },
+   {
+    "name": "Creative X Plus Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.26,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Plus Dark DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 13.4,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.2,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Plus Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.4,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.1,
+    "seats": 5
+   },
+   {
+    "name": "Creative X Plus DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.31,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.35,
+    "seats": 5
+   },
+   {
+    "name": "Creative X Plus Dark DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.56,
+    "seats": 5
+   },
+   {
+    "name": "Creative X Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.31,
+    "seats": 5
+   },
+   {
+    "name": "Creative X Plus Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.56,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.4,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Dark DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.65,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.4,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.65,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Plus T-GDi DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.6,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Plus T-GDi Dark DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.85,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Plus Diesel DCT",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 18.85,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished X Plus Dark Diesel DCT",
+    "fuel": "Diesel",
+    "trans": "DCT",
+    "price": 19.1,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Glossy Carbon Black",
+   "Opera Blue Dual Tone",
+   "Pristine White Dual Tone",
+   "Pure Grey Dual Tone",
+   "Nitro Crimson Dual Tone"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-creta",
+   "kia-seltos",
+   "citroen-basalt",
+   "maruti-grand-vitara"
+  ],
+  "pros": [
+   "Coupe-SUV styling at a mid-size price",
+   "500-litre boot",
+   "Level 2 ADAS and 5-star Bharat NCAP"
+  ],
+  "cons": [
+   "No CNG option",
+   "Top variants get pricey",
+   "Cabin looks a lot like the Nexon"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/curvv",
+   "https://www.cardekho.com/tata/curvv/price-in-new-delhi",
+   "https://www.cardekho.com/tata/curvv/specs",
+   "https://www.autocarindia.com/car-news/tata-curvv-series-x-launched-at-rs-99-lakh-440646"
+  ]
+ },
+ {
+  "slug": "tata-curvv-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Curvv EV",
+  "status": "live",
+  "launched": "2024-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   17.29,
+   19.79
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 502
+  },
+  "engine": "55 kWh battery",
+  "power": "167 hp",
+  "torque": "215 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 500,
+  "dims": [
+   4310,
+   1810,
+   1637,
+   2560
+  ],
+  "gc": 186,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "Empowered X 55"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Empowered X 55"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Empowered X 55"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Empowered X 55"
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Accomplished X 55",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.29,
+    "seats": 5,
+    "battery": 55,
+    "range": 502
+   },
+   {
+    "name": "Empowered X 55",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.49,
+    "seats": 5,
+    "battery": 55,
+    "range": 502
+   },
+   {
+    "name": "Empowered X 55 Dark",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.79,
+    "seats": 5,
+    "battery": 55,
+    "range": 502
+   }
+  ],
+  "colours": [
+   "Nitro Crimson"
+  ],
+  "warranty": "HV battery: lifetime (15 years for first owner from registration)",
+  "rivals": [
+   "hyundai-creta-electric",
+   "maruti-e-vitara",
+   "mahindra-be-6",
+   "mg-windsor-ev",
+   "tata-nexon-ev"
+  ],
+  "pros": [
+   "502 km claimed range from the 55 kWh pack",
+   "Panoramic sunroof and 360 camera on every variant",
+   "Large 500-litre boot"
+  ],
+  "cons": [
+   "Only three variants left after the 45 kWh pack was dropped",
+   "ADAS, powered seat and JBL audio only on Empowered X"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/curvv-ev/price-in-new-delhi",
+   "https://www.cardekho.com/tata/curvv-ev/specs",
+   "https://tata.cars/article/press-release/curvv-ev-series-x-launch.html"
+  ]
+ },
+ {
+  "slug": "tata-harrier",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Harrier",
+  "status": "live",
+  "launched": "2023-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   13.0,
+   26.13
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "2.0L 4-cyl turbo-diesel 1956 cc; 1.5L 4-cyl Hyperion T-GDi petrol 1498 cc",
+  "power": "170 PS (both engines)",
+  "torque": "350 Nm diesel; 280 Nm petrol",
+  "airbags_std": 6,
+  "airbags_max": 7,
+  "touchscreen_inch": 14.5,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 445,
+  "dims": [
+   4605,
+   1922,
+   1718,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "adas": {
+    "has": true,
+    "from": "Adventure X Plus"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Fearless X"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Fearless X"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Smart"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Smart"
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Smart"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Fearless X"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "Fearless X"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Smart"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Smart"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Petrol Smart",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.0,
+    "seats": 5
+   },
+   {
+    "name": "Smart Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.0,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Pure X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.52,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Pure X DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.17,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.37,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.72,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.92,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Pure X AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.02,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X Plus DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 18.22,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.58,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Pure X DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.47,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.23,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.97,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.58,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.32,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.42,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.98,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Adventure X Plus DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.82,
+    "seats": 5
+   },
+   {
+    "name": "Pure X AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.08,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.13,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X Plus Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.48,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 20.37,
+    "seats": 5
+   },
+   {
+    "name": "Pure X Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.63,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.08,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 21.07,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X Plus AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.53,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.63,
+    "seats": 5
+   },
+   {
+    "name": "Adventure X Plus Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 21.03,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 22.12,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 21.53,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 22.47,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 22.67,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 22.08,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X Plus DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.02,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.07,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.4,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra Stealth",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.56,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra Red DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.62,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 23.92,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 23.08,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 23.53,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless X Plus DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.47,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.52,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 23.63,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.85,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X Plus Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.08,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra Stealth AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.0,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.13,
+    "seats": 5
+   },
+   {
+    "name": "Petrol Fearless Ultra Red DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.07,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra DARK Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.5,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra Stealth Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.66,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra Red DARK Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.68,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X Plus AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.98,
+    "seats": 5
+   },
+   {
+    "name": "Fearless X Plus Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.53,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.58,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.95,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra Stealth AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.11,
+    "seats": 5
+   },
+   {
+    "name": "Fearless Ultra Red Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.13,
+    "seats": 5
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mahindra-xuv700",
+   "jeep-compass",
+   "mg-hector"
+  ],
+  "pros": [
+   "Now offered with a petrol engine as well as diesel",
+   "5-star Bharat NCAP",
+   "Big 14.5-inch screen and Level 2 ADAS"
+  ],
+  "cons": [
+   "No AWD on the ICE model",
+   "58 variants make choosing hard"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/harrier",
+   "https://www.cardekho.com/tata/harrier/price-in-new-delhi",
+   "https://cars.tatamotors.com/article/press-release/tmpv-launches-harrier-and-safari-in-petrol-powertrains.html"
+  ]
+ },
+ {
+  "slug": "tata-harrier-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Harrier EV",
+  "status": "live",
+  "launched": "2025-06",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   21.89,
+   30.64
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 627
+  },
+  "engine": "65 kWh / 75 kWh battery",
+  "power": "235 bhp (RWD) / 313 bhp (QWD dual motor)",
+  "torque": "315 Nm (RWD) / 504 Nm (QWD)",
+  "airbags_std": 6,
+  "airbags_max": 7,
+  "touchscreen_inch": 14.5,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": null
+  },
+  "boot": 502,
+  "dims": [
+   4607,
+   1922,
+   1740,
+   2741
+  ],
+  "gc": 205,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Fearless Plus 65"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Fearless Plus QWD 75"
+   }
+  },
+  "variants": [
+   {
+    "name": "Adventure 65",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.89,
+    "seats": 5,
+    "battery": 65,
+    "range": 538
+   },
+   {
+    "name": "Adventure 65 ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.39,
+    "seats": 5,
+    "battery": 65,
+    "range": 538
+   },
+   {
+    "name": "Adventure S 65",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.39,
+    "seats": 5,
+    "battery": 65,
+    "range": 538
+   },
+   {
+    "name": "Adventure S 65 ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.89,
+    "seats": 5,
+    "battery": 65,
+    "range": 538
+   },
+   {
+    "name": "Fearless Plus 65",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.39,
+    "seats": 5,
+    "battery": 65,
+    "range": 538
+   },
+   {
+    "name": "Fearless Plus 65 ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.89,
+    "seats": 5,
+    "battery": 65,
+    "range": 538
+   },
+   {
+    "name": "Fearless Plus 75",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.39,
+    "seats": 5,
+    "battery": 75,
+    "range": 627
+   },
+   {
+    "name": "Fearless Plus 75 ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.89,
+    "seats": 5,
+    "battery": 75,
+    "range": 627
+   },
+   {
+    "name": "Fearless Plus QWD 75",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.89,
+    "seats": 5,
+    "battery": 75,
+    "range": 622
+   },
+   {
+    "name": "Fearless Plus QWD 75 ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 27.39,
+    "seats": 5,
+    "battery": 75,
+    "range": 622
+   },
+   {
+    "name": "Empowered 75",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 27.89,
+    "seats": 5,
+    "battery": 75,
+    "range": 627
+   },
+   {
+    "name": "Empowered 75 ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 28.39,
+    "seats": 5,
+    "battery": 75,
+    "range": 627
+   },
+   {
+    "name": "Empowered 75 Stealth",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 28.64,
+    "seats": 5,
+    "battery": 75,
+    "range": 627
+   },
+   {
+    "name": "Empowered 75 Stealth ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 29.14,
+    "seats": 5,
+    "battery": 75,
+    "range": 627
+   },
+   {
+    "name": "Empowered QWD 75",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 29.39,
+    "seats": 5,
+    "battery": 75,
+    "range": 622
+   },
+   {
+    "name": "Empowered QWD 75 ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 29.89,
+    "seats": 5,
+    "battery": 75,
+    "range": 622
+   },
+   {
+    "name": "Empowered QWD 75 Stealth",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 30.14,
+    "seats": 5,
+    "battery": 75,
+    "range": 622
+   },
+   {
+    "name": "Empowered QWD 75 Stealth ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 30.64,
+    "seats": 5,
+    "battery": 75,
+    "range": 622
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mahindra-xev-9e",
+   "mahindra-be-6",
+   "mahindra-xev-9s",
+   "byd-atto-3",
+   "tata-sierra-ev"
+  ],
+  "pros": [
+   "Up to 627 km claimed range (75 kWh RWD)",
+   "Dual-motor QWD option with 504 Nm",
+   "14.5-inch screen, ADAS and panoramic sunroof"
+  ],
+  "cons": [
+   "Top variants cross Rs 30 lakh",
+   "Only five seats; the 7-seat Safari EV is still to come",
+   "Many variants once ACFC options are counted"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/harrier-ev/price-in-new-delhi",
+   "https://www.cardekho.com/tata/harrier-ev/specs",
+   "https://www.autocarindia.com/auto-features/tata-harrier-ev-price-variants-features-explained-435849",
+   "https://www.autocarindia.com/car-news/tata-harrier-ev-65-range-revealed-435841"
+  ]
+ },
+ {
+  "slug": "tata-safari",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Safari",
+  "status": "live",
+  "launched": "2023-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   13.4,
+   26.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": null,
+  "engine": "2.0L 4-cyl turbo-diesel 1956 cc; 1.5L 4-cyl Hyperion T-GDi petrol 1498 cc",
+  "power": "170 PS (both engines)",
+  "torque": "350 Nm diesel; 280 Nm petrol",
+  "airbags_std": 6,
+  "airbags_max": 7,
+  "touchscreen_inch": 14.5,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": null,
+  "dims": [
+   4668,
+   1922,
+   1795,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "adas": {
+    "has": true,
+    "from": "Adventure X Plus"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Accomplished X"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Adventure X Plus"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Accomplished X"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Smart"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Smart"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure X"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Smart"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Accomplished X Plus"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Accomplished X"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "Accomplished X"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Smart"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Smart"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Petrol Smart",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.4,
+    "seats": 7
+   },
+   {
+    "name": "Smart Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.85,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Pure X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.97,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Pure X DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.47,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Adventure X Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 18.27,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Pure X AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.47,
+    "seats": 7
+   },
+   {
+    "name": "Pure X Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.03,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Adventure X Plus DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 18.82,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Pure X DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.97,
+    "seats": 7
+   },
+   {
+    "name": "Pure X Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.68,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Adventure X Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.92,
+    "seats": 7
+   },
+   {
+    "name": "Adventure X Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.48,
+    "seats": 7
+   },
+   {
+    "name": "Pure X AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.53,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Adventure X Plus DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 20.42,
+    "seats": 7
+   },
+   {
+    "name": "Adventure X Plus Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.03,
+    "seats": 7
+   },
+   {
+    "name": "Pure X Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.08,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 21.42,
+    "seats": 7
+   },
+   {
+    "name": "Adventure X Plus AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 21.13,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 21.87,
+    "seats": 7
+   },
+   {
+    "name": "Adventure X Plus Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 21.68,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 23.02,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.17,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X Plus 6S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.27,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished X Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 22.43,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 23.52,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X Plus DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.52,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X Plus 6S DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.62,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.77,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 22.98,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished Ultra 6S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 23.87,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 24.02,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished Ultra 6S DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 24.12,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra Red DARK",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 24.12,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished Ultra Red DARK 6S",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 24.23,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra Stealth",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 24.38,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X Plus AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.62,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X Plus 6S AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.72,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished X Plus DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.97,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.08,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished X Plus 6S DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.07,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished X Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.23,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished Ultra AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.22,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X Plus 6S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.33,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra 6S AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.32,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.45,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X Plus Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.58,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished Ultra 6S DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.55,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished X Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.63,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished Ultra Red DARK AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.57,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X Plus 6S Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.68,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra Red DARK 6S AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.68,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.83,
+    "seats": 7
+   },
+   {
+    "name": "Petrol Accomplished Ultra Stealth AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.83,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished Ultra 6S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.93,
+    "seats": 6
+   },
+   {
+    "name": "Petrol Accomplished Ultra 6S Stealth AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 25.89,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra DARK Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.08,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished Ultra DARK 6S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.18,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra Red DARK Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.18,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished Ultra Red Dark 6S Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.28,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra Stealth Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.44,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X Plus AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.68,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X Plus 6S AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.78,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished X Plus Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.03,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished X Plus 6S Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.13,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.28,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished Ultra 6S AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.38,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra DARK AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.53,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished Ultra 6S DARK AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.63,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra Red Dark AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.63,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished Ultra Red Dark 6S AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.73,
+    "seats": 6
+   },
+   {
+    "name": "Accomplished Ultra Stealth AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.89,
+    "seats": 7
+   },
+   {
+    "name": "Accomplished Ultra 6S Stealth AT Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.99,
+    "seats": 6
+   }
+  ],
+  "colours": [
+   "Carbon Black",
+   "Frost White",
+   "Frost White With Black Roof",
+   "Pure Grey",
+   "Pure Grey Black Roof",
+   "Daytona Grey",
+   "Daytona Grey Dual Tone",
+   "Royal Blue",
+   "Royal Blue With Black Roof",
+   "Cosmic Gold",
+   "Cosmic Gold Black Roof",
+   "Supernova Copper",
+   "Supernova Copper Dual Tone",
+   "Oberon Black",
+   "Matte Stealth Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mahindra-xuv700",
+   "hyundai-alcazar",
+   "mahindra-scorpio-n"
+  ],
+  "pros": [
+   "6 or 7 seats with ventilated captain chairs on top trims",
+   "Petrol and diesel choice",
+   "5-star Bharat NCAP"
+  ],
+  "cons": [
+   "No 4x4 option",
+   "Little boot with all three rows up"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/safari",
+   "https://www.cardekho.com/tata/safari/price-in-new-delhi",
+   "https://cars.tatamotors.com/article/press-release/tmpv-launches-harrier-and-safari-in-petrol-powertrains.html"
+  ]
+ },
+ {
+  "slug": "tata-sierra",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Sierra",
+  "status": "live",
+  "launched": "2025-11",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   11.59,
+   21.69
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1.5L petrol 1498 cc; 1.5L Hyperion T-GDi turbo-petrol 1498 cc; 1.5L diesel 1497 cc",
+  "power": "105 bhp petrol; 158 bhp turbo-petrol; 116 bhp diesel",
+  "torque": "145 Nm petrol; 255 Nm turbo-petrol; 260 Nm (MT) / 280 Nm (AT) diesel",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 622,
+  "dims": [
+   4340,
+   1841,
+   1715,
+   2730
+  ],
+  "gc": 205,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Pure L (O)"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Pure L (O)"
+   },
+   "adas": {
+    "has": true,
+    "from": "Accomplished"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Adventure Plus"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Pure"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Pure Plus L"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Pure"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Adventure Plus L"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Smart Plus"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Smart Plus"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "Pure"
+   },
+   "hud": {
+    "has": true,
+    "from": "Accomplished"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Adventure Plus"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Accomplished Plus"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Accomplished"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "Pure"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Smart Plus"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Pure L"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Smart Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.59,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus L",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.09,
+    "seats": 5
+   },
+   {
+    "name": "Pure",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.24,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.09,
+    "seats": 5
+   },
+   {
+    "name": "Pure L",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.89,
+    "seats": 5
+   },
+   {
+    "name": "Smart Plus L Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.59,
+    "seats": 5
+   },
+   {
+    "name": "Pure L Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.09,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.39,
+    "seats": 5
+   },
+   {
+    "name": "Pure DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.59,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O) Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.69,
+    "seats": 5
+   },
+   {
+    "name": "Pure L DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.09,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.09,
+    "seats": 5
+   },
+   {
+    "name": "Pure Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.69,
+    "seats": 5
+   },
+   {
+    "name": "Pure L Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.29,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.39,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O) DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.69,
+    "seats": 5
+   },
+   {
+    "name": "Pure L Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.34,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O) Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.99,
+    "seats": 5
+   },
+   {
+    "name": "Pure L Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.54,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.24,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.84,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 16.39,
+    "seats": 5
+   },
+   {
+    "name": "Pure Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 16.09,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O) Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.14,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 16.69,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.54,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.09,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.84,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.39,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 17.54,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O) Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.09,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.44,
+    "seats": 5
+   },
+   {
+    "name": "Pure L (O) Dark Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.44,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 18.09,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.24,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.84,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Dark",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 18.39,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.39,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Dark DCA",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.69,
+    "seats": 5
+   },
+   {
+    "name": "Pure Plus L Dark Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.14,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.29,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Turbo",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.09,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.59,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.74,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Dark Turbo",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.39,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.09,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.39,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Turbo",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 20.09,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.59,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Dark Turbo",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 20.39,
+    "seats": 5
+   },
+   {
+    "name": "Adventure Plus L Dark Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.89,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Dark Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.39,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.39,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 21.09,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus Dark Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.69,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus Dark Turbo",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 21.39,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.39,
+    "seats": 5
+   },
+   {
+    "name": "Accomplished Plus Dark Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.69,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Coorg Clouds Dual Tone",
+   "Bengal Rouge Dual Tone",
+   "Pristine White Dual Tone",
+   "Andaman Adventure Dual Tone",
+   "Pure Grey Dual Tone",
+   "Munnar Mist Dual Tone",
+   "Friesian Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-creta",
+   "kia-seltos",
+   "honda-elevate",
+   "skoda-kushaq",
+   "maruti-grand-vitara"
+  ],
+  "pros": [
+   "Triple-screen dashboard and AR head-up display",
+   "Huge 622-litre boot",
+   "Three engines including a turbo-petrol"
+  ],
+  "cons": [
+   "No AWD yet",
+   "Turbo-petrol only on upper trims"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/sierra",
+   "https://www.cardekho.com/tata/sierra/price-in-new-delhi"
+  ]
+ },
+ {
+  "slug": "tata-sierra-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Sierra EV",
+  "status": "live",
+  "launched": "2026-06",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   18.89,
+   26.58
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 665
+  },
+  "engine": "63 kWh / 75 kWh battery",
+  "power": "238 PS (63 kWh RWD) / 209 PS (75 kWh RWD) / 209 PS rear + 140 PS front (75 kWh AWD)",
+  "torque": "315 Nm (RWD) / 504 Nm (AWD)",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": 622,
+  "dims": [
+   4340,
+   1841,
+   1715,
+   2730
+  ],
+  "gc": 205,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Pure S"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Pure S"
+   },
+   "adas": {
+    "has": true,
+    "from": "Empowered A"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Adventure"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Empowered"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Empowered"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Pure S"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Adventure"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Pure S"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "Empowered A"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Pure S"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Adventure"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Pure S"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Empowered A 75 AWD"
+   }
+  },
+  "variants": [
+   {
+    "name": "Pure 63 RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 18.89,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Pure 63 RWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.38,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Pure S 63 RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.09,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Pure S 63 RWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.58,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Adventure 63 RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.09,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Adventure 63 RWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.58,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Adventure 75 RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.29,
+    "seats": 5,
+    "battery": 75,
+    "range": 665
+   },
+   {
+    "name": "Adventure 75 RWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.78,
+    "seats": 5,
+    "battery": 75,
+    "range": 665
+   },
+   {
+    "name": "Empowered 63 RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.89,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Empowered 63 RWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.38,
+    "seats": 5,
+    "battery": 63,
+    "range": null
+   },
+   {
+    "name": "Empowered 75 RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.89,
+    "seats": 5,
+    "battery": 75,
+    "range": 665
+   },
+   {
+    "name": "Empowered 75 RWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.38,
+    "seats": 5,
+    "battery": 75,
+    "range": 665
+   },
+   {
+    "name": "Empowered A 75 RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.89,
+    "seats": 5,
+    "battery": 75,
+    "range": 665
+   },
+   {
+    "name": "Empowered A 75 RWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.38,
+    "seats": 5,
+    "battery": 75,
+    "range": 665
+   },
+   {
+    "name": "Empowered A 75 AWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.09,
+    "seats": 5,
+    "battery": 75,
+    "range": 624
+   },
+   {
+    "name": "Empowered A 75 AWD ACFC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.58,
+    "seats": 5,
+    "battery": 75,
+    "range": 624
+   }
+  ],
+  "colours": [
+   "Nainital Nocturne",
+   "Rishikesh Rapids",
+   "Bengal Rouge",
+   "Andaman Adventure",
+   "Pristine White",
+   "Coorg Cloud",
+   "Pure Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-creta-electric",
+   "maruti-e-vitara",
+   "mahindra-be-6",
+   "tata-curvv-ev",
+   "tata-harrier-ev"
+  ],
+  "pros": [
+   "Up to 665 km claimed range (75 kWh RWD)",
+   "Very large 622-litre boot plus a frunk",
+   "120 kW DC fast charging"
+  ],
+  "cons": [
+   "Level 2 ADAS and HUD only on the top Empowered A",
+   "Not yet crash-tested by Bharat NCAP",
+   "Price climbs fast with ACFC and AWD options"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tata/sierra-ev/price-in-new-delhi",
+   "https://www.cardekho.com/india-car-news/tata-sierra-ev-launched-at-rs-1879-lakh-find-full-prices-variants-design-features-and-specifications-here-36229.htm",
+   "https://www.cardekho.com/india-car-news/2026-tata-sierra-ev-variantwise-features-detailed-how-well-equipped-is-each-variant-and-which-one-should-you-buy-36236.htm",
+   "https://www.autocarpro.in/news/tata-motors-launches-sierraev-at-rs-1879-lakh-offers-over-500-km-real-world-range-qwd-133300"
+  ]
+ },
+ {
+  "slug": "tata-safari-ev",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Safari EV",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027-01",
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mahindra-xev-9s",
+   "mahindra-xev-9e",
+   "tata-harrier-ev"
+  ],
+  "pros": [
+   "Tata's first three-row electric SUV"
+  ],
+  "cons": [
+   "Price, battery and range not yet announced"
+  ],
+  "sources": [
+   "https://www.autocarindia.com/car-news/upcoming-tata-launches-and-debuts-in-2027-441595",
+   "https://www.cartoq.com/car-news/tata-safari-ev-launch-january-2027/"
+  ]
+ },
+ {
+  "slug": "tata-avinya",
+  "brand": "tata",
+  "brand_name": "Tata",
+  "name": "Avinya",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027",
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "First model of Tata's new premium EV brand, on the Chery-JLR Freelander EV platform"
+  ],
+  "cons": [
+   "No official specs, price or launch date yet"
+  ],
+  "sources": [
+   "https://www.autocarpro.in/news/tata-to-launch-avinya-ev-brand-in-2027-begins-shift-to-radical-design-and-gen-3-architecture-126789",
+   "https://www.autocarindia.com/car-news/upcoming-tata-launches-and-debuts-in-2027-441595",
+   "https://www.carwale.com/news/tata-avinya-first-model-now-set-for-2027-debut/"
+  ]
+ }
+]
