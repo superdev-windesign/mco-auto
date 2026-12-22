@@ -1,5 +1,5 @@
 import type { Article, Block } from '../data/news'
-import { Faq } from './ui'
+import { Faq, TableCard } from './ui'
 
 function BlockView({ b }: { b: Block }) {
   switch (b.type) {
@@ -9,12 +9,10 @@ function BlockView({ b }: { b: Block }) {
       return <ul className="grid list-disc gap-2 pl-6">{b.items.map((t) => <li key={t}>{t}</li>)}</ul>
     case 'table':
       return (
-        <div className="overflow-x-auto rounded-tile border border-line">
-          <table className="tbl">
+        <TableCard>
             <thead><tr>{b.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
             <tbody>{b.rows.map((r) => <tr key={r.join('|')}>{r.map((c, i) => <td key={i} className={i ? '' : 'font-semibold'}>{c}</td>)}</tr>)}</tbody>
-          </table>
-        </div>
+          </TableCard>
       )
     case 'image':
       return (
@@ -26,7 +24,7 @@ function BlockView({ b }: { b: Block }) {
     case 'verdict':
       return (
         <div className="card p-5">
-          <p className="mb-1 text-sm font-bold text-brand">Our verdict</p>
+          <p className="mb-1 text-sm font-semibold text-accent-700">Our verdict</p>
           <p className="font-medium">{b.text}</p>
         </div>
       )
@@ -52,7 +50,7 @@ export default function ArticleBody({ article }: { article: Article }) {
           {article.sources.map((s, i) => (
             <span key={s.url}>
               {i > 0 && ', '}
-              <a href={s.url} target="_blank" rel="noreferrer" className="underline hover:text-ink">{s.name}</a>
+              <a href={s.url} target="_blank" rel="noreferrer" className="underline hover:text-fg">{s.name}</a>
             </span>
           ))}
         </p>

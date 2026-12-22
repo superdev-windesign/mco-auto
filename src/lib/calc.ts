@@ -149,4 +149,11 @@ export function realMileage(m: CarModel, fuel: Fuel) {
   return Math.round(claimed * 0.78 * 10) / 10
 }
 
+/** What we expect on Indian city roads: km per litre or kg, or km on a full charge for an EV. */
+export function roadFigure(m: CarModel, fuel: Fuel) {
+  if (m.owner && m.fuels[0] === fuel) return m.owner.city
+  if (!m.mileage[fuel]) return null
+  return fuel === 'Electric' ? Math.round((m.mileage.Electric! * 0.75) / 5) * 5 : realMileage(m, fuel)
+}
+
 export const defaultFuelPrice = (f: Fuel) => FUEL_PRICE[f]

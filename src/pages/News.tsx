@@ -2,10 +2,13 @@ import { useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { brandBySlug, BRANDS } from '../data/brands'
 import type { NewsCat } from '../data/news'
+import { ArrowRightIcon, Button, CheckIcon, Chip, CopyIcon, Pagination, SearchField, type ChipColor } from '@agenticuix/react'
+import { Pill, SelectBox } from '../components/form'
 import ArticleBody from '../components/ArticleBody'
 import ArticleImage from '../components/ArticleImage'
-import { Breadcrumb, CarCard, Empty } from '../components/ui'
-import { fmtDate, lakh, monthLabel } from '../lib/format'
+import CarPic from '../components/CarPic'
+import { Breadcrumb, CarCard, Empty, TableCard } from '../components/ui'
+import { fmtDate, monthLabel, priceRange } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { useDB, type PriceChange } from '../lib/store'
 import NotFound from './NotFound'
@@ -40,43 +43,43 @@ export function NewsList() {
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-3xl font-semibold sm:text-4xl">Car news</h1>
-          <p className="mt-1 text-fg-secondary">Launches, price changes, facelifts, sales and EV updates.</p>
+          <p className="mt-2 text-fg-secondary">Launches, price changes, facelifts, sales and EV updates.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <input className="input !w-60" placeholder="Search news" value={sp.get('q') || ''} onChange={(e) => set('q', e.target.value)} aria-label="Search news" />
+          <SearchField className="w-full sm:!w-64" placeholder="Search news" value={sp.get('q') || ''} onChange={(v) => set('q', v)} aria-label="Search news" />
           <Link to="/price-changes" className="btn-ghost">Price changes</Link>
         </div>
       </div>
       <div className="mt-4 flex flex-wrap gap-2">
-        <button className={`chip ${!cat ? 'chip-on' : ''}`} onClick={() => set('cat', '')}>All</button>
+        <Pill on={!cat} onClick={() => set('cat', '')}>All</Pill>
         {CATS.map((c) => (
-          <button key={c} className={`chip ${cat === c ? 'chip-on' : ''}`} onClick={() => set('cat', c)}>{c}</button>
+          <Pill key={c} on={cat === c} onClick={() => set('cat', c)}>{c}</Pill>
         ))}
       </div>
       {!shown.length && <div className="mt-6"><Empty title="No articles found">Try another category or search.</Empty></div>}
       {lead && (
-        <Link to={`/news/${lead.slug}`} className="card group mt-6 grid overflow-hidden md:grid-cols-2">
-          <div className="relative aspect-video bg-paper">
+        <Link to={`/news/${lead.slug}`} className="card-link group mt-6 grid overflow-hidden md:grid-cols-2">
+          <div className="relative aspect-video overflow-hidden">
             <ArticleImage article={lead} eager className="absolute inset-0 h-full w-full" />
           </div>
-          <div className="p-6">
-            <p className="text-sm text-fg-secondary"><span className="font-semibold text-brand">{lead.cat}</span> · {fmtDate(lead.date)} · {lead.author}</p>
-            <h2 className="mt-2 text-2xl font-semibold leading-tight group-hover:text-brand sm:text-3xl">{lead.title}</h2>
+          <div className="self-center p-6 sm:p-8">
+            <p className="text-sm text-fg-secondary"><span className="font-semibold text-accent-700">{lead.cat}</span>, {fmtDate(lead.date)}</p>
+            <h2 className="mt-2 text-2xl font-semibold leading-tight group-hover:text-accent-700 sm:text-3xl">{lead.title}</h2>
             <p className="mt-3 text-fg-secondary">{lead.summary}</p>
-            <p className="mt-4 font-semibold text-brand">Read full story →</p>
+            <p className="mt-5 flex items-center gap-1.5 font-medium text-accent-700">Read full story <ArrowRightIcon className="size-4" aria-hidden /></p>
           </div>
         </Link>
       )}
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className={`mt-4 grid gap-4 sm:grid-cols-2 ${rest.length % 4 === 0 || rest.length > 6 ? 'lg:grid-cols-4' : rest.length === 2 ? '' : 'lg:grid-cols-3'}`}>
         {rest.map((n) => {
           return (
-            <Link key={n.slug} to={`/news/${n.slug}`} className="card group overflow-hidden">
-              <div className="relative aspect-video bg-paper">
+            <Link key={n.slug} to={`/news/${n.slug}`} className="card-link group overflow-hidden">
+              <div className="relative aspect-video overflow-hidden">
                 <ArticleImage article={n} className="absolute inset-0 h-full w-full" />
               </div>
               <div className="p-4">
-                <p className="text-xs text-fg-secondary"><span className="font-semibold text-brand">{n.cat}</span> · {fmtDate(n.date)}</p>
-                <h3 className="mt-1 font-bold leading-snug group-hover:text-brand">{n.title}</h3>
+                <p className="text-[13px] text-fg-secondary"><span className="font-semibold text-accent-700">{n.cat}</span>, {fmtDate(n.date)}</p>
+                <h3 className="mt-1 font-semibold leading-snug group-hover:text-accent-700">{n.title}</h3>
                 <p className="mt-2 line-clamp-3 text-sm text-fg-secondary">{n.summary}</p>
               </div>
             </Link>
@@ -84,13 +87,9 @@ export function NewsList() {
         })}
       </div>
       {pages > 1 && (
-        <nav className="mt-8 flex flex-wrap items-center justify-center gap-2" aria-label="Pagination">
-          <button className="btn-ghost !min-h-10" disabled={page === 1} onClick={() => set('page', String(page - 1))}>← Prev</button>
-          {Array.from({ length: pages }, (_, i) => i + 1).map((p) => (
-            <button key={p} className={`chip ${p === page ? 'chip-on' : ''}`} onClick={() => set('page', String(p))} aria-current={p === page ? 'page' : undefined}>{p}</button>
-          ))}
-          <button className="btn-ghost !min-h-10" disabled={page === pages} onClick={() => set('page', String(page + 1))}>Next →</button>
-        </nav>
+        <div className="mt-8 flex justify-center">
+          <Pagination page={page} totalPages={pages} onChange={(x) => set('page', String(x))} />
+        </div>
       )}
     </div>
   )
@@ -110,15 +109,17 @@ export function NewsArticle() {
     <article className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['News', '/news'], [n.cat, `/news?cat=${encodeURIComponent(n.cat)}`]]} />
       <div className="mx-auto max-w-3xl">
-        <span className="rounded-md bg-brand px-2 py-0.5 text-xs font-bold text-white">{n.cat}</span>
+        <Chip variant="subtle" color="blue">{n.cat}</Chip>
         <h1 className="mt-3 text-3xl font-semibold leading-tight sm:text-[42px]">{n.title}</h1>
         <div className="mt-3 flex flex-wrap items-center gap-3 text-sm text-fg-secondary">
           <span>{n.author}</span>
-          <span>·</span>
           <time dateTime={n.date}>{fmtDate(n.date)}</time>
-          <button
-            className="ml-auto chip !min-h-8 text-xs"
-            onClick={async () => {
+          <Button
+            variant="secondary"
+            size="sm"
+            className="ml-auto"
+            leadingIcon={copied ? CheckIcon : CopyIcon}
+            onPress={async () => {
               try {
                 await navigator.clipboard.writeText(window.location.href)
                 setCopied(true)
@@ -129,10 +130,10 @@ export function NewsArticle() {
             }}
           >
             {copied ? 'Copied' : 'Copy link'}
-          </button>
+          </Button>
         </div>
         <ArticleImage article={n} eager showCredit className="mt-6 aspect-[16/9] w-full" rounded />
-        <p className="mt-6 text-lg font-semibold leading-relaxed text-ink-2">{n.summary}</p>
+        <p className="mt-6 text-lg font-semibold leading-relaxed text-fg">{n.summary}</p>
         <ArticleBody article={n} />
       </div>
       {related.length > 0 && (
@@ -147,9 +148,9 @@ export function NewsArticle() {
         <h2 className="h-sec mb-5">More news</h2>
         <div className="grid gap-3 sm:grid-cols-2">
           {more.map((m) => (
-            <Link key={m.slug} to={`/news/${m.slug}`} className="card p-4 hover:border-ink">
-              <p className="text-xs text-fg-secondary">{fmtDate(m.date)} · {m.cat}</p>
-              <p className="mt-1 font-bold">{m.title}</p>
+            <Link key={m.slug} to={`/news/${m.slug}`} className="card-link p-4">
+              <p className="text-xs text-fg-secondary">{m.cat}, {fmtDate(m.date)}</p>
+              <p className="mt-1 font-semibold">{m.title}</p>
             </Link>
           ))}
         </div>
@@ -158,13 +159,12 @@ export function NewsArticle() {
   )
 }
 
-const KIND_STYLE: Record<PriceChange['kind'], string> = {
-  PRICE: 'bg-ink text-white',
-  LAUNCH: 'bg-brand text-white',
-  FACELIFT: 'bg-good text-white',
-  DISCONTINUED: 'bg-line text-ink-2',
+const KIND: Record<PriceChange['kind'], [string, ChipColor]> = {
+  PRICE: ['Price', 'blue'],
+  LAUNCH: ['Launch', 'lime'],
+  FACELIFT: ['Facelift', 'purple'],
+  DISCONTINUED: ['Discontinued', 'gray'],
 }
-
 export function PriceChanges() {
   useTitle('Car price changes')
   const log = useDB((d) => d.priceLog)
@@ -180,43 +180,70 @@ export function PriceChanges() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['News', '/news'], ['Price changes']]} />
       <h1 className="text-3xl font-semibold sm:text-4xl">Price changes</h1>
-      <p className="mt-1 text-fg-secondary">Every launch, price hike, price cut and discontinuation we track, newest first. Shortlist a car to get an alert when its price drops.</p>
+      <p className="mt-2 text-fg-secondary">Every launch, price hike, price cut and discontinuation we track, newest first. Shortlist a car to get an alert when its price drops.</p>
       <div className="mt-4 flex flex-wrap items-center gap-2">
         {(['', 'PRICE', 'LAUNCH', 'FACELIFT', 'DISCONTINUED'] as const).map((k) => (
-          <button key={k} className={`chip ${kind === k ? 'chip-on' : ''}`} onClick={() => setKind(k)}>{k ? k[0] + k.slice(1).toLowerCase() : 'All'}</button>
+          <Pill key={k} on={kind === k} onClick={() => setKind(k)}>{k ? k[0] + k.slice(1).toLowerCase() : 'All'}</Pill>
         ))}
-        <select className="input !min-h-9 !w-auto text-sm" value={brand} onChange={(e) => setBrand(e.target.value)} aria-label="Filter by brand">
+        <SelectBox size="sm" className="!w-48" value={brand} onChange={(e) => setBrand(e.target.value)} aria-label="Filter by brand">
           <option value="">All brands</option>
           {BRANDS.map((b) => <option key={b.slug} value={b.slug}>{b.name}</option>)}
-        </select>
+        </SelectBox>
       </div>
       {!list.length && <div className="mt-6"><Empty title="No price changes match" /></div>}
       {Object.entries(byMonth).map(([m, items]) => (
         <section key={m} className="mt-8">
           <h2 className="mb-3 text-xl font-semibold">{monthLabel(m)}</h2>
-          <ul className="grid gap-2">
-            {items.map((p) => {
-              const c = cars.find((x) => x.slug === p.car)
-              const down = p.kind === 'PRICE' && p.to[0] + p.to[1] < p.from[0] + p.from[1]
-              return (
-                <li key={p.id} className="card flex flex-wrap items-center gap-3 p-3">
-                  <span className={`rounded-md px-2 py-0.5 text-[11px] font-bold ${KIND_STYLE[p.kind]}`}>{p.kind}</span>
-                  <span className="text-sm text-fg-secondary">{fmtDate(p.date)}</span>
-                  {c ? <Link to={`/car/${c.slug}`} className="font-semibold hover:text-brand">{brandBySlug(c.brand)?.name} {c.name}</Link> : <span className="font-semibold">{p.car}</span>}
-                  <span className="text-sm">
-                    {p.kind === 'LAUNCH' && <>launched at {lakh(p.to[0])} – {lakh(p.to[1]).replace('₹', '')}</>}
-                    {p.kind === 'DISCONTINUED' && <>removed from the line-up</>}
-                    {(p.kind === 'PRICE' || p.kind === 'FACELIFT') && (
-                      <>
-                        {lakh(p.from[0])}–{lakh(p.from[1]).replace('₹', '')} → <b className={down ? 'text-good' : 'text-brand'}>{lakh(p.to[0])}–{lakh(p.to[1]).replace('₹', '')}</b>
-                        <span className={`ml-2 text-xs font-bold ${down ? 'text-good' : 'text-brand'}`}>{down ? '▼ cheaper' : '▲ costlier'}</span>
-                      </>
-                    )}
-                  </span>
-                </li>
-              )
-            })}
-          </ul>
+          <TableCard>
+            <thead>
+              <tr>
+                <th>Car</th>
+                <th className="max-sm:hidden">Date</th>
+                <th className="max-sm:hidden">Change</th>
+                <th className="num max-md:hidden">Old price</th>
+                <th className="num">New price</th>
+              </tr>
+            </thead>
+            <tbody>
+              {items.map((p) => {
+                const c = cars.find((x) => x.slug === p.car)
+                const moved = p.kind === 'PRICE' || p.kind === 'FACELIFT'
+                const down = moved && p.to[0] + p.to[1] < p.from[0] + p.from[1]
+                const chips = (
+                  <>
+                    <Chip variant="compact" color={KIND[p.kind][1]}>{KIND[p.kind][0]}</Chip>
+                    {moved && <Chip variant="compact" color={down ? 'lime' : 'rose'}>{down ? 'Cheaper' : 'Costlier'}</Chip>}
+                  </>
+                )
+                return (
+                  <tr key={p.id}>
+                    <td className="font-semibold">
+                      {c ? (
+                        <Link to={`/car/${c.slug}`} className="flex items-center gap-3 transition-colors duration-200 hover:text-accent-700">
+                          <CarPic car={c} className="h-12 w-[76px] shrink-0 max-sm:h-10 max-sm:w-16" sizes="80px" />
+                          <span>
+                            {brandBySlug(c.brand)?.name} {c.name}
+                            <span className="mt-0.5 block text-xs font-normal text-fg-secondary sm:hidden">{fmtDate(p.date)}</span>
+                          </span>
+                        </Link>
+                      ) : (
+                        p.car
+                      )}
+                    </td>
+                    <td className="whitespace-nowrap max-sm:hidden">{fmtDate(p.date)}</td>
+                    <td className="max-sm:hidden">
+                      <span className="flex flex-wrap items-center gap-1.5">{chips}</span>
+                    </td>
+                    <td className="num max-md:hidden">{moved ? priceRange(p.from) : '—'}</td>
+                    <td className="num font-semibold max-sm:whitespace-normal">
+                      {p.kind === 'DISCONTINUED' ? <span className="max-sm:hidden">—</span> : priceRange(p.to)}
+                      <span className="mt-1 flex flex-wrap justify-end gap-1 sm:hidden">{chips}</span>
+                    </td>
+                  </tr>
+                )
+              })}
+            </tbody>
+          </TableCard>
         </section>
       ))}
     </div>

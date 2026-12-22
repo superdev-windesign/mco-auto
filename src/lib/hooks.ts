@@ -31,6 +31,6 @@ export function findVariant(cars: CarModel[], id: string): { car: CarModel; vari
 
 export function useTitle(t: string) {
   useMemo(() => {
-    document.title = t ? `${t} | MCO Auto` : 'MCO Auto'
+    document.title = t ? `${t} | Motor Cosmo` : 'Motor Cosmo: find the right car'
   }, [t])
 }

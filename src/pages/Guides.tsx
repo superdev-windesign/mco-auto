@@ -2,75 +2,62 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { brandBySlug } from '../data/brands'
 import { ARTICLE_GUIDES, BEST_LISTS, PDI, sortList } from '../data/guides'
-import { BODY_LABEL, FUEL_UNIT } from '../data/cars'
+import { BODY_LABEL } from '../data/cars'
+import { ArrowRightIcon, BatteryChargingIcon, BookOpenIcon, Button, CheckIcon, ChecklistIcon, Chip, CopyIcon, GaugeUpIcon, LeafIcon, MapPinIcon, ProgressBar, RupeeCircleIcon } from '@agenticuix/react'
+import BestListGrid from '../components/BestListGrid'
 import CarPic from '../components/CarPic'
+import { Tick } from '../components/form'
+import IconTile, { type Hue, type IconType } from '../components/IconTile'
 import { Breadcrumb, Empty } from '../components/ui'
 import { fmtDate, priceRange } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
 import NotFound from './NotFound'
 
+const GUIDE_LOOK: Record<string, [IconType, Hue]> = {
+  'car-pdi-checklist': [ChecklistIcon, 'lime'],
+  'how-on-road-price-is-calculated': [MapPinIcon, 'orange'],
+  'car-loan-tips': [RupeeCircleIcon, 'yellow'],
+  'cng-vs-petrol-which-is-cheaper': [LeafIcon, 'lime'],
+  'ev-vs-petrol-5-year-cost': [BatteryChargingIcon, 'cyan'],
+  'claimed-vs-real-mileage': [GaugeUpIcon, 'violet'],
+}
+
 export function GuidesList() {
   useTitle('Car buying guides')
-  const cars = useCars()
   const groups = ['Delivery & buying', 'Running costs', 'Real mileage'] as const
-  const owners = cars.filter((c) => c.owner && c.owner.reports >= 250).slice(0, 6)
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Guides']]} />
       <h1 className="text-3xl font-semibold sm:text-4xl">Buying guides</h1>
-      <p className="mt-1 max-w-3xl text-fg-secondary">Shortlists, cost maths and checklists focused on what you actually pay and the mileage you actually get.</p>
+      <p className="mt-2 max-w-3xl text-fg-secondary">Shortlists, cost maths and checklists built around what you really pay.</p>
 
       <section className="mt-8">
-        <h2 className="mb-3 text-xl font-semibold">Best cars lists</h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {BEST_LISTS.map((g) => (
-            <Link key={g.slug} to={`/guides/${g.slug}`} className="card p-4 hover:border-ink">
-              <p className="font-display text-lg font-semibold">{g.title}</p>
-              <p className="mt-1 text-sm text-fg-secondary">{g.blurb}</p>
-              <p className="mt-2 text-sm font-semibold text-brand">{cars.filter(g.filter).length} cars ranked →</p>
-            </Link>
-          ))}
-        </div>
+        <h2 className="mb-4 text-2xl font-semibold">Best car lists</h2>
+        <BestListGrid lists={BEST_LISTS} />
       </section>
 
       {groups.map((grp) => (
-        <section key={grp} className="mt-10">
-          <h2 className="mb-3 text-xl font-semibold">{grp}</h2>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <section key={grp} className="mt-12">
+          <h2 className="mb-4 text-2xl font-semibold">{grp}</h2>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {ARTICLE_GUIDES.filter((g) => g.group === grp).map((g) => (
-              <Link key={g.slug} to={`/guides/${g.slug}`} className="card p-4 hover:border-ink">
-                <p className="text-xs text-fg-secondary">{fmtDate(g.date)}</p>
-                <p className="mt-1 font-display text-lg font-semibold leading-snug">{g.title}</p>
+              <Link key={g.slug} to={`/guides/${g.slug}`} className="card-link group flex flex-col p-5">
+                <IconTile icon={GUIDE_LOOK[g.slug]?.[0] ?? BookOpenIcon} hue={GUIDE_LOOK[g.slug]?.[1] ?? 'cyan'} />
+                <p className="mt-4 text-sm text-fg-secondary">{fmtDate(g.date)}</p>
+                <p className="mt-1 text-lg font-semibold leading-snug">{g.title}</p>
                 <p className="mt-1 text-sm text-fg-secondary">{g.blurb}</p>
-                <p className="mt-2 text-sm font-semibold text-brand">Read guide →</p>
+                <p className="mt-auto flex items-center gap-1.5 pt-4 text-sm font-medium text-accent-700">Read guide <ArrowRightIcon className="size-4" aria-hidden /></p>
               </Link>
             ))}
           </div>
         </section>
       ))}
 
-      <section className="mt-10">
-        <h2 className="mb-1 text-xl font-semibold">Owner-reported mileage</h2>
-        <p className="mb-3 text-sm text-fg-secondary">From owner reports, not lab tests.</p>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {owners.map((c) => (
-            <Link key={c.slug} to={`/car/${c.slug}`} className="card flex items-center gap-4 p-4 hover:border-ink">
-              <CarPic car={c} className="h-16 w-28 shrink-0" />
-              <div>
-                <p className="font-bold">{brandBySlug(c.brand)?.name} {c.name}</p>
-                <p className="text-sm text-fg-secondary">Claimed {c.mileage[c.fuels[0]]} · <span className="font-semibold text-good">Owners {c.owner!.city} city</span> {FUEL_UNIT[c.fuels[0]]}</p>
-                <p className="text-xs text-fg-secondary">{c.owner!.reports} reports</p>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="mt-10 rounded-3xl bg-paper p-6">
+      <section className="card mt-12 p-6 sm:p-8">
         <h2 className="text-xl font-semibold">Want a guide on something else?</h2>
         <p className="mt-1 text-fg-secondary">Tell us the topic. The most-requested one becomes our next guide.</p>
-        <Link to="/contact?topic=guide" className="btn-dark mt-4">Request a topic</Link>
+        <Link to="/contact?topic=guide" className="btn-primary mt-5">Request a topic</Link>
       </section>
     </div>
   )
@@ -99,14 +86,15 @@ function PdiChecklist() {
   const pending = PDI.flatMap((s) => s.items.filter((i) => !done[i]).map((i) => `${s.h}: ${i}`))
   return (
     <div className="mt-6">
-      <div className="sticky top-16 z-20 -mx-4 bg-white/95 px-4 py-3 backdrop-blur md:top-[100px]">
-        <div className="flex flex-wrap items-center gap-3">
-          <p className="font-bold tabular-nums">{count} / {total} checked</p>
-          <div className="h-2.5 min-w-40 flex-1 rounded-full bg-paper"><div className="h-full rounded-full bg-good transition-all" style={{ width: `${(count / total) * 100}%` }} /></div>
-          <button className="chip !min-h-8 text-xs" onClick={() => setDone({})}>Reset</button>
-          <button
-            className="chip !min-h-8 text-xs"
-            onClick={async () => {
+      <div className="card sticky top-20 z-20 flex flex-wrap items-center gap-x-4 gap-y-3 p-4">
+        <p className="font-semibold tabular-nums">{count} of {total} checked</p>
+        <div className="min-w-32 flex-1"><ProgressBar aria-label="Checklist progress" value={(count / total) * 100} /></div>
+        <div className="flex gap-2">
+          <Button
+            variant="secondary"
+            size="sm"
+            leadingIcon={copied ? CheckIcon : CopyIcon}
+            onPress={async () => {
               try {
                 await navigator.clipboard.writeText(pending.length ? `PDI items still to check:\n- ${pending.join('\n- ')}` : 'PDI complete. All items checked.')
                 setCopied(true)
@@ -116,8 +104,9 @@ function PdiChecklist() {
               }
             }}
           >
-            {copied ? 'Copied' : 'Copy pending items'}
-          </button>
+            {copied ? 'Copied' : 'Copy what is left'}
+          </Button>
+          <Button variant="ghost" size="sm" onPress={() => setDone({})}>Reset</Button>
         </div>
       </div>
       <div className="mt-4 grid gap-5">
@@ -127,15 +116,16 @@ function PdiChecklist() {
             <section key={s.h} className="card p-5">
               <h2 className="flex items-center justify-between text-xl font-semibold">
                 {s.h}
-                <span className={`text-sm ${c === s.items.length ? 'text-good' : 'text-fg-secondary'}`}>{c}/{s.items.length}</span>
+                <span className={`text-sm font-medium tabular-nums ${c === s.items.length ? 'text-status-success-text' : 'text-fg-secondary'}`}>{c} of {s.items.length}</span>
               </h2>
               <ul className="mt-3 grid gap-1">
                 {s.items.map((i) => (
                   <li key={i}>
-                    <label className={`flex min-h-11 cursor-pointer items-start gap-3 rounded-lg px-2 py-2 hover:bg-paper ${done[i] ? 'text-fg-secondary line-through' : ''}`}>
-                      <input type="checkbox" className="mt-0.5" checked={!!done[i]} onChange={() => setDone({ ...done, [i]: !done[i] })} />
-                      {i}
-                    </label>
+                    <div className="rounded-control-md px-2 py-2.5 transition-colors duration-200 hover:bg-sunken">
+                      <Tick checked={!!done[i]} onChange={() => setDone({ ...done, [i]: !done[i] })}>
+                        <span className={done[i] ? 'text-fg-secondary line-through' : ''}>{i}</span>
+                      </Tick>
+                    </div>
                   </li>
                 ))}
               </ul>
@@ -143,7 +133,7 @@ function PdiChecklist() {
           )
         })}
       </div>
-      {count === total && <p className="mt-6 rounded-2xl bg-good-soft p-4 font-semibold text-good">All done. Sign the delivery note only after the dealer fixes anything you flagged.</p>}
+      {count === total && <p className="mt-6 rounded-tile bg-status-success p-4 font-medium text-status-success-text">All done. Sign the delivery note only after the dealer fixes anything you flagged.</p>}
     </div>
   )
 }
@@ -166,23 +156,26 @@ export function GuidePage() {
         <ol className="mt-6 grid gap-3">
           {ranked.map((c, i) => (
             <li key={c.slug}>
-              <Link to={`/car/${c.slug}`} className="card grid items-center gap-4 p-4 hover:border-ink sm:grid-cols-[44px_140px_minmax(0,1fr)_auto]">
-                <span className="font-display text-3xl font-semibold text-brand">{i + 1}</span>
-                <CarPic car={c} className="aspect-[16/10] w-36" />
-                <div>
-                  <p className="text-lg font-bold">{brandBySlug(c.brand)?.name} {c.name}</p>
-                  <p className="text-sm text-fg-secondary">{BODY_LABEL[c.body]} · {c.fuels.join(', ')} · {c.seats} seats{c.ncap ? ` · ${c.ncap}-star NCAP` : ''}</p>
-                  <p className="text-sm text-ink-2">{list.metric ? list.metric(c) : c.pros[0]}</p>
+              <Link to={`/car/${c.slug}`} className="card-link group grid grid-cols-[36px_110px_minmax(0,1fr)] items-center gap-4 p-3 pr-5 sm:grid-cols-[44px_200px_minmax(0,1fr)_auto] sm:gap-6">
+                <span className="text-center text-2xl font-semibold tabular-nums text-fg sm:text-3xl">{i + 1}</span>
+                <CarPic car={c} className="aspect-[16/10] w-full" sizes="220px" />
+                <div className="min-w-0">
+                  <p className="text-lg font-semibold transition-colors duration-200 group-hover:text-accent-700">{brandBySlug(c.brand)?.name} {c.name}</p>
+                  <p className="mt-0.5 text-sm text-fg-secondary">{BODY_LABEL[c.body]}, {c.fuels.join(', ')}, {c.seats} seats</p>
+                  <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                    {c.ncap > 0 && <Chip variant="compact" color="lime">{c.ncap}-star NCAP</Chip>}
+                    <Chip variant="compact" color="gray" className="!h-auto max-w-full !whitespace-normal py-px text-start">{list.metric ? list.metric(c) : c.pros[0]}</Chip>
+                  </div>
                 </div>
-                <div className="sm:text-right">
-                  <p className="font-bold tabular-nums">{priceRange(c.price)}</p>
-                  <p className="text-sm text-fg-secondary">MCO score <b className="text-ink">{mcoScore(c)}</b></p>
+                <div className="max-sm:col-span-3 max-sm:flex max-sm:items-center max-sm:justify-between max-sm:border-t max-sm:border-line max-sm:px-2 max-sm:pt-3 sm:text-end">
+                  <p className="font-semibold tabular-nums">{priceRange(c.price)}</p>
+                  <p className="mt-0.5 text-sm text-fg-secondary">Cosmo score <b className="font-semibold text-fg tabular-nums">{mcoScore(c)}</b></p>
                 </div>
               </Link>
             </li>
           ))}
         </ol>
-        <p className="mt-6 text-sm text-fg-secondary">How we rank: the MCO score weighs safety (32%), real-world efficiency (22%), space (18%), value for money (18%) and the depth of owner data (10%).</p>
+        <p className="mt-6 text-sm text-fg-secondary">How we rank: the Cosmo score weighs safety (36%), efficiency (24%), space (20%) and value for money (20%).</p>
       </div>
     )
   }
@@ -191,7 +184,7 @@ export function GuidePage() {
     <article className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Guides', '/guides'], [art.title]]} />
       <div className="mx-auto max-w-3xl">
-        <p className="text-sm text-fg-secondary">{art.group} · {fmtDate(art.date)}</p>
+        <p className="text-sm text-fg-secondary">{art.group}, {fmtDate(art.date)}</p>
         <h1 className="mt-1 text-3xl font-semibold leading-tight sm:text-[40px]">{art.title}</h1>
         <p className="mt-2 text-lg text-fg-secondary">{art.blurb}</p>
         {art.sections.map((s) => (
@@ -202,8 +195,8 @@ export function GuidePage() {
         ))}
         {art.slug === 'car-pdi-checklist' && <PdiChecklist />}
         {art.tool && (
-          <div className="text-fg mt-10 flex flex-wrap items-center justify-between gap-3 rounded-3xl border border-accent-100 bg-accent-50 p-6">
-            <p className="text-lg font-bold">Put your own numbers in</p>
+          <div className="card mt-10 flex flex-wrap items-center justify-between gap-3 p-6">
+            <p className="text-lg font-semibold">Put your own numbers in</p>
             <Link to={art.tool[1]} className="btn-primary">{art.tool[0]}</Link>
           </div>
         )}

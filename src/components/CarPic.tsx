@@ -1,10 +1,13 @@
 import { useState } from 'react'
 import type { CarModel } from '../data/cars'
 import { CAR_IMAGES, type CarImage } from '../data/images'
-import CarArt from './CarArt'
+import { BrandMark } from './BrandMark'
 
 /** Cars whose licensed photos show the version before the latest facelift. The gallery says so. */
-export const EARLIER_VERSION = new Set(['tata-nexon', 'tata-nexon-ev', 'tata-punch', 'tata-altroz', 'hyundai-alcazar', 'jeep-compass'])
+export const EARLIER_VERSION = new Set(['tata-nexon', 'tata-nexon-ev', 'tata-punch', 'tata-altroz', 'hyundai-alcazar', 'jeep-compass', 'mahindra-bolero'])
+
+/** Cars where the photo is of the show car, because no free photo of the final one exists yet. */
+export const PROTOTYPE = new Set(['honda-alpha'])
 
 /** Every photo has a 640px copy next to it, for cards and thumbnails. */
 export const smallSrc = (src: string) => src.replace(/\.webp$/, '-640.webp')
@@ -13,60 +16,58 @@ export function imagesFor(slug: string): CarImage[] {
   return CAR_IMAGES[slug] ?? []
 }
 
-/** Best "hero" picture for a car: a cutout first (it sits on any surface), else the first photo. */
-export function heroImage(slug: string, prefer: 'cutout' | 'photo' = 'photo'): CarImage | undefined {
+/** Best picture for a car: the cut-out (whole car, no background), else the first outside photo. */
+export function heroImage(slug: string, prefer: 'cutout' | 'photo' = 'cutout'): CarImage | undefined {
   const all = imagesFor(slug)
   if (prefer === 'cutout') return all.find((i) => i.kind === 'cutout') ?? all[0]
   return all.find((i) => i.kind !== 'cutout' && i.kind !== 'interior') ?? all[0]
 }
 
 /**
- * A car picture: the licensed photo when we have one, otherwise the original MCO outline.
- * Photos fill their frame (cover); cutouts and outlines sit whole on the surface (contain).
+ * The whole car, never cropped, standing on the floor of its frame. Uses the licensed photo with
+ * its background removed; cars with no photo yet show the maker's logo.
  */
 export default function CarPic({
   car,
   className = '',
-  prefer = 'photo',
-  rounded = true,
-  showCredit = false,
+  bare = false,
   eager = false,
   sizes = '(min-width: 1024px) 300px, 45vw',
 }: {
   car: CarModel
   className?: string
-  prefer?: 'cutout' | 'photo'
-  rounded?: boolean
-  showCredit?: boolean
+  /** No grey well behind the car. */
+  bare?: boolean
   eager?: boolean
   sizes?: string
 }) {
-  const img = heroImage(car.slug, prefer)
+  const img = heroImage(car.slug)
   const [failed, setFailed] = useState(false)
+  const well = bare ? '' : 'well rounded-tile'
   if (!img || failed)
     return (
-      <div className={`grid place-items-center bg-sunken ${rounded ? 'rounded-tile' : ''} ${className}`}>
-        <CarArt body={car.body} color={car.colours[0]?.[1]} className="w-[82%]" label={car.name} />
+      <div className={`@container grid place-items-center overflow-hidden ${well} ${className}`}>
+        <span className="grid justify-items-center gap-3 opacity-80">
+          <BrandMark slug={car.brand} area={2600} className="@max-[140px]:[zoom:.5]" />
+          <span className="text-sm text-fg-secondary @max-[200px]:hidden">Photo coming soon</span>
+        </span>
       </div>
     )
   const cut = img.kind === 'cutout'
   return (
-    <figure className={`${/\babsolute\b/.test(className) ? '' : 'relative'} overflow-hidden ${cut ? 'bg-gradient-to-b from-sunken to-surface' : 'bg-sunken'} ${rounded ? 'rounded-tile' : ''} ${className}`}>
+    <figure className={`${/\babsolute\b/.test(className) ? '' : 'relative'} isolate overflow-hidden ${well} ${className}`}>
+      {cut && <span className="car-shadow absolute inset-x-[9%] bottom-[7%] -z-10 h-[9%]" aria-hidden />}
       <img
         src={img.src}
-        srcSet={`${smallSrc(img.src)} 640w, ${img.src} 1600w`}
+        srcSet={`${smallSrc(img.src)} 640w, ${img.src} 1400w`}
         sizes={sizes}
         alt={img.alt}
+        title={img.credit}
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"
         onError={() => setFailed(true)}
-        className={`h-full w-full ${cut ? 'object-contain p-[6%] drop-shadow-[0_14px_14px_rgb(13_27_42/0.18)]' : 'object-cover'}`}
+        className={cut ? 'absolute inset-x-[6%] bottom-[9%] top-[8%] h-[83%] w-[88%] object-contain object-bottom' : 'h-full w-full object-contain'}
       />
-      {showCredit && (
-        <figcaption className="absolute bottom-1.5 right-2 max-w-[90%] truncate rounded-chip bg-surface/80 px-1.5 py-0.5 text-[10px] text-fg-tertiary backdrop-blur" title={img.credit}>
-          {img.credit}
-        </figcaption>
-      )}
     </figure>
   )
 }

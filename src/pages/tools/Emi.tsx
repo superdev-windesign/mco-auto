@@ -1,7 +1,10 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { BRANDS } from '../../data/brands'
-import { Breadcrumb, StateSelect } from '../../components/ui'
+import { Button } from '@agenticuix/react'
+import CarPic from '../../components/CarPic'
+import { Pill, RangeBox, Segments, SelectBox, TextBox } from '../../components/form'
+import { Breadcrumb, StateSelect, TableCard } from '../../components/ui'
 import { LeadModal } from '../../components/widgets'
 import { emi, onRoad } from '../../lib/calc'
 import { inr, lakh } from '../../lib/format'
@@ -62,102 +65,75 @@ export default function EmiTool() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Tools'], ['EMI calculator']]} />
       <h1 className="text-3xl font-semibold sm:text-4xl">Car loan EMI calculator</h1>
-      <p className="mt-1 text-fg-secondary">Pick a car to use its on-road price in your state, or type any loan amount.</p>
+      <p className="mt-2 text-fg-secondary">Pick a car to use its on-road price in your state, or type any loan amount.</p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
-        <div className="card grid gap-5 p-5">
-          <div className="flex gap-1 rounded-xl bg-paper p-1" role="group">
-            {([['car', 'Choose a car'], ['amount', 'Enter amount']] as const).map(([k, l]) => (
-              <button key={k} className={`flex-1 rounded-lg px-3 py-2 text-sm font-semibold ${mode === k ? 'bg-white shadow' : 'text-fg-secondary'}`} onClick={() => setMode(k)}>{l}</button>
-            ))}
-          </div>
+        <div className="grid content-start gap-4">
+        <div className="card grid content-start gap-6 p-5 sm:p-6">
+          <Segments fill label="Price from" value={mode} onChange={setMode} options={[['car', 'Choose a car'], ['amount', 'Enter an amount']]} />
           {mode === 'car' ? (
-            <div className="grid gap-3 sm:grid-cols-3">
-              <label className="sm:col-span-1">
-                <span className="label">Car</span>
-                <select className="input" value={car.slug} onChange={(e) => { setSlug(e.target.value); setVid('') }}>
+            <div className="grid gap-4 sm:grid-cols-3">
+              <SelectBox label="Car" value={car.slug} onChange={(e) => { setSlug(e.target.value); setVid('') }}>
                   {BRANDS.map((b) => (
                     <optgroup key={b.slug} label={b.name}>
                       {cars.filter((c) => c.brand === b.slug && c.status !== 'upcoming').map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
                     </optgroup>
                   ))}
-                </select>
-              </label>
-              <label>
-                <span className="label">Variant</span>
-                <select className="input" value={v?.id} onChange={(e) => setVid(e.target.value)}>
+                </SelectBox>
+              <SelectBox label="Variant" value={v?.id} onChange={(e) => setVid(e.target.value)}>
                   {vs.map((x) => <option key={x.id} value={x.id}>{x.name} · {lakh(x.price)}</option>)}
-                </select>
-              </label>
-              <label>
-                <span className="label">State</span>
-                <StateSelect id="state-emi" />
-              </label>
+                </SelectBox>
+              <StateSelect id="state-emi" label="State" />
             </div>
           ) : (
-            <label>
-              <span className="label">Car price (₹)</span>
-              <input className="input" type="number" min={100000} step={10000} value={custom} onChange={(e) => setCustom(Math.max(0, +e.target.value))} />
-            </label>
+            <TextBox label="Car price (₹)" type="number" min={100000} step={10000} value={custom} onChange={(e) => setCustom(Math.max(0, +e.target.value))} />
           )}
-          <p className="text-sm text-fg-secondary">Price used: <b className="text-ink tabular-nums">{inr(price)}</b>{mode === 'car' ? ' on-road' : ''}</p>
-          <label>
-            <span className="label flex justify-between">Down payment <span className="tabular-nums">{downPct}% · {inr(down)}</span></span>
-            <input type="range" min={0} max={90} value={downPct} onChange={(e) => setDownPct(+e.target.value)} />
-          </label>
-          <label>
-            <span className="label flex justify-between">Interest rate <span className="tabular-nums">{rate.toFixed(2)}%</span></span>
-            <input type="range" min={6.5} max={16} step={0.05} value={rate} onChange={(e) => setRate(+e.target.value)} />
-          </label>
+          <p className="text-sm text-fg-secondary">Price used: <b className="text-fg tabular-nums">{inr(price)}</b>{mode === 'car' ? ' on-road' : ''}</p>
+          <RangeBox label="Down payment" min={0} max={90} value={downPct} onChange={setDownPct} format={(x) => `${x}%, ${inr(down)}`} />
+          <RangeBox label="Interest rate" min={6.5} max={16} step={0.05} value={rate} onChange={setRate} format={(x) => `${x.toFixed(2)}%`} />
           <div>
             <span className="label">Tenure</span>
             <div className="flex flex-wrap gap-2">
-              {[1, 2, 3, 4, 5, 6, 7].map((y) => <button key={y} className={`chip ${years === y ? 'chip-on' : ''}`} onClick={() => setYears(y)}>{y} yr</button>)}
+              {[1, 2, 3, 4, 5, 6, 7].map((y) => <Pill key={y} on={years === y} onClick={() => setYears(y)}>{y} {y === 1 ? 'year' : 'years'}</Pill>)}
             </div>
           </div>
         </div>
-        <div className="grid content-start gap-4">
-          <div className="text-fg rounded-3xl border border-accent-100 bg-accent-50 p-6">
-            <p className="text-fg-secondary">Your monthly EMI</p>
-            <p className="font-display text-5xl font-semibold tabular-nums">{inr(e)}</p>
-            <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
-              <div><dt className="text-fg-secondary">Loan amount</dt><dd className="font-semibold tabular-nums">{inr(loan)}</dd></div>
-              <div><dt className="text-fg-secondary">Total interest</dt><dd className="font-semibold tabular-nums">{inr(total - loan)}</dd></div>
-              <div><dt className="text-fg-secondary">Total payable</dt><dd className="font-semibold tabular-nums">{inr(total)}</dd></div>
-              <div><dt className="text-fg-secondary">Tenure</dt><dd className="font-semibold">{months} months</dd></div>
-            </dl>
-            <button className="btn-primary mt-5 w-full" onClick={() => setLead(true)}>Check loan offers</button>
-          </div>
-          <div className="card p-5">
-            <p className="font-display text-lg font-semibold">Can I afford it?</p>
+          <div className="card p-5 sm:p-6">
+            <p className="text-lg font-semibold">Can I afford it?</p>
             <div className="mt-3 grid grid-cols-2 gap-3">
-              <label>
-                <span className="text-xs font-semibold text-fg-secondary">Monthly take-home (₹)</span>
-                <input className="input !min-h-10" type="number" step={5000} value={income} onChange={(e) => setIncome(Math.max(0, +e.target.value))} />
-              </label>
-              <label>
-                <span className="text-xs font-semibold text-fg-secondary">Existing EMIs (₹)</span>
-                <input className="input !min-h-10" type="number" step={1000} value={existing} onChange={(e) => setExisting(Math.max(0, +e.target.value))} />
-              </label>
+              <TextBox label="Take-home (₹/month)" type="number" step={5000} value={income} onChange={(e) => setIncome(Math.max(0, +e.target.value))} />
+              <TextBox label="Other EMIs (₹/month)" type="number" step={1000} value={existing} onChange={(e) => setExisting(Math.max(0, +e.target.value))} />
             </div>
-            <p className={`mt-3 rounded-xl p-3 text-sm font-semibold ${ok ? 'bg-good-soft text-good' : 'bg-brand-soft text-brand'}`}>
+            <p className={`mt-4 rounded-tile p-4 text-sm font-medium ${ok ? 'bg-status-success text-status-success-text' : 'bg-status-warning text-status-warning-text'}`}>
               {ok ? `Comfortable. Your EMI is within 40% of take-home.` : `Stretch. Keep EMIs under ${inr(maxEmi)}/month.`} At this rate and tenure you can comfortably buy a car up to about <span className="tabular-nums">{lakh(maxCar / 100000)}</span> on-road.
             </p>
-            <Link to={`/cars?max=${Math.max(4, Math.floor(maxCar / 100000 / 1.12))}`} className="link mt-2 inline-block text-sm">See cars in this budget →</Link>
+            <Link to={`/cars?max=${Math.max(4, Math.floor(maxCar / 100000 / 1.12))}`} className="btn-ghost mt-4 w-full text-sm">See cars in this budget</Link>
+          </div>
+        </div>
+        <div className="grid content-start gap-4">
+          <div className="card p-5 sm:p-6">
+            {mode === 'car' && <CarPic car={car} className="mb-5 aspect-[16/9] w-full" sizes="380px" />}
+            <p className="text-fg-secondary">Your monthly EMI</p>
+            <p className="mt-1 text-5xl font-semibold tabular-nums">{inr(e)}</p>
+            <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-line pt-4 text-sm">
+              {[['Loan amount', inr(loan)], ['Total interest', inr(total - loan)], ['Total payable', inr(total)], ['Tenure', `${months} months`]].map(([k, x]) => (
+                <div key={k}><dt className="text-fg-secondary">{k}</dt><dd className="mt-0.5 text-base font-semibold tabular-nums">{x}</dd></div>
+              ))}
+            </dl>
+            <Button variant="primary" className="mt-5 w-full" onPress={() => setLead(true)}>Check loan offers</Button>
           </div>
         </div>
       </div>
 
       <section className="mt-10">
         <h2 className="h-sec">Year-by-year repayment</h2>
-        <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
-          <table className="tbl">
+        <TableCard className="mt-4">
             <thead>
               <tr>
                 <th>Year</th>
                 <th className="num">Principal paid</th>
                 <th className="num">Interest paid</th>
-                <th className="hidden sm:table-cell">Split</th>
+                <th className="max-sm:hidden">Split</th>
                 <th className="num">Balance</th>
               </tr>
             </thead>
@@ -167,19 +143,18 @@ export default function EmiTool() {
                   <td>Year {s.y}</td>
                   <td className="num">{inr(s.principal)}</td>
                   <td className="num">{inr(s.interest)}</td>
-                  <td className="hidden sm:table-cell">
-                    <div className="flex h-2.5 w-40 overflow-hidden rounded-full bg-paper">
-                      <div className="bg-ink" style={{ width: `${(s.principal / (s.principal + s.interest)) * 100}%` }} />
-                      <div className="bg-brand" style={{ width: `${(s.interest / (s.principal + s.interest)) * 100}%` }} />
+                  <td className="max-sm:hidden">
+                    <div className="flex h-2.5 w-40 gap-0.5 overflow-hidden rounded-full" aria-hidden>
+                      <div className="bg-accent-600" style={{ width: `${(s.principal / (s.principal + s.interest)) * 100}%` }} />
+                      <div className="flex-1 bg-pop-orange" />
                     </div>
                   </td>
                   <td className="num font-semibold">{inr(s.bal)}</td>
                 </tr>
               ))}
             </tbody>
-          </table>
-        </div>
-        <p className="mt-2 text-xs text-fg-secondary">Reducing-balance method. Bank processing fees and insurance add-ons are not included. Read our <Link to="/guides/car-loan-tips" className="link">car loan tips</Link>.</p>
+          </TableCard>
+        <p className="mt-3 text-sm text-fg-secondary">Reducing-balance method. Bank processing fees and insurance add-ons are not included. Read our <Link to="/guides/car-loan-tips" className="link">car loan tips</Link>.</p>
       </section>
       {lead && <LeadModal open onClose={() => setLead(false)} type="loan" car={mode === 'car' ? car : undefined} variant={mode === 'car' ? v?.name : undefined} />}
     </div>

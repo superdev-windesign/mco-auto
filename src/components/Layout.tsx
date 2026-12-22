@@ -1,119 +1,152 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
+import {
+  BellIcon,
+  BookOpenIcon,
+  Button,
+  CalculatorIcon,
+  CarIcon,
+  ChecklistIcon,
+  ChevronDownIcon,
+  CloseButton,
+  Dialog,
+  Drawer,
+  Dropdown,
+  DropdownPopover,
+  DropdownTrigger,
+  GitCompareIcon,
+  GridIcon,
+  IconButton,
+  MapPinIcon,
+  Menu,
+  MenuIcon,
+  MenuItem,
+  MenuSection,
+  MenuSeparator,
+  MenuTrigger,
+  Modal as DsModal,
+  NewspaperIcon,
+  PiggyBankIcon,
+  SearchField,
+  SearchIcon,
+  TrendDownIcon,
+} from '@agenticuix/react'
 import { BRANDS } from '../data/brands'
-import { stateByCode } from '../data/states'
 import { useCars, findVariant } from '../lib/hooks'
 import { setLang, useLang, useT } from '../lib/i18n'
+import { lakh } from '../lib/format'
 import { signOut, toggleCompare, update, useDB, useUser } from '../lib/store'
-import { BrandBadge, StateSelect } from './ui'
-import { WA_NUMBER, waLink } from './widgets'
+import CarPic from './CarPic'
+import { Segments } from './form'
+import IconTile, { type Hue, type IconType } from './IconTile'
+import { BrandLogo, StateSelect } from './ui'
+import { waLink } from './widgets'
 
-export function Logo({ light = false }: { light?: boolean }) {
-  return (
-    <span className="flex items-center gap-2.5" aria-label="MCO Auto by Motor Cosmo">
-      <img src="/brand/motorcosmo-logo.svg" alt="" className={`h-7 w-auto sm:h-8 ${light ? 'brightness-0 invert' : ''}`} />
-      <span className="h-6 w-px bg-line" aria-hidden />
-      <span className={`text-[15px] font-semibold leading-none tracking-tight ${light ? 'text-white' : 'text-fg'}`}>
-        MCO <span className="text-accent-600">Auto</span>
-      </span>
-    </span>
-  )
+export const INSTAGRAM = 'https://www.instagram.com/motorcosmo7/'
+
+export function Logo() {
+  return <img src="/brand/motorcosmo-logo.svg" alt="Motor Cosmo" className="h-8 w-auto sm:h-9" />
 }
 
-const NAV: [string, string][] = [
-  ['Find my car', '/#finder'],
-  ['New cars', '/cars'],
-  ['Brands', '/brands'],
-  ['Compare', '/compare'],
-  ['On-road price', '/on-road-price'],
-  ['News', '/news'],
+type NavLinkDef = { label: string; to: string; icon: IconType; hue: Hue; note: string }
+
+const MAIN: NavLinkDef[] = [
+  { label: 'New cars', to: '/cars', icon: CarIcon, hue: 'cyan', note: 'Every car on sale, with filters' },
+  { label: 'Compare', to: '/compare', icon: GitCompareIcon, hue: 'violet', note: 'Up to 4 variants side by side' },
+  { label: 'On-road price', to: '/on-road-price', icon: MapPinIcon, hue: 'orange', note: 'Road tax and fees in your state' },
+  { label: 'News', to: '/news', icon: NewspaperIcon, hue: 'lime', note: 'Launches, prices and policy' },
 ]
 
-const TOOLS: [string, string, string][] = [
-  ['Car Match', '/tools/car-match', 'Answer 6 questions, get your best 5 cars'],
-  ['EMI calculator', '/tools/emi', 'Monthly EMI for any car and loan'],
-  ['Ownership cost', '/tools/ownership-cost', '5-year cost: fuel, service, insurance, resale'],
-  ['On-road price', '/on-road-price', 'Exact road tax for your state'],
-  ['Buying guides', '/guides', 'Best-car lists and how-to guides'],
-  ['PDI checklist', '/guides/car-pdi-checklist', 'Tick-box checklist for delivery day'],
+const MORE: NavLinkDef[] = [
+  { label: 'Brands', to: '/brands', icon: GridIcon, hue: 'cyan', note: 'All 22 carmakers' },
+  { label: 'EMI calculator', to: '/tools/emi', icon: CalculatorIcon, hue: 'yellow', note: 'Monthly EMI for any loan' },
+  { label: 'Ownership cost', to: '/tools/ownership-cost', icon: PiggyBankIcon, hue: 'pink', note: '5-year fuel, service and resale' },
+  { label: 'Price changes', to: '/price-changes', icon: TrendDownIcon, hue: 'lime', note: 'Recent cuts and hikes' },
+  { label: 'Buying guides', to: '/guides', icon: BookOpenIcon, hue: 'violet', note: 'Best-car lists and how-tos' },
+  { label: 'PDI checklist', to: '/guides/car-pdi-checklist', icon: ChecklistIcon, hue: 'orange', note: 'Tick-box list for delivery day' },
 ]
 
-function SearchBox({ onDone }: { onDone?: () => void }) {
+interface Hit {
+  label: string
+  sub: string
+  to: string
+  brand?: string
+  car?: string
+}
+
+function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const t = useT()
   const cars = useCars()
   const news = useDB((d) => d.news)
   const nav = useNavigate()
   const [q, setQ] = useState('')
-  const [open, setOpen] = useState(false)
   const [hi, setHi] = useState(0)
   const results = useMemo(() => {
     const s = q.trim().toLowerCase()
-    if (s.length < 2) return []
-    const out: { label: string; sub: string; to: string; brand?: string }[] = []
-    for (const b of BRANDS) if (b.name.toLowerCase().includes(s)) out.push({ label: `${b.name} cars`, sub: 'Brand', to: `/brand/${b.slug}`, brand: b.slug })
-    for (const c of cars) {
+    const out: Hit[] = []
+    const asHit = (c: (typeof cars)[number]): Hit => {
       const bn = BRANDS.find((b) => b.slug === c.brand)?.name ?? ''
-      if (`${bn} ${c.name}`.toLowerCase().includes(s)) out.push({ label: `${bn} ${c.name}`, sub: `₹${c.price[0]} Lakh onwards`, to: `/car/${c.slug}`, brand: c.brand })
+      return { label: `${bn} ${c.name}`, sub: `${lakh(c.price[0])} onwards`, to: `/car/${c.slug}`, car: c.slug }
     }
+    if (s.length < 2) return ['hyundai-creta', 'tata-nexon', 'maruti-swift', 'mahindra-xuv-3xo', 'kia-seltos'].flatMap((x) => cars.filter((c) => c.slug === x).map(asHit))
+    for (const b of BRANDS) if (b.name.toLowerCase().includes(s)) out.push({ label: `${b.name} cars`, sub: 'Brand', to: `/brand/${b.slug}`, brand: b.slug })
+    for (const c of cars) if (asHit(c).label.toLowerCase().includes(s)) out.push(asHit(c))
     for (const n of news) if (n.title.toLowerCase().includes(s)) out.push({ label: n.title, sub: 'News', to: `/news/${n.slug}` })
-    return out.slice(0, 8)
+    return out.slice(0, 7)
   }, [q, cars, news])
   const go = (to: string) => {
     nav(to)
     setQ('')
-    setOpen(false)
-    onDone?.()
+    setHi(0)
+    onClose()
   }
   return (
-    <form
-      className="relative w-full"
-      role="search"
-      onSubmit={(e) => {
-        e.preventDefault()
-        if (results[hi]) go(results[hi].to)
-        else if (q.trim()) go(`/cars?q=${encodeURIComponent(q.trim())}`)
-      }}
-    >
-      <input
-        className="input !min-h-10 !rounded-full !bg-paper pl-10 text-[15px]"
-        placeholder={t('Search cars, brands…')}
-        value={q}
-        onChange={(e) => {
-          setQ(e.target.value)
-          setOpen(true)
-          setHi(0)
-        }}
-        onFocus={() => setOpen(true)}
-        onBlur={() => setTimeout(() => setOpen(false), 150)}
-        onKeyDown={(e) => {
-          if (e.key === 'ArrowDown') setHi((h) => Math.min(h + 1, results.length - 1))
-          if (e.key === 'ArrowUp') setHi((h) => Math.max(h - 1, 0))
-        }}
-        aria-label="Search cars, brands and news"
-        role="combobox"
-        aria-expanded={open && results.length > 0}
-        aria-controls="search-list"
-      />
-      <svg className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-fg-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden>
-        <circle cx="11" cy="11" r="7" />
-        <path d="M20 20l-3.5-3.5" />
-      </svg>
-      {open && results.length > 0 && (
-        <ul id="search-list" role="listbox" className="absolute left-0 right-0 top-12 z-50 overflow-hidden rounded-2xl border border-line bg-white shadow-xl">
-          {results.map((r, i) => (
-            <li key={r.to} role="option" aria-selected={i === hi}>
-              <button type="button" onMouseDown={() => go(r.to)} className={`flex w-full items-center gap-3 px-3 py-2.5 text-left ${i === hi ? 'bg-paper' : ''}`}>
-                {r.brand ? <BrandBadge slug={r.brand} size={30} /> : <span className="grid h-[30px] w-[30px] place-items-center rounded-lg bg-paper text-[10px] font-bold text-fg-secondary">NEWS</span>}
-                <span className="min-w-0">
-                  <span className="block truncate font-semibold">{r.label}</span>
-                  <span className="block text-xs text-fg-secondary">{r.sub}</span>
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
-    </form>
+    <DsModal isOpen={open} onOpenChange={(o) => !o && onClose()} size="md" isDismissable>
+      <Dialog title="Search">
+        <form
+          role="search"
+          onSubmit={(e) => {
+            e.preventDefault()
+            if (results[hi]) go(results[hi].to)
+            else if (q.trim()) go(`/cars?q=${encodeURIComponent(q.trim())}`)
+          }}
+        >
+          <SearchField
+            autoFocus
+            aria-label="Search cars, brands and news"
+            placeholder={t('Search cars, brands…')}
+            value={q}
+            onChange={(v) => (setQ(v), setHi(0))}
+            onKeyDown={(e) => {
+              if (e.key === 'ArrowDown') setHi((h) => Math.min(h + 1, results.length - 1))
+              if (e.key === 'ArrowUp') setHi((h) => Math.max(h - 1, 0))
+            }}
+          />
+          <p className="mb-1 mt-4 text-xs font-medium text-fg-secondary">{q.trim().length < 2 ? 'Popular cars' : results.length ? 'Results' : `Nothing found for “${q}”`}</p>
+          <ul className="-mx-2 grid min-h-[320px] content-start gap-0.5">
+            {results.map((r, i) => {
+              const car = r.car ? cars.find((c) => c.slug === r.car) : undefined
+              return (
+                <li key={r.to}>
+                  <Link
+                    to={r.to}
+                    onClick={(e) => (e.preventDefault(), go(r.to))}
+                    onMouseEnter={() => setHi(i)}
+                    className={`flex items-center gap-3 rounded-control-md px-2 py-2 transition-colors duration-200 ${i === hi ? 'bg-sunken' : ''}`}
+                  >
+                    {car ? <CarPic car={car} bare className="h-10 w-16 shrink-0" sizes="64px" /> : r.brand ? <span className="grid w-16 place-items-center"><BrandLogo slug={r.brand} size={36} /></span> : <span className="grid w-16 place-items-center"><IconTile icon={NewspaperIcon} hue="lime" size="sm" /></span>}
+                    <span className="min-w-0">
+                      <span className="block truncate font-medium text-fg">{r.label}</span>
+                      <span className="block truncate text-sm text-fg-secondary">{r.sub}</span>
+                    </span>
+                  </Link>
+                </li>
+              )
+            })}
+          </ul>
+        </form>
+      </Dialog>
+    </DsModal>
   )
 }
 
@@ -123,183 +156,135 @@ function Bell() {
   const mine = useMemo(() => all.filter((n) => n.userId === user?.id).slice().reverse(), [all, user])
   const unread = mine.filter((n) => !n.read).length
   const [open, setOpen] = useState(false)
-  const ref = useRef<HTMLDivElement>(null)
-  useEffect(() => {
-    const h = (e: MouseEvent) => ref.current && !ref.current.contains(e.target as Node) && setOpen(false)
-    document.addEventListener('mousedown', h)
-    return () => document.removeEventListener('mousedown', h)
-  }, [])
   if (!user) return null
   return (
-    <div className="relative" ref={ref}>
-      <button
-        className="relative grid h-10 w-10 place-items-center rounded-full hover:bg-paper"
-        aria-label={`Notifications, ${unread} unread`}
-        onClick={() => {
-          setOpen(!open)
-          if (!open && unread) update((d) => d.notices.forEach((n) => n.userId === user.id && (n.read = true)))
-        }}
-      >
-        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
-          <path d="M6 8a6 6 0 1112 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 004 0" />
-        </svg>
-        {unread > 0 && <span className="absolute right-1 top-1 grid h-4 min-w-4 place-items-center rounded-full bg-brand px-1 text-[10px] font-bold text-white">{unread}</span>}
-      </button>
-      {open && (
-        <div className="absolute right-0 top-12 z-50 w-80 rounded-2xl border border-line bg-white p-2 shadow-xl">
-          <p className="px-2 py-1 text-sm font-bold">Alerts</p>
-          {mine.length === 0 && <p className="px-2 py-3 text-sm text-fg-secondary">No alerts yet. Shortlist a car or save a search to get price-drop alerts.</p>}
-          <ul className="max-h-80 overflow-y-auto">
-            {mine.slice(0, 12).map((n) => (
-              <li key={n.id}>
-                <Link to={n.link} onClick={() => setOpen(false)} className="block rounded-xl px-2 py-2 text-sm hover:bg-paper">
-                  {n.text}
-                  <span className="block text-xs text-fg-secondary">{new Date(n.date).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-    </div>
+    <Dropdown
+      isOpen={open}
+      onOpenChange={(o) => {
+        setOpen(o)
+        if (o && unread) update((d) => d.notices.forEach((n) => n.userId === user.id && (n.read = true)))
+      }}
+    >
+      <DropdownTrigger aria-label={`Alerts, ${unread} unread`} className="relative grid size-10 place-items-center rounded-control-md text-fg-secondary transition-colors duration-200 hover:bg-sunken hover:text-fg">
+        <BellIcon className="size-5" aria-hidden />
+        {unread > 0 && <span className="absolute right-1 top-1 grid h-4 min-w-4 place-items-center rounded-full bg-status-danger-solid px-1 text-[10px] font-semibold text-white">{unread}</span>}
+      </DropdownTrigger>
+      <DropdownPopover aria-label="Alerts" placement="bottom end" className="w-80">
+        <p className="px-3 pb-1 pt-2 text-sm font-semibold">Alerts</p>
+        {mine.length === 0 && <p className="px-3 py-3 text-sm text-fg-secondary">No alerts yet. Shortlist a car or save a search to get price-drop alerts.</p>}
+        <ul className="max-h-80 overflow-y-auto">
+          {mine.slice(0, 12).map((n) => (
+            <li key={n.id}>
+              <Link to={n.link} onClick={() => setOpen(false)} className="block rounded-control-md px-3 py-2 text-sm transition-colors duration-200 hover:bg-sunken">
+                {n.text}
+                <span className="block text-xs text-fg-secondary">{new Date(n.date).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </DropdownPopover>
+    </Dropdown>
   )
 }
 
 function UserMenu() {
   const t = useT()
+  const nav = useNavigate()
   const user = useUser()
-  const [open, setOpen] = useState(false)
-  const ref = useRef<HTMLDivElement>(null)
-  useEffect(() => {
-    const h = (e: MouseEvent) => ref.current && !ref.current.contains(e.target as Node) && setOpen(false)
-    document.addEventListener('mousedown', h)
-    return () => document.removeEventListener('mousedown', h)
-  }, [])
   if (!user)
     return (
-      <Link to="/login" className="btn-dark !min-h-10 whitespace-nowrap !px-4 text-sm">
+      <Link to="/login" className="btn-primary whitespace-nowrap">
         {t('Sign in')}
       </Link>
     )
   return (
-    <div className="relative" ref={ref}>
-      <button className="grid h-10 w-10 place-items-center rounded-full bg-ink font-bold text-white" onClick={() => setOpen(!open)} aria-label="Account menu" aria-expanded={open}>
-        {user.name.slice(0, 1).toUpperCase()}
-      </button>
-      {open && (
-        <div className="absolute right-0 top-12 z-50 w-56 rounded-2xl border border-line bg-white p-2 shadow-xl" onClick={() => setOpen(false)}>
-          <p className="truncate px-3 py-2 text-sm">
-            <span className="block font-bold">{user.name}</span>
-            <span className="text-fg-secondary">{user.email}</span>
-          </p>
-          <Link className="block rounded-lg px-3 py-2 hover:bg-paper" to="/account">{t('My Garage')}</Link>
-          <Link className="block rounded-lg px-3 py-2 hover:bg-paper" to="/account?tab=saved">Saved searches</Link>
-          {user.role === 'admin' && <Link className="block rounded-lg px-3 py-2 font-semibold text-brand hover:bg-paper" to="/admin">Admin panel</Link>}
-          <button className="block w-full rounded-lg px-3 py-2 text-left hover:bg-paper" onClick={signOut}>Sign out</button>
-        </div>
-      )}
-    </div>
+    <MenuTrigger>
+      <Button variant="secondary" trailingIcon={ChevronDownIcon} aria-label="Account menu">
+        {user.name.split(' ')[0]}
+      </Button>
+      <Menu placement="bottom end" onAction={(k) => (k === 'out' ? signOut() : nav(String(k)))}>
+        <MenuSection title={user.email}>
+          <MenuItem id="/account">{t('My Garage')}</MenuItem>
+          <MenuItem id="/account?tab=saved">Saved searches</MenuItem>
+          {user.role === 'admin' ? <MenuItem id="/admin">Admin panel</MenuItem> : null}
+        </MenuSection>
+        <MenuSeparator />
+        <MenuItem id="out">Sign out</MenuItem>
+      </Menu>
+    </MenuTrigger>
   )
 }
 
+function LanguageSwitch() {
+  const lang = useLang()
+  return <Segments label="Language" value={lang} onChange={(l) => setLang(l)} options={[['en', 'English'], ['hi', 'हिंदी']]} />
+}
+
+const navClass = (on: boolean) =>
+  `relative whitespace-nowrap rounded-control-sm px-3 py-2 text-[15px] font-medium transition-colors duration-200 after:absolute after:inset-x-3 after:-bottom-[13px] after:h-0.5 after:rounded-full after:bg-accent-600 after:transition-opacity after:duration-200 ${on ? 'text-fg after:opacity-100' : 'text-fg-secondary after:opacity-0 hover:text-fg'}`
+
 function Header() {
   const t = useT()
-  const lang = useLang()
-  const code = useDB((d) => d.stateCode)
+  const nav = useNavigate()
   const [menu, setMenu] = useState(false)
-  const [tools, setTools] = useState(false)
+  const [search, setSearch] = useState(false)
   const loc = useLocation()
-  useEffect(() => {
-    setMenu(false)
-    setTools(false)
-  }, [loc.pathname])
+  useEffect(() => setMenu(false), [loc.pathname, loc.hash])
+  const inMore = MORE.some((m) => loc.pathname.startsWith(m.to))
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur">
-      <div className="hidden border-b border-line bg-sunken text-[13px] text-fg-secondary md:block">
-        <div className="wrap flex h-9 items-center justify-between gap-4">
-          <p>
-            Prices shown for <span className="font-semibold text-fg">{stateByCode(code).name}</span> ·{' '}
-            <Link to="/on-road-price" className="underline-offset-2 hover:underline">change state</Link>
-          </p>
-          <div className="flex items-center gap-4">
-            <a href={waLink('Hi MCO Auto, I need help choosing a car.')} target="_blank" rel="noreferrer" className="transition-colors duration-200 hover:text-fg">
-              WhatsApp +{WA_NUMBER.slice(0, 2)} {WA_NUMBER.slice(2, 7)} {WA_NUMBER.slice(7)}
-            </a>
-            <Link to="/price-changes" className="transition-colors duration-200 hover:text-fg">{t('Price changes')}</Link>
-            <div className="flex overflow-hidden rounded-control-sm border border-line-control bg-surface" role="group" aria-label="Language">
-              {(['en', 'hi'] as const).map((l) => (
-                <button key={l} onClick={() => setLang(l)} className={`px-2.5 py-0.5 text-xs font-semibold ${lang === l ? 'bg-accent-600 text-white' : ''}`} aria-pressed={lang === l}>
-                  {l === 'en' ? 'EN' : 'हिं'}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-      <div className="wrap flex h-16 items-center gap-3">
-        <button className="grid h-10 w-10 place-items-center rounded-lg hover:bg-paper lg:hidden" onClick={() => setMenu(!menu)} aria-label="Open menu" aria-expanded={menu}>
-          <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.2" aria-hidden>
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-        </button>
-        <Link to="/" className="shrink-0">
+    <header className="sticky top-0 z-40 border-b border-line bg-surface">
+      <div className="wrap flex h-16 items-center gap-2">
+        <Link to="/" className="shrink-0 rounded-control-sm">
           <Logo />
         </Link>
-        <nav className="ml-4 hidden items-center gap-0.5 lg:flex" aria-label="Main">
-          {NAV.map(([l, to]) => (
-            <NavLink key={to} to={to} className={({ isActive }) => `rounded-control-sm px-2.5 py-2 text-[14.5px] font-medium whitespace-nowrap transition-colors duration-200 ${isActive && to !== '/#finder' ? 'text-accent-600' : 'text-fg-secondary hover:text-fg'}`}>
-              {t(l)}
+        <nav className="ml-6 hidden items-center gap-1 lg:flex" aria-label="Main">
+          {MAIN.map((l) => (
+            <NavLink key={l.to} to={l.to} className={({ isActive }) => navClass(isActive)}>
+              {t(l.label)}
             </NavLink>
           ))}
-          <div className="relative">
-            <button className="rounded-control-sm px-2.5 py-2 text-[14.5px] font-medium whitespace-nowrap text-fg-secondary transition-colors duration-200 hover:text-fg" onClick={() => setTools(!tools)} aria-expanded={tools}>
-              {t('Tools')} ▾
-            </button>
-            {tools && (
-              <div className="absolute left-0 top-11 z-50 w-80 rounded-2xl border border-line bg-white p-2 shadow-xl">
-                {TOOLS.map(([l, to, d]) => (
-                  <Link key={to} to={to} className="block rounded-xl px-3 py-2 hover:bg-paper">
-                    <span className="block font-semibold">{t(l)}</span>
-                    <span className="text-sm text-fg-secondary">{d}</span>
-                  </Link>
-                ))}
-              </div>
-            )}
-          </div>
+          <MenuTrigger>
+            <Button variant="ghost" trailingIcon={ChevronDownIcon} className={inMore ? '!text-fg' : '!text-fg-secondary'}>
+              More
+            </Button>
+            <Menu popoverClassName="w-80" onAction={(k) => nav(String(k))}>
+              {MORE.map((l) => (
+                <MenuItem key={l.to} id={l.to} icon={l.icon} description={l.note} textValue={l.label}>
+                  {t(l.label)}
+                </MenuItem>
+              ))}
+            </Menu>
+          </MenuTrigger>
         </nav>
-        <div className="ml-auto hidden w-full max-w-[300px] md:block">
-          <SearchBox />
-        </div>
-        <div className="ml-auto flex items-center gap-1 md:ml-2">
+        <div className="ml-auto flex items-center gap-1.5">
+          <IconButton icon={SearchIcon} variant="ghost" aria-label="Search" onClick={() => setSearch(true)} />
           <Bell />
           <UserMenu />
+          <span className="lg:hidden">
+            <IconButton icon={MenuIcon} variant="secondary" aria-label="Open menu" onClick={() => setMenu(true)} />
+          </span>
         </div>
       </div>
-      {menu && (
-        <div className="border-t border-line bg-white lg:hidden">
-          <div className="wrap grid gap-1 py-3">
-            <div className="md:hidden">
-              <SearchBox onDone={() => setMenu(false)} />
-            </div>
-            {[...NAV, ...TOOLS.map(([l, to]) => [l, to] as [string, string])].map(([l, to]) => (
-              <NavLink key={to + l} to={to} className="rounded-lg px-3 py-2.5 font-semibold hover:bg-paper">
-                {t(l)}
+      <SearchDialog open={search} onClose={() => setSearch(false)} />
+      <Drawer placement="end" size="sm" isOpen={menu} onOpenChange={setMenu} isDismissable>
+        <Dialog title="Menu">
+          <nav className="grid gap-1" aria-label="Menu">
+            {[...MAIN, ...MORE].map((l) => (
+              <NavLink key={l.to} to={l.to} onClick={() => setMenu(false)} className="-mx-2 flex items-center gap-3 rounded-control-md px-2 py-2 transition-colors duration-200 hover:bg-sunken">
+                <IconTile icon={l.icon} hue={l.hue} size="sm" />
+                <span className="min-w-0">
+                  <span className="block font-medium text-fg">{t(l.label)}</span>
+                  <span className="block truncate text-sm text-fg-secondary">{l.note}</span>
+                </span>
               </NavLink>
             ))}
-            <label className="mt-2 px-3 text-sm font-semibold text-fg-secondary">
-              State for on-road prices
-              <StateSelect id="state-mobile" className="mt-1" />
-            </label>
-            <div className="mt-2 flex gap-2 px-3">
-              {(['en', 'hi'] as const).map((l) => (
-                <button key={l} onClick={() => setLang(l)} className={`chip ${lang === l ? 'chip-on' : ''}`}>
-                  {l === 'en' ? 'English' : 'हिंदी'}
-                </button>
-              ))}
-            </div>
+          </nav>
+          <div className="mt-5 grid gap-4 border-t border-line pt-5">
+            <StateSelect id="state-mobile" label="State for on-road prices" />
+            <LanguageSwitch />
           </div>
-        </div>
-      )}
+        </Dialog>
+      </Drawer>
     </header>
   )
 }
@@ -311,18 +296,19 @@ function CompareTray() {
   if (!ids.length || loc.pathname.startsWith('/compare')) return null
   const items = ids.map((id) => findVariant(cars, id)).filter(Boolean) as NonNullable<ReturnType<typeof findVariant>>[]
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/95 shadow-[0_-8px_24px_rgba(0,0,0,.08)] backdrop-blur">
+    <div className="rise fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface shadow-[0_-8px_24px_rgb(13_27_42/0.1)]">
       <div className="wrap flex flex-wrap items-center gap-2 py-3">
-        <p className="mr-1 text-sm font-bold">Compare ({items.length}/4)</p>
+        <p className="mr-1 text-sm font-semibold">Compare ({items.length} of 4)</p>
         {items.map(({ car, variant }) => (
-          <span key={variant.id} className="tag !gap-2 !py-1.5 !text-sm">
-            {car.name} {variant.name}
-            <button onClick={() => toggleCompare(variant.id)} aria-label={`Remove ${car.name} ${variant.name}`} className="text-fg-secondary hover:text-brand">✕</button>
+          <span key={variant.id} className="inline-flex max-w-[240px] items-center gap-2 rounded-control-md border border-line bg-surface py-1 pl-2 pr-1 text-sm">
+            <CarPic car={car} bare className="h-7 w-12 shrink-0" sizes="64px" />
+            <span className="truncate" title={`${car.name} ${variant.name}`}>{car.name} {variant.name}</span>
+            <CloseButton size="xs" aria-label={`Remove ${car.name} ${variant.name}`} onClick={() => toggleCompare(variant.id)} />
           </span>
         ))}
         <div className="ml-auto flex gap-2">
-          <button className="btn-ghost !min-h-10 text-sm" onClick={() => update((d) => void (d.compare = []))}>Clear</button>
-          <Link to={`/compare?v=${ids.join(',')}`} className={`btn-primary !min-h-10 text-sm ${items.length < 2 ? 'pointer-events-none opacity-50' : ''}`} aria-disabled={items.length < 2}>
+          <Button variant="secondary" onPress={() => update((d) => void (d.compare = []))}>Clear</Button>
+          <Link to={`/compare?v=${ids.join(',')}`} className={`btn-primary ${items.length < 2 ? 'pointer-events-none opacity-60' : ''}`} aria-disabled={items.length < 2}>
             {items.length < 2 ? 'Add one more' : 'Compare now'}
           </Link>
         </div>
@@ -334,28 +320,23 @@ function CompareTray() {
 function Footer() {
   const t = useT()
   const cols: [string, [string, string][]][] = [
-    ['Explore', [['New cars', '/cars'], ['Just launched', '/cars?status=new'], ['Upcoming cars', '/cars?status=upcoming'], ['Car finder', '/#finder'], ['On-road prices', '/on-road-price'], ['Compare cars', '/compare'], ['Price changes', '/price-changes']]],
-    ['Tools & guides', [['Car Match quiz', '/tools/car-match'], ['EMI calculator', '/tools/emi'], ['Ownership cost', '/tools/ownership-cost'], ['Buying guides', '/guides'], ['PDI checklist', '/guides/car-pdi-checklist'], ['Car news', '/news']]],
-    ['MCO Auto', [['About us', '/about'], ['Contact us', '/contact'], ['Privacy policy', '/privacy'], ['My Garage', '/account'], ['Admin', '/admin']]],
+    ['Explore', [['New cars', '/cars'], ['Just launched', '/cars?status=new'], ['Upcoming cars', '/cars?status=upcoming'], ['Brands', '/brands'], ['Compare cars', '/compare'], ['Price changes', '/price-changes']]],
+    ['Tools and guides', [['Car Match', '/tools/car-match'], ['On-road price', '/on-road-price'], ['EMI calculator', '/tools/emi'], ['Ownership cost', '/tools/ownership-cost'], ['Buying guides', '/guides'], ['PDI checklist', '/guides/car-pdi-checklist']]],
+    ['Motor Cosmo', [['About us', '/about'], ['Contact us', '/contact'], ['News', '/news'], ['My Garage', '/account'], ['Privacy policy', '/privacy']]],
   ]
   return (
     <footer className="mt-16 border-t border-line bg-surface text-fg-secondary">
       <div className="mc-gradient h-1" aria-hidden />
-      <div className="wrap grid gap-10 py-12 md:grid-cols-[1.3fr_repeat(3,1fr)]">
+      <div className="wrap grid gap-10 py-12 md:grid-cols-[1.4fr_repeat(3,1fr)]">
         <div>
           <Logo />
-          <p className="mt-4 max-w-sm text-sm leading-relaxed">
-            MCO Auto helps you choose your next car with variant-wise prices, state-wise on-road estimates, real owner mileage, honest comparisons and five-year ownership costs.
-          </p>
-          <p className="mt-4 text-sm">
-            Email: <span className="text-fg">hello@mcoauto.in</span>
-            <br />
-            WhatsApp: <a className="text-fg hover:underline" href={waLink('Hi MCO Auto')} target="_blank" rel="noreferrer">+91 90000 00000</a>
-          </p>
-          <div className="mt-4 flex gap-2">
-            <a href="https://www.instagram.com/motorcosmo7/" target="_blank" rel="noreferrer" className="chip">
-              Motor Cosmo on Instagram
-            </a>
+          <p className="mt-4 max-w-sm text-sm leading-relaxed">Variant prices, state-wise on-road estimates, honest comparisons and five-year ownership costs, so you pick the right car once.</p>
+          <div className="mt-5 flex flex-wrap items-center gap-2">
+            <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="btn-ghost text-sm">@motorcosmo7 on Instagram</a>
+            <a href={waLink('Hi Motor Cosmo, I need help choosing a car.')} target="_blank" rel="noreferrer" className="btn-ghost text-sm">WhatsApp us</a>
+          </div>
+          <div className="mt-5">
+            <LanguageSwitch />
           </div>
         </div>
         {cols.map(([h, links]) => (
@@ -374,9 +355,9 @@ function Footer() {
         ))}
       </div>
       <div className="border-t border-line">
-        <div className="wrap grid gap-2 py-6 text-xs text-fg-tertiary">
-          <p>Prices are indicative ex-showroom figures. On-road prices are estimates that vary by state, city and dealer; please confirm with an authorised dealer before buying. MCO Auto is independent and not affiliated with any carmaker. Brand names belong to their owners. Car photos are used under their stated licences (credits on each image); drawn car outlines are original MCO Auto artwork. MCO Auto is made by Motor Cosmo.</p>
-          <p>© 2026 MCO Auto by Motor Cosmo. All rights reserved.</p>
+        <div className="wrap grid gap-2 py-6 text-xs leading-relaxed">
+          <p>Prices are indicative ex-showroom figures. On-road prices are estimates that vary by state, city and dealer, so please confirm with an authorised dealer before buying. Motor Cosmo is independent and not affiliated with any carmaker. Brand names and logos belong to their owners. Car photos are used under their stated licences, with the credit on each image; backgrounds are removed from some of them.</p>
+          <p>© 2026 Motor Cosmo. All rights reserved.</p>
         </div>
       </div>
     </footer>
@@ -385,13 +366,15 @@ function Footer() {
 
 export default function Layout({ children }: { children: ReactNode }) {
   const loc = useLocation()
+  const first = useRef(true)
   useEffect(() => {
     if (loc.hash) document.getElementById(loc.hash.slice(1))?.scrollIntoView()
-    else window.scrollTo(0, 0)
+    else if (!first.current) window.scrollTo(0, 0)
+    first.current = false
   }, [loc.pathname, loc.hash])
   return (
     <div className="flex min-h-screen flex-col">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:p-2">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-control-sm focus:bg-surface focus:p-2">
         Skip to content
       </a>
       <Header />

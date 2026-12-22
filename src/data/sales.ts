@@ -1,6 +1,6 @@
 import type { CarModel } from './cars'
 
-// Demo sales figures generated for the MCO Auto prototype. Replace with real
+// Demo sales figures generated for the Motor Cosmo prototype. Replace with real
 // VAHAN / dispatch data from the Admin panel or an import before going live.
 
 export const SALES_MONTHS = ['2026-10', '2026-09', '2026-08']

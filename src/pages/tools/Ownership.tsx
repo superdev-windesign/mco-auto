@@ -3,7 +3,11 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS } from '../../data/brands'
 import type { CarModel } from '../../data/cars'
 import { stateByCode } from '../../data/states'
-import { Breadcrumb, StateSelect } from '../../components/ui'
+import { Button, Chip, CloseButton, PlusIcon } from '@agenticuix/react'
+import CarPic from '../../components/CarPic'
+import { Pill, RangeBox, SelectBox, TextBox } from '../../components/form'
+import IconTile from '../../components/IconTile'
+import { Breadcrumb, StateSelect, TableCard } from '../../components/ui'
 import { defaultFuelPrice, onRoad, ownership, realMileage } from '../../lib/calc'
 import { inr, lakh } from '../../lib/format'
 import { findVariant, variants, useCars, useTitle } from '../../lib/hooks'
@@ -15,7 +19,7 @@ interface Opt {
   fuelPrice?: number
 }
 
-const COLORS = { fuelCost: '#d7262f', service: '#14161b', insurance: '#646b77', tyres: '#c9b48e', depreciation: '#0f8b8d' }
+const COLORS = { fuelCost: 'var(--ds-color-chart-1)', service: 'var(--ds-color-chart-2)', insurance: 'var(--ds-color-chart-3)', tyres: 'var(--ds-color-chart-4)', depreciation: 'var(--ds-color-chart-5)' }
 const LABELS: Record<keyof typeof COLORS, string> = { fuelCost: 'Fuel / charging', service: 'Service', insurance: 'Insurance', tyres: 'Tyres', depreciation: 'Depreciation' }
 
 function defaults(cars: CarModel[], slug: string | null): Opt[] {
@@ -85,75 +89,68 @@ export default function Ownership() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Tools'], ['Ownership cost']]} />
       <h1 className="text-3xl font-semibold sm:text-4xl">What will this car really cost you?</h1>
-      <p className="mt-1 max-w-3xl text-fg-secondary">Compare up to three cars or fuel types over {years} years: fuel or charging, service, insurance, tyres and the value you lose when you sell. Uses owner-reported mileage where we have it.</p>
+      <p className="mt-2 max-w-3xl text-fg-secondary">Compare up to three cars or fuel types over {years} years: fuel or charging, service, insurance, tyres and the value you lose when you sell. Change any number to match your use.</p>
 
-      <div className="mt-6 grid gap-4 rounded-2xl bg-paper p-4 sm:grid-cols-3">
-        <label>
-          <span className="label flex justify-between">Running per year <span className="tabular-nums">{km.toLocaleString('en-IN')} km</span></span>
-          <input type="range" min={3000} max={40000} step={1000} value={km} onChange={(e) => setKm(+e.target.value)} />
-        </label>
+      <div className="card mt-6 grid gap-6 p-5 md:grid-cols-3">
+        <RangeBox label="Running per year" min={3000} max={40000} step={1000} value={km} onChange={setKm} format={(x) => `${x.toLocaleString('en-IN')} km`} />
         <div>
           <span className="label">Ownership period</span>
           <div className="flex gap-2">
-            {[3, 5, 7].map((y) => <button key={y} className={`chip ${years === y ? 'chip-on' : ''}`} onClick={() => setYears(y)}>{y} years</button>)}
+            {[3, 5, 7].map((y) => <Pill key={y} on={years === y} onClick={() => setYears(y)}>{y} years</Pill>)}
           </div>
         </div>
-        <label>
-          <span className="label">State</span>
-          <StateSelect id="state-own" />
-        </label>
+        <StateSelect id="state-own" label="State" />
       </div>
 
       <div className="mt-6 grid gap-4 lg:grid-cols-3">
         {data.map((d, i) => (
-          <div key={i} className={`card p-4 ${cheapest === d && data.length > 1 ? '!border-good' : ''}`}>
+          <div key={i} className="card p-4">
             <div className="flex items-center justify-between">
-              <p className="text-sm font-bold text-fg-secondary">Option {i + 1}</p>
-              {data.length > 1 && <button className="text-sm text-fg-secondary hover:text-brand" onClick={() => setOpts(opts.filter((_, j) => j !== i))}>Remove</button>}
+              <p className="flex items-center gap-2 text-sm font-medium text-fg-secondary">
+                Option {i + 1}
+                {cheapest === d && data.length > 1 && <Chip variant="compact" color="lime">Cheapest to own</Chip>}
+              </p>
+              {data.length > 1 && <CloseButton size="xs" aria-label={`Remove option ${i + 1}`} onClick={() => setOpts(opts.filter((_, j) => j !== i))} />}
             </div>
-            <select className="input mt-2" value={d.car.slug} onChange={(e) => { const c = cars.find((x) => x.slug === e.target.value)!; setOpt(i, { id: variants(c)[0].id, mileage: undefined, fuelPrice: undefined }) }} aria-label={`Car for option ${i + 1}`}>
+            <CarPic car={d.car} className="mt-2 aspect-[16/9] w-full" sizes="380px" />
+            <SelectBox className="mt-3" value={d.car.slug} onChange={(e) => { const c = cars.find((x) => x.slug === e.target.value)!; setOpt(i, { id: variants(c)[0].id, mileage: undefined, fuelPrice: undefined }) }} aria-label={`Car for option ${i + 1}`}>
               {BRANDS.map((b) => (
                 <optgroup key={b.slug} label={b.name}>
                   {cars.filter((c) => c.brand === b.slug && c.status !== 'upcoming').map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
                 </optgroup>
               ))}
-            </select>
-            <select className="input mt-2" value={d.variant.id} onChange={(e) => setOpt(i, { id: e.target.value, mileage: undefined, fuelPrice: undefined })} aria-label={`Variant for option ${i + 1}`}>
+            </SelectBox>
+            <SelectBox className="mt-3" value={d.variant.id} onChange={(e) => setOpt(i, { id: e.target.value, mileage: undefined, fuelPrice: undefined })} aria-label={`Variant for option ${i + 1}`}>
               {variants(d.car).map((v) => <option key={v.id} value={v.id}>{v.name} · {lakh(v.price)}</option>)}
-            </select>
-            <div className="mt-2 grid grid-cols-2 gap-2">
-              <label>
-                <span className="text-xs font-semibold text-fg-secondary">{d.variant.fuel === 'Electric' ? 'km per kWh' : d.variant.fuel === 'CNG' ? 'km per kg' : 'Real kmpl'}</span>
-                <input className="input !min-h-10" type="number" step="0.1" value={d.mileage} onChange={(e) => setOpt(i, { mileage: +e.target.value || 0.1 })} />
-              </label>
-              <label>
-                <span className="text-xs font-semibold text-fg-secondary">₹ per {d.variant.fuel === 'Electric' ? 'kWh' : d.variant.fuel === 'CNG' ? 'kg' : 'litre'}</span>
-                <input className="input !min-h-10" type="number" step="0.1" value={d.fuelPrice} onChange={(e) => setOpt(i, { fuelPrice: +e.target.value || 0 })} />
-              </label>
+            </SelectBox>
+            <div className="mt-3 grid grid-cols-2 gap-3">
+              <TextBox label={<>{d.variant.fuel === 'Electric' ? 'km per kWh' : d.variant.fuel === 'CNG' ? 'km per kg' : 'Real kmpl'}</>} type="number" step="0.1" value={d.mileage} onChange={(e) => setOpt(i, { mileage: +e.target.value || 0.1 })} />
+              <TextBox label={<>₹ per {d.variant.fuel === 'Electric' ? 'kWh' : d.variant.fuel === 'CNG' ? 'kg' : 'litre'}</>} type="number" step="0.1" value={d.fuelPrice} onChange={(e) => setOpt(i, { fuelPrice: +e.target.value || 0 })} />
             </div>
             <div className="mt-4 border-t border-line pt-3">
-              <p className="text-sm text-fg-secondary">On-road ({st.code}) {inr(d.or.total)}</p>
-              <p className="font-display text-3xl font-semibold tabular-nums">{inr(d.r.total)}</p>
-              <p className="text-sm text-fg-secondary">Total cost over {years} years · ₹{d.r.perKm.toFixed(2)}/km</p>
-              {cheapest === d && data.length > 1 && <p className="mt-1 text-sm font-bold text-good">Cheapest to own</p>}
+              <p className="text-sm text-fg-secondary">On-road in {st.name}: {inr(d.or.total)}</p>
+              <p className="text-3xl font-semibold tabular-nums">{inr(d.r.total)}</p>
+              <p className="text-sm text-fg-secondary">over {years} years, ₹{d.r.perKm.toFixed(2)} per km</p>
             </div>
           </div>
         ))}
         {data.length < 3 && (
-          <button className="card grid min-h-40 place-items-center border-dashed p-4 font-semibold hover:border-ink" onClick={() => setOpts([...opts, { id: variants(cars.find((c) => c.slug === 'maruti-brezza') ?? cars[0])[0].id }])}>
-            + Add another option
-          </button>
+          <div className="card grid min-h-40 content-center justify-items-center gap-3 p-5 text-center">
+            <IconTile icon={PlusIcon} hue="cyan" />
+            <p className="text-sm text-fg-secondary">Compare up to three options</p>
+            <Button variant="secondary" onPress={() => setOpts([...opts, { id: variants(cars.find((c) => c.slug === 'maruti-brezza') ?? cars[0])[0].id }])}>Add an option</Button>
+          </div>
         )}
       </div>
 
       {data.length > 0 && (
-        <section className="mt-8 card p-5">
+        <section className="card mt-8 p-5 sm:p-6">
           <h2 className="text-xl font-semibold">Where the money goes</h2>
           <div className="mt-4 grid gap-4">
             {data.map((d, i) => (
               <div key={i}>
                 <p className="mb-1 text-sm font-semibold">{d.car.name} {d.variant.name}</p>
-                <div className="flex h-8 overflow-hidden rounded-lg" style={{ width: `${(d.r.total / maxTotal) * 100}%` }} role="img" aria-label={`Cost split for ${d.car.name}`}>
+                <div className="flex h-8 gap-0.5 overflow-hidden rounded-control-sm" style={{ width: `${(d.r.total / maxTotal) * 100}%` }} role="img" aria-label={`Cost split for ${d.car.name}`}>
                   {(Object.keys(COLORS) as (keyof typeof COLORS)[]).map((k) => (
                     <div key={k} title={`${LABELS[k]}: ${inr(d.r[k])}`} style={{ width: `${(d.r[k] / d.r.total) * 100}%`, background: COLORS[k] }} />
                   ))}
@@ -163,11 +160,11 @@ export default function Ownership() {
           </div>
           <div className="mt-4 flex flex-wrap gap-4 text-sm">
             {(Object.keys(COLORS) as (keyof typeof COLORS)[]).map((k) => (
-              <span key={k} className="flex items-center gap-1.5"><span className="h-3 w-3 rounded-sm" style={{ background: COLORS[k] }} />{LABELS[k]}</span>
+              <span key={k} className="flex items-center gap-1.5"><span className="size-3 rounded-[4px]" style={{ background: COLORS[k] }} />{LABELS[k]}</span>
             ))}
           </div>
-          <div className="mt-6 overflow-x-auto">
-            <table className="tbl">
+          <div className="mt-6">
+            <TableCard minWidth={560} className="!shadow-none">
               <thead>
                 <tr>
                   <th>Cost head</th>
@@ -183,21 +180,21 @@ export default function Ownership() {
                 ))}
                 <tr>
                   <td>Resale value after {years} years</td>
-                  {data.map((d, i) => <td key={i} className="num text-good">{inr(d.r.resale)}</td>)}
+                  {data.map((d, i) => <td key={i} className="num !text-status-success-text">{inr(d.r.resale)}</td>)}
                 </tr>
-                <tr>
-                  <td className="font-bold">Total cost to own</td>
+                <tr className="is-total">
+                  <td className="font-semibold">Total cost to own</td>
                   {data.map((d, i) => <td key={i} className="num font-semibold">{inr(d.r.total)}</td>)}
                 </tr>
               </tbody>
-            </table>
+            </TableCard>
           </div>
-          {breakEven && <p className="mt-4 rounded-xl bg-good-soft p-3 text-sm font-semibold text-good">{breakEven}</p>}
-          <p className="mt-3 text-xs text-fg-secondary">Assumptions: service at about 0.8% of on-road price a year plus ₹5,000 (EVs about half), insurance starting at 3.5% and falling 15% a year, one tyre set after year 4, and resale of roughly 9% depreciation a year (11% for EVs). Change mileage and fuel price above to match your use.</p>
+          {breakEven && <p className="mt-5 rounded-tile bg-status-success p-4 text-sm font-medium text-status-success-text">{breakEven}</p>}
+          <p className="mt-4 text-sm text-fg-secondary">Assumptions: service at about 0.8% of on-road price a year plus ₹5,000 (EVs about half), insurance starting at 3.5% and falling 15% a year, one tyre set after year 4, and resale of roughly 9% depreciation a year (11% for EVs). Change mileage and fuel price above to match your use.</p>
         </section>
       )}
       <p className="mt-6 text-sm">
-        Read: <Link to="/guides/cng-vs-petrol-which-is-cheaper" className="link">CNG vs petrol</Link> · <Link to="/guides/ev-vs-petrol-5-year-cost" className="link">EV vs petrol 5-year cost</Link>
+        Read: <Link to="/guides/cng-vs-petrol-which-is-cheaper" className="link">CNG vs petrol</Link> and <Link to="/guides/ev-vs-petrol-5-year-cost" className="link">EV vs petrol 5-year cost</Link>
       </p>
     </div>
   )

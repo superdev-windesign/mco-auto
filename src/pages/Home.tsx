@@ -1,128 +1,96 @@
-import { useRef } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { BRANDS, brandBySlug } from '../data/brands'
+import {
+  ArrowRightIcon,
+  CalculatorIcon,
+  ChecklistIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
+  GitCompareIcon,
+  IconButton,
+  MapPinIcon,
+  PiggyBankIcon,
+  PlayIcon,
+} from '@agenticuix/react'
+import { BRANDS } from '../data/brands'
 import { BODY_LABEL, type Body } from '../data/cars'
+import { BEST_LISTS } from '../data/guides'
+import { REELS, reelCover, reelUrl, type Reel } from '../data/reels'
 import ArticleImage from '../components/ArticleImage'
-import CarArt from '../components/CarArt'
+import BestListGrid from '../components/BestListGrid'
 import CarPic, { heroImage } from '../components/CarPic'
-import Finder from '../components/Finder'
-import { PlayCircleIcon } from '@agenticuix/react'
-import { BrandBadge, CarCard, SectionHead } from '../components/ui'
+import Finder, { EMPTY_ANSWERS, type Answers } from '../components/Finder'
+import HeroStage, { type Segment } from '../components/HeroStage'
+import PairGrid from '../components/PairGrid'
+import IconTile, { type Hue, type IconType } from '../components/IconTile'
+import { BrandMark, CarCard, SectionHead } from '../components/ui'
 import { fmtDate, lakh } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { useT } from '../lib/i18n'
 import { useDB } from '../lib/store'
+import { INSTAGRAM } from '../components/Layout'
 import { POPULAR_PAIRS } from './Compare'
-import { BEST_LISTS } from '../data/guides'
 
-const BODIES: Body[] = ['hatchback', 'sedan', 'compact-suv', 'suv', 'muv']
-
-const HERO_CARS = ['hyundai-creta', 'mahindra-thar-roxx', 'tata-sierra', 'maruti-fronx']
+/* ───────────────────────── Hero: headline, moving cars and the quiz as one piece ───────────────────────── */
 
 function Hero() {
-  const cars = useCars()
-  const live = cars.filter((c) => c.status !== 'upcoming').length
-  const showcase = HERO_CARS.map((slug) => cars.find((c) => c.slug === slug)).filter(Boolean) as typeof cars
+  const live = useCars().filter((c) => c.status !== 'upcoming').length
+  const [draft, setDraft] = useState<Answers>(EMPTY_ANSWERS)
+  const [picked, setPicked] = useState<{ segment: Segment; n: number } | null>(null)
+  const bring = (segment: Segment) => setPicked((p) => ({ segment, n: (p?.n ?? 0) + 1 }))
+
+  const change = (next: Answers) => {
+    const body = next.bodies.find((b) => !draft.bodies.includes(b))
+    if (body) bring(body)
+    else if (next.fuels.includes('Electric') && !draft.fuels.includes('Electric')) bring('Electric')
+    else if (next.seats.some((s) => s !== '5' && !draft.seats.includes(s))) bring('muv')
+    setDraft(next)
+  }
+  const choose = (s: Segment) => {
+    const flip = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v])
+    change(s === 'Electric' ? { ...draft, fuels: flip(draft.fuels, 'Electric') } : { ...draft, bodies: flip(draft.bodies, s) })
+  }
+
   return (
-    <section className="relative overflow-hidden border-b border-line bg-surface" id="finder">
-      <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full bg-accent-100/50 blur-3xl" aria-hidden />
-      <div className="pointer-events-none absolute -bottom-48 -left-40 h-[420px] w-[420px] rounded-full bg-status-success/40 blur-3xl" aria-hidden />
-      <div className="wrap relative grid gap-8 pb-10 pt-8 lg:pb-14 lg:pt-12">
-        <div className="grid items-end gap-6 lg:grid-cols-[1.1fr_1fr]">
-          <div className="rise">
-            <p className="inline-flex items-center gap-2 rounded-chip border border-line bg-surface px-2.5 py-1 text-xs font-medium text-fg-secondary">
-              <span className="mc-gradient h-2 w-2 rounded-full" aria-hidden /> From the Motor Cosmo team
-            </p>
-            <h1 className="mt-3 text-[34px] font-semibold leading-[1.05] text-fg sm:text-[52px]">
-              Find the car that is <span className="bg-gradient-to-r from-mc-cyan to-mc-lime bg-clip-text text-transparent">right for you</span>.
-            </h1>
-            <p className="mt-3 max-w-xl text-[17px] text-fg-secondary">
-              Answer 5 quick questions: body type, fuel, seats, features and budget. We match {live} cars on sale in India and show you why each one fits.
-            </p>
+    <section className="hero-bg overflow-hidden" id="finder">
+      <div className="wrap pb-10 pt-6 lg:pb-14 lg:pt-10">
+        <div className="grid gap-x-10 gap-y-6 lg:grid-cols-[1fr_1.2fr]">
+          <div className="rise self-center lg:pb-10">
+            <h1 className="text-[38px] font-semibold leading-[1.05] text-fg sm:text-[56px]">Find the car that is right for you.</h1>
+            <p className="mt-4 max-w-md text-pretty text-lg text-fg-secondary">Answer 5 quick questions. We check {live} cars on sale in India and show you why each match fits.</p>
           </div>
-          <div className="hidden grid-cols-2 gap-3 lg:grid">
-            {showcase.slice(0, 4).map((c) => (
-              <Link key={c.slug} to={`/car/${c.slug}`} className="group block">
-                <CarPic car={c} prefer="cutout" className="aspect-[16/10] w-full transition-transform duration-300 group-hover:-translate-y-0.5" eager />
-                <p className="mt-1 truncate text-xs text-fg-secondary">{brandBySlug(c.brand)?.name} {c.name} · from {lakh(c.price[0])}</p>
-              </Link>
-            ))}
+          <div className="relative z-10 -mb-2.5">
+            <HeroStage picked={picked} chosen={[...draft.bodies, ...(draft.fuels.includes('Electric') ? (['Electric'] as const) : [])]} onChoose={choose} />
           </div>
         </div>
-        <Finder />
+        <Finder draft={draft} onDraft={change} />
       </div>
     </section>
   )
 }
 
-const REELS: { title: string; url: string; views: string; slugs: string[] }[] = [
-  { title: 'Tomahawk vs XEV 9S', url: 'https://www.instagram.com/reel/DgxRe_4SiO7/', views: '65.4K views', slugs: ['mahindra-xev-9e'] },
-  { title: 'Combat vs Fortuner', url: 'https://www.instagram.com/reel/Dghw5KPJ4aB/', views: '11.5K views', slugs: ['toyota-fortuner'] },
-  { title: 'XUV 3XO: which variant to buy', url: 'https://www.instagram.com/reel/DgnGJOoO-1t/', views: '10.8K views', slugs: ['mahindra-xuv-3xo'] },
-  { title: 'Nexon EV vs Windsor vs Curvv', url: 'https://www.instagram.com/reel/Dg-Lv3Qy-rd/', views: '2.4K views', slugs: ['tata-nexon-ev', 'mg-windsor-ev', 'tata-curvv-ev'] },
-  { title: 'e Vitara vs Grand Vitara hybrid', url: 'https://www.instagram.com/reel/Dgz5aRcya4B/', views: '2K views', slugs: ['maruti-e-vitara', 'maruti-grand-vitara'] },
-  { title: 'Nexon EV vs CNG: which saves more', url: 'https://www.instagram.com/reel/Dg3Bl1PIrUU/', views: '1.9K views', slugs: ['tata-nexon-ev', 'tata-nexon'] },
-  { title: 'Hycross vs XEV 9S', url: 'https://www.instagram.com/reel/Dg7dSjrSAqs/', views: '1.6K views', slugs: ['toyota-innova-hycross'] },
-  { title: 'Salary se car: 50K, 1L, 1.5L', url: 'https://www.instagram.com/reel/DhAu34kym7r/', views: 'New', slugs: ['maruti-swift', 'hyundai-creta'] },
+/* ───────────────────────── Tools ───────────────────────── */
+
+const TOOLS: { label: string; to: string; note: string; icon: IconType; hue: Hue }[] = [
+  { label: 'On-road price', to: '/on-road-price', note: 'Road tax for your state', icon: MapPinIcon, hue: 'orange' },
+  { label: 'EMI calculator', to: '/tools/emi', note: 'Plan your monthly budget', icon: CalculatorIcon, hue: 'yellow' },
+  { label: 'Compare cars', to: '/compare', note: 'Up to 4 side by side', icon: GitCompareIcon, hue: 'violet' },
+  { label: 'Ownership cost', to: '/tools/ownership-cost', note: 'Petrol, CNG or EV over 5 years', icon: PiggyBankIcon, hue: 'pink' },
+  { label: 'PDI checklist', to: '/guides/car-pdi-checklist', note: 'Tick it off on delivery day', icon: ChecklistIcon, hue: 'lime' },
 ]
 
-function ChannelSection() {
-  const cars = useCars()
-  return (
-    <section className="wrap band" id="motor-cosmo">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <p className="text-caption-emphasis uppercase tracking-wide text-accent-600">Motor Cosmo on Instagram</p>
-          <h2 className="h-sec mt-1">Watch before you buy</h2>
-          <p className="mt-1 max-w-2xl text-fg-secondary">Short Hinglish reels from our channel: honest comparisons, variant picks and money maths. No fake winners, only buyer-fit.</p>
-        </div>
-        <a href="https://www.instagram.com/motorcosmo7/" target="_blank" rel="noreferrer" className="btn-primary">
-          Follow @motorcosmo7
-        </a>
-      </div>
-      <div className="scroll-x mt-6">
-        {REELS.map((r) => {
-          const car = r.slugs.map((s) => cars.find((c) => c.slug === s)).find(Boolean)
-          return (
-            <a key={r.url} href={r.url} target="_blank" rel="noreferrer" className="group block w-[220px] sm:w-[240px]">
-              <div className="relative aspect-[9/16] overflow-hidden rounded-surface border border-line bg-gradient-to-b from-accent-50 via-surface to-status-success/30">
-                {car && <CarPic car={car} prefer="cutout" rounded={false} className="absolute inset-x-0 top-[22%] aspect-[16/10] w-full !bg-transparent" />}
-                <div className="absolute inset-x-0 top-0 flex items-center gap-2 p-3">
-                  <img src="/brand/motorcosmo-logo.svg" alt="" className="h-4 w-auto" />
-                </div>
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-surface via-surface/90 to-transparent p-3 pt-10">
-                  <p className="line-clamp-2 font-semibold text-fg" title={r.title}>{r.title}</p>
-                  <p className="mt-0.5 flex items-center gap-1 text-xs text-fg-secondary">
-                    <PlayCircleIcon className="size-4 text-accent-600" aria-hidden /> Reel · {r.views}
-                  </p>
-                </div>
-                <span className="absolute left-1/2 top-1/2 grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-surface/90 text-accent-600 shadow-lg transition-transform duration-300 group-hover:scale-110" aria-hidden>
-                  <PlayCircleIcon className="size-7" />
-                </span>
-              </div>
-            </a>
-          )
-        })}
-      </div>
-    </section>
-  )
-}
-
 function ToolsStrip() {
-  const tools: [string, string, string][] = [
-    ['On-road price', '/on-road-price', 'Road tax for your state'],
-    ['EMI calculator', '/tools/emi', 'Plan your monthly budget'],
-    ['Compare cars', '/compare', 'Up to 4 variants side by side'],
-    ['Ownership cost', '/tools/ownership-cost', 'Petrol vs CNG vs EV, 5 years'],
-    ['Buying guides', '/guides', 'Best-car lists by budget'],
-  ]
+  const t = useT()
   return (
-    <section className="wrap">
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-5">
-        {tools.map(([l, to, d]) => (
-          <Link key={to} to={to} className="card p-4 transition hover:-translate-y-0.5 hover:border-ink">
-            <p className="font-display font-semibold">{l}</p>
-            <p className="mt-1 text-sm text-fg-secondary">{d}</p>
+    <section className="wrap band" aria-label="Tools">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        {TOOLS.map((l) => (
+          <Link key={l.to} to={l.to} className="card-link flex items-center gap-3 p-4 lg:flex-col lg:items-start lg:gap-4 lg:p-5">
+            <IconTile icon={l.icon} hue={l.hue} />
+            <span className="min-w-0">
+              <span className="block font-semibold text-fg">{t(l.label)}</span>
+              <span className="mt-0.5 block text-sm text-fg-secondary">{l.note}</span>
+            </span>
           </Link>
         ))}
       </div>
@@ -130,41 +98,178 @@ function ToolsStrip() {
   )
 }
 
-function NewsRail() {
-  const t = useT()
-  const news = useDB((d) => d.news)
+/* ───────────────────────── Rows that scroll sideways ───────────────────────── */
+
+function Shelf({ title, sub, link, linkText, id, children }: { title: string; sub?: string; link?: string; linkText?: string; id?: string; children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null)
+  const [overflows, setOverflows] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const measure = () => setOverflows(el.scrollWidth > el.clientWidth + 4)
+    const seen = new ResizeObserver(measure)
+    seen.observe(el)
+    measure()
+    return () => seen.disconnect()
+  }, [children])
   const scroll = (dir: number) => ref.current?.scrollBy({ left: dir * ref.current.clientWidth * 0.8, behavior: 'smooth' })
   return (
-    <section className="wrap band">
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-        <h2 className="h-sec">{t('Latest news')}</h2>
-        <div className="flex items-center gap-2">
-          <Link to="/news" className="link mr-2">All news →</Link>
-          <button className="grid h-10 w-10 place-items-center rounded-full border border-line hover:border-ink" onClick={() => scroll(-1)} aria-label="Scroll news left">‹</button>
-          <button className="grid h-10 w-10 place-items-center rounded-full border border-line hover:border-ink" onClick={() => scroll(1)} aria-label="Scroll news right">›</button>
+    <section className="wrap band" id={id}>
+      <div className="mb-5 flex items-end justify-between gap-3">
+        <div className="min-w-0 flex-1">
+          <h2 className="h-sec">{title}</h2>
+          {sub && <p className="mt-1.5 max-w-2xl text-balance text-fg-secondary">{sub}</p>}
+        </div>
+        <div className="flex shrink-0 items-center gap-2">
+          {link && (
+            <Link to={link} className="btn-ghost whitespace-nowrap text-sm">
+              <span className="max-sm:hidden">{linkText ?? 'View all'}</span>
+              <span className="sm:hidden">View all</span>
+              <ArrowRightIcon className="size-4" aria-hidden />
+            </Link>
+          )}
+          <span className={`hidden gap-2 ${overflows ? 'sm:flex' : ''}`}>
+            <IconButton icon={ChevronLeftIcon} aria-label={`Scroll ${title} left`} onClick={() => scroll(-1)} />
+            <IconButton icon={ChevronRightIcon} aria-label={`Scroll ${title} right`} onClick={() => scroll(1)} />
+          </span>
         </div>
       </div>
       <div
         ref={ref}
-        className="scroll-x"
+        className="scroll-x -mx-4 scroll-px-4 px-4 pt-1 sm:mx-0 sm:scroll-px-0 sm:px-0"
         tabIndex={0}
+        role="group"
+        aria-label={title}
         onKeyDown={(e) => {
           if (e.key === 'ArrowRight') scroll(1)
           if (e.key === 'ArrowLeft') scroll(-1)
         }}
       >
-        {news.slice(0, 10).map((n) => {
+        {children}
+      </div>
+    </section>
+  )
+}
+
+function ReelCard({ r }: { r: Reel }) {
+  const cars = useCars()
+  const [noCover, setNoCover] = useState(false)
+  const list = r.slugs.map((s) => cars.find((c) => c.slug === s)).filter(Boolean) as typeof cars
+  return (
+    <a href={reelUrl(r.code)} target="_blank" rel="noreferrer" className="group block w-[230px] sm:w-[272px]">
+      <div className="card-link relative aspect-[5/7] w-full overflow-hidden">
+        {noCover ? (
+          <div className="well flex h-full flex-col justify-center gap-2 p-3">
+            {list.slice(0, 2).map((c) => (
+              <CarPic key={c.slug} car={c} bare className="aspect-[16/10] w-full" />
+            ))}
+          </div>
+        ) : (
+          <img src={reelCover(r.code)} alt={`Cover of the reel “${r.title}”`} loading="lazy" onError={() => setNoCover(true)} className="h-full w-full object-cover object-[50%_12%]" />
+        )}
+        <span className="absolute bottom-3 right-3 grid size-11 place-items-center rounded-full bg-surface text-fg shadow-lg transition-transform duration-300 group-hover:scale-110" aria-hidden>
+          <PlayIcon className="size-5" />
+        </span>
+      </div>
+      <p className="mt-3 line-clamp-2 font-semibold leading-snug text-fg transition-colors duration-200 group-hover:text-accent-700" title={r.title}>{r.title}</p>
+      <p className="mt-0.5 text-sm text-fg-secondary">{r.views}</p>
+    </a>
+  )
+}
+
+function Reels() {
+  return (
+    <Shelf id="motor-cosmo" title="Watch before you buy" sub="Short Hinglish reels from our Instagram: honest comparisons, variant picks and money maths.">
+      {REELS.map((r) => (
+        <ReelCard key={r.code} r={r} />
+      ))}
+      <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="card-link grid aspect-[5/7] w-[230px] place-items-center self-start p-6 text-center sm:w-[272px]">
+        <span>
+          <img src="/brand/motorcosmo-logo.svg" alt="" className="mx-auto h-10" />
+          <span className="mt-5 block font-semibold text-fg">See every reel on Instagram</span>
+          <span className="mt-1 block text-sm text-fg-secondary">@motorcosmo7</span>
+        </span>
+      </a>
+    </Shelf>
+  )
+}
+
+function Rail({ title, sub, link, status }: { title: string; sub: string; link: string; status: 'new' | 'upcoming' }) {
+  const cars = useCars()
+  // Upcoming cars join the home page once there is a real photo of them.
+  const list = cars.filter((c) => c.status === status && (status === 'new' || heroImage(c.slug))).sort((a, b) => (status === 'new' ? b.launched.localeCompare(a.launched) : a.launched.localeCompare(b.launched)))
+  if (!list.length) return null
+  return (
+    <Shelf id={status === 'new' ? 'launched' : 'upcoming'} title={title} sub={sub} link={link}>
+      {list.map((c) => (
+        <div key={c.slug} className="w-[290px] max-w-[420px] !grow">
+          <CarCard car={c} />
+        </div>
+      ))}
+    </Shelf>
+  )
+}
+
+function News() {
+  const t = useT()
+  const news = useDB((d) => d.news)
+  return (
+    <Shelf title={t('Latest news')} link="/news" linkText="All news">
+      {news.slice(0, 10).map((n) => (
+        <Link key={n.slug} to={`/news/${n.slug}`} className="card-link group flex w-[290px] max-w-[460px] !grow flex-col overflow-hidden sm:w-[320px]">
+          <div className="relative aspect-video overflow-hidden">
+            <ArticleImage article={n} className="absolute inset-0 h-full w-full" />
+          </div>
+          <div className="p-4">
+            <p className="text-[13px] text-fg-secondary">
+              <span className="font-semibold text-accent-700">{n.cat}</span>, {fmtDate(n.date)}
+            </p>
+            <h3 className="mt-1 line-clamp-2 min-h-[2.75em] font-semibold leading-snug transition-colors duration-200 group-hover:text-accent-700">{n.title}</h3>
+            <p className="mt-2 line-clamp-2 text-sm text-fg-secondary">{n.summary}</p>
+          </div>
+        </Link>
+      ))}
+    </Shelf>
+  )
+}
+
+/* ───────────────────────── Grids ───────────────────────── */
+
+function PopularCompare() {
+  const t = useT()
+  return (
+    <section className="wrap band">
+      <SectionHead title={t('Popular comparisons')} sub="The matchups buyers ask us about most." link="/compare" linkText="Compare any cars" />
+      <PairGrid pairs={POPULAR_PAIRS} />
+    </section>
+  )
+}
+
+const BODIES: { body: Body; slug: string }[] = [
+  { body: 'hatchback', slug: 'maruti-swift' },
+  { body: 'sedan', slug: 'hyundai-verna' },
+  { body: 'compact-suv', slug: 'maruti-brezza' },
+  { body: 'suv', slug: 'hyundai-creta' },
+  { body: 'muv', slug: 'toyota-innova-hycross' },
+]
+
+function BodyTypes() {
+  const cars = useCars()
+  const tiles = [
+    ...BODIES.map((b) => ({ key: b.body as string, label: BODY_LABEL[b.body], to: `/cars?body=${b.body}`, slug: b.slug, n: cars.filter((c) => c.body === b.body).length })),
+    { key: 'ev', label: 'Electric', to: '/cars?fuel=Electric', slug: 'mahindra-be-6', n: cars.filter((c) => c.fuels.includes('Electric')).length },
+  ]
+  return (
+    <section className="wrap band">
+      <SectionHead title="Browse by body type" link="/cars" linkText="All cars" />
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        {tiles.map((t) => {
+          const car = cars.find((c) => c.slug === t.slug)
           return (
-            <Link key={n.slug} to={`/news/${n.slug}`} className="card group w-[290px] overflow-hidden sm:w-[320px]">
-              <div className="relative aspect-video bg-paper">
-                <ArticleImage article={n} className="absolute inset-0 h-full w-full" />
-              </div>
-              <div className="p-4">
-                <p className="text-xs text-fg-secondary"><span className="font-semibold text-brand">{n.cat}</span> · {fmtDate(n.date)}</p>
-                <h3 className="mt-1 font-bold leading-snug group-hover:text-brand">{n.title}</h3>
-                <p className="mt-2 line-clamp-2 text-sm text-fg-secondary">{n.summary}</p>
-              </div>
+            <Link key={t.key} to={t.to} className="card-link p-1.5 text-center">
+              {car && <CarPic car={car} className="aspect-[16/11] w-full" />}
+              <p className="mt-2.5 truncate px-1 font-semibold">{t.label}</p>
+              <p className="pb-2.5 text-sm text-fg-secondary">{t.n} models</p>
             </Link>
           )
         })}
@@ -178,38 +283,26 @@ function BrandsGrid() {
   const cars = useCars()
   return (
     <section className="wrap band" id="brands">
-      <SectionHead title={t('All brands')} sub="Every brand with its starting price. Tap one to see all models." link="/brands" />
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
+      <SectionHead title={t('All brands')} sub="Pick a brand to see all its models and prices." link="/brands" />
+      <div className="grid grid-cols-3 gap-2 sm:gap-3 md:grid-cols-4 lg:grid-cols-6">
         {BRANDS.map((b) => {
           const list = cars.filter((c) => c.brand === b.slug && c.status !== 'upcoming')
           const from = list.length ? Math.min(...list.map((c) => c.price[0])) : 0
           return (
-            <Link key={b.slug} to={`/brand/${b.slug}`} className="card flex items-center gap-3 p-3 transition hover:border-ink">
-              <BrandBadge slug={b.slug} size={40} />
-              <span className="min-w-0">
-                <span className="block truncate font-bold">{b.name}</span>
-                <span className="block text-xs text-fg-secondary">{from ? `from ${lakh(from)}` : 'Coming soon'}</span>
-              </span>
+            <Link key={b.slug} to={`/brand/${b.slug}`} className="card-link flex flex-col items-center px-2 pb-3 pt-3 text-center sm:px-3 sm:pb-4 sm:pt-5">
+              <BrandMark slug={b.slug} className="h-[64px] max-sm:[zoom:.72] sm:h-[76px]" />
+              <span className="mt-1 block w-full truncate font-semibold max-sm:text-sm sm:mt-2">{b.name}</span>
+              <span className="mt-0.5 block text-xs text-fg-secondary tabular-nums sm:text-sm">{from ? <><span className="max-sm:hidden">from </span>{lakh(from)}</> : 'Coming soon'}</span>
             </Link>
           )
         })}
-      </div>
-    </section>
-  )
-}
-
-function Rail({ title, sub, link, status }: { title: string; sub: string; link: string; status: 'new' | 'upcoming' }) {
-  const cars = useCars()
-  const list = cars.filter((c) => c.status === status).sort((a, b) => (status === 'new' ? b.launched.localeCompare(a.launched) : a.launched.localeCompare(b.launched)))
-  return (
-    <section className="wrap band" id={status === 'new' ? 'launched' : 'upcoming'}>
-      <SectionHead title={title} sub={sub} link={link} />
-      <div className="scroll-x">
-        {list.map((c) => (
-          <div key={c.slug} className="w-[280px]">
-            <CarCard car={c} />
-          </div>
-        ))}
+        <Link to="/cars" className="card-link group col-span-2 flex items-center justify-between gap-4 p-5">
+          <span>
+            <span className="block text-lg font-semibold">Not sure about the brand?</span>
+            <span className="mt-0.5 block text-sm text-fg-secondary">See all {cars.length} cars in one list and filter them.</span>
+          </span>
+          <ArrowRightIcon className="size-5 shrink-0 text-accent-700 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden />
+        </Link>
       </div>
     </section>
   )
@@ -218,95 +311,27 @@ function Rail({ title, sub, link, status }: { title: string; sub: string; link: 
 function BestLists() {
   return (
     <section className="wrap band">
-      <SectionHead title="Best cars lists" sub="Shortlists by budget, fuel and need, ranked by our scoring." link="/guides" />
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {BEST_LISTS.slice(0, 8).map((g) => (
-          <Link key={g.slug} to={`/guides/${g.slug}`} className="card p-4 transition hover:border-ink">
-            <p className="font-display text-lg font-semibold leading-snug">{g.title}</p>
-            <p className="mt-1 text-sm text-fg-secondary">{g.blurb}</p>
-          </Link>
-        ))}
-      </div>
-    </section>
-  )
-}
-
-function BodyThumb({ body, fuel }: { body: string; fuel?: string }) {
-  const cars = useCars()
-  const car = cars.find((c) => (fuel ? c.fuels.includes(fuel as never) : c.body === body) && heroImage(c.slug, 'cutout'))
-  if (car) return <CarPic car={car} prefer="cutout" className="aspect-[16/10] w-full" />
-  return <CarArt body={body as never} color="#5b5f66" className="mx-auto h-16" />
-}
-
-function BodyTypes() {
-  const cars = useCars()
-  return (
-    <section className="bg-paper">
-      <div className="wrap band">
-        <SectionHead title="Browse by body type" />
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-          {BODIES.map((b) => (
-            <Link key={b} to={`/cars?body=${b}`} className="card p-3 text-center transition hover:border-ink">
-              <BodyThumb body={b} />
-              <p className="mt-1 font-bold">{BODY_LABEL[b]}</p>
-              <p className="text-xs text-fg-secondary">{cars.filter((c) => c.body === b).length} models</p>
-            </Link>
-          ))}
-          <Link to="/cars?fuel=Electric" className="card p-3 text-center transition hover:border-ink">
-            <BodyThumb body="compact-suv" fuel="Electric" />
-            <p className="mt-1 font-bold">Electric</p>
-            <p className="text-xs text-fg-secondary">{cars.filter((c) => c.fuels.includes('Electric')).length} models</p>
-          </Link>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-function PopularCompare() {
-  const t = useT()
-  const cars = useCars()
-  return (
-    <section className="wrap band">
-      <SectionHead title={t('Popular comparisons')} link="/compare" />
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {POPULAR_PAIRS.slice(0, 6).map(([a, b]) => {
-          const A = cars.find((c) => c.slug === a)
-          const B = cars.find((c) => c.slug === b)
-          if (!A || !B) return null
-          return (
-            <Link key={a + b} to={`/compare/${a}-vs-${b}`} className="card group relative p-2 transition hover:border-ink">
-              <div className="grid grid-cols-2 gap-2">
-                {[A, B].map((c) => (
-                  <div key={c.slug} className="min-w-0">
-                    <CarPic car={c} className="aspect-[4/3] w-full" />
-                    <p className="mt-2 truncate px-1 font-bold group-hover:text-brand" title={c.name}>{c.name}</p>
-                    <p className="truncate px-1 pb-1 text-xs text-fg-secondary tabular-nums">from {lakh(c.price[0])}</p>
-                  </div>
-                ))}
-              </div>
-              <span className="absolute left-1/2 top-[34%] grid h-9 w-9 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-brand text-xs font-semibold text-white ring-4 ring-surface">VS</span>
-            </Link>
-          )
-        })}
-      </div>
+      <SectionHead title="Best car lists" sub="Ready shortlists by budget, fuel and need, ranked by our score." link="/guides" linkText="All lists" />
+      <BestListGrid lists={BEST_LISTS.slice(0, 8)} />
     </section>
   )
 }
 
 function Ctas() {
+  const items: { icon: IconType; hue: Hue; title: string; text: string; to: string; cta: string }[] = [
+    { icon: MapPinIcon, hue: 'orange', title: 'See the on-road price in your state', text: 'Road tax, registration, insurance, TCS and FASTag, worked out for all 36 states and UTs.', to: '/on-road-price', cta: 'Check on-road price' },
+    { icon: ChecklistIcon, hue: 'lime', title: 'Delivery soon? Use the PDI checklist', text: 'A 40-point tick-box list for delivery day: VIN, paint, electrics and documents. Your ticks are saved on your phone.', to: '/guides/car-pdi-checklist', cta: 'Open PDI checklist' },
+  ]
   return (
-    <section className="wrap grid gap-4 md:grid-cols-2">
-      <div className="text-fg rounded-3xl border border-accent-100 bg-accent-50 p-6 sm:p-8">
-        <h2 className="text-2xl font-semibold">See the on-road price in your state</h2>
-        <p className="mt-2 text-fg-secondary">Road tax, registration, insurance, TCS and FASTag, worked out for all 36 states and UTs.</p>
-        <Link to="/on-road-price" className="btn-primary mt-5">Check on-road price</Link>
-      </div>
-      <div className="rounded-3xl border-2 border-ink p-6 sm:p-8">
-        <h2 className="text-2xl font-semibold">Delivery soon? Use the PDI checklist</h2>
-        <p className="mt-2 text-fg-secondary">A 40-point tick-box list for delivery day: VIN, paint, electrics, documents. Saves your progress on your phone.</p>
-        <Link to="/guides/car-pdi-checklist" className="btn-dark mt-5">Open PDI checklist</Link>
-      </div>
+    <section className="wrap band grid gap-4 md:grid-cols-2">
+      {items.map((c) => (
+        <div key={c.to} className="card flex flex-col items-start p-6 sm:p-8">
+          <IconTile icon={c.icon} hue={c.hue} size="lg" solid />
+          <h2 className="mt-5 text-2xl font-semibold">{c.title}</h2>
+          <p className="mb-6 mt-2 text-fg-secondary">{c.text}</p>
+          <Link to={c.to} className="btn-primary mt-auto">{c.cta}</Link>
+        </div>
+      ))}
     </section>
   )
 }
@@ -314,19 +339,16 @@ function Ctas() {
 function Recent() {
   const recent = useDB((d) => d.recent)
   const cars = useCars()
-  const list = recent.map((s) => cars.find((c) => c.slug === s)).filter(Boolean)
+  const list = recent.map((s) => cars.find((c) => c.slug === s)).filter(Boolean) as typeof cars
   if (!list.length) return null
   return (
-    <section className="wrap band">
-      <SectionHead title="Recently viewed" />
-      <div className="scroll-x">
-        {list.map((c) => (
-          <div key={c!.slug} className="w-[260px]">
-            <CarCard car={c!} />
-          </div>
-        ))}
-      </div>
-    </section>
+    <Shelf title="Recently viewed">
+      {list.map((c) => (
+        <div key={c.slug} className="w-[290px]">
+          <CarCard car={c} />
+        </div>
+      ))}
+    </Shelf>
   )
 }
 
@@ -336,16 +358,15 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <div className="h-8" />
       <ToolsStrip />
       <PopularCompare />
-      <ChannelSection />
-      <NewsRail />
+      <Reels />
       <Rail title={t('Just launched')} sub="Launched in the last few weeks, with full variant prices." link="/cars?status=new" status="new" />
       <BodyTypes />
       <Rail title={t('Upcoming')} sub="Expected launches with estimated prices. Shortlist one to get an alert at launch." link="/cars?status=upcoming" status="upcoming" />
       <BrandsGrid />
       <BestLists />
+      <News />
       <Ctas />
       <Recent />
     </>

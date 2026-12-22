@@ -7,7 +7,6 @@ import {
   CheckIcon,
   ProgressBar,
   RangeSlider,
-  ToggleButton,
   CarIcon,
   FuelIcon,
   SeatIcon,
@@ -16,8 +15,23 @@ import {
   SlidersIcon,
   LeafIcon,
   BatteryChargingIcon,
+  BoltIcon,
+  CameraScanIcon,
+  CloseIcon,
+  DropletIcon,
   GaugeUpIcon,
   GitCompareIcon,
+  LuggageIcon,
+  MountainIcon,
+  PeopleManWomanIcon,
+  SettingsIcon,
+  ShieldStarIcon,
+  SmartphoneIcon,
+  SteeringWheelIcon,
+  SunIcon,
+  Users3Icon,
+  UsersIcon,
+  WindIcon,
 } from '@agenticuix/react'
 import { Checkbox as AriaCheckbox, CheckboxGroup } from 'react-aria-components'
 import { BRANDS } from '../data/brands'
@@ -27,8 +41,9 @@ import { useCars, variants } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
 import { hasFeatureByName } from '../lib/specs'
 import { toggleCompare, useDB } from '../lib/store'
-import CarArt from './CarArt'
+import { Pill } from './form'
 import CarPic, { heroImage } from './CarPic'
+import IconTile, { type Hue, type IconType } from './IconTile'
 
 /* ───────────────────────── Answers model ───────────────────────── */
 
@@ -49,32 +64,32 @@ const QUIZ_BODIES: { id: Body; blurb: string; examples: string[] }[] = [
   { id: 'muv', blurb: 'Seven seats for the whole family', examples: ['maruti-ertiga', 'toyota-innova-hycross', 'kia-carens'] },
 ]
 
-const QUIZ_FUELS: { id: Fuel; blurb: string; icon: typeof FuelIcon }[] = [
-  { id: 'Petrol', blurb: 'Smooth, low upfront cost', icon: FuelIcon },
-  { id: 'Diesel', blurb: 'Best for long highway runs', icon: GaugeUpIcon },
-  { id: 'CNG', blurb: 'Lowest running cost per km', icon: LeafIcon },
-  { id: 'Electric', blurb: 'Charge at home, near-zero fuel bill', icon: BatteryChargingIcon },
-  { id: 'Hybrid', blurb: 'Petrol + battery, top mileage', icon: LeafIcon },
+const QUIZ_FUELS: { id: Fuel; blurb: string; icon: IconType; hue: Hue }[] = [
+  { id: 'Petrol', blurb: 'Smooth, low upfront cost', icon: FuelIcon, hue: 'orange' },
+  { id: 'Diesel', blurb: 'Best for long highway runs', icon: DropletIcon, hue: 'yellow' },
+  { id: 'CNG', blurb: 'Lowest running cost per km', icon: LeafIcon, hue: 'lime' },
+  { id: 'Electric', blurb: 'Charge at home, tiny fuel bill', icon: BatteryChargingIcon, hue: 'cyan' },
+  { id: 'Hybrid', blurb: 'Petrol + battery, top mileage', icon: BoltIcon, hue: 'violet' },
 ]
 
-const QUIZ_SEATS: { id: SeatChoice; label: string; blurb: string }[] = [
-  { id: '5', label: '4–5 seats', blurb: 'Couple or small family' },
-  { id: '7', label: '6–7 seats', blurb: 'Joint family, weekend trips' },
-  { id: '8', label: '8 seats', blurb: 'Big family or taxi use' },
+const QUIZ_SEATS: { id: SeatChoice; label: string; blurb: string; icon: IconType; hue: Hue }[] = [
+  { id: '5', label: '4–5 seats', blurb: 'Couple or small family', icon: PeopleManWomanIcon, hue: 'cyan' },
+  { id: '7', label: '6–7 seats', blurb: 'Joint family, weekend trips', icon: UsersIcon, hue: 'violet' },
+  { id: '8', label: '8 seats', blurb: 'Big family or taxi use', icon: Users3Icon, hue: 'orange' },
 ]
 
 export type FeatureId = 'auto' | 'sunroof' | 'six-airbags' | 'five-star' | 'adas' | 'cam360' | 'vent-seats' | 'wireless' | 'big-boot' | 'high-gc'
-export const QUIZ_FEATURES: { id: FeatureId; label: string; test: (c: CarModel) => boolean }[] = [
-  { id: 'auto', label: 'Automatic gearbox', test: (c) => c.trans.some((t) => t !== 'Manual') },
-  { id: 'sunroof', label: 'Sunroof', test: (c) => hasFeatureByName(c, 'Electric sunroof') },
-  { id: 'six-airbags', label: '6 or more airbags', test: (c) => c.airbags >= 6 },
-  { id: 'five-star', label: '5-star safety rating', test: (c) => c.ncap >= 5 },
-  { id: 'adas', label: 'ADAS (driver assist)', test: (c) => hasFeatureByName(c, 'Level-2 ADAS') },
-  { id: 'cam360', label: '360° camera', test: (c) => hasFeatureByName(c, '360-degree camera') },
-  { id: 'vent-seats', label: 'Ventilated seats', test: (c) => hasFeatureByName(c, 'Ventilated front seats') },
-  { id: 'wireless', label: 'Wireless Android Auto / CarPlay', test: (c) => hasFeatureByName(c, 'Wireless Android Auto & Apple CarPlay') },
-  { id: 'big-boot', label: 'Big boot (400 L+)', test: (c) => c.boot >= 400 },
-  { id: 'high-gc', label: 'High ground clearance (200 mm+)', test: (c) => c.gc >= 200 },
+export const QUIZ_FEATURES: { id: FeatureId; label: string; icon: IconType; hue: Hue; test: (c: CarModel) => boolean }[] = [
+  { id: 'auto', label: 'Automatic gearbox', icon: SettingsIcon, hue: 'violet', test: (c) => c.trans.some((t) => t !== 'Manual') },
+  { id: 'sunroof', label: 'Sunroof', icon: SunIcon, hue: 'yellow', test: (c) => hasFeatureByName(c, 'Electric sunroof') },
+  { id: 'six-airbags', label: '6 or more airbags', icon: ShieldCheckIcon, hue: 'lime', test: (c) => c.airbags >= 6 },
+  { id: 'five-star', label: '5-star safety rating', icon: ShieldStarIcon, hue: 'cyan', test: (c) => c.ncap >= 5 },
+  { id: 'adas', label: 'ADAS (driver assist)', icon: SteeringWheelIcon, hue: 'orange', test: (c) => hasFeatureByName(c, 'Level-2 ADAS') },
+  { id: 'cam360', label: '360° camera', icon: CameraScanIcon, hue: 'pink', test: (c) => hasFeatureByName(c, '360-degree camera') },
+  { id: 'vent-seats', label: 'Ventilated seats', icon: WindIcon, hue: 'cyan', test: (c) => hasFeatureByName(c, 'Ventilated front seats') },
+  { id: 'wireless', label: 'Wireless Android Auto / CarPlay', icon: SmartphoneIcon, hue: 'violet', test: (c) => hasFeatureByName(c, 'Wireless Android Auto & Apple CarPlay') },
+  { id: 'big-boot', label: 'Big boot (400 L+)', icon: LuggageIcon, hue: 'orange', test: (c) => c.boot >= 400 },
+  { id: 'high-gc', label: 'High ground clearance (200 mm+)', icon: MountainIcon, hue: 'lime', test: (c) => c.gc >= 200 },
 ]
 
 export const BUDGET_MIN = 3
@@ -120,12 +135,7 @@ function BodyPicture({ body }: { body: (typeof QUIZ_BODIES)[number] }) {
   const cars = useCars()
   const slug = body.examples.find((s) => heroImage(s))
   const car = slug ? cars.find((c) => c.slug === slug) : undefined
-  if (car) return <CarPic car={car} prefer="cutout" className="aspect-[16/10] w-full" />
-  return (
-    <div className="grid aspect-[16/10] w-full place-items-center rounded-tile bg-sunken">
-      <CarArt body={body.id} color="#5b6b7d" className="w-[80%]" label={BODY_LABEL[body.id]} />
-    </div>
-  )
+  return car ? <CarPic car={car} className="aspect-[16/10] w-full" /> : <div className="well aspect-[16/10] w-full rounded-tile" />
 }
 
 function exampleNames(cars: CarModel[], slugs: string[]) {
@@ -139,10 +149,10 @@ function exampleNames(cars: CarModel[], slugs: string[]) {
 function StepTitle({ n, total, title, hint }: { n: number; total: number; title: string; hint: string }) {
   return (
     <div className="mb-5">
-      <p className="text-caption-emphasis uppercase tracking-wide text-accent-600">
+      <p className="text-sm font-medium text-accent-700">
         Question {n} of {total}
       </p>
-      <h3 className="mt-1 text-xl font-semibold text-fg sm:text-2xl">{title}</h3>
+      <h2 className="mt-1 text-xl font-semibold text-fg sm:text-2xl">{title}</h2>
       <p className="mt-1 text-sm text-fg-secondary">{hint}</p>
     </div>
   )
@@ -152,11 +162,10 @@ function StepTitle({ n, total, title, hint }: { n: number; total: number; title:
 
 const STEPS = ['Body type', 'Fuel', 'Seats', 'Features', 'Budget'] as const
 
-export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answers) => void }) {
+export function Quiz({ a, onChange, onDone }: { a: Answers; onChange: (a: Answers) => void; onDone: () => void }) {
   const cars = useCars()
   const [step, setStep] = useState(0)
-  const [a, setA] = useState<Answers>(initial)
-  const set = <K extends keyof Answers>(k: K, v: Answers[K]) => setA((p) => ({ ...p, [k]: v }))
+  const set = <K extends keyof Answers>(k: K, v: Answers[K]) => onChange({ ...a, [k]: v })
   const live = useMemo(() => matchCars(cars, a).length, [cars, a])
   const last = step === STEPS.length - 1
 
@@ -172,7 +181,7 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
               key={b.id}
               value={b.id}
               className={({ isSelected, isHovered, isFocusVisible }) =>
-                `group relative flex cursor-pointer flex-col rounded-surface border bg-surface p-1.5 transition-[border-color,background-color,box-shadow,scale] duration-200 ease-out data-[pressed]:scale-[0.99] ${isSelected ? 'border-accent-600 shadow-[0_0_0_3px_color-mix(in_oklch,var(--color-accent-600)_16%,transparent)]' : isHovered ? 'border-line-field-hover' : 'border-line-field'} ${isFocusVisible ? 'outline-2 outline-offset-2 outline-accent-600' : ''}`
+                `group relative flex cursor-pointer flex-col max-md:last:col-span-2 md:last:col-span-1 rounded-surface border bg-surface p-1.5 transition-[border-color,background-color,box-shadow,scale] duration-200 ease-out data-[pressed]:scale-[0.99] ${isSelected ? 'border-accent-600 shadow-[0_0_0_3px_color-mix(in_oklch,var(--color-accent-600)_16%,transparent)]' : isHovered ? 'border-line-field-hover' : 'border-line-field'} ${isFocusVisible ? 'outline-2 outline-offset-2 outline-accent-600' : ''}`
               }
             >
               {({ isSelected }) => (
@@ -181,9 +190,9 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
                   <span className="px-2 pb-2 pt-2">
                     <span className="block font-semibold text-fg">{BODY_LABEL[b.id]}</span>
                     <span className="mt-0.5 block text-sm text-fg-secondary">{b.blurb}</span>
-                    <span className="mt-1 block text-xs text-fg-tertiary">e.g. {exampleNames(cars, b.examples)}</span>
+                    <span className="mt-1 block text-xs text-fg-secondary">e.g. {exampleNames(cars, b.examples)}</span>
                   </span>
-                  <span className={`absolute right-3 top-3 grid size-6 place-items-center rounded-[7px] border transition-colors duration-200 ${isSelected ? 'border-accent-600 bg-accent-600 text-white' : 'border-line-field bg-surface/90 text-transparent'}`} aria-hidden>
+                  <span className={`absolute right-3 top-3 grid size-6 place-items-center rounded-[7px] border transition-colors duration-200 ${isSelected ? 'border-accent-600 bg-accent-600 text-white' : 'border-line-control bg-surface text-transparent'}`} aria-hidden>
                     <CheckIcon className="size-4" />
                   </span>
                 </>
@@ -203,9 +212,9 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
               key={f.id}
               value={f.id}
               title={
-                <span className="flex items-center gap-2 font-semibold text-fg">
-                  <f.icon className="size-5 text-accent-600" aria-hidden />
-                  {f.id === 'Electric' ? 'Electric (EV)' : f.id}
+                <span className="flex items-center gap-2.5 font-semibold text-fg">
+                  <IconTile icon={f.icon} hue={f.hue} size="sm" />
+                  {f.id}
                 </span>
               }
               description={f.blurb}
@@ -224,8 +233,8 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
               key={s.id}
               value={s.id}
               title={
-                <span className="flex items-center gap-2 font-semibold text-fg">
-                  <SeatIcon className="size-5 text-accent-600" aria-hidden />
+                <span className="flex items-center gap-2.5 font-semibold text-fg">
+                  <IconTile icon={s.icon} hue={s.hue} size="sm" />
                   {s.label}
                 </span>
               }
@@ -241,7 +250,16 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
         <StepTitle n={4} total={5} title="Which features matter to you?" hint="We rank cars higher when they have these. Pick as many as you like." />
         <CheckboxGroup aria-label="Features" value={a.features} onChange={(v) => set('features', v as FeatureId[])} className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
           {QUIZ_FEATURES.map((f) => (
-            <CheckboxCard key={f.id} value={f.id} title={<span className="font-medium text-fg">{f.label}</span>} />
+            <CheckboxCard
+              key={f.id}
+              value={f.id}
+              title={
+                <span className="flex min-w-0 items-center gap-3 font-medium text-fg">
+                  <IconTile icon={f.icon} hue={f.hue} size="sm" />
+                  <span className="min-w-0">{f.label}</span>
+                </span>
+              }
+            />
           ))}
         </CheckboxGroup>
       </>
@@ -271,9 +289,9 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
                 ['₹35 L+', [35, BUDGET_MAX]],
               ] as [string, [number, number]][]
             ).map(([l, r]) => (
-              <ToggleButton key={l} size="sm" isSelected={a.budget[0] === r[0] && a.budget[1] === r[1]} onChange={() => set('budget', r)}>
+              <Pill key={l} on={a.budget[0] === r[0] && a.budget[1] === r[1]} onClick={() => set('budget', r)}>
                 {l}
-              </ToggleButton>
+              </Pill>
             ))}
           </div>
         </div>
@@ -308,7 +326,7 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
           {body}
         </div>
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-          <Button variant="tertiary" isDisabled={step === 0} onPress={() => setStep((s) => Math.max(0, s - 1))}>
+          <Button variant="tertiary" className={step === 0 ? 'invisible' : ''} isDisabled={step === 0} onPress={() => setStep((s) => Math.max(0, s - 1))}>
             Back
           </Button>
           <div className="flex gap-2">
@@ -317,7 +335,7 @@ export function Quiz({ initial, onDone }: { initial: Answers; onDone: (a: Answer
                 Skip
               </Button>
             )}
-            <Button variant="primary" onPress={() => (last ? onDone(a) : setStep((s) => s + 1))}>
+            <Button variant="primary" onPress={() => (last ? onDone() : setStep((s) => s + 1))}>
               {last ? `Show my ${live} cars` : 'Next'}
             </Button>
           </div>
@@ -351,30 +369,30 @@ export function Filters({ a, onChange }: { a: Answers; onChange: (a: Answers) =>
     <div>
       <FilterRow label="Body type" icon={CarIcon}>
         {QUIZ_BODIES.map((b) => (
-          <ToggleButton key={b.id} size="sm" isSelected={a.bodies.includes(b.id)} onChange={() => set('bodies', toggle(a.bodies, b.id))}>
+          <Pill key={b.id} on={a.bodies.includes(b.id)} onClick={() => set('bodies', toggle(a.bodies, b.id))}>
             {BODY_LABEL[b.id]}
-          </ToggleButton>
+          </Pill>
         ))}
       </FilterRow>
       <FilterRow label="Fuel" icon={FuelIcon}>
         {QUIZ_FUELS.map((f) => (
-          <ToggleButton key={f.id} size="sm" isSelected={a.fuels.includes(f.id)} onChange={() => set('fuels', toggle(a.fuels, f.id))}>
+          <Pill key={f.id} on={a.fuels.includes(f.id)} onClick={() => set('fuels', toggle(a.fuels, f.id))}>
             {f.id === 'Electric' ? 'EV' : f.id}
-          </ToggleButton>
+          </Pill>
         ))}
       </FilterRow>
       <FilterRow label="Seats" icon={SeatIcon}>
         {QUIZ_SEATS.map((s) => (
-          <ToggleButton key={s.id} size="sm" isSelected={a.seats.includes(s.id)} onChange={() => set('seats', toggle(a.seats, s.id))}>
+          <Pill key={s.id} on={a.seats.includes(s.id)} onClick={() => set('seats', toggle(a.seats, s.id))}>
             {s.label}
-          </ToggleButton>
+          </Pill>
         ))}
       </FilterRow>
       <FilterRow label="Must-haves" icon={ShieldCheckIcon}>
         {QUIZ_FEATURES.map((f) => (
-          <ToggleButton key={f.id} size="sm" isSelected={a.features.includes(f.id)} onChange={() => set('features', toggle(a.features, f.id))}>
+          <Pill key={f.id} on={a.features.includes(f.id)} onClick={() => set('features', toggle(a.features, f.id))}>
             {f.label}
-          </ToggleButton>
+          </Pill>
         ))}
       </FilterRow>
       <FilterRow label="Budget" icon={RupeeIcon}>
@@ -415,21 +433,21 @@ export function ResultCard({ m, rank }: { m: Match; rank: number }) {
   return (
     <Card variant="framed" as="article" className="rise flex flex-col" style={{ animationDelay: `${Math.min(rank, 8) * 40}ms` }}>
       <div className="flex items-center justify-between gap-2 px-4 pb-2 pt-3">
-        <span className="rounded-chip bg-accent-50 px-2 py-0.5 text-xs font-semibold text-accent-700 tabular-nums">{m.pct}% match</span>
-        <span className="text-xs text-fg-tertiary">MCO score {mcoScore(car).toFixed(1)}</span>
+        <span className="rounded-chip bg-accent-600 px-2 py-0.5 text-xs font-semibold text-white tabular-nums">{m.pct}% match</span>
+        <span className="text-xs font-medium text-fg-secondary tabular-nums">Cosmo score {mcoScore(car).toFixed(1)}</span>
       </div>
       <div className="flex flex-1 flex-col rounded-[calc(var(--radius-surface)-5px)] bg-sunken p-1">
         <Link to={`/car/${car.slug}`} className="block">
-          <CarPic car={car} className="aspect-[16/10] w-full" prefer="cutout" />
+          <CarPic car={car} className="aspect-[16/10] w-full" />
         </Link>
         <div className="flex flex-1 flex-col gap-3 rounded-[calc(var(--radius-surface)-9px)] bg-surface p-4">
           <div className="min-w-0">
-            <p className="truncate text-xs text-fg-tertiary">{brand}</p>
+            <p className="truncate text-[13px] text-fg-secondary">{brand}</p>
             <Link to={`/car/${car.slug}`} className="block truncate text-lg font-semibold text-fg transition-colors duration-200 hover:text-accent-600" title={`${brand} ${car.name}`}>
               {car.name}
             </Link>
             <p className="text-sm font-medium text-fg tabular-nums">
-              {lakh(car.price[0])} – {lakh(car.price[1])} <span className="font-normal text-fg-tertiary">ex-showroom</span>
+              {lakh(car.price[0])} – {lakh(car.price[1])} <span className="font-normal text-fg-secondary">ex-showroom</span>
             </p>
           </div>
           <div className="grid grid-cols-2 gap-x-3 gap-y-1.5">
@@ -441,10 +459,16 @@ export function ResultCard({ m, rank }: { m: Match; rank: number }) {
           {(m.has.length > 0 || m.missing.length > 0) && (
             <div className="flex flex-wrap gap-1">
               {m.has.map((h) => (
-                <span key={h} className="rounded-chip bg-status-success px-1.5 py-0.5 text-xs text-status-success-text">✓ {h}</span>
+                <span key={h} className="inline-flex items-center gap-1 rounded-chip bg-status-success px-1.5 py-0.5 text-xs font-medium text-status-success-text">
+                  <CheckIcon className="size-3.5" aria-hidden />
+                  {h}
+                </span>
               ))}
               {m.missing.map((h) => (
-                <span key={h} className="rounded-chip bg-sunken px-1.5 py-0.5 text-xs text-fg-tertiary line-through">{h}</span>
+                <span key={h} className="inline-flex items-center gap-1 rounded-chip bg-sunken px-1.5 py-0.5 text-xs text-fg-secondary">
+                  <CloseIcon className="size-3" aria-hidden />
+                  No {h.replace(/^[A-Z](?=[a-z])/, (x) => x.toLowerCase())}
+                </span>
               ))}
             </div>
           )}
@@ -501,7 +525,7 @@ export function Results({ a, onChange, onRestart }: { a: Answers; onChange: (a: 
           {open ? (
             <Filters a={a} onChange={onChange} />
           ) : (
-            <p className="py-3 text-sm font-medium text-fg">{chosen.join(' · ')}</p>
+            <p className="py-3 text-sm font-medium text-fg">{chosen.join(', ')}</p>
           )}
         </div>
       </Card>
@@ -539,18 +563,23 @@ export function Results({ a, onChange, onRestart }: { a: Answers; onChange: (a: 
   )
 }
 
-/** The whole finder: quiz first, then results with editable filters. */
-export default function Finder() {
-  const [answers, setAnswers] = useState<Answers | null>(null)
+/** The whole finder: quiz first, then results with editable filters. The hero shares the draft answers. */
+export default function Finder({ draft, onDraft }: { draft: Answers; onDraft: (a: Answers) => void }) {
+  const [done, setDone] = useState(false)
   const [quizKey, setQuizKey] = useState(0)
-  return answers ? (
+  return done ? (
     <div id="finder-results" className="scroll-mt-24">
-      <Results a={answers} onChange={setAnswers} onRestart={() => (setAnswers(null), setQuizKey((k) => k + 1))} />
+      <Results a={draft} onChange={onDraft} onRestart={() => (setDone(false), onDraft(EMPTY_ANSWERS), setQuizKey((k) => k + 1))} />
     </div>
   ) : (
-    <Quiz key={quizKey} initial={EMPTY_ANSWERS} onDone={(a) => {
-      setAnswers(a)
-      requestAnimationFrame(() => document.getElementById('finder-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
-    }} />
+    <Quiz
+      key={quizKey}
+      a={draft}
+      onChange={onDraft}
+      onDone={() => {
+        setDone(true)
+        requestAnimationFrame(() => document.getElementById('finder-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
+      }}
+    />
   )
 }

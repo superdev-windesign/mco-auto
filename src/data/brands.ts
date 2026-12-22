@@ -10,7 +10,7 @@ export interface Brand {
   about: string
 }
 
-// Brand badges are drawn as MCO Auto monograms, not the makers' logos.
+// Maker logos live in public/brands/<slug>.webp and belong to their owners.
 export const BRANDS: Brand[] = [
   { slug: 'maruti-suzuki', name: 'Maruti Suzuki', short: 'MS', color: '#1d4fa3', country: 'India / Japan', tier: 'mass', about: 'India\'s largest carmaker, known for frugal petrol and CNG cars and the widest service network in the country.' },
   { slug: 'tata', name: 'Tata', short: 'TA', color: '#244a8f', country: 'India', tier: 'mass', about: 'Home-grown maker with strong crash-test ratings and the broadest electric range in the mass market.' },

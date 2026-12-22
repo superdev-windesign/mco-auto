@@ -110,7 +110,7 @@ function seed(): DB {
     news: ARTICLES,
     users: [
       // Demo admin. Password: admin123 (hashed below on first load).
-      { id: 'admin', name: 'MCO Admin', email: 'admin@mcoauto.in', phone: '9000000000', city: 'Delhi', pass: '240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9', role: 'admin', created: '2026-11-01T00:00:00.000Z', wishlist: [], saved: [] },
+      { id: 'admin', name: 'Demo Admin', email: 'admin@example.com', phone: '9000000000', city: 'Delhi', pass: '240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9', role: 'admin', created: '2026-11-01T00:00:00.000Z', wishlist: [], saved: [] },
     ],
     session: null,
     leads: [
@@ -174,6 +174,7 @@ function load(): DB {
       if (d.v === 3) return { ...(d as DB), v: VERSION, cars: SEED_CARS, news: ARTICLES }
       if (d.v === VERSION) {
         const s = d as Stored
+        for (const u of s.users) if (u.id === 'admin') u.email = 'admin@example.com'
         return { ...s, cars: applyEdits(SEED_CARS, s.cars), news: applyEdits(ARTICLES, s.news) }
       }
     }
@@ -244,7 +245,7 @@ export async function signUp(u: { name: string; email: string; phone: string; ci
   update((d) => {
     d.users.push({ id, name: u.name.trim(), email, phone: u.phone.trim(), city: u.city.trim(), pass, role: 'user', created: now(), wishlist: [], saved: [] })
     d.session = id
-    d.notices.push({ id: uid(), userId: id, text: `Welcome to MCO Auto, ${u.name.trim().split(' ')[0]}! Save cars and searches to get price alerts.`, link: '/account', date: now(), read: false })
+    d.notices.push({ id: uid(), userId: id, text: `Welcome to Motor Cosmo, ${u.name.trim().split(' ')[0]}! Save cars and searches to get price alerts.`, link: '/account', date: now(), read: false })
   })
 }
 

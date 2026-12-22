@@ -1,6 +1,6 @@
-# MCO Auto
+# Motor Cosmo cars
 
-A complete car research and buying website for Indian buyers: new-car prices, state-wise on-road prices, compare, EMI, real owner mileage, news, sales reports and buying guides, plus user accounts and an admin panel.
+A complete car research and buying website for Indian buyers: new-car prices, state-wise on-road prices, compare, EMI, claimed and estimated city mileage, news, sales reports and buying guides, plus user accounts and an admin panel.
 
 Built with React 19, Vite 6, Tailwind CSS 4 and React Router 7. It runs fully in the browser (no server needed), so it can be hosted on any static host.
 
@@ -19,12 +19,12 @@ Demo admin login: `admin@mcoauto.in` / `admin123`
 
 ### Everything the reference site does (redesigned)
 
-| Area | What MCO Auto has |
+| Area | What the site has |
 |---|---|
 | Home | Hero with car finder (budget presets + slider, fuel, brand, body type) and live matching results, latest-news carousel, sales-report banner, all-brands grid with starting prices, Just launched, Upcoming, best-cars lists, body-type browse, popular comparisons, on-road price CTA, PDI checklist CTA |
 | Language | English / Hindi switch for navigation and key labels |
 | Brands | All-brands page grouped by tier; brand page with model cards (body, fuel, gearbox, mileage, starting price, NEW / UPCOMING badges), fuel filter, sort, price-list table and FAQs |
-| Car page | Colour swatches that recolour the car, tags, ex-showroom and state on-road price, MCO score, state/UT selector (all 36), variant selector, variant tables grouped by fuel + gearbox with compare tick-boxes, on-road breakdown (ex-showroom, road tax, registration/HSRP, insurance, TCS, FASTag, local charges), EMI calculator, specs and features accordion per variant, colours, real owner mileage, verdict with pros/cons, 5-year ownership cost, FAQs, related news, rivals, city price links |
+| Car page | Colour swatches that recolour the car, tags, ex-showroom and state on-road price, Cosmo score, state/UT selector (all 36), variant selector, variant tables grouped by fuel + gearbox with compare tick-boxes, on-road breakdown (ex-showroom, road tax, registration/HSRP, insurance, TCS, FASTag, local charges), EMI calculator, specs and features accordion per variant, colours, mileage, verdict with pros/cons, 5-year ownership cost, FAQs, related news, rivals, city price links |
 | City price pages | `/car/<model>/price-in/<city>` for 12 cities with every variant's on-road price, method note, other cities, FAQs |
 | Compare | 2 to 4 cars or variants, brand > model > variant picker, state selector, hide common rows, highlight differences, price/EMI/score/sales, mileage (claimed + owners), 5-year ownership cost, all spec groups, quick take, copy link, 36 popular head-to-heads at `/compare/<a>-vs-<b>` |
 | On-road price tool | State, brand, car, variant; full breakdown; EMI; road-tax table for every state with this car's on-road price in each; city links |
@@ -47,9 +47,9 @@ Bonus: global search with suggestions, recently viewed cars, compare tray, EMI a
 
 ```
 src/
-  data/        brands, cars (80 models), states (road tax), news, sales, guides
+  data/        brands, cars (85 models), images, reels, states (road tax), news, sales, guides
   lib/         calc (variants, on-road, EMI, ownership), specs, score, store, i18n, hooks
-  components/  Layout (header/footer/search/alerts/compare tray), CarArt, ui, widgets
+  components/  Layout (header/footer/search/alerts/compare tray), HeroStage, Finder (quiz), CarPic, Gallery, form, ui, widgets
   pages/       Home, Cars, Brands, CarDetail, CityPrice, Compare, OnRoadPrice, News,
                SalesReport, Guides, tools/, account/, admin/, Static, NotFound
 ```
@@ -58,6 +58,7 @@ src/
 
 - **Data**: prices, specs, news and sales figures are indicative demo content. Replace them via the Admin panel or edit `src/data/*`.
 - **Backend**: users, leads and edits are stored in the visitor's browser (`src/lib/store.ts`). For production, point the functions in that file to a real API and database (for example Supabase, Firebase or a Node/Postgres API) and use proper server-side auth. Pages don't need to change.
+- **Demo login**: `/login` shows a sample admin account. Remove it when there is a real backend.
 - **Contact details**: set the real WhatsApp number in `src/components/widgets.tsx` (`WA_NUMBER`) and the email in the footer and contact page.
-- **Images**: cars are drawn as original SVG illustrations. Add licensed photos per model if you want real images.
+- **Images**: car photos in `public/cars` are free-licence photos with a credit for each (`public/cars/manifest.csv` and `src/data/images.ts`). `cutout.webp` is the same photo with its background removed. Cars without a free photo show the brand logo.
 - **Routing**: uses hash URLs so it works on any static host. Switch to `BrowserRouter` in `src/main.tsx` if your host supports SPA rewrites and you want clean URLs for SEO.

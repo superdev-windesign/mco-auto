@@ -26,7 +26,7 @@ import NotFound from './pages/NotFound'
 // HashRouter keeps every page working on any static host (and inside the preview).
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <ThemeProvider defaultTheme="light" storageKey={null} accentStorageKey={null} defaultAccent="#0a8fcc">
+    <ThemeProvider defaultTheme="light" storageKey={null} accentStorageKey={null} defaultAccent="#0a6fab">
     <HashRouter>
       <Layout>
         <Routes>

@@ -1,5 +1,5 @@
 import type { CarModel } from '../data/cars'
-import { FUEL_UNIT, BODY_LABEL } from '../data/cars'
+import { FUEL_UNIT, BODY_LABEL, type Fuel } from '../data/cars'
 import type { Variant } from './calc'
 
 export type SpecValue = string | boolean
@@ -67,10 +67,14 @@ export function featureList(m: CarModel, v: Variant | null) {
 const screen = (m: CarModel, tier: number) =>
   m.price[0] >= 40 ? '14.9-inch' : tier < 0.25 ? '—' : tier < 0.5 ? '7-inch' : m.price[1] > 12 && tier > 0.7 ? '10.25-inch' : '9-inch'
 
+const TBA = 'To be announced'
+
+/** Claimed mileage or range with its unit, or a plain note while the maker has not said. */
+export const claimed = (m: CarModel, fuel: Fuel = m.fuels[0]) => (m.mileage[fuel] ? `${m.mileage[fuel]} ${FUEL_UNIT[fuel]}` : TBA)
+
 export function specGroups(m: CarModel, v: Variant | null): SpecGroup[] {
   const tier = v ? v.tier : 1
   const fuel = v?.fuel ?? m.fuels[0]
-  const mil = m.mileage[fuel]
   const groups: SpecGroup[] = [
     {
       title: 'Engine & performance',
@@ -80,8 +84,8 @@ export function specGroups(m: CarModel, v: Variant | null): SpecGroup[] {
         ['Power', m.power],
         ['Torque', m.torque],
         ['Transmission', v ? v.trans : m.trans.join(', ')],
-        [fuel === 'Electric' ? 'Claimed range' : 'Claimed mileage', mil ? `${mil} ${FUEL_UNIT[fuel]}` : '—'],
-        ['Owner-reported city', m.owner && m.fuels[0] === fuel ? `${m.owner.city} ${FUEL_UNIT[fuel]}` : 'Not enough reports'],
+        [fuel === 'Electric' ? 'Claimed range' : 'Claimed mileage', claimed(m, fuel)],
+        ...(m.owner && m.fuels[0] === fuel ? [['Our real-world city estimate', `${m.owner.city} ${FUEL_UNIT[fuel]}`] as [string, SpecValue]] : []),
       ],
     },
     {
@@ -100,7 +104,8 @@ export function specGroups(m: CarModel, v: Variant | null): SpecGroup[] {
   }
   byGroup.get('Infotainment')!.unshift(['Screen size', screen(m, tier)])
   byGroup.get('Safety')!.unshift(['Airbags', String(m.price[0] >= 40 ? m.airbags : tier >= 0.6 ? m.airbags : Math.min(m.airbags, 6))])
-  for (const [title, rows] of byGroup) groups.push({ title, rows })
+  // A car that is not out yet has no confirmed equipment list.
+  if (m.status !== 'upcoming') for (const [title, rows] of byGroup) groups.push({ title, rows })
   groups.push({
     title: 'Dimensions & capacity',
     rows: [
@@ -108,11 +113,11 @@ export function specGroups(m: CarModel, v: Variant | null): SpecGroup[] {
       ['Width', `${m.dims[1]} mm`],
       ['Height', `${m.dims[2]} mm`],
       ['Wheelbase', `${m.dims[3]} mm`],
-      ['Ground clearance', `${m.gc} mm`],
-      ['Boot space', m.boot ? `${m.boot} L` : '—'],
+      ['Ground clearance', m.gc ? `${m.gc} mm` : TBA],
+      ['Boot space', m.boot ? `${m.boot} L` : TBA],
     ],
   })
-  groups.push({ title: 'Warranty', rows: [['Standard warranty', m.warranty]] })
+  if (m.status !== 'upcoming') groups.push({ title: 'Warranty', rows: [['Standard warranty', m.warranty]] })
   return groups
 }
 

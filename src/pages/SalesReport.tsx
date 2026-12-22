@@ -3,7 +3,10 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../data/brands'
 import type { CarModel } from '../data/cars'
 import { salesFor, SALES_MONTHS, type SalesRow } from '../data/sales'
-import { Breadcrumb, Faq } from '../components/ui'
+import { ProgressBar } from '@agenticuix/react'
+import { Pill, Segments } from '../components/form'
+import CarPic from '../components/CarPic'
+import { BrandLogo, Breadcrumb, Faq, TableCard } from '../components/ui'
 import { monthLabel, num } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 
@@ -27,7 +30,12 @@ const yoy = (r: { units: number; lastYear: number }) => (r.lastYear ? ((r.units 
 
 function Yoy({ v }: { v: number | null }) {
   if (v === null) return <span className="text-fg-secondary">New</span>
-  return <span className={`font-semibold ${v >= 0 ? 'text-good' : 'text-brand'}`}>{v >= 0 ? '▲' : '▼'} {Math.abs(v).toFixed(1)}%</span>
+  return <span className={`font-semibold tabular-nums ${v >= 0 ? 'text-status-success-text' : 'text-status-danger-text'}`}>{v >= 0 ? '+' : '−'}{Math.abs(v).toFixed(1)}%</span>
+}
+
+function RowPic({ slug }: { slug: string }) {
+  const car = useCars().find((c) => c.slug === slug)
+  return car ? <CarPic car={car} className="h-11 w-[70px] shrink-0 max-sm:hidden" sizes="70px" /> : null
 }
 
 export default function SalesReport() {
@@ -78,52 +86,45 @@ export default function SalesReport() {
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-3xl font-semibold sm:text-4xl">Car sales report: {monthLabel(month)}</h1>
-          <p className="mt-1 text-fg-secondary">Model-wise and brand-wise rankings with year-on-year change.</p>
+          <p className="mt-2 text-fg-secondary">Model-wise and brand-wise rankings with year-on-year change.</p>
         </div>
-        <div className="flex gap-1 rounded-xl bg-paper p-1" role="group" aria-label="Month">
-          {SALES_MONTHS.map((m) => (
-            <button key={m} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${m === month ? 'bg-white shadow' : 'text-fg-secondary'}`} onClick={() => set('m', m)}>{monthLabel(m)}</button>
-          ))}
-        </div>
+        <Segments label="Month" value={month} onChange={(m) => set('m', m)} options={SALES_MONTHS.map((m) => [m, monthLabel(m)])} />
       </div>
 
       <dl className="mt-6 grid gap-3 md:grid-cols-3">
-        <div className="text-fg rounded-2xl border border-accent-100 bg-accent-50 p-5">
+        <div className="card p-5">
           <dt className="text-sm text-fg-secondary">Total sales (models we track)</dt>
-          <dd className="mt-1 font-display text-3xl font-semibold tabular-nums">{num(total)}</dd>
+          <dd className="mt-1 text-3xl font-semibold tabular-nums">{num(total)}</dd>
           <dd className="text-sm"><Yoy v={totalLy ? ((total - totalLy) / totalLy) * 100 : null} /> <span className="text-fg-secondary">vs last year</span></dd>
         </div>
         <div className="card p-5">
           <dt className="text-sm text-fg-secondary">No. 1 car</dt>
-          <dd className="mt-1 text-xl font-semibold">{topCar ? <Link to={`/car/${topCar.slug}`} className="hover:text-brand">{nameOf(topCar.slug)}</Link> : '—'}</dd>
+          <dd className="mt-1 text-xl font-semibold">{topCar ? <Link to={`/car/${topCar.slug}`} className="hover:text-accent-700">{nameOf(topCar.slug)}</Link> : '—'}</dd>
           <dd className="text-sm text-fg-secondary tabular-nums">{num(rows[0]?.units ?? 0)} units</dd>
         </div>
         <div className="card p-5">
           <dt className="text-sm text-fg-secondary">No. 1 brand</dt>
           <dd className="mt-1 text-xl font-semibold">{brandBySlug(topBrand?.slug ?? '')?.name}</dd>
-          <dd className="text-sm text-fg-secondary tabular-nums">{num(topBrand?.units ?? 0)} units · {((topBrand?.units ?? 0) / Math.max(total, 1) * 100).toFixed(1)}% share</dd>
+          <dd className="text-sm text-fg-secondary tabular-nums">{num(topBrand?.units ?? 0)} units, {((topBrand?.units ?? 0) / Math.max(total, 1) * 100).toFixed(1)}% share</dd>
         </div>
       </dl>
-      <p className="mt-2 text-xs text-fg-secondary">Demo figures generated for this prototype. Wire in VAHAN registrations or dispatch data from the Admin panel before going live.</p>
+      <p className="mt-3 rounded-tile bg-status-warning p-4 text-sm font-medium text-status-warning-text">Sample figures, not real sales. They show how this report will look once monthly registration data is added.</p>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-[260px_minmax(0,1fr)]">
-        <nav className="flex gap-2 overflow-x-auto lg:flex-col lg:overflow-visible" aria-label="Report sections">
-          {SECTIONS.map((s) => (
-            <button key={s.key} onClick={() => set('s', s.key)} className={`shrink-0 rounded-xl px-3 py-2.5 text-left text-sm font-semibold ${s.key === sec.key ? 'bg-brand text-white' : 'bg-paper hover:bg-line'}`}>
-              {s.title}
-            </button>
+        <nav className="flex flex-wrap content-start gap-2 lg:flex-col" aria-label="Report sections">
+          {SECTIONS.map((x) => (
+            <Pill key={x.key} on={x.key === sec.key} onClick={() => set('s', x.key)} className="lg:w-full lg:justify-start">{x.title}</Pill>
           ))}
         </nav>
         <div className="min-w-0">
           <h2 className="text-2xl font-semibold">{sec.title}</h2>
           <p className="text-fg-secondary">{sec.desc}</p>
-          <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
-            <table className="tbl">
+          <TableCard className="mt-4">
               <thead>
                 <tr>
                   <th className="w-12">#</th>
                   <th>{sec.brands ? 'Brand' : 'Model'}</th>
-                  <th className="hidden sm:table-cell">Share of segment</th>
+                  <th className="max-sm:hidden">Share of segment</th>
                   <th className="num">{monthLabel(month).split(' ')[0]}</th>
                   <th className="num">Last year</th>
                   <th className="num">YoY</th>
@@ -132,24 +133,26 @@ export default function SalesReport() {
               <tbody>
                 {(sec.brands ? bTable : table).map((r, i) => (
                   <tr key={r.slug}>
-                    <td className="font-display font-semibold text-fg-secondary">{i + 1}</td>
+                    <td className="font-semibold text-fg-secondary">{i + 1}</td>
                     <td className="font-semibold">
-                      {sec.brands ? <Link to={`/brand/${r.slug}`} className="hover:text-brand">{brandBySlug(r.slug)?.name}</Link> : <Link to={`/car/${r.slug}`} className="hover:text-brand">{nameOf(r.slug)}</Link>}
+                      <Link to={sec.brands ? `/brand/${r.slug}` : `/car/${r.slug}`} className="flex items-center gap-3 transition-colors duration-200 hover:text-accent-700">
+                        {sec.brands ? <BrandLogo slug={r.slug} size={40} /> : <RowPic slug={r.slug} />}
+                        {sec.brands ? brandBySlug(r.slug)?.name : nameOf(r.slug)}
+                      </Link>
                     </td>
-                    <td className="hidden sm:table-cell">
+                    <td className="max-sm:hidden">
                       <div className="flex items-center gap-2">
-                        <div className="h-2 w-32 rounded-full bg-paper"><div className="h-full rounded-full bg-brand" style={{ width: `${(r.units / max) * 100}%` }} /></div>
+                        <div className="w-32"><ProgressBar aria-label="Share" value={(r.units / max) * 100} size="sm" /></div>
                         <span className="text-xs text-fg-secondary tabular-nums">{((r.units / Math.max(segTotal, 1)) * 100).toFixed(1)}%</span>
                       </div>
                     </td>
-                    <td className="num font-bold">{num(r.units)}</td>
+                    <td className="num font-semibold">{num(r.units)}</td>
                     <td className="num text-fg-secondary">{r.lastYear ? num(r.lastYear) : '—'}</td>
                     <td className="num"><Yoy v={yoy(r)} /></td>
                   </tr>
                 ))}
               </tbody>
-            </table>
-          </div>
+            </TableCard>
         </div>
       </div>
 

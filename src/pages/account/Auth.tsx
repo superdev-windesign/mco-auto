@@ -1,31 +1,36 @@
 import { useState } from 'react'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
-import { Logo } from '../../components/Layout'
-import { useTitle } from '../../lib/hooks'
+import { BellIcon, Button, ClipboardCheckIcon, GaugeUpIcon, HeartIcon } from '@agenticuix/react'
+import { useCar, useTitle } from '../../lib/hooks'
+import CarPic from '../../components/CarPic'
+import IconTile, { type Hue, type IconType } from '../../components/IconTile'
+import { TextBox } from '../../components/form'
 import { signIn, signUp, useUser } from '../../lib/store'
 
+const PERKS: [IconType, Hue, string][] = [
+  [HeartIcon, 'pink', 'Shortlist cars and get a price-drop alert'],
+  [BellIcon, 'yellow', 'Save searches and hear when new cars match'],
+  [ClipboardCheckIcon, 'lime', 'Track test drives and dealer quotes'],
+  [GaugeUpIcon, 'cyan', 'Share your mileage with other buyers'],
+]
+
 function Shell({ title, sub, children }: { title: string; sub: string; children: React.ReactNode }) {
+  const car = useCar('hyundai-creta')
   return (
-    <div className="grid min-h-[70vh] lg:grid-cols-2">
-      <div className="text-fg hidden flex-col justify-between border border-accent-100 bg-accent-50 p-10 lg:flex">
-        <Logo light />
-        <div>
-          <h2 className="text-4xl font-semibold leading-tight">Your shortlist, alerts and enquiries in one garage.</h2>
-          <ul className="mt-6 grid gap-3 text-fg-secondary">
-            <li>• Shortlist cars and get a price-drop alert</li>
-            <li>• Save searches and hear when new cars match</li>
-            <li>• Track test drives and dealer quotes</li>
-            <li>• Share your real mileage with other buyers</li>
-          </ul>
-        </div>
-        <p className="text-sm text-fg-secondary">Free. No spam.</p>
+    <div className="wrap grid items-center gap-10 py-10 lg:grid-cols-2 lg:py-16">
+      <div className="hidden lg:block">
+        {car && <CarPic car={car} bare className="aspect-[16/9] w-full" sizes="560px" />}
+        <h2 className="mt-6 text-3xl font-semibold leading-tight">Your shortlist, alerts and enquiries in one garage</h2>
+        <ul className="mt-6 grid gap-3">
+          {PERKS.map(([icon, hue, text]) => (
+            <li key={text} className="flex items-center gap-3"><IconTile icon={icon} hue={hue} size="sm" />{text}</li>
+          ))}
+        </ul>
       </div>
-      <div className="grid place-items-center p-6">
-        <div className="w-full max-w-md">
-          <h1 className="text-3xl font-semibold">{title}</h1>
-          <p className="mt-1 text-fg-secondary">{sub}</p>
-          {children}
-        </div>
+      <div className="card mx-auto w-full max-w-md p-6 sm:p-8">
+        <h1 className="text-3xl font-semibold">{title}</h1>
+        <p className="mt-1.5 text-fg-secondary">{sub}</p>
+        {children}
       </div>
     </div>
   )
@@ -43,7 +48,7 @@ export function Login() {
   const next = new URLSearchParams(loc.search).get('next') || '/account'
   if (user) return <Navigate to={next} replace />
   return (
-    <Shell title="Sign in" sub="Welcome back to MCO Auto.">
+    <Shell title="Sign in" sub="Welcome back to Motor Cosmo.">
       <form
         className="mt-6 grid gap-4"
         onSubmit={async (e) => {
@@ -60,21 +65,15 @@ export function Login() {
           }
         }}
       >
-        <label>
-          <span className="label">Email</span>
-          <input className="input" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
-        </label>
-        <label>
-          <span className="label">Password</span>
-          <input className="input" type="password" autoComplete="current-password" value={pass} onChange={(e) => setPass(e.target.value)} required />
-        </label>
-        {err && <p className="text-sm font-semibold text-brand" role="alert">{err}</p>}
-        <button className="btn-primary" disabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</button>
+        <TextBox label="Email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+        <TextBox label="Password" type="password" autoComplete="current-password" value={pass} onChange={(e) => setPass(e.target.value)} required />
+        {err && <p className="text-sm font-medium text-status-danger-text" role="alert">{err}</p>}
+        <Button type="submit" variant="primary" isDisabled={busy}>{busy ? 'Signing in…' : 'Sign in'}</Button>
         <p className="text-sm text-fg-secondary">New here? <Link to={`/signup${loc.search}`} className="link">Create a free account</Link></p>
-        <div className="rounded-xl bg-paper p-3 text-sm">
+        <div className="rounded-tile bg-sunken p-4 text-sm">
           <p className="font-semibold">Demo admin login</p>
-          <p className="text-fg-secondary">admin@mcoauto.in / admin123</p>
-          <button type="button" className="link mt-1 text-sm" onClick={() => { setEmail('admin@mcoauto.in'); setPass('admin123') }}>Fill in demo admin</button>
+          <p className="text-fg-secondary">admin@example.com / admin123</p>
+          <button type="button" className="link mt-1 text-sm" onClick={() => { setEmail('admin@example.com'); setPass('admin123') }}>Fill in demo admin</button>
         </div>
       </form>
     </Shell>
@@ -89,7 +88,7 @@ export function Signup() {
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
   if (user) return <Navigate to="/account" replace />
-  const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement>) => setF({ ...f, [k]: e.target.value })
+  const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value })
   return (
     <Shell title="Create your account" sub="Takes 30 seconds.">
       <form
@@ -113,30 +112,15 @@ export function Signup() {
           }
         }}
       >
-        <label>
-          <span className="label">Full name</span>
-          <input className="input" autoComplete="name" value={f.name} onChange={set('name')} />
-        </label>
+        <TextBox label="Full name" autoComplete="name" value={f.name} onChange={set('name')} />
         <div className="grid gap-4 sm:grid-cols-2">
-          <label>
-            <span className="label">Email</span>
-            <input className="input" type="email" autoComplete="email" value={f.email} onChange={set('email')} />
-          </label>
-          <label>
-            <span className="label">Mobile</span>
-            <input className="input" inputMode="tel" autoComplete="tel" value={f.phone} onChange={set('phone')} />
-          </label>
+          <TextBox label="Email" type="email" autoComplete="email" value={f.email} onChange={set('email')} />
+          <TextBox label="Mobile" inputMode="tel" autoComplete="tel" value={f.phone} onChange={set('phone')} />
         </div>
-        <label>
-          <span className="label">City</span>
-          <input className="input" autoComplete="address-level2" value={f.city} onChange={set('city')} />
-        </label>
-        <label>
-          <span className="label">Password</span>
-          <input className="input" type="password" autoComplete="new-password" value={f.password} onChange={set('password')} />
-        </label>
-        {err && <p className="text-sm font-semibold text-brand" role="alert">{err}</p>}
-        <button className="btn-primary" disabled={busy}>{busy ? 'Creating…' : 'Create account'}</button>
+        <TextBox label="City" autoComplete="address-level2" value={f.city} onChange={set('city')} />
+        <TextBox label="Password" type="password" autoComplete="new-password" value={f.password} onChange={set('password')} />
+        {err && <p className="text-sm font-medium text-status-danger-text" role="alert">{err}</p>}
+        <Button type="submit" variant="primary" isDisabled={busy}>{busy ? 'Creating…' : 'Create account'}</Button>
         <p className="text-sm text-fg-secondary">Already have an account? <Link to="/login" className="link">Sign in</Link></p>
       </form>
     </Shell>

@@ -22,13 +22,9 @@ function valueScore(c: CarModel) {
   return Math.max(0, Math.min(1, ((spaceScore(c) + safetyScore(c)) / 2) * 1.4 - Math.log10(c.price[0]) * 0.35))
 }
 
-export function ownerScore(c: CarModel) {
-  return c.owner ? Math.min(1, c.owner.reports / 300) : 0
-}
-
-/** MCO score out of 10 for ranking lists. */
+/** Cosmo score out of 10 for ranking lists. */
 export function mcoScore(c: CarModel) {
-  const s = safetyScore(c) * 0.32 + effScore(c) * 0.22 + spaceScore(c) * 0.18 + valueScore(c) * 0.18 + ownerScore(c) * 0.1
+  const s = safetyScore(c) * 0.36 + effScore(c) * 0.24 + spaceScore(c) * 0.2 + valueScore(c) * 0.2
   return Math.round((5 + s * 5) * 10) / 10
 }
 
