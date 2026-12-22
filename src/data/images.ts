@@ -42,11 +42,7 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
     {"src": "/cars/audi-a4/cutout.webp", "kind": "cutout", "alt": "A4, front three-quarter view", "credit": "Image: Audi", "license": "Manufacturer image, rights with Audi", "source": "https://www.audi.com/en/images/album/audi-a4-sedan-until-2024-1439"},
   ],
   'volvo-ex40': [
-    {"src": "/cars/volvo-ex40/hero.webp", "kind": "hero", "alt": "Volvo EX40 exterior view", "credit": "Photo: Charles from Port Chester, New York (CC0), via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_(2025)_(54848375749).jpg"},
-    {"src": "/cars/volvo-ex40/exterior.webp", "kind": "exterior", "alt": "Volvo EX40 exterior", "credit": "Photo: Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Ultra_Twin_Motor_(ZAA-XE400AXCE2)_front.jpg"},
-    {"src": "/cars/volvo-ex40/rear.webp", "kind": "rear", "alt": "Volvo EX40 rear view", "credit": "Photo: Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Ultra_Twin_Motor_(ZAA-XE400AXCE2)_rear.jpg"},
-    {"src": "/cars/volvo-ex40/interior.webp", "kind": "interior", "alt": "Volvo EX40 interior and dashboard", "credit": "Photo: Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_XC40_RECHARGE_Ultimate_Twin_Motor_(ZAA-XE400AXCE)_interior.jpg"},
-    {"src": "/cars/volvo-ex40/cutout.webp", "kind": "cutout", "alt": "Volvo EX40 with the background removed", "credit": "Photo: Charles from Port Chester, New York (CC0), via Wikimedia Commons (background removed)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_(2025)_(54848375749).jpg"},
+    {"src": "/cars/volvo-ex40/cutout.webp", "kind": "cutout", "alt": "EX40, front three-quarter view", "credit": "Photo: Alexander-93, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Auto_Zuerich_2024_DSC_6718.jpg"},
   ],
   'porsche-911': [
     {"src": "/cars/porsche-911/cutout.webp", "kind": "cutout", "alt": "911, front three-quarter view", "credit": "Image: Porsche", "license": "Manufacturer image, rights with Porsche", "source": "https://newsroom.porsche.com/en/press-kits/911.html"},
@@ -257,5 +253,125 @@ export const CAR_IMAGES: Record<string, CarImage[]> = {
   ],
   'rolls-royce-spectre': [
     {"src": "/cars/rolls-royce-spectre/cutout.webp", "kind": "cutout", "alt": "Spectre, front three-quarter view", "credit": "Image: Rolls-Royce", "license": "Manufacturer image, rights with Rolls-Royce", "source": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-spectre-series-ii-the-relentless-pursuit-of-perfection-continues/"},
+  ],
+  'isuzu-hi-lander': [
+    {"src": "/cars/isuzu-hi-lander/cutout.webp", "kind": "cutout", "alt": "Hi-Lander, front three-quarter view", "credit": "Image: Isuzu", "license": "Manufacturer image, rights with Isuzu", "source": "https://www.isuzu.in/hilander.html"},
+  ],
+  'isuzu-mu-x': [
+    {"src": "/cars/isuzu-mu-x/cutout.webp", "kind": "cutout", "alt": "MU-X, front three-quarter view", "credit": "Image: Isuzu", "license": "Manufacturer image, rights with Isuzu", "source": "https://www.isuzu.in/mux.html"},
+  ],
+  'mercedes-benz-amg-c-63': [
+    {"src": "/cars/mercedes-benz-amg-c-63/cutout.webp", "kind": "cutout", "alt": "AMG C 63, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/8b49ec4f-8645-4b26-81a1-d3bfd8026ba3"},
+  ],
+  'mercedes-benz-amg-cle-53': [
+    {"src": "/cars/mercedes-benz-amg-cle-53/cutout.webp", "kind": "cutout", "alt": "AMG CLE 53, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/6dbf73ee-39f1-49dc-b00b-eb8f55270bea"},
+  ],
+  'mercedes-benz-amg-eqs': [
+    {"src": "/cars/mercedes-benz-amg-eqs/cutout.webp", "kind": "cutout", "alt": "AMG EQS, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/b0d2f29f-f59b-4cd9-8b5e-847a3f497cc4"},
+  ],
+  'mercedes-benz-amg-gle-53': [
+    {"src": "/cars/mercedes-benz-amg-gle-53/cutout.webp", "kind": "cutout", "alt": "AMG GLE 53, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/8d4ac5ae-6684-4c8c-b1ee-383721a634c2"},
+  ],
+  'mercedes-benz-amg-gt-coupe': [
+    {"src": "/cars/mercedes-benz-amg-gt-coupe/cutout.webp", "kind": "cutout", "alt": "AMG GT Coupe, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/a2d225e1-816a-462c-b78a-071ae23a6031"},
+  ],
+  'mercedes-benz-amg-sl': [
+    {"src": "/cars/mercedes-benz-amg-sl/cutout.webp", "kind": "cutout", "alt": "AMG SL, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/5dfef547-6204-4ea0-ae7d-a48ae9a4e0d2"},
+  ],
+  'mercedes-benz-cle-cabriolet': [
+    {"src": "/cars/mercedes-benz-cle-cabriolet/cutout.webp", "kind": "cutout", "alt": "CLE Cabriolet, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/03dce67a-d134-4bd1-9a30-1bb9509e23f6"},
+  ],
+  'mercedes-benz-eqs': [
+    {"src": "/cars/mercedes-benz-eqs/cutout.webp", "kind": "cutout", "alt": "EQS, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/e74de1a0-96ba-4354-bc1c-e05e032488de"},
+  ],
+  'mercedes-benz-glc': [
+    {"src": "/cars/mercedes-benz-glc/cutout.webp", "kind": "cutout", "alt": "GLC, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/5f7375a9-0932-4ccd-bfa9-d53285048991"},
+  ],
+  'mercedes-benz-gle': [
+    {"src": "/cars/mercedes-benz-gle/cutout.webp", "kind": "cutout", "alt": "GLE, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/8d4ac5ae-6684-4c8c-b1ee-383721a634c2"},
+  ],
+  'mercedes-benz-maybach-eqs-suv': [
+    {"src": "/cars/mercedes-benz-maybach-eqs-suv/cutout.webp", "kind": "cutout", "alt": "Maybach EQS SUV, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/77b84178-fd43-4bee-bef5-7d8dc99a9505"},
+  ],
+  'mercedes-benz-maybach-s-class': [
+    {"src": "/cars/mercedes-benz-maybach-s-class/cutout.webp", "kind": "cutout", "alt": "Maybach S-Class, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/d06ea42a-cdb4-4cbe-9fc3-0d87977bfc82"},
+  ],
+  'mercedes-benz-s-class': [
+    {"src": "/cars/mercedes-benz-s-class/cutout.webp", "kind": "cutout", "alt": "S-Class, front three-quarter view", "credit": "Image: Mercedes-Benz", "license": "Manufacturer image, rights with Mercedes-Benz", "source": "https://media.mercedes-benz.com/article/9fef5cfc-70e7-4a48-a9c1-2cea0376d9a5"},
+  ],
+  'audi-a6': [
+    {"src": "/cars/audi-a6/cutout.webp", "kind": "cutout", "alt": "A6, front three-quarter view", "credit": "Image: Audi", "license": "Manufacturer image, rights with Audi", "source": "https://www.audi.com/en/images/album/audi-a6-sedan-until-2025-2285"},
+  ],
+  'audi-q7': [
+    {"src": "/cars/audi-q7/cutout.webp", "kind": "cutout", "alt": "Q7, front three-quarter view", "credit": "Image: Audi", "license": "Manufacturer image, rights with Audi", "source": "https://www.audi.com/en/media-releases/strong-in-design-comfort-and-technologythe-revised-audi-q7-15849"},
+  ],
+  'audi-rs-q8': [
+    {"src": "/cars/audi-rs-q8/cutout.webp", "kind": "cutout", "alt": "RS Q8, front three-quarter view", "credit": "Image: Audi", "license": "Manufacturer image, rights with Audi", "source": "https://www.audi.com/en/images/album/audi-rs-q8-suv-performance-2551"},
+  ],
+  'audi-sq8': [
+    {"src": "/cars/audi-sq8/cutout.webp", "kind": "cutout", "alt": "SQ8, front three-quarter view", "credit": "Image: Audi", "license": "Manufacturer image, rights with Audi", "source": "https://www.audi.com/en/images/album/audi-sq8-suv-tfsi-1636"},
+  ],
+  'bmw-5-series': [
+    {"src": "/cars/bmw-5-series/cutout.webp", "kind": "cutout", "alt": "5 Series, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/ascend-to-the-fifth-dimension-the-all-new-bmw-5-series-long-wheelbase-debuts-in-india-featuring-unparalleled-space-and-luxurious-comfort/"},
+  ],
+  'bmw-i4': [
+    {"src": "/cars/bmw-i4/cutout.webp", "kind": "cutout", "alt": "i4, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/global/the-new-bmw-i4-and-the-new-bmw-4-series-gran-coupe/"},
+  ],
+  'bmw-i5-lwb': [
+    {"src": "/cars/bmw-i5-lwb/cutout.webp", "kind": "cutout", "alt": "i5 LWB, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-calm-to-your-storm-the-first-ever-bmw-i5-long-wheelbase-launched-in-india/"},
+  ],
+  'bmw-ix': [
+    {"src": "/cars/bmw-ix/cutout.webp", "kind": "cutout", "alt": "iX, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/global/the-new-bmw-ix---additional-media-assets/"},
+  ],
+  'bmw-m2': [
+    {"src": "/cars/bmw-m2/cutout.webp", "kind": "cutout", "alt": "M2, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/sensational-obsession-the-new-bmw-m2-debuts-in-india/"},
+  ],
+  'bmw-m4-competition': [
+    {"src": "/cars/bmw-m4-competition/cutout.webp", "kind": "cutout", "alt": "M4 Competition, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-m4-competition-m-xdrive-arrives-in-india/"},
+  ],
+  'bmw-m440i': [
+    {"src": "/cars/bmw-m440i/cutout.webp", "kind": "cutout", "alt": "M440i, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-joy-of-being-irresistible-the-all-new-bmw-m440i-xdrive-convertible-launched-in-india/"},
+  ],
+  'bmw-x1-lwb': [
+    {"src": "/cars/bmw-x1-lwb/cutout.webp", "kind": "cutout", "alt": "X1 LWB, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/when-head-and-heart-agree-the-new-bmw-x1-long-wheelbase/"},
+  ],
+  'bmw-x5': [
+    {"src": "/cars/bmw-x5/cutout.webp", "kind": "cutout", "alt": "X5, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-boss-in-a-new-avatar-bmw-india-launches-the-updated-bmw-x5/"},
+  ],
+  'bmw-x7': [
+    {"src": "/cars/bmw-x7/cutout.webp", "kind": "cutout", "alt": "X7, front three-quarter view", "credit": "Image: BMW", "license": "Manufacturer image, rights with BMW", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-new-bmw-x7-signature-edition-debuts-in-india/"},
+  ],
+  'mini-cooper-convertible': [
+    {"src": "/cars/mini-cooper-convertible/cutout.webp", "kind": "cutout", "alt": "Cooper Convertible, front three-quarter view", "credit": "Image: MINI", "license": "Manufacturer image, rights with MINI", "source": "https://newsroom.bmwgroup.com/apac/en-in/open-for-fun-the-all-new-mini-convertible-launched-in-india/"},
+  ],
+  'mini-cooper-se': [
+    {"src": "/cars/mini-cooper-se/cutout.webp", "kind": "cutout", "alt": "Cooper SE, front three-quarter view", "credit": "Image: MINI", "license": "Manufacturer image, rights with MINI", "source": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/"},
+  ],
+  'mini-countryman-electric': [
+    {"src": "/cars/mini-countryman-electric/cutout.webp", "kind": "cutout", "alt": "Countryman Electric, front three-quarter view", "credit": "Image: MINI", "license": "Manufacturer image, rights with MINI", "source": "https://newsroom.bmwgroup.com/apac/en-in/all-wheel-all-electric-all-adventure-the-new-mini-countryman-se-all4-debuts-in-india/"},
+  ],
+  'mercedes-benz-g-class': [
+    {"src": "/cars/mercedes-benz-g-class/cutout.webp", "kind": "cutout", "alt": "G-Class, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W465_DSC_8927.jpg"},
+  ],
+  'volvo-ec40': [
+    {"src": "/cars/volvo-ec40/cutout.webp", "kind": "cutout", "alt": "EC40, front three-quarter view", "credit": "Photo: Ethan Llamas, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Volvo_EC40_Crystal_White_Pearl_-_front.jpg"},
+  ],
+  'volvo-xc60': [
+    {"src": "/cars/volvo-xc60/cutout.webp", "kind": "cutout", "alt": "XC60, front three-quarter view", "credit": "Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons (background removed)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:2026_Volvo_XC60_(SPA)_autoMOBIL_T%C3%BCbingen_2025_DSC_2771.jpg"},
+  ],
+  'aston-martin-db12': [
+    {"src": "/cars/aston-martin-db12/cutout.webp", "kind": "cutout", "alt": "DB12, front three-quarter view", "credit": "Image: Aston Martin", "license": "Manufacturer image, rights with Aston Martin", "source": "https://www.astonmartin.com/en/models/db12"},
+  ],
+  'aston-martin-vanquish': [
+    {"src": "/cars/aston-martin-vanquish/cutout.webp", "kind": "cutout", "alt": "Vanquish, front three-quarter view", "credit": "Image: Aston Martin", "license": "Manufacturer image, rights with Aston Martin", "source": "https://media.astonmartin.com/aston-martin-vanquish-an-icon-returns-to-reign-supreme/"},
+  ],
+  'bentley-bentayga': [
+    {"src": "/cars/bentley-bentayga/cutout.webp", "kind": "cutout", "alt": "Bentayga, front three-quarter view", "credit": "Image: Bentley", "license": "Manufacturer image, rights with Bentley", "source": "https://www.bentleymedia.com/en/models/bentayga"},
+  ],
+  'denza-z9-gt': [
+    {"src": "/cars/denza-z9-gt/cutout.webp", "kind": "cutout", "alt": "Z9 GT, front three-quarter view", "credit": "Image: Denza", "license": "Manufacturer image, rights with Denza", "source": "https://www.denza.com/in/car/z9gt"},
+  ],
+  'ferrari-296-gtb': [
+    {"src": "/cars/ferrari-296-gtb/cutout.webp", "kind": "cutout", "alt": "296 GTB, front three-quarter view", "credit": "Image: Ferrari", "license": "Manufacturer image, rights with Ferrari", "source": "https://www.ferrari.com/en-IN/auto/296-gtb"},
   ],
 }
