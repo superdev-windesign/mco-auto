@@ -1,0 +1,22 @@
+{
+ "brand_credit": "Lexus",
+ "page": "https://www.lexusindia.co.in/models/rx-350h/",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "red-mica-crystal-shine.webp",
+   "name": "Red Mica Crystal Shine",
+   "swatch": "#C11E33",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/look_des_1_5x.webp"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/rear_des_3x.webp"
+  }
+ ],
+ "notes": "Lexus India RX 350h page, front three-quarter by the sea, 942x716 (largest served). Colour name inferred from the site's swatch list. Colour picker (exterior_<colour>_des_1_5x.webp, 8 colours) is side profile only, not used."
+}

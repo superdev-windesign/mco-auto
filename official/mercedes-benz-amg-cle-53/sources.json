@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/6dbf73ee-39f1-49dc-b00b-eb8f55270bea",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56504264/58483/23C0420_004.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:05Z&sp=r&sig=TsHUhvm4iOQs3NS8gJqVLEgqwl9LUbPn5XWsvnnSrk0%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56504263/86133/23C0420_005.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:06Z&sp=r&sig=D4xIn6CdWeTKEm%2BtZkG0R4BfWYpLhDa%2FIKMqF8vF4ck%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG CLE 53 4MATIC+ Coupe (2024 sales launch), grey, driving shot (motion blur in background). Pose: front three-quarter, car faces right. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

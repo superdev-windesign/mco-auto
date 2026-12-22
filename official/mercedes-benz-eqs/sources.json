@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/e74de1a0-96ba-4354-bc1c-e05e032488de",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56860181/56758/24C0112_004.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:29:41Z&sp=r&sig=s5ts%2FbebsjfrmP5oWDM6S6WV1R6%2FxO5XJIBQANe8%2FO0%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56860180/44577/24C0112_003.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:27Z&sp=r&sig=isi%2BX8vj%2FflBwVInO3n5fX85iBmFFLrnmfu%2F9%2BWwm9k%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). EQS saloon 2024 update ('upright star'), EQS 580 4MATIC, black car in a dark studio (low key). A further EQS update came in 2026; not used, India status unknown. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

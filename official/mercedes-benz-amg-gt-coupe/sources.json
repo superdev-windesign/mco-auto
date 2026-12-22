@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/a2d225e1-816a-462c-b78a-071ae23a6031",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56464835/23C0233_006.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:41Z&sp=r&sig=NdH2qakdUYEGfA1E%2B0FMZfle1X2RzryrDL9qdeh49E0%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56464843/23C0233_014.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:42Z&sp=r&sig=yiMOIhVX%2FiqACXGb%2BLC2hTZhr1KepuO2VtX7TkGydyA%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). All-new Mercedes-AMG GT Coupe (C192, 2023), GT 63, silver, open tarmac at dusk. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

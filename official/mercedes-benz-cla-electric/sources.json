@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/bd022fd1-6460-437f-87c9-cc60666a4ce4",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/58/58004657/78085/25C0169_004.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:29Z&sp=r&sig=Q15thvhNxAp6ev7LQxBsUSUpnFYdDgqYttxVTv2k1o4%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/58/58004665/19622/25C0169_002.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:30Z&sp=r&sig=EHzOzlpYQp47Qm%2BYj9eJYgUu1CpoPAJXuZ%2BsV9WV91E%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). All-new CLA 250+ with EQ Technology (2025), white, sunset scene, Copenhagen test drive. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

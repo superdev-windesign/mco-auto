@@ -1,0 +1,22 @@
+{
+ "brand_credit": "Lexus",
+ "page": "https://www.lexusindia.co.in/models/lm-350h/",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "sonic-agate.webp",
+   "name": "Sonic Agate",
+   "swatch": "#662628",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/front_des_3x-2.webp"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/rear_des_3x-1.webp"
+  }
+ ],
+ "notes": "Lexus India LM 350h page, studio front three-quarter, plain grey background, 1026x578 (largest served). Colour name from the site's swatch for the dark red paint. Colour picker images (exterior_7seater_<colour>_des_1_5x.webp: black, titanium, white, red) are side profiles only, not used."
+}

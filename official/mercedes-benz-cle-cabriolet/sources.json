@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/03dce67a-d134-4bd1-9a30-1bb9509e23f6",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56641325/81536/23C0386_014.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:36Z&sp=r&sig=athxEfl5YOCzscujam0QLu2K%2Bau%2BQJQFUnyQKtS1mZw%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). CLE Cabriolet (2024), grey, roof open, seaside quay. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Lexus",
+ "page": "https://www.lexusindia.co.in/models/es-350h/",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "sonic-copper.webp",
+   "name": "Sonic Copper",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/desk.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/gallery-5.jpg"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/gallery-1.jpg"
+  }
+ ],
+ "notes": "Lexus India model page, new (8th gen) ES 350h with 'ES 350h' plate, front three-quarter in a studio/room scene, 1920x956. Colour name inferred from the page's swatch list. The colour picker (white.jpg, sonic-titanium.jpg, black-graphite.jpg, sonic-copper.jpg, sou.jpg, sonic-shrome.jpg in 2026/07/, 1920x915) shows side profiles only, so not used. Extras are small (842x386)."
+}

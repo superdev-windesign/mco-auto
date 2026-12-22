@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/8d4ac5ae-6684-4c8c-b1ee-383721a634c2",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/55/55141602/23C0047_004.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:31Z&sp=r&sig=Xd8W4ETkRUP%2BKMMCPuH%2FVNiqxtyITre%2FoGfTIPtjHLI%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG GLE 53 Coupe (2023 facelift), sodalite blue, red/black AMG studio, square 4961x4961. A newer GLE 53 was revealed in 2026; not used, India status unknown. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

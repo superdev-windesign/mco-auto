@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/7c446b6b-be21-4fc2-b8b7-0548a536c681",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/c32/c32615d2-69af-4eb4-a5ff-ffb7955491c9/c32615d2-69af-4eb4-a5ff-ffb7955491c9.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:46:17Z&sp=r&sig=LRfZkZqvFtKfcAbcjPLcnTR3jajLYh9usm6b01wPmWU%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static.media.mercedes-benz.com/public/images/ff8/ff81b871-282e-4f22-b063-0828d1997604/ff81b871-282e-4f22-b063-0828d1997604.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:46:21Z&sp=r&sig=akge%2FyoT8Pg%2FhS80t3g7hDGZfR9Z%2FPa%2FJekG61yrh6I%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG GT 63 S E PERFORMANCE 4-Door Coupe (2021 picture set; the V8 hybrid sold in India), red, on a track. Note: an all-new electric AMG GT 4-Door Coupe premiered in May 2026; not used, India status unknown. Pose: front three-quarter, car faces right. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

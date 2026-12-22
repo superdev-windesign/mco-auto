@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/edb3c983-e78c-4b29-b7b0-df4e21c5e9a2",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/338/3380bdfb-1a3e-46b5-b336-61bfa65fc44b/3380bdfb-1a3e-46b5-b336-61bfa65fc44b.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:48:10Z&sp=r&sig=wGL01VSsYrgu77WVGiSgRTvkUSXL5XBqrG5GRp5pWzM%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static.media.mercedes-benz.com/public/images/41c/41c99b50-622b-4419-96e3-9d24510864eb/41c99b50-622b-4419-96e3-9d24510864eb.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:48:12Z&sp=r&sig=fIWt8SKNkGW5vwaQbmwXMV3Mmipbym%2BwliUYd9F1QUk%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG C 43 4MATIC Saloon (2022), white, driving shot by an office building. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

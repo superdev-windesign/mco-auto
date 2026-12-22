@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/77b84178-fd43-4bee-bef5-7d8dc99a9505",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56066646/23C0107_001_0.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:20Z&sp=r&sig=8CqqBgDM%2B1BRKf1FV89Q2Kls1S8%2BZn5hyXgRJ0%2FBnHc%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56066678/23C0107_044_0.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:21Z&sp=r&sig=Ph%2Bsh1MHEjTNfyxOUHga6HjNueR0hLAdNMZq%2Bj41lBE%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-Maybach EQS SUV (2023 premiere), two-tone, indoor courtyard set. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027). Extra rear left out to keep the folder under 25 MB."
+}

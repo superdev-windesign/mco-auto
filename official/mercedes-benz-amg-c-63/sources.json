@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/8b49ec4f-8645-4b26-81a1-d3bfd8026ba3",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/54/54142696/D676374.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:33Z&sp=r&sig=KC13mBc2Dn1B9nWiNjyUfh%2BchlzCdQMBPjvKB6mBOLQ%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/54/54142691/D676371.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:35Z&sp=r&sig=7SL1u%2BHw5CQBD%2BfBcKLjPN0oymebG4nyctDuGuQj3uA%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG C 63 S E PERFORMANCE (2022 picture set), silver, on a track. Pose: front three-quarter, car faces right. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/1acf1ee4-1b0d-49b0-9077-2b13dd770d2b",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56661030/84259/23C0356_014.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:11Z&sp=r&sig=6QmqDij0rBHuyYsPbhOt4YDjbjS6crJlLm15K2r6BzA%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56661033/61318/23C0356_017.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:12Z&sp=r&sig=rCLd3k0F7Y6SeOSMx9dp5kvfDaFd6IgFt6ynNYiAX1Q%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG E 53 HYBRID 4MATIC+ (2024), white, dark studio. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

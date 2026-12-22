@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/b0d2f29f-f59b-4cd9-8b5e-847a3f497cc4",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/25a/25a7c92d-61bc-42dd-b893-773694d08b66/25a7c92d-61bc-42dd-b893-773694d08b66.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:50:52Z&sp=r&sig=CFPUy5jfZ99lGcHAeR4pZCXMUJF7jYSXgocVvjpPF%2B4%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/9cf/9cf894f0-48db-4b96-9c07-ce9949abad78/9cf894f0-48db-4b96-9c07-ce9949abad78.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:51:13Z&sp=r&sig=YtVwuGwLlN%2FDWPEMRQTWPabBy2NEHNjx56ONiv4Dxl4%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG EQS 53 4MATIC+ (2021 picture set, pre-2024 update), silver, red AMG studio. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/ae48355d-6eca-4ce9-88dd-84fe0f74e46d",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/57/57855206/57398/24C0284_11.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:32:57Z&sp=r&sig=1Vp%2BAeq8UjGz%2F4Ekb6DO6qJEeJRgkSBF3bh%2BG7dIrZo%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static.media.mercedes-benz.com/public/images/57/57855225/71549/24C0284_44.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:32:57Z&sp=r&sig=z7PlcPyP29HRaXN%2BQnEm9oZf12oZEmoh0gtlf7idXG0%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-Maybach SL 680 Monogram Series (2024 article), red with monogram bonnet, outdoor set with pool; car is fairly small in the frame but whole. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

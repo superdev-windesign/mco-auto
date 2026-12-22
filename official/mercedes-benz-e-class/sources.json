@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/3cde958b-be26-400e-ae4e-d0dbb6dad480",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56493054/52547/23C0379_002.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:23:40Z&sp=r&sig=HDYbpzsys2g78UIfMxHOp7zI03glOJHdFZ9GJVVhAiY%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56493055/94495/23C0379_003.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:23:40Z&sp=r&sig=UBzafx%2BocuL2gfHMbcFRivSyBfFUn9zQPhPvWbkWzMA%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). E-Class L (long wheelbase, V214), the body sold in India. Studio shot from the China world premiere (2023), blue paint, Chinese-market car. Pose: front three-quarter, car faces right. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

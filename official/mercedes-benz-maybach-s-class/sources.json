@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/d06ea42a-cdb4-4cbe-9fc3-0d87977bfc82",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/521/521ffc9d-b3e6-40cb-ae5a-49ee29efaeed/521ffc9d-b3e6-40cb-ae5a-49ee29efaeed.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:46:49Z&sp=r&sig=Osi4F0qMzQXsJpx85ju5oySBnIP80Y3LKU8jF%2FG%2FY%2BI%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/98e/98e0c903-8ad2-4c5c-9d9c-4e4284b832bf/98e0c903-8ad2-4c5c-9d9c-4e4284b832bf.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:46:49Z&sp=r&sig=d2CNJdbh%2BfKj00Aoc345DwXmeu3sjv%2BZ%2BB%2FVPgh9IM0%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-Maybach S-Class (Z223) 2021 picture set, two-tone dark blue, Hamburg waterfront. A facelifted Maybach S-Class was shown in 2026; not used, India status unknown. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/5dfef547-6204-4ea0-ae7d-a48ae9a4e0d2",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/2fe/2fefd68e-2cca-490a-ac6a-a488526950bb/2fefd68e-2cca-490a-ac6a-a488526950bb.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:28Z&sp=r&sig=FDMca4293heXhB6JN970bN0FgxiriqAPshnIZxLQWXM%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG SL (R232) 2021 picture set, SL 55/63, silver-grey, roof open, driving shot. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/9fef5cfc-70e7-4a48-a9c1-2cea0376d9a5",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/582/58272b76-a6a3-4e26-9e0d-f044c359c4bb/58272b76-a6a3-4e26-9e0d-f044c359c4bb.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:52:41Z&sp=r&sig=CnQTKO4%2B0bG9etguopmXQZoDVCsbylz39ASsE45yqvM%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/1b6/1b6ef235-aa08-4099-acf5-3e66a7001d2d/1b6ef235-aa08-4099-acf5-3e66a7001d2d.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:52:42Z&sp=r&sig=FB3aKWJLoQvdksRdTDKKdGAVgLpvdwR9lwexpytdk8s%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). S-Class (W223) as launched 2020, silver, in front of a building. Mercedes revealed a facelifted S-Class in 2026 (press articles from Jan 2026); not used because the India model could not be confirmed (Mercedes India site returns 403). Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

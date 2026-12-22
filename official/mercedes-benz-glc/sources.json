@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/5f7375a9-0932-4ccd-bfa9-d53285048991",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/53/53400033/D665434.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:38:18Z&sp=r&sig=A6AA8GAt6U6HI%2BfH3Mr6L9CkymuTNOkxHC%2BksCeROBQ%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static.media.mercedes-benz.com/public/images/53/53400039/D665440.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:38:18Z&sp=r&sig=GecSlHA6nYH45zWaEUiVK%2BAd%2Fo3FIQu1L5aQPOtFWhs%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). GLC (X254) with combustion engine, 2022 'Pictures of the Mercedes-Benz GLC' set, dark grey, outdoor scene with German plates. Pose: front three-quarter, car faces right. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/41558dc5-a10e-4d6a-90dd-e7c8b2409066",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56482291/36008/23C0328_008.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:32:43Z&sp=r&sig=NV9TD3nJ4Wm4P%2Bd6p34IZ5Ea43NXViHjW5t%2Foz2HhjM%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56482301/56688/23C0328_018.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:32:43Z&sp=r&sig=DW0qZSQsaKmjVTLI%2BSp1c1ld31UUfpzEYlmJf%2FAagbY%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-AMG GLC 43 4MATIC Coupe (2024), white, parked in front of a glass building. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027). Extra rear left out to keep the folder under 25 MB."
+}

@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/8d4ac5ae-6684-4c8c-b1ee-383721a634c2",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/55/55141578/23C0046_009.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:52:50Z&sp=r&sig=f9nGyLLRvi%2BgdduVKt9rZ59jnyP79kFkUh9hU2Zgktk%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). GLE SUV facelift (2023, 'The latest news on the GLE and GLE Coupe'), silver, plain light studio with stones, square 4961x4961. A newer GLE update was revealed in 2026; not used, India status unknown. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027). Extra interior left out to keep the folder under 25 MB."
+}

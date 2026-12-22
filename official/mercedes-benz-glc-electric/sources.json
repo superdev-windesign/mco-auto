@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/452ab229-1c44-41d0-a026-52c96ef03aa2",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/58/58320022/27436/25C0291_002.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:15:31Z&sp=r&sig=0WbANou48QQi8buOfOb%2BKu7q5EpqtT32JYcLAfnC120%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). All-new electric GLC 400 4MATIC with EQ Technology (2025), red, outdoor in front of a building. Pose: front three-quarter, car faces right. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

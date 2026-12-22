@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/11c23fab-c5dd-4db3-b724-83bb096c5886",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/55/55731563/23C0120_003_0.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:00Z&sp=r&sig=4T9mXCoXcKEWV8K6SFYOWH3EFnweBF9gcTqUHmzEp78%3D"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static.media.mercedes-benz.com/public/images/55/55731565/23C0120_005_0.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:02Z&sp=r&sig=I1UwD6L8hbv9jsdL7tJWGtzcy98GMdWZfbDCLuCC%2FXc%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). Mercedes-Maybach GLS 600 (2023 facelift, from the GLS article), two-tone, stylised studio set. A newer Maybach GLS was shown July 2026; not used, India status unknown. Pose: front three-quarter, car faces left. Image URLs are signed links from the site file API (expire Dec 2027)."
+}

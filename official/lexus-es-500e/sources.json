@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Lexus",
+ "page": "https://www.lexusindia.co.in/models/es-500e/",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "sou.webp",
+   "name": "Sou",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/ES-500e-HP-Banner-Image.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/03/L3E-DE-038.webp"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.lexusindia.co.in/wp-content/uploads/2026/03/ESP1203.webp"
+  }
+ ],
+ "notes": "Lexus India model page, homepage banner of the new (8th gen) ES 500e, front three-quarter in an outdoor evening scene, 1920x956. Colour guessed from the page's swatch name for the light blue paint (Sou, #B0C1F2 on site). The site's colour picker (Sou, White Nova, Sonic Titanium, Sonic Copper, Graphite Black; 2026/03/ESP7001-7007.webp, 1080x509) only has pure side profiles, so it was not used (wrong pose)."
+}

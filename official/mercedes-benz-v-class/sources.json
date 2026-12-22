@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Mercedes-Benz",
+ "page": "https://media.mercedes-benz.com/article/33e42655-6865-486a-ae87-2416a8fa6706",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static.media.mercedes-benz.com/public/images/56/56659009/85231/24C0048_006.jpg?sv=2017-11-09&sr=b&se=2027-12-22T13:53:10Z&sp=r&sig=bRCGKB1btg2erSRfGGCgrd3BfUV2OzN6xg3Dp7Doe3o%3D"
+  }
+ ],
+ "notes": "Mercedes-Benz media site (media.mercedes-benz.com, public JSON API, no login). V-Class facelift (2024, 'The new EQV and V-Class'), hightech silver, AVANTGARDE, harbour scene. Pose: front three-quarter, car faces right. Image URLs are signed links from the site file API (expire Dec 2027)."
+}
