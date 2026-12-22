@@ -1,0 +1,15 @@
+{
+ "brand_credit": "Citroën",
+ "page": "https://www.citroen.in/models/aircross.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "deep-forest-green-with-black.webp",
+   "name": "Deep Forest Green",
+   "roof": "Black",
+   "image": "https://www.citroen.in/content/dam/citroen/india/models/2026/aircross-x/Aircross_02.png"
+  }
+ ],
+ "notes": "Round 2. Aircross X (current India model). One transparent cut-out from the model page (3D configurator not used). Colour named from the page's own FAQ list (Polar White, Garnet Red, Steel Grey, Deep Forest Green; Deep Forest Green is the only green); the roof is black, its official roof name is not given on the page. 1280x720 PNG."
+}

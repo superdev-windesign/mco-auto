@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Jeep",
+ "page": "https://www.jeep-india.com/wrangler-jl.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "firecracker-red.webp",
+   "name": "Firecracker Red",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/Unlimited-1000x416-Red.png"
+  },
+  {
+   "file": "black.webp",
+   "name": "Black",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/Unlimited-1000x416-Black.png"
+  },
+  {
+   "file": "bright-white.webp",
+   "name": "Bright White",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/Unlimited-1000x416-White.png"
+  },
+  {
+   "file": "anvil-clear-coat.webp",
+   "name": "Anvil Clear Coat",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/Unlimited-1000x416-Anvil.png"
+  },
+  {
+   "file": "41.webp",
+   "name": "'41",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/Willys41-Back-on-Coloriser_Olive.jpg"
+  },
+  {
+   "file": "mojito.webp",
+   "name": "Mojito",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/mojito-Colorizer-27-9.jpg"
+  }
+ ],
+ "notes": "Round 2. Colour picker ('static configurator') renders from jeep-india.com's own AEM DAM, original files (.img.NNN resize suffix dropped). The 4 regular colours are the Wrangler Unlimited tab: transparent PNG, 1000x416 (the largest the DAM serves for these). The Rubicon tab has the same 4 colours in the same pose (JEEP-RUBICON-*.png, not saved). '41 (olive) is only offered on the 1941 Willys Edition and Mojito (lime green) only on the Whitecap Edition: those two files are 3001x1250 JPG on a plain white background (not transparent), same front three-quarter pose, and show the edition's roof rack and decals. All face left."
+}

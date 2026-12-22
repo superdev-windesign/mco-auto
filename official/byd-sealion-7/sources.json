@@ -1,0 +1,33 @@
+{
+ "brand_credit": "BYD",
+ "page": "https://bydautoindia.com/bydsealion7",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "atlantis-gray.webp",
+   "name": "Atlantis Gray",
+   "swatch": "#273651",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737014896975.png"
+  },
+  {
+   "file": "cosmos-black.webp",
+   "name": "Cosmos Black",
+   "swatch": "#1c1f22",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737015048828.png"
+  },
+  {
+   "file": "aurora-white.webp",
+   "name": "Aurora White",
+   "swatch": "#c6ced9",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737015147811.png"
+  },
+  {
+   "file": "shark-gray.webp",
+   "name": "Shark Gray",
+   "swatch": "#57595b",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737525327022.webp"
+  }
+ ],
+ "notes": "Round 2. Colour slider renders from the model page on bydautoindia.com (colour list, labels and swatch hex are hard-coded in the site's own JS bundle /static/js/main.cc562d07.js, component BYD_SEALION_7_SLIDER), served from BYD India's own asset bucket byd-assets.s3.us-east-2.amazonaws.com/production/uploads/. 1920x1080 with alpha and a soft floor shadow; the car fills only the middle of the canvas, so crop the transparent margin if needed. All face left. Names exactly as the site writes them. Note: the site uses the same four swatch-button hex values for every BYD model, so the hex is the site's own but only approximates each paint. The Shark Gray file is WebP (1921x1080), the others PNG; the floor shadow in these renders runs to the right edge of the canvas and is cut off there."
+}

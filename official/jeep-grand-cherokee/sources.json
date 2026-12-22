@@ -1,0 +1,29 @@
+{
+ "brand_credit": "Jeep",
+ "page": "https://www.jeep-india.com/new-grand-cherokee.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "bright-white.webp",
+   "name": "Bright White",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/w-color-1440x600px.png"
+  },
+  {
+   "file": "diamond-black-crystal.webp",
+   "name": "Diamond Black Crystal",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/blk-color-1440x600px.png"
+  },
+  {
+   "file": "rocky-mountain.webp",
+   "name": "Rocky Mountain",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/rm-color-1440x600px.png"
+  },
+  {
+   "file": "velvet-red.webp",
+   "name": "Velvet Red",
+   "image": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/r-color-1440x600px.png"
+  }
+ ],
+ "notes": "Round 2. Colour picker renders (Limited (O) tab, the only trim) from jeep-india.com's AEM DAM, original files, 1440x600 PNG with transparency (a soft white floor shadow is part of the image). The page says 'Overseas model shown, Indian specification may differ'."
+}

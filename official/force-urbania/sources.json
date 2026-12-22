@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Force Motors",
+ "page": "https://forceurbania.co.in/",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://forceurbania.co.in/wp-content/uploads/2026/12/banner-q85.webp"
+  },
+  {
+   "file": "photo-2.webp",
+   "name": "",
+   "image": "https://forceurbania.co.in/wp-content/uploads/2022/10/video-2.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://forceurbania.co.in/wp-content/uploads/2022/10/R1.jpg.jpeg"
+  }
+ ],
+ "notes": "Round 2. Force's own Urbania site forceurbania.co.in (linked from forcemotors.com). The 360 colour configurator (Grey / White, three wheelbases) is a 3D viewer that is switched off in the page code, so no colour renders exist. Used instead two clean official front three-quarter pictures, both facing left: photo-1 = the current (December 2026) home-page banner image without text, blue van in an outdoor scene, 1920x890 WebP; photo-2 = an older (2022 upload) grey van on a plain white background, only 752x424. Colour names are not given for either picture. The home page's other banners carry price text and were not used."
+}

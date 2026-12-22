@@ -1,0 +1,41 @@
+{
+ "brand_credit": "Force Motors",
+ "page": "https://forcegurkha.co.in/gallery/",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://forcegurkha.co.in/wp-content/uploads/2024/04/3-DOOR_13.jpg"
+  },
+  {
+   "file": "photo-2.webp",
+   "name": "",
+   "image": "https://forcegurkha.co.in/wp-content/uploads/2024/04/3-DOOR_14.jpg"
+  },
+  {
+   "file": "photo-3.webp",
+   "name": "",
+   "image": "https://forcegurkha.co.in/wp-content/uploads/2024/04/3-DOOR_15.jpg"
+  },
+  {
+   "file": "photo-4.webp",
+   "name": "",
+   "image": "https://forcegurkha.co.in/wp-content/uploads/2024/04/3-DOOR_16.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://forcegurkha.co.in/wp-content/themes/force-motors/assets/images/dashboard.jpg"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://forcegurkha.co.in/wp-content/uploads/2024/04/3-DOOR_10.jpg"
+  }
+ ],
+ "notes": "Round 2. Force's own Gurkha site forcegurkha.co.in (linked from forcemotors.com). Its exterior colour configurator is a real-time 3D (WebGL) viewer, so no colour renders exist as files; the old image 360 spinner is switched off in the page code and its frames no longer load. Used instead: the 3-door studio gallery set from forcegurkha.co.in/gallery/ (2024 model), four colours in exactly the same front three-quarter pose on a light grey/white studio backdrop, 1280x960 JPG (largest served). The car faces right. The site never names the colours, so name is empty; visible colours: photo-1 = black, photo-2 = dark green, photo-3 = red, photo-4 = white. Orange appears only in older banners, not in the current gallery set."
+}

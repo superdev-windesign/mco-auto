@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Citroën",
+ "page": "https://www.citroen.in/models/c5-aircross.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "eclipse-blue.webp",
+   "name": "Eclipse Blue",
+   "image": "https://www.citroen.in/content/dam/citroen/india/models/c5/gallery/exterior/1.jpg"
+  }
+ ],
+ "notes": "Round 2. One official gallery photo (on a road, not a cut-out), 2894x2170 (3D configurator not used). Named Eclipse Blue because it is the only blue in the page's FAQ colour list (Perla Nera Black, Eclipse Blue, Cumulus Grey, Pearl White, plus three black-roof two-tones); whether this car has the black roof cannot be told from the photo. The page's only cut-outs (c5/model/C5.png) are side views."
+}

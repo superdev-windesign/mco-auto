@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Citroën",
+ "page": "https://www.citroen.in/models/c3.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.citroen.in/content/dam/citroen/india/models/banner/december/update/C3X.png"
+  }
+ ],
+ "notes": "Round 2. C3 X (current India model). No colour-picker renders usable: the page's 360/colour view is the login-style 3D configurator, which was not used. One clean transparent cut-out from the model page (red body, black roof; the page does not name the C3 X colours, so name left empty). 1280x720 PNG, the largest size served."
+}

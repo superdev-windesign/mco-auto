@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Citroën",
+ "page": "https://www.citroen.in/models/basalt.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www.citroen.in/content/dam/citroen/india/models/basalt/gallery/exterior/1.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.citroen.in/content/dam/citroen/india/models/basalt/gallery/interior/1.jpg"
+  }
+ ],
+ "notes": "Round 2 recheck: no folder existed before, so this is the first set. Page now calls it Basalt X. One official gallery photo (city road at dusk, 2894x2170), front three-quarter facing left (3D configurator not used). The car is black/very dark, but the Basalt X FAQ lists only Polar White, Steel Grey, Cosmo Blue, Garnet Red and Galaxy Blue, so the name is left empty (it may be dark Galaxy Blue, or a photo from the pre-X Basalt; the body looks the same). The 2026 basalt-x cut-out (Basalt_02.png) is only 750x642 with a paint-splash graphic, so not used. Gallery exterior 5-8 return a page, not an image."
+}

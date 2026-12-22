@@ -1,0 +1,33 @@
+{
+ "brand_credit": "BYD",
+ "page": "https://bydautoindia.com/bydemax7",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "quartz-blue.webp",
+   "name": "Quartz Blue",
+   "swatch": "#273651",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027032845.webp"
+  },
+  {
+   "file": "cosmos-black.webp",
+   "name": "Cosmos Black",
+   "swatch": "#1c1f22",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027090625.webp"
+  },
+  {
+   "file": "crystal-white.webp",
+   "name": "Crystal White",
+   "swatch": "#c6ced9",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027123541.webp"
+  },
+  {
+   "file": "harbour-grey.webp",
+   "name": "Harbour Grey",
+   "swatch": "#57595b",
+   "image": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027175115.webp"
+  }
+ ],
+ "notes": "Round 2. Colour slider renders from the model page on bydautoindia.com (colour list, labels and swatch hex are hard-coded in the site's own JS bundle /static/js/main.cc562d07.js, component BYDEMAX_SLIDER), served from BYD India's own asset bucket byd-assets.s3.us-east-2.amazonaws.com/production/uploads/. 1920x1080 with alpha and a soft floor shadow; the car fills only the middle of the canvas, so crop the transparent margin if needed. All face left. Names exactly as the site writes them. Note: the site uses the same four swatch-button hex values for every BYD model, so the hex is the site's own but only approximates each paint."
+}
