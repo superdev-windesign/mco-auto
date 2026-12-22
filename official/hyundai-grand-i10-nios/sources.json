@@ -1,0 +1,34 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "fiery-red.webp",
+   "name": "Fiery Red",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/360/fiery-red/pc/fiery-red_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/360/polar-white/pc/polar-white_5.png"
+  },
+  {
+   "file": "aqua-teal.webp",
+   "name": "Aqua Teal",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/360/aqua-teal/pc/aqua-teal_5.png"
+  },
+  {
+   "file": "typhoon-silver.webp",
+   "name": "Typhoon Silver",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/360/typhoon-silver/pc/typhoon-silver_5.png"
+  },
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/360/titan-gray/pc/titan-gray_5.png"
+  }
+ ],
+ "notes": "360 viewer frame 5 of 36, 'pc' size (largest served). Titan Grey Matte is on the site but its 360 file is byte-identical to Titan Grey (same gloss render reused), so it was deleted. Site calls the white 'Atlas White' though its folder is polar-white."
+}

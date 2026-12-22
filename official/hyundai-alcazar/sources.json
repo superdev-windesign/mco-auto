@@ -1,0 +1,40 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/alcazar/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "titanium-black-matte-knight.webp",
+   "name": "Titanium Black Matte - Knight",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/360/abyss-black-matte/pc/abyss-black-matte_5.png"
+  },
+  {
+   "file": "robust-emerald-pearl.webp",
+   "name": "Robust Emerald Pearl",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/360/robust-emerald-pearl/pc/robust-emerald-pearl_5.png"
+  },
+  {
+   "file": "starry-night.webp",
+   "name": "Starry Night",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/360/starry-night/pc/starry-night_5.png"
+  },
+  {
+   "file": "atlas-white-with-titanium-black.webp",
+   "name": "Atlas White",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/360/altas-white-dual-tone/pc/altas-white-dual-tone_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/360/abyss-black/pc/abyss-black_5.png"
+  }
+ ],
+ "notes": "360 viewer frame 5 of 36, 'pc' size. Site label for the two-tone: 'Atlas White with Titanium Black'."
+}

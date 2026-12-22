@@ -1,0 +1,45 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/creta-electric/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "titanium-black-matte-knight.webp",
+   "name": "Titanium Black Matte - Knight",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/360/knight-black-matte/pc/knight-black-matte_5.png"
+  },
+  {
+   "file": "fiery-red.webp",
+   "name": "Fiery Red",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/360/fiery-red/pc/fiery-red_5.png"
+  },
+  {
+   "file": "atlas-white-with-titanium-black.webp",
+   "name": "Atlas White",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/360/altas-white-dual-tone/pc/altas-white-dual-tone_5.png"
+  },
+  {
+   "file": "ecotronic-grey.webp",
+   "name": "Ecotronic Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/360/ecotronic-grey/pc/ecotronic-grey_5.png"
+  },
+  {
+   "file": "starry-night.webp",
+   "name": "Starry Night",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/360/starry-night/pc/starry-night_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/360/abyss-black/pc/abyss-black_5.png"
+  }
+ ],
+ "notes": "360 viewer frame 5 of 36, 'pc' size; renders include a soft ground shadow. Golden Bronze is on the site's colour picker but its 360 files return 404 (no render), so it is missing."
+}

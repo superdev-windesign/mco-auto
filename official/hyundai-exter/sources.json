@@ -1,0 +1,50 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/exter/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "golden-bronze.webp",
+   "name": "Golden Bronze",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/golden-bronze/pc/golden-bronze_5.png"
+  },
+  {
+   "file": "titanium-black-matte.webp",
+   "name": "Titanium Black Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/abyss-black-matte/pc/abyss-black-matte_5.png"
+  },
+  {
+   "file": "starry-night.webp",
+   "name": "Starry Night",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/starry-night-blue/pc/starry-night-blue_5.png"
+  },
+  {
+   "file": "ecotronic-gray.webp",
+   "name": "Ecotronic Gray",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "ranger-khaki-with-titanium-black.webp",
+   "name": "Ranger Khaki",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/khaki-dual-tone/pc/khaki-dual-tone_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/abyss-black/pc/abyss-black_5.png"
+  },
+  {
+   "file": "ranger-khaki.webp",
+   "name": "Ranger Khaki",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/360/khaki/pc/khaki_5.png"
+  }
+ ],
+ "notes": "360 viewer frame 5 of 36, 'pc' size. Site labels: 'Khaki Dual Tone' (saved as Ranger Khaki with Titanium Black roof, roof checked by eye), 'Ecotronic Gray' (site spelling kept). Ecotronic Gray Matte is on the site but its file is byte-identical to Ecotronic Gray, so it was deleted. Site also lists Titanium Black Matte (kept, real separate render)."
+}

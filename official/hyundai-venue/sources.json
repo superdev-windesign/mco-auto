@@ -1,0 +1,66 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/venue/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "titanium-black-knight.webp",
+   "name": "Titanium Black Knight",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/black-knight/pc/black-knight_5.png"
+  },
+  {
+   "file": "hazel-blue-matte.webp",
+   "name": "Hazel Blue Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/hazel-blue-matte/pc/hazel-blue-matte_5.png"
+  },
+  {
+   "file": "mystic-sapphire-matte.webp",
+   "name": "Mystic Sapphire Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/mystic-sapphire-matte/pc/mystic-sapphire-matte_5.png"
+  },
+  {
+   "file": "atlas-white-with-titanium-black.webp",
+   "name": "Atlas White",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/altas-white-dual-tone/pc/altas-white-dual-tone_5.png"
+  },
+  {
+   "file": "hazel-blue-with-titanium-black.webp",
+   "name": "Hazel Blue",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/hazel-blue-dual-tone/pc/hazel-blue-dual-tone_5.png"
+  },
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/abyss-black/pc/abyss-black_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "dragon-red.webp",
+   "name": "Dragon Red",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/dragon-red/pc/dragon-red_5.png"
+  },
+  {
+   "file": "hazel-blue.webp",
+   "name": "Hazel Blue",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/hazel-blue/pc/hazel-blue_5.png"
+  },
+  {
+   "file": "mystic-sapphire.webp",
+   "name": "Mystic Sapphire",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/360/mystic-sapphire/pc/mystic-sapphire_5.png"
+  }
+ ],
+ "notes": "360 viewer frame 5 of 36, 'pc' size; new-generation Venue. Titanium Black Knight render is 1120x447, others 1120x425. Two-tone site labels: 'Atlas White with Titanium Black Roof', 'Hazel Blue with Titanium Black Roof'."
+}

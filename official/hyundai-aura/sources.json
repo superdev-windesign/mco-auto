@@ -1,0 +1,29 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/aura/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "starry-night.webp",
+   "name": "Starry Night",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/360/starry-night/pc/starry-night_5.png"
+  },
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "typhoon-silver.webp",
+   "name": "Typhoon Silver",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/360/typhoon-silver/pc/typhoon-silver_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/360/polar-white/pc/polar-white_5.png"
+  }
+ ],
+ "notes": "360 viewer frame 5 of 36, 'pc' size."
+}

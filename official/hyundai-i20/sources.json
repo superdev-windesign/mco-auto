@@ -1,0 +1,45 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/i20/exterior",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "fiery-red.webp",
+   "name": "Fiery Red",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/360/fiery-red/pc/fiery-red_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/360/polar-white/pc/polar-white_5.png"
+  },
+  {
+   "file": "atlas-white-with-titanium-black.webp",
+   "name": "Atlas White",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/360/polar-white-black-roof/pc/polar-white-black-roof_5.png"
+  },
+  {
+   "file": "starry-night.webp",
+   "name": "Starry Night",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/360/starry-night/pc/starry-night_5.png"
+  },
+  {
+   "file": "titan-grey-matte.webp",
+   "name": "Titan Grey Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/360/titan-grey-matte/pc/titan-grey-matte_5.png"
+  },
+  {
+   "file": "titanium-black-knight.webp",
+   "name": "Titanium Black - Knight",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/360/knight-black/pc/knight-black_5.png"
+  }
+ ],
+ "notes": "360 viewer frame 5 of 36, 'pc' size. Site label for the two-tone: 'Atlas White with Titanium Black'. Titanium Black - Knight render is slightly larger in frame and has a faint semi-transparent strip along the top edge (as served)."
+}
