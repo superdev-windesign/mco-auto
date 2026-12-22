@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "mamba-green.webp",
+   "name": "Mamba Green",
+   "image": "https://cdn.skoda-auto.com/images/external/0d8a8e77fa1e2356a17b38eeceba9b52/DerivativeIntroductionModule/5a951b0ab6cac56743ff19c8aecb9702faaebc947a527a3cae471ee797a70899/Default_bp1920_1.webp"
+  }
+ ],
+ "notes": "Transparent render from the model page intro module, 1560x752 (largest served). Site lists Mamba Green, Magic Black and Velvet Red, but only Mamba Green has this render; the India visualizer has no Octavia RS data."
+}

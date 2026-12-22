@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/muscle-to-lead-car.webp"
+  }
+ ],
+ "notes": "Black Fortuner, transparent cut-out with a dust cloud and ground shadow baked in (not a clean plain background). 1600x840 is the largest the page serves. /showroom/fortuner/ redirects to an error page; the model page is index-fortuner.html. Colour pickers on the page are side views only, so no extra colours."
+}

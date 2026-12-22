@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/glanza/",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "sportin-red.webp",
+   "name": "Sportin Red",
+   "swatch": "#b22222",
+   "image": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/opulent_red_2000x1138px.webp"
+  },
+  {
+   "file": "caf-white.webp",
+   "name": "Café White",
+   "swatch": "#ffffff",
+   "image": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/arctic_white_2000x1138px.webp"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "swatch": "#000000",
+   "image": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/bluish_black_2000x1138px.webp"
+  },
+  {
+   "file": "digital-teal-green.webp",
+   "name": "Digital Teal Green",
+   "swatch": "#008080",
+   "image": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/digital_teal_2000x1138px.webp"
+  },
+  {
+   "file": "gaming-grey.webp",
+   "name": "Gaming Grey",
+   "swatch": "#808080",
+   "image": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/grandeur_grey_2000x1138px.webp"
+  },
+  {
+   "file": "insta-blue.webp",
+   "name": "Insta Blue",
+   "swatch": "#191970",
+   "image": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/midnight_blue_2000x1138px.webp"
+  },
+  {
+   "file": "enticing-silver.webp",
+   "name": "Enticing Silver",
+   "swatch": "#c0c0c0",
+   "image": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/splendid_silver_2000x1138px.webp"
+  }
+ ],
+ "notes": "Colour names and image URLs from the page's own colour picker data (js/glanza-v3/colors.js). Only one pose is offered: front three-quarter facing RIGHT. Site names are shown in capitals on the page (e.g. 'SPORTIN RED', 'CAFÉ WHITE'); written here in title case. The image file names on the CDN use Maruti colour names (opulent_red, arctic_white...), but the page labels them with the Toyota names used here. Swatch hexes are the generic ones the page uses."
+}
