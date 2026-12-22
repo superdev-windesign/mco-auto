@@ -1,6 +1,6 @@
 # Weekly articles playbook
 
-Each week: see what MotorOctane, CarDekho and Autocar India published, pick topics, write MCO Auto's own articles and publish them.
+Each week: see what MotorOctane, CarDekho and Autocar India published, pick topics, write Motor Cosmo's own articles and publish them.
 
 ## Weekly run
 
@@ -21,7 +21,8 @@ Each week: see what MotorOctane, CarDekho and Autocar India published, pick topi
 - Write original text. Take facts from the sources, never their sentences, structure or headlines.
 - At least 2 independent sources for every article. If they disagree, show both figures.
 - Separate confirmed facts from estimates. Never present an expected price or date as final.
-- Never invent test results, owner reports, quotes or sales numbers. MCO has not driven a car unless Jitu says so.
+- Never invent test results, owner reports, quotes or sales numbers. Motor Cosmo has not driven a car unless Jitu says so.
+- The site name is Motor Cosmo, never "MCO Auto". Use author "Motor Cosmo Desk" and hero credit "Graphic: Motor Cosmo".
 - Prices are ex-showroom unless stated otherwise.
 - If a published article turns out wrong, fix it in the next run at the latest and tell Jitu.
 
