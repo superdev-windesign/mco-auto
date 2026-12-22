@@ -130,16 +130,20 @@ export function ownership(i: OwnershipInput) {
   }
 }
 
-/** Real-world efficiency used by calculators: owner average when known, else 78% of claimed. */
-export function realMileage(m: CarModel, fuel: Fuel) {
+/**
+ * Real-world efficiency for the running-cost sums: our own road estimate when we have one, else 78% of the claimed figure.
+ * Without a claimed figure it is a cautious number for that kind of car, and the pages say which number they used.
+ */
+export function realMileage(m: CarModel, fuel: Fuel, v?: Variant | null) {
   if (fuel === 'Electric') {
-    const range = m.owner && m.fuels[0] === 'Electric' ? (m.owner.city + m.owner.highway) / 2 : (m.mileage.Electric ?? 300) * 0.75
-    const battery = m.battery ?? Math.max(...(m.engine.match(/[\d.]+/g) ?? ['40']).map(Number).filter((n) => n >= 8 && n < 250))
-    return Math.round((range / battery) * 10) / 10 // km per kWh
+    const range = v?.claimed ? v.claimed * 0.75 : m.owner && m.fuels[0] === 'Electric' ? (m.owner.city + m.owner.highway) / 2 : (m.mileage.Electric ?? 0) * 0.75
+    const battery = (v?.claimed && v.battery) || m.battery || Math.max(0, ...(m.engine.match(/[\d.]+/g) ?? []).map(Number).filter((n) => n >= 8 && n < 250))
+    return range && battery ? Math.round((range / battery) * 10) / 10 : 6 // km per kWh
   }
-  const claimed = m.mileage[fuel] ?? 15
-  if (m.owner && m.fuels[0] === fuel) return m.owner.city
-  return Math.round(claimed * 0.78 * 10) / 10
+  if (!v?.claimed && m.owner && m.fuels[0] === fuel) return m.owner.city
+  const claimed = v?.claimed ?? m.mileage[fuel]
+  if (claimed) return Math.round(claimed * 0.78 * 10) / 10
+  return m.price[0] >= 100 ? 7 : m.price[0] >= 40 ? 9 : 11
 }
 
 /** What we expect on Indian city roads: km per litre or kg, or km on a full charge for an EV. */

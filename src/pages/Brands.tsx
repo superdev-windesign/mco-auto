@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { BRANDS, brandBySlug, type BrandTier } from '../data/brands'
 import { BODY_LABEL, type Fuel } from '../data/cars'
 import CarPic from '../components/CarPic'
-import { claimed } from '../lib/specs'
+import { claimedSpan } from '../lib/specs'
 import { Pill, SelectBox } from '../components/form'
 import { BrandLogo, Breadcrumb, CarCard, Empty, Faq, TableCard } from '../components/ui'
 import { lakh, priceRange } from '../lib/format'
@@ -149,7 +149,7 @@ export function BrandPage() {
                   <td>{c.fuels.join(', ')}</td>
                   <td className="num">
                     {c.fuels.map((f) => (
-                      <span key={f} className="block">{claimed(c, f)}</span>
+                      <span key={f} className="block">{claimedSpan(c, f)}</span>
                     ))}
                   </td>
                   <td className="num font-semibold">{priceRange(c.price)}</td>

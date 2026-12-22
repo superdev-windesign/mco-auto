@@ -15,7 +15,7 @@ import {
   TrophyIcon,
 } from '@agenticuix/react'
 import { BRANDS, brandBySlug } from '../data/brands'
-import type { CarModel } from '../data/cars'
+import { FUEL_UNIT, type CarModel } from '../data/cars'
 import { stateByCode } from '../data/states'
 import CarPic from '../components/CarPic'
 import { SelectBox, Tick } from '../components/form'
@@ -110,7 +110,7 @@ export default function Compare() {
   const st = stateByCode(code)
   const data = items.map(({ car, variant }) => {
     const o = onRoad(variant.price, variant.fuel, code)
-    const own = ownership({ onRoad: o.total, fuel: variant.fuel, mileage: realMileage(car, variant.fuel), kmPerYear: 12000, years: 5, fuelPrice: defaultFuelPrice(variant.fuel) })
+    const own = ownership({ onRoad: o.total, fuel: variant.fuel, mileage: realMileage(car, variant.fuel, variant), kmPerYear: 12000, years: 5, fuelPrice: defaultFuelPrice(variant.fuel) })
     return { car, variant, o, own, specs: specGroups(car, variant) }
   })
 
@@ -134,6 +134,7 @@ export default function Compare() {
     sections.push({
       title: '5-year ownership cost, 12,000 km a year',
       rows: [
+        { label: 'Real-road figure used', values: data.map((d) => `${realMileage(d.car, d.variant.fuel, d.variant)} ${d.variant.fuel === 'Electric' ? 'km per unit' : FUEL_UNIT[d.variant.fuel]}`) },
         { label: 'Fuel / charging', values: data.map((d) => d.own.fuelCost), best: 'min', fmt: inr },
         { label: 'Service', values: data.map((d) => d.own.service), best: 'min', fmt: inr },
         { label: 'Insurance', values: data.map((d) => d.own.insurance), best: 'min', fmt: inr },

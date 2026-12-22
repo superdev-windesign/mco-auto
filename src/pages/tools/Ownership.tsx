@@ -61,7 +61,7 @@ export default function Ownership() {
           if (!fv) return null
           const { car, variant } = fv
           const or = onRoad(variant.price, variant.fuel, code)
-          const mileage = o.mileage ?? realMileage(car, variant.fuel)
+          const mileage = o.mileage ?? realMileage(car, variant.fuel, variant)
           const fuelPrice = o.fuelPrice ?? defaultFuelPrice(variant.fuel)
           const r = ownership({ onRoad: or.total, fuel: variant.fuel, mileage, kmPerYear: km, years, fuelPrice })
           return { o, car, variant, or, mileage, fuelPrice, r }

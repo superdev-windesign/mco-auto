@@ -15,7 +15,7 @@ import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Vari
 import { fmtDate, inr, lakh, priceRange } from '../lib/format'
 import { variants, useCar, useCars, useTitle } from '../lib/hooks'
 import { mcoScore, safetyScore, spaceScore, effScore } from '../lib/score'
-import { claimed, featureList, specGroups } from '../lib/specs'
+import { claimedFor, claimedSpan, featureList, specGroups } from '../lib/specs'
 import { addReport, toggleCompare, useDB, useUser, viewed, type LeadType } from '../lib/store'
 import NotFound from './NotFound'
 
@@ -74,7 +74,7 @@ function MileageBlock({ car }: { car: CarModel }) {
           {car.fuels.map((x) => (
             <tr key={x}>
               <td className="font-semibold">{x}</td>
-              <td className="num">{claimed(car, x)}</td>
+              <td className="num">{claimedSpan(car, x)}</td>
               <td className="num">{roadFigure(car, x) ?? '—'} {roadFigure(car, x) ? FUEL_UNIT[x] : ''}</td>
             </tr>
           ))}
@@ -199,7 +199,7 @@ export default function CarDetail() {
   const rivals = car.rivals.map((s) => cars.find((c) => c.slug === s)).filter(Boolean) as CarModel[]
   const related = news.filter((n) => n.cars.includes(car.slug))
   const inCompare = compareIds.filter((id) => id.startsWith(car.slug + '--'))
-  const own = v ? ownership({ onRoad: or.total, fuel: v.fuel, mileage: realMileage(car, v.fuel), kmPerYear: 12000, years: 5, fuelPrice: v.fuel === 'Electric' ? defaultFuelPrice('Electric') : defaultFuelPrice(v.fuel) }) : null
+  const own = v ? ownership({ onRoad: or.total, fuel: v.fuel, mileage: realMileage(car, v.fuel, v), kmPerYear: 12000, years: 5, fuelPrice: v.fuel === 'Electric' ? defaultFuelPrice('Electric') : defaultFuelPrice(v.fuel) }) : null
   const score = mcoScore(car)
   const selectVariant = (id: string) => {
     setGroup('')
@@ -212,7 +212,7 @@ export default function CarDetail() {
     const below = x.trim > 0 ? new Set(featureList(car, { ...x, trim: x.trim - 1 })) : null
     return featureList(car, x).filter((f) => !below?.has(f)).slice(0, 4)
   }
-  const fuelSummary = car.fuels.map((f) => `${f}${car.mileage[f] ? ` (${claimed(car, f)})` : ''}`).join(', ')
+  const fuelSummary = car.fuels.map((f) => `${f}${car.mileage[f] ? ` (${claimedSpan(car, f)})` : ''}`).join(', ')
 
   return (
     <div>
@@ -290,7 +290,7 @@ export default function CarDetail() {
                 {[
                   ['Ex-showroom', lakh(v?.price ?? car.price[0])],
                   [`On-road, ${st.name}`, lakh(or.total / 100000)],
-                  [car.fuels[0] === 'Electric' ? 'Claimed range' : 'Claimed mileage', claimed(car, v?.fuel)],
+                  [car.fuels[0] === 'Electric' ? 'Claimed range' : 'Claimed mileage', claimedFor(car, v ?? null)],
                 ].map(([k, val]) => (
                   <div key={k} className="flex min-w-0 flex-col justify-between">
                     <dt className="text-sm text-fg-secondary">{k}</dt>
@@ -505,7 +505,7 @@ export default function CarDetail() {
               <div className="card mt-4 p-5">
                 <div className="flex flex-wrap items-end justify-between gap-4">
                   <div>
-                    <p className="text-sm text-fg-secondary">5-year cost to own ({v?.name}, 12,000 km a year)</p>
+                    <p className="text-sm text-fg-secondary">5-year cost to own ({v?.name}, 12,000 km a year{v ? ` at ${realMileage(car, v.fuel, v)} ${v.fuel === 'Electric' ? 'km per unit' : FUEL_UNIT[v.fuel]}` : ''})</p>
                     <p className="mt-0.5 text-2xl font-semibold tabular-nums">{lakh(own.total / 100000)} <span className="text-base font-normal text-fg-secondary">₹{own.perKm.toFixed(1)} per km</span></p>
                   </div>
                   <Link to={`/tools/ownership-cost?car=${car.slug}`} className="btn-ghost text-sm">Change the numbers</Link>

@@ -4230,28 +4230,36 @@
         "fuel": "Electric",
         "trans": "Automatic",
         "price": 16.19,
-        "seats": 5
+        "seats": 5,
+        "battery": 49,
+        "range": 440
       },
       {
         "name": "Zeta",
         "fuel": "Electric",
         "trans": "Automatic",
         "price": 17.94,
-        "seats": 5
+        "seats": 5,
+        "battery": 61,
+        "range": 543
       },
       {
         "name": "Alpha",
         "fuel": "Electric",
         "trans": "Automatic",
         "price": 19.99,
-        "seats": 5
+        "seats": 5,
+        "battery": 61,
+        "range": 543
       },
       {
         "name": "Alpha Dual Tone",
         "fuel": "Electric",
         "trans": "Automatic",
         "price": 20.21,
-        "seats": 5
+        "seats": 5,
+        "battery": 61,
+        "range": 543
       }
     ],
     "colours": [

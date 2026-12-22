@@ -70,6 +70,15 @@ export function claimedFor(m: CarModel, v: Variant | null) {
   return m.mileage[v.fuel] && variantsOf(m).filter((x) => x.fuel === v.fuel).length > 1 ? `Up to ${best}` : best
 }
 
+/** The claimed figures of a model for one fuel: "521 to 679 km range" when its variants differ. */
+export function claimedSpan(m: CarModel, fuel: Fuel) {
+  const own = variantsOf(m).filter((v) => v.fuel === fuel)
+  const known = own.map((v) => v.claimed).filter((n): n is number => Boolean(n))
+  const packs = new Set(own.map((v) => v.battery).filter(Boolean)).size
+  if (known.length === own.length && Math.min(...known) < Math.max(...known)) return `${Math.min(...known)} to ${Math.max(...known)} ${FUEL_UNIT[fuel]}`
+  return m.mileage[fuel] && packs > 1 ? `Up to ${claimed(m, fuel)}` : claimed(m, fuel)
+}
+
 export function airbagText(m: CarModel) {
   if (!m.airbags) return UNKNOWN
   return m.airbagsStd !== undefined && m.airbagsStd < m.airbags ? `${m.airbagsStd}, up to ${m.airbags} on higher variants` : String(m.airbags)

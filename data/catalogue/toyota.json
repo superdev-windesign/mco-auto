@@ -1,0 +1,2993 @@
+[
+  {
+    "slug": "toyota-glanza",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Glanza",
+    "status": "new",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "hatchback",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Manual"
+    ],
+    "price": [
+      6.99,
+      10.98
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 24.77,
+      "CNG": 34.47
+    },
+    "engine": "1197 cc, 3-cyl",
+    "power": "82 bhp (CNG 69 bhp)",
+    "torque": "112.4 Nm (CNG 101.8 Nm)",
+    "touchscreen_inch": 9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 318,
+    "dims": [
+      3990,
+      1745,
+      1530,
+      2520
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "V (O)"
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "V"
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "S"
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "G"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "V"
+      },
+      "hud": {
+        "has": true,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "E Petrol MT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 6.99,
+        "seats": 5
+      },
+      {
+        "name": "S Petrol MT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.71,
+        "seats": 5
+      },
+      {
+        "name": "S Petrol AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.31,
+        "seats": 5
+      },
+      {
+        "name": "G Petrol MT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.73,
+        "seats": 5
+      },
+      {
+        "name": "S CNG MT",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 8.76,
+        "seats": 5
+      },
+      {
+        "name": "S CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 9.31,
+        "seats": 5
+      },
+      {
+        "name": "G Petrol AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 9.33,
+        "seats": 5
+      },
+      {
+        "name": "G CNG MT",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 9.68,
+        "seats": 5
+      },
+      {
+        "name": "V Petrol MT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.99,
+        "seats": 5
+      },
+      {
+        "name": "G CNG AMT",
+        "fuel": "CNG",
+        "trans": "AMT",
+        "price": 10.23,
+        "seats": 5
+      },
+      {
+        "name": "V (O) Petrol MT",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.49,
+        "seats": 5
+      },
+      {
+        "name": "V Petrol AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 10.59,
+        "seats": 5
+      },
+      {
+        "name": "V (O) Petrol AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 10.98,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Cafe White",
+      "Enticing Silver",
+      "Gaming Grey",
+      "Insta Blue",
+      "Sportin Red",
+      "Bluish Black",
+      "Digital Teal Green"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-baleno",
+      "hyundai-i20",
+      "tata-altroz"
+    ],
+    "pros": [
+      "2026 facelift adds Level-2 ADAS and ventilated seats",
+      "Very efficient petrol and CNG",
+      "Toyota service and warranty backing"
+    ],
+    "cons": [
+      "3-cyl engine",
+      "No sunroof",
+      "AMT only, no proper automatic"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/glanza",
+      "https://www.cardekho.com/toyota/glanza/price-in-new-delhi",
+      "https://www.cardekho.com/toyota/glanza/specs"
+    ]
+  },
+  {
+    "slug": "toyota-taisor",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Taisor",
+    "status": "live",
+    "launched": "2024-04",
+    "expected": null,
+    "body": "compact-suv",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "AMT",
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      7.43,
+      12.94
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 22.8,
+      "CNG": 28.5
+    },
+    "engine": "1197 cc 4-cyl / 998 cc 3-cyl turbo",
+    "power": "88.5-98.7 bhp (CNG 76.4 bhp)",
+    "torque": "113-147.6 Nm",
+    "touchscreen_inch": 9,
+    "airbags_std": null,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 308,
+    "dims": [
+      3995,
+      1765,
+      1550,
+      2520
+    ],
+    "gc": 190,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "V Turbo"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "V"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "V"
+      },
+      "hud": {
+        "has": true,
+        "from": "V"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "E",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.43,
+        "seats": 5
+      },
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.33,
+        "seats": 5
+      },
+      {
+        "name": "E CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 8.45,
+        "seats": 5
+      },
+      {
+        "name": "S Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.68,
+        "seats": 5
+      },
+      {
+        "name": "S AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 8.94,
+        "seats": 5
+      },
+      {
+        "name": "S Plus AMT",
+        "fuel": "Petrol",
+        "trans": "AMT",
+        "price": 9.29,
+        "seats": 5
+      },
+      {
+        "name": "G Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.45,
+        "seats": 5
+      },
+      {
+        "name": "V Turbo",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.36,
+        "seats": 5
+      },
+      {
+        "name": "V Turbo Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.52,
+        "seats": 5
+      },
+      {
+        "name": "G Turbo AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 11.86,
+        "seats": 5
+      },
+      {
+        "name": "V Turbo AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 12.78,
+        "seats": 5
+      },
+      {
+        "name": "V Turbo AT Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 12.94,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Enticing Silver",
+      "Cafe White with Midnight Black",
+      "Gaming Grey",
+      "Lucent Orange",
+      "Sportin Red with Midnight Black",
+      "Enticing Silver with Midnight Black",
+      "Bluish Black",
+      "Sportin Red",
+      "Cafe White"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-fronx",
+      "tata-nexon",
+      "hyundai-venue",
+      "kia-sonet"
+    ],
+    "pros": [
+      "Peppy turbo with a real automatic",
+      "HUD and 360 camera on top trims",
+      "Toyota warranty and service"
+    ],
+    "cons": [
+      "No sunroof or ADAS",
+      "Tight rear headroom",
+      "Not crash-tested in India"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/taisor",
+      "https://www.cardekho.com/toyota/taisor/price-in-new-delhi",
+      "https://www.cardekho.com/toyota/taisor/specs"
+    ]
+  },
+  {
+    "slug": "toyota-rumion",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Rumion",
+    "status": "live",
+    "launched": "2023-08",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "CNG",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      9.79,
+      14.21
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      7
+    ],
+    "mileage": {
+      "Petrol": 20.51,
+      "CNG": 26.11
+    },
+    "engine": "1462 cc, 4-cyl",
+    "power": "101.6 bhp (CNG 86.6 bhp)",
+    "torque": "139 Nm (CNG 121.5 Nm)",
+    "touchscreen_inch": 7,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 209,
+    "dims": [
+      4460,
+      1735,
+      1690,
+      2740
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "G"
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "G"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "V"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "E",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.79,
+        "seats": 7
+      },
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 10.77,
+        "seats": 7
+      },
+      {
+        "name": "S CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 11.69,
+        "seats": 7
+      },
+      {
+        "name": "G",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.93,
+        "seats": 7
+      },
+      {
+        "name": "S AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 12.35,
+        "seats": 7
+      },
+      {
+        "name": "V",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 12.7,
+        "seats": 7
+      },
+      {
+        "name": "G AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 13.44,
+        "seats": 7
+      },
+      {
+        "name": "V AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 14.21,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Enticing Silver",
+      "Spunky Blue",
+      "Iconic Grey",
+      "Rustic Brown",
+      "Cafe White"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-ertiga",
+      "kia-carens",
+      "renault-triber"
+    ],
+    "pros": [
+      "Affordable 7-seater with Toyota badge",
+      "CNG option",
+      "Smooth 6-speed automatic"
+    ],
+    "cons": [
+      "Small boot with all rows up",
+      "No sunroof or 360 camera",
+      "Basic halogen headlamps"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/rumion",
+      "https://www.cardekho.com/toyota/rumion/price-in-new-delhi",
+      "https://www.cardekho.com/toyota/rumion/specs"
+    ]
+  },
+  {
+    "slug": "toyota-hyryder",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Urban Cruiser Hyryder",
+    "status": "live",
+    "launched": "2022-09",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "CNG",
+      "Hybrid",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "Manual"
+    ],
+    "price": [
+      12.82,
+      20.31
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 21.12,
+      "Hybrid": 27.97,
+      "CNG": 26.6
+    },
+    "engine": "1462 cc 4-cyl mild hybrid / 1490 cc 3-cyl strong hybrid",
+    "power": "101.6 bhp; hybrid 114 bhp combined; CNG 86.6 bhp",
+    "torque": "121.5-136.8 Nm",
+    "touchscreen_inch": 9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 373,
+    "dims": [
+      4365,
+      1795,
+      1645,
+      2600
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "G Opt"
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "V"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "S"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "S"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "S"
+      },
+      "hud": {
+        "has": true,
+        "from": "V"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "V AWD AT"
+      }
+    },
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 12.82,
+        "seats": 5
+      },
+      {
+        "name": "S CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 13.71,
+        "seats": 5
+      },
+      {
+        "name": "S AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 14.17,
+        "seats": 5
+      },
+      {
+        "name": "G Opt",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 14.87,
+        "seats": 5
+      },
+      {
+        "name": "G Opt Aero Black Edition",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.19,
+        "seats": 5
+      },
+      {
+        "name": "G CNG",
+        "fuel": "CNG",
+        "trans": "Manual",
+        "price": 15.72,
+        "seats": 5
+      },
+      {
+        "name": "G Opt AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 16.18,
+        "seats": 5
+      },
+      {
+        "name": "V",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 16.42,
+        "seats": 5
+      },
+      {
+        "name": "G Opt Aero Black Edition AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 16.5,
+        "seats": 5
+      },
+      {
+        "name": "V Dual Tone",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 16.62,
+        "seats": 5
+      },
+      {
+        "name": "V Aero Black Edition",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 16.74,
+        "seats": 5
+      },
+      {
+        "name": "S Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 17.18,
+        "seats": 5
+      },
+      {
+        "name": "V AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 17.67,
+        "seats": 5
+      },
+      {
+        "name": "V Dual Tone AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 17.87,
+        "seats": 5
+      },
+      {
+        "name": "V Aero Black Edition AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 17.99,
+        "seats": 5
+      },
+      {
+        "name": "V AWD AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.72,
+        "seats": 5
+      },
+      {
+        "name": "V AWD Dual Tone AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 18.92,
+        "seats": 5
+      },
+      {
+        "name": "V Aero Black Edition AWD AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 19.04,
+        "seats": 5
+      },
+      {
+        "name": "G Opt Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.24,
+        "seats": 5
+      },
+      {
+        "name": "G Opt Hybrid Dual Tone",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.44,
+        "seats": 5
+      },
+      {
+        "name": "G Opt Aero Black Edition Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.56,
+        "seats": 5
+      },
+      {
+        "name": "V Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.99,
+        "seats": 5
+      },
+      {
+        "name": "V Hybrid Dual Tone",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 20.19,
+        "seats": 5
+      },
+      {
+        "name": "V Aero Black Edition Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 20.31,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Enticing Silver",
+      "Speedy Blue",
+      "Cafe White with Midnight Black",
+      "Gaming Grey",
+      "Sportin Red with Midnight Black",
+      "Enticing Silver with Midnight Black",
+      "Speedy Blue with Midnight Black",
+      "Cave Black",
+      "Sportin Red",
+      "Midnight Black",
+      "Cafe White"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-grand-vitara",
+      "hyundai-creta",
+      "kia-seltos",
+      "maruti-victoris"
+    ],
+    "pros": [
+      "Strong hybrid close to 28 kmpl",
+      "AWD option",
+      "Panoramic sunroof, HUD, 360 camera"
+    ],
+    "cons": [
+      "Hybrid boot is small",
+      "No ADAS",
+      "Mild-hybrid petrol is slow"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/urban-cruiser-hyryder",
+      "https://www.cardekho.com/toyota/urban-cruiser-hyryder/price-in-new-delhi",
+      "https://www.cardekho.com/toyota/urban-cruiser-hyryder/specs"
+    ]
+  },
+  {
+    "slug": "toyota-urban-cruiser-ebella",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Urban Cruiser Ebella",
+    "status": "live",
+    "launched": "2026-05",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      23.6,
+      23.6
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 543
+    },
+    "engine": "61 kWh battery",
+    "power": "172 bhp",
+    "torque": "193 Nm",
+    "touchscreen_inch": null,
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": null,
+    "boot": 310,
+    "dims": [
+      4285,
+      1800,
+      1640,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "E3",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 23.6,
+        "seats": 5,
+        "battery": 61,
+        "range": 543
+      }
+    ],
+    "colours": [
+      "Bluish Black",
+      "Sportin Red",
+      "Cafe White",
+      "Enticing Silver",
+      "Gaming Grey",
+      "Enticing Silver Dual-Tone",
+      "Sportin Red Dual-Tone",
+      "Cafe White Dual-Tone",
+      "Land Breeze Green Dual-Tone"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-e-vitara",
+      "hyundai-creta-electric",
+      "tata-curvv-ev",
+      "mahindra-be-6"
+    ],
+    "pros": [
+      "Toyota's first EV in India, 543 km claimed range",
+      "7 airbags and Level-2 ADAS",
+      "Fully loaded single variant"
+    ],
+    "cons": [
+      "About 3.5 lakh dearer than the e Vitara it is based on",
+      "Only one variant and battery",
+      "Modest torque"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/urban-cruiser-ebella",
+      "https://www.cardekho.com/toyota/urban-cruiser-ebella/price-in-new-delhi",
+      "https://www.businesstoday.in/auto/story/toyota-rolls-out-urban-cruiser-ebella-with-rs-23-60-lakh-tag-533884-2026-05-29",
+      "https://www.autocarindia.com/cars/toyota/urban-cruiser-ebella"
+    ]
+  },
+  {
+    "slug": "toyota-innova-crysta",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Innova Crysta",
+    "status": "live",
+    "launched": "2023-01",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "Diesel"
+    ],
+    "trans": [
+      "Manual"
+    ],
+    "price": [
+      19.95,
+      26.96
+    ],
+    "price_source": "cardekho, 2026-12-22 (Platinum White Pearl paint costs about 0.14 lakh extra; fleet GX versions left out)",
+    "seats": [
+      7,
+      8
+    ],
+    "mileage": {
+      "Diesel": 9
+    },
+    "engine": "2393 cc, 4-cyl turbo-diesel",
+    "power": "147.5 bhp",
+    "torque": "343 Nm",
+    "touchscreen_inch": 8,
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": null,
+    "boot": 300,
+    "dims": [
+      4735,
+      1830,
+      1795,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": false,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "2.4 GX 7 Seater",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 19.95,
+        "seats": 7
+      },
+      {
+        "name": "2.4 GX 8 Seater",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 19.99,
+        "seats": 8
+      },
+      {
+        "name": "2.4 GX Plus 7 Seater",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 21.41,
+        "seats": 7
+      },
+      {
+        "name": "2.4 GX Plus 8 Seater",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 21.47,
+        "seats": 8
+      },
+      {
+        "name": "2.4 VX 7 Seater",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 25.24,
+        "seats": 7
+      },
+      {
+        "name": "2.4 VX 8 Seater",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 25.29,
+        "seats": 8
+      },
+      {
+        "name": "2.4 ZX 7 Seater",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 26.96,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Attitude Black Mica",
+      "Silver Metallic",
+      "Super White",
+      "Avant Garde Bronze Metallic"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-innova-hycross",
+      "mahindra-xuv700",
+      "kia-carens"
+    ],
+    "pros": [
+      "Tough diesel MPV that lasts for years",
+      "Seven airbags standard",
+      "Spacious second row"
+    ],
+    "cons": [
+      "Manual gearbox only",
+      "Low mileage (about 9 kmpl claimed)",
+      "Old-school cabin, no sunroof or ADAS"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/innova-crysta",
+      "https://www.cardekho.com/toyota/innova-crysta/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "toyota-innova-hycross",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Innova Hycross",
+    "status": "new",
+    "launched": "2026-11",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "Hybrid",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "CVT"
+    ],
+    "price": [
+      19.59,
+      31.99
+    ],
+    "price_source": "cardekho, 2026-12-22 (Nov 2026 facelift)",
+    "seats": [
+      7,
+      8
+    ],
+    "mileage": {
+      "Hybrid": 22.58
+    },
+    "engine": "1987 cc, 4-cyl petrol / strong hybrid (flex-fuel ready)",
+    "power": "173 PS petrol; hybrid about 197 bhp combined",
+    "torque": "188-206 Nm (engine)",
+    "touchscreen_inch": 12.3,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 5,
+      "child": 5
+    },
+    "boot": 289,
+    "dims": [
+      4755,
+      1845,
+      1790,
+      2850
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "VX"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "VX"
+      },
+      "adas": {
+        "has": true,
+        "from": "ZX"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "VX"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "GX"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "ZX"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "ZX"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "VX"
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "VX"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "VX"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "VX"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "GX"
+      },
+      "branded_audio": {
+        "has": true,
+        "from": "ZX"
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "VX"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "GX Petrol 7 Seater",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 19.59,
+        "seats": 7
+      },
+      {
+        "name": "GX Petrol 8 Seater",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 19.64,
+        "seats": 8
+      },
+      {
+        "name": "G Hybrid 7 Seater",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.99,
+        "seats": 7
+      },
+      {
+        "name": "G Hybrid 8 Seater",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 19.99,
+        "seats": 8
+      },
+      {
+        "name": "GX Hybrid 7 Seater",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 23.99,
+        "seats": 7
+      },
+      {
+        "name": "GX Hybrid 8 Seater",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 24.04,
+        "seats": 8
+      },
+      {
+        "name": "VX Hybrid 7 Seater",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 28.79,
+        "seats": 7
+      },
+      {
+        "name": "VX Hybrid 8 Seater",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 28.84,
+        "seats": 8
+      },
+      {
+        "name": "ZX Hybrid 7 Seater",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 31.99,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Attitude Black Mica",
+      "Blackish Ageha Glass Flake",
+      "Silver Metallic",
+      "Super White"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-invicto",
+      "toyota-innova-crysta",
+      "mahindra-xuv700",
+      "kia-carens"
+    ],
+    "pros": [
+      "Strong hybrid gives over 20 kmpl in a big MPV",
+      "5-star Bharat NCAP",
+      "Fresh Nov 2026 facelift with 12.3-inch screens"
+    ],
+    "cons": [
+      "Top hybrid crosses 30 lakh",
+      "ADAS only on ZX",
+      "Long waiting periods are common"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/innova-hycross",
+      "https://www.cardekho.com/toyota/innova-hycross/price-in-new-delhi",
+      "https://www.cardekho.com/toyota/innova-hycross/specs"
+    ]
+  },
+  {
+    "slug": "toyota-fortuner",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Fortuner",
+    "status": "live",
+    "launched": "2021-01",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "trans": [
+      "Manual",
+      "Automatic"
+    ],
+    "price": [
+      35.11,
+      50.97
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      7
+    ],
+    "mileage": null,
+    "engine": "2694 cc 4-cyl petrol / 2755 cc 4-cyl diesel (mild hybrid on Neo Drive)",
+    "power": "164 bhp petrol; 201 bhp diesel",
+    "torque": "245 Nm petrol; 420-500 Nm diesel",
+    "touchscreen_inch": 8,
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": null,
+    "boot": 296,
+    "dims": [
+      4795,
+      1855,
+      1835,
+      2745
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Neo Drive"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "4X2 AT"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "4X2 AT"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "Neo Drive"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "4X2 AT"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "4X2 AT"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": "4X4 Diesel"
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "4X4 Diesel"
+      }
+    },
+    "variants": [
+      {
+        "name": "4X2 AT",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 35.11,
+        "seats": 7
+      },
+      {
+        "name": "4X2 Diesel",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 35.75,
+        "seats": 7
+      },
+      {
+        "name": "Leader Edition 4X2 Diesel MT",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 36.51,
+        "seats": 7
+      },
+      {
+        "name": "4X2 Diesel AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 37.99,
+        "seats": 7
+      },
+      {
+        "name": "Leader Edition 4X2 Diesel AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 38.72,
+        "seats": 7
+      },
+      {
+        "name": "4X4 Diesel",
+        "fuel": "Diesel",
+        "trans": "Manual",
+        "price": 39.74,
+        "seats": 7
+      },
+      {
+        "name": "Neo Drive",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 43.55,
+        "seats": 7
+      },
+      {
+        "name": "GR S 4X4 Diesel AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 50.97,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Sparkling Black Crystal Shine",
+      "Avant Garde Bronze",
+      "Attitude Black",
+      "Super White"
+    ],
+    "warranty": null,
+    "rivals": [
+      "mahindra-scorpio-n",
+      "jeep-meridian",
+      "toyota-fortuner-legender",
+      "skoda-kodiaq"
+    ],
+    "pros": [
+      "Bulletproof reliability and resale",
+      "Real 4x4 with strong diesel",
+      "Seven airbags standard"
+    ],
+    "cons": [
+      "Old design; next generation due in 2027",
+      "No sunroof or ADAS",
+      "Bouncy ride, high price"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/fortuner",
+      "https://www.cardekho.com/toyota/fortuner/price-in-new-delhi",
+      "https://www.businesstoday.in/auto/story/waiting-for-the-new-toyota-fortuner-december-1-global-debut-confirmed-india-launch-expected-in-2027-562972-2026-10-22"
+    ]
+  },
+  {
+    "slug": "toyota-fortuner-legender",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Fortuner Legender",
+    "status": "live",
+    "launched": "2021-01",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      43.35,
+      48.77
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      7
+    ],
+    "mileage": {
+      "Diesel": 10.52
+    },
+    "engine": "2755 cc, 4-cyl diesel (mild hybrid on Neo Drive)",
+    "power": "201 bhp",
+    "torque": "500 Nm",
+    "touchscreen_inch": 8,
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": null,
+    "boot": 296,
+    "dims": [
+      4795,
+      1855,
+      1835,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "4x4 AT"
+      }
+    },
+    "variants": [
+      {
+        "name": "4x2 AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 43.35,
+        "seats": 7
+      },
+      {
+        "name": "Limited Edition 4X2 AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 43.35,
+        "seats": 7
+      },
+      {
+        "name": "4x4 AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 45.53,
+        "seats": 7
+      },
+      {
+        "name": "Neo Drive",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 48.77,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl with Black Roof"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-fortuner",
+      "jeep-meridian",
+      "mg-gloster"
+    ],
+    "pros": [
+      "Sharper styling and quad-LED lamps over the Fortuner",
+      "Strong 500 Nm diesel",
+      "Ventilated seats, JBL audio"
+    ],
+    "cons": [
+      "Only one colour",
+      "No sunroof or ADAS",
+      "Expensive for an ageing platform"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/fortuner-legender",
+      "https://www.cardekho.com/toyota/fortuner-legender/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "toyota-hilux",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Hilux",
+    "status": "live",
+    "launched": "2026-07",
+    "expected": null,
+    "body": "pickup",
+    "fuels": [
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      31.99,
+      36.69
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": null,
+    "engine": "2755 cc, 4-cyl diesel",
+    "power": "201 bhp",
+    "torque": "500 Nm",
+    "touchscreen_inch": 12.3,
+    "airbags_std": 7,
+    "airbags_max": 7,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      5325,
+      1855,
+      1815,
+      3085
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "VX"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "VX"
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "VX"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "VX"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "GX 4x4 AT"
+      }
+    },
+    "variants": [
+      {
+        "name": "GX 4x2 AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 31.99,
+        "seats": 5
+      },
+      {
+        "name": "GX 4x4 AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 33.69,
+        "seats": 5
+      },
+      {
+        "name": "VX 4x4 AT",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 36.69,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Sulphur Metallic",
+      "Ash",
+      "White Pearl Crystal Shine",
+      "Emotional Red",
+      "Attitude Black",
+      "Super White"
+    ],
+    "warranty": null,
+    "rivals": [
+      "isuzu-v-cross",
+      "toyota-fortuner"
+    ],
+    "pros": [
+      "New 9th-gen model with 12.3-inch screen",
+      "Strong 500 Nm diesel, automatic only",
+      "Tough ladder frame and 4x4"
+    ],
+    "cons": [
+      "No manual option now",
+      "No rear AC vents or powered seats",
+      "Long and hard to park in cities"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/hilux",
+      "https://www.cardekho.com/toyota/hilux/price-in-new-delhi",
+      "https://www.toyotabharat.com/news/2026/tkm-launches-the-all-new-hilux-in-india.html",
+      "https://www.autocarindia.com/car-news/2026-toyota-hilux-launched-at-rs-32-lakh-440323"
+    ]
+  },
+  {
+    "slug": "toyota-camry",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Camry",
+    "status": "live",
+    "launched": "2024-12",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      48.69,
+      48.69
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Hybrid": 25.49
+    },
+    "engine": "2487 cc, 4-cyl strong hybrid",
+    "power": "227 bhp (combined)",
+    "torque": "221 Nm",
+    "touchscreen_inch": 12.3,
+    "airbags_std": 9,
+    "airbags_max": 9,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      4920,
+      1840,
+      1455,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Elegance",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 48.69,
+        "seats": 5
+      },
+      {
+        "name": "Sprint Edition",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 48.69,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Precious Metal",
+      "Emotional Red",
+      "Attitude Black",
+      "Dark Blue",
+      "Cement Grey"
+    ],
+    "warranty": null,
+    "rivals": [
+      "skoda-superb",
+      "bmw-3-series",
+      "mercedes-benz-c-class"
+    ],
+    "pros": [
+      "About 25 kmpl from a big luxury sedan",
+      "Nine airbags and Level-2 ADAS",
+      "Plush, quiet rear seat"
+    ],
+    "cons": [
+      "Costly for a non-luxury badge",
+      "Low ride height",
+      "Single real variant"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/camry",
+      "https://www.cardekho.com/toyota/camry/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "toyota-vellfire",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Vellfire",
+    "status": "live",
+    "launched": "2023-08",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      120.0,
+      130.0
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      7
+    ],
+    "mileage": {
+      "Hybrid": 19.28
+    },
+    "engine": "2487 cc strong hybrid",
+    "power": "190 bhp (combined)",
+    "torque": "240 Nm",
+    "touchscreen_inch": 14,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 148,
+    "dims": [
+      5005,
+      1850,
+      1950,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "VIP Executive Lounge"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": "VIP Executive Lounge"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Hi",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 120.0,
+        "seats": 7
+      },
+      {
+        "name": "VIP Executive Lounge",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 130.0,
+        "seats": 7
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Precious Metal",
+      "Black"
+    ],
+    "warranty": null,
+    "rivals": [
+      "mercedes-benz-v-class",
+      "kia-carnival",
+      "lexus-lm"
+    ],
+    "pros": [
+      "Lounge-style powered middle seats",
+      "Efficient hybrid for its size",
+      "15-speaker JBL audio"
+    ],
+    "cons": [
+      "Over 1.2 crore",
+      "Tiny boot behind the third row",
+      "Soft, slow hybrid"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/vellfire",
+      "https://www.cardekho.com/toyota/vellfire/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "toyota-land-cruiser-300",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Land Cruiser 300",
+    "status": "live",
+    "launched": null,
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Diesel"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      218.0,
+      225.0
+    ],
+    "price_source": "cardekho, 2026-12-22 (per-variant split from FAQ)",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Diesel": 11
+    },
+    "engine": "3346 cc twin-turbo V6 diesel",
+    "power": "304 bhp",
+    "torque": "700 Nm",
+    "touchscreen_inch": 12.3,
+    "airbags_std": 10,
+    "airbags_max": 10,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "ZX",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 218.0,
+        "seats": 5
+      },
+      {
+        "name": "GR-S",
+        "fuel": "Diesel",
+        "trans": "Automatic",
+        "price": 225.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Precious White Pearl",
+      "Attitude Black"
+    ],
+    "warranty": null,
+    "rivals": [
+      "land-rover-defender",
+      "lexus-lx",
+      "mercedes-benz-gls"
+    ],
+    "pros": [
+      "Legendary off-road ability and durability",
+      "700 Nm twin-turbo V6 diesel",
+      "Ten airbags and ADAS"
+    ],
+    "cons": [
+      "Over 2 crore ex-showroom",
+      "Thirsty in town",
+      "Long waiting periods"
+    ],
+    "sources": [
+      "https://www.cardekho.com/toyota/land-cruiser-300",
+      "https://www.cardekho.com/toyota/land-cruiser-300/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "toyota-land-cruiser-fj",
+    "brand": "toyota",
+    "brand_name": "Toyota",
+    "name": "Land Cruiser FJ",
+    "status": "upcoming",
+    "launched": null,
+    "expected": "2028 H2",
+    "body": "suv",
+    "fuels": null,
+    "trans": null,
+    "price": null,
+    "price_source": null,
+    "seats": null,
+    "mileage": null,
+    "engine": null,
+    "power": null,
+    "torque": null,
+    "touchscreen_inch": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": null,
+    "colours": null,
+    "warranty": null,
+    "rivals": [
+      "mahindra-thar-roxx",
+      "maruti-jimny",
+      "force-gurkha"
+    ],
+    "pros": [
+      "Compact Land Cruiser with a ladder frame",
+      "Expected to be made in India"
+    ],
+    "cons": [
+      "Not on sale in India yet",
+      "India launch reported for end of 2028, no price"
+    ],
+    "sources": [
+      "https://www.autocarindia.com/car-news/toyota-land-cruiser-fj-india-launch-in-end-2028-438303",
+      "https://www.autocarindia.com/cars/toyota/land-cruiser-fj"
+    ]
+  }
+]
