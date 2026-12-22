@@ -1,0 +1,27 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/bolero-neo-plus/NEOP.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "diamond-white.webp",
+   "name": "Diamond White",
+   "swatch": "#e3dfd0",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEOP/hires/P10_DiamondWhite_1366x443.png"
+  },
+  {
+   "file": "dsat-silver.webp",
+   "name": "DSAT Silver",
+   "swatch": "#4e4e51",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEOP/hires/P10_MajesticSilver_1366x443.png"
+  },
+  {
+   "file": "napoli-black.webp",
+   "name": "Napoli Black",
+   "swatch": "#242424",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEOP/hires/P10_NapoliBlack_1366x443.png"
+  }
+ ],
+ "notes": "Colour picker renders from auto.mahindra.com's own CDN, original 1366x443 PNG with alpha, P10 render, car faces right (only pose). The site's colour label 'DSAT SILVER' uses a file named P10_MajesticSilver. The site also lists a P4 Ambulance variant (Diamond White only)."
+}

@@ -1,0 +1,27 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "swatch": "#cfcdcd",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCRC/hires/S11_EverestWhite_1366x443.png"
+  },
+  {
+   "file": "galaxy-grey.webp",
+   "name": "Galaxy Grey",
+   "swatch": "#575a63",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCRC/hires/S11_GalaxyGrey_1366x443.png"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "swatch": "#060505",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/SCRC/hires/S11_StealthBlack_1366x443.png"
+  }
+ ],
+ "notes": "Colour picker renders from auto.mahindra.com's own CDN (Product-Variation JSON, hires folder), original 1366x443 PNG with alpha, S11 render; car faces right (only pose offered). Swatch = site hexCode. The site also lists DIAMOND WHITE (#ffffff) on the Classic S variant, but it shows the S11 Everest White render for it, so Diamond White has no own picture and is not saved."
+}

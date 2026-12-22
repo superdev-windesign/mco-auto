@@ -1,0 +1,64 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/xuv400/X400.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/st/Everest-White_1000.webp"
+  },
+  {
+   "file": "galaxy-grey.webp",
+   "name": "Galaxy Grey",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/st/Galaxy-Grey_1000.webp"
+  },
+  {
+   "file": "arctic-blue.webp",
+   "name": "Arctic Blue",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/st/Arctic-Blue_1000.webp"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/st/Napoli-Black_1000.webp"
+  },
+  {
+   "file": "nebula-blue.webp",
+   "name": "Nebula Blue",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimagesnew/xuv400images/xuv-features/NebulaBlue_1000x563.png"
+  },
+  {
+   "file": "everest-white-with-copper.webp",
+   "name": "Everest White",
+   "roof": "Copper",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/dt/Everest_White_1000.webp"
+  },
+  {
+   "file": "galaxy-grey-with-copper.webp",
+   "name": "Galaxy Grey",
+   "roof": "Copper",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/dt/Galaxy_Grey_1000.webp"
+  },
+  {
+   "file": "arctic-blue-with-copper.webp",
+   "name": "Arctic Blue",
+   "roof": "Copper",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/dt/Artic_Blue_1000.webp"
+  },
+  {
+   "file": "stealth-black-with-copper.webp",
+   "name": "Stealth Black",
+   "roof": "Copper",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimages/images/xuv-features/new/fg/dt/Napoli_black_1000.webp"
+  },
+  {
+   "file": "nebula-blue-with-copper.webp",
+   "name": "Nebula Blue",
+   "roof": "Copper",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/mahindraelectricimagesnew/xuv400images/xuv-features/NebulaBlue_DT_1000x563.png"
+  }
+ ],
+ "notes": "The XUV400 page has no colour-picker API; these are the page's own colour-section renders (EL Pro, alloy wheels) from auto.mahindra.com's library CDN, largest size served 1000x563, WebP/PNG with alpha, car faces right. Single tones from the fg/st set, dual tones from fg/dt (the site only says 'dualtone'; the renders show a copper roof, so roof is saved as 'Copper'). The site's swatch for the black car is titled 'Stealth Black' while its files are named Napoli Black. The page's colour list also names INFINITY BLUE, but no render for it exists on the page. Older W4/EC Pro renders (steel wheels) on the page were not used."
+}

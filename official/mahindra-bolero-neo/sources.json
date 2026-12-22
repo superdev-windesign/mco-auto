@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://auto.mahindra.com/suv/bolero-neo/NEO.html",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "swatch": "#060505",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEO/hires/N11_Stealth_Black_1366x443.png"
+  },
+  {
+   "file": "jeans-blue.webp",
+   "name": "Jeans Blue",
+   "swatch": "#071f35",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEO/hires/N10_Opt_Jeans_Blue.png"
+  },
+  {
+   "file": "diamond-white.webp",
+   "name": "Diamond White",
+   "swatch": "#e3dfd0",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEO/hires/N8_DiamondWhite_1366x443.png"
+  },
+  {
+   "file": "jeans-blue-with-stealth-black.webp",
+   "name": "Jeans Blue",
+   "roof": "Stealth Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEO/hires/N11_Jeans_Blue_1366x443.png"
+  },
+  {
+   "file": "everest-white-with-black.webp",
+   "name": "Everest White",
+   "roof": "Black",
+   "image": "https://auto.mahindra.com/on/demandware.static/-/Sites-mahindra-product-catalog/default/images/NEO/hires/N11_Everest_White_1366x443.png"
+  }
+ ],
+ "notes": "Colour picker renders from auto.mahindra.com's own CDN, original 1366x443 PNG with alpha, car faces right (only pose). Renders come from different variants because the site has no single variant with every colour: Stealth Black + both dual tones = N11 (black alloys), Jeans Blue = N10 (O) render, Diamond White = N8 render (silver steel-look wheels), so wheels/trim differ slightly. Dual tones are the site's 'JEANS BLUE DT' (hex #060505 roof = Stealth Black) and 'EVEREST WHITE DT' (roof hex #242424, the site does not name the roof colour, saved as 'Black'). Single-tone EVEREST WHITE (N10) has no own render (the site shows the N11 dual-tone image), so it is not saved separately."
+}

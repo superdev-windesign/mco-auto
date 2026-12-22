@@ -1,0 +1,46 @@
+{
+ "brand_credit": "Mahindra",
+ "page": "https://www.mahindraelectricsuv.com/esuv/xev-9s/XEV9.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "nebula-blue.webp",
+   "name": "Nebula Blue",
+   "swatch": "#07132a",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9/hires/PackThreeTech_Nebula_Blue_1366x600.png"
+  },
+  {
+   "file": "ruby-velvet.webp",
+   "name": "Ruby Velvet",
+   "swatch": "#2d0406",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9/hires/PackThreeTech_Ruby_Velvet_1366x600.png"
+  },
+  {
+   "file": "everest-white.webp",
+   "name": "Everest White",
+   "swatch": "#cfcdcd",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9/hires/PackThreeTech_Everest_White_1366x600.png"
+  },
+  {
+   "file": "midnight-black.webp",
+   "name": "Midnight Black",
+   "swatch": "#171f3c",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9/hires/PackThreeTech_MidNight_Black_1366x600.png"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "swatch": "#060505",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Sites-esuv-product-catalog/default/images/XEV9/hires/PackThreeTech_Stealth_Black_1366x600.png"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.mahindraelectricsuv.com/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/XEV-9s/desktop_latest/DIGITAL_Cockpit_View_1920X960.jpg"
+  }
+ ],
+ "notes": "Colour picker renders from mahindraelectricsuv.com's own CDN (Product-Variation JSON, hires folder), original size 1366x600, PNG with alpha, car faces left. All 5 colours on the site (every pack offers the same 5); saved the top 'Three Above' (PackThreeTech) render. Swatch hex is the site's own hexCode. Note: the site's 'Midnight Black' swatch is #171f3c, a very dark blue. Files are uncompressed PNGs (~3.3 MB each)."
+}
