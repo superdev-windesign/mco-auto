@@ -1,0 +1,45 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/hilux/",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "sulphur-metallic.webp",
+   "name": "Sulphur Metallic",
+   "swatch": "#ddb614",
+   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-sulphur-metallic-1349x759.webp"
+  },
+  {
+   "file": "emotional-red.webp",
+   "name": "Emotional Red",
+   "swatch": "#952025",
+   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-emotional-red-1349x759.webp"
+  },
+  {
+   "file": "platinum-pearl-white-metallic.webp",
+   "name": "Platinum Pearl White Metallic",
+   "swatch": "#ddddda",
+   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-platinum-pearl-white-metallic-1349x759.webp"
+  },
+  {
+   "file": "ash.webp",
+   "name": "Ash",
+   "swatch": "#97989a",
+   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-ash-1349x759.webp"
+  },
+  {
+   "file": "super-white.webp",
+   "name": "Super White",
+   "swatch": "#ffffff",
+   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-super-white-1349x759.webp"
+  },
+  {
+   "file": "attitude-black.webp",
+   "name": "Attitude Black",
+   "swatch": "#000000",
+   "image": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-attitude-black-1349x759.webp"
+  }
+ ],
+ "notes": "Colour configurator on the Hilux page (js/hilux-v1/colors.js), 6 colours with the site's own swatch hex. The site marks 'Sulphur Metallic*' and 'Attitude Black*' with an asterisk (footnote, likely variant-specific); asterisk dropped from the names. New-generation Hilux (TOYOTA lettering above the grille). File names say 1349x759, but the CDN serves them at only 580x330 (checked on static and static3 hosts); no larger version found."
+}

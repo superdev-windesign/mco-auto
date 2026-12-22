@@ -1,0 +1,26 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/lc300/",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "attitude-black.webp",
+   "name": "Attitude Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-LX-EXT-B-1250x750.webp"
+  },
+  {
+   "file": "precious-white-pearl.webp",
+   "name": "Precious White Pearl",
+   "image": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-LX-EXT-W-1250x750.webp"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-INT-NB-1250x750.webp"
+  }
+ ],
+ "notes": "Colour picker on the LC300 page (js/lc300/lc300-colours.js). Two variants, ZX and GR-S, each in Attitude Black and Precious White Pearl (the site spells it 'Precious White Pear'). The ZX renders are saved here; the GR-S renders (different grille and wheels) are at .../lc300/lc300-GRS-EXT-B-1250x750.webp and ...-GRS-EXT-W-1250x750.webp. Interior extra is the ZX Neutral Beige interior render."
+}

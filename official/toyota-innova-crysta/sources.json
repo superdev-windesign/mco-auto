@@ -1,0 +1,29 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/innova-crysta/",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "avant-garde-bronze-metallic.webp",
+   "name": "Avant-Garde Bronze Metallic",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-mmc/avant-garde-bronze-1600x600.webp"
+  },
+  {
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-mmc/white-pearl-crystal-color-1600x600.webp"
+  },
+  {
+   "file": "super-white.webp",
+   "name": "Super White",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-mmc/super-white-color-1600x600.webp"
+  },
+  {
+   "file": "attitude-black-mica.webp",
+   "name": "Attitude Black Mica",
+   "image": "https://static3.toyotabharat.com/images/showroom/innova-mmc/attitude-black-color-1600x600.webp"
+  }
+ ],
+ "notes": "Colour tabs on the Innova Crysta page (4 colours). The page spells the first one 'Avant-Garde Bronze Metalic' (sic) and shows 'SUPER WHITE' in capitals. Silver Metallic (and older Garnet Red / Silver tabs) are commented out of the page HTML, so they were left out."
+}

@@ -1,0 +1,24 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/vellfire/",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "image": "https://static3.toyotabharat.com/images/showroom/vellfire/colors/new-vellfire-white.webp"
+  },
+  {
+   "file": "black.webp",
+   "name": "Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/vellfire/colors/new-vellfire-black.webp"
+  },
+  {
+   "file": "precious-metal.webp",
+   "name": "Precious Metal",
+   "image": "https://static3.toyotabharat.com/images/showroom/vellfire/colors/new-vellfire-white-2.webp"
+  }
+ ],
+ "notes": "'Shades of Luxury' exterior colour picker on the Vellfire page (3 colours: Platinum White Pearl, Black, Precious Metal). The Precious Metal render's file is named new-vellfire-white-2.webp on the CDN but the page maps it to Precious Metal."
+}

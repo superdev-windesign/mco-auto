@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/rumion/",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "spunky-blue.webp",
+   "name": "Spunky Blue",
+   "swatch": "#1464a3",
+   "image": "https://static3.toyotabharat.com/images/showroom/rumion/car-color/monotone/spunky-blue.webp"
+  },
+  {
+   "file": "rustic-brown.webp",
+   "name": "Rustic Brown",
+   "swatch": "#6d2829",
+   "image": "https://static3.toyotabharat.com/images/showroom/rumion/car-color/monotone/rustic-brown.webp"
+  },
+  {
+   "file": "iconic-grey.webp",
+   "name": "Iconic Grey",
+   "swatch": "#2d2d30",
+   "image": "https://static3.toyotabharat.com/images/showroom/rumion/car-color/monotone/iconic-grey.webp"
+  },
+  {
+   "file": "cafe-white.webp",
+   "name": "Cafe White",
+   "swatch": "#cbc9c6",
+   "image": "https://static3.toyotabharat.com/images/showroom/rumion/car-color/monotone/cafe-white.webp"
+  },
+  {
+   "file": "enticing-silver.webp",
+   "name": "Enticing Silver",
+   "swatch": "#646569",
+   "image": "https://static3.toyotabharat.com/images/showroom/rumion/car-color/monotone/enticing-silver.webp"
+  }
+ ],
+ "notes": "Colour slider on the Rumion page (5 colours, swatch hex from the page). A 6th colour, Midnight Black, is commented out of the page HTML, so it was left out."
+}

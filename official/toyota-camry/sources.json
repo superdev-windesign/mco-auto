@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/camry/",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "attitude-black.webp",
+   "name": "Attitude Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/new-camry/attitude-black-1920x850.webp"
+  },
+  {
+   "file": "cement-grey.webp",
+   "name": "Cement Grey",
+   "image": "https://static3.toyotabharat.com/images/showroom/new-camry/cement-grey-1920x850.webp"
+  },
+  {
+   "file": "dark-blue.webp",
+   "name": "Dark Blue",
+   "image": "https://static3.toyotabharat.com/images/showroom/new-camry/dark-blue-1920x850.webp"
+  },
+  {
+   "file": "emotional-red.webp",
+   "name": "Emotional Red",
+   "image": "https://static3.toyotabharat.com/images/showroom/new-camry/emotional-red-1920x850.webp"
+  },
+  {
+   "file": "platinum-white.webp",
+   "name": "Platinum White",
+   "image": "https://static3.toyotabharat.com/images/showroom/new-camry/platinum-white-1920x850.webp"
+  },
+  {
+   "file": "precious-metal.webp",
+   "name": "Precious Metal",
+   "image": "https://static3.toyotabharat.com/images/showroom/new-camry/precious-metal-1920x850.webp"
+  }
+ ],
+ "notes": "Colour slider in the Camry page gallery (6 colours). These are the only colour renders the site serves: 1920x850, the car on a pale blue-grey studio scene with the words 'SELECT YOUR LOOK' baked in at the top (not white, not transparent). Same pose for all 6 (front three-quarter facing right). Current (9th-gen) Camry Hybrid."
+}

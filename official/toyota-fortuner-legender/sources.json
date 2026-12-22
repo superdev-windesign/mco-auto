@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/fortuner/index-legender.html",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-legender-1165x500.webp"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/experience-legender-car.webp"
+  }
+ ],
+ "notes": "The Legender page has no colour picker or 360 viewer (no colour renders anywhere in its HTML or scripts, nor on the Fortuner page). Saved one clean official front three-quarter picture instead: the Legender in white with a black roof (the page does not name the colour, so name is empty), white background, facing right, 1165x500. It carries the 'FORTUNER LEGENDER POWERED IN STYLE' wordmark at the left, clear of the car. Other front pictures on the page are road/city scenes or ads with text. Rear extra is a transparent PNG-style webp (730x575) from the 'experience' section."
+}

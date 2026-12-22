@@ -1,0 +1,29 @@
+{
+ "brand_credit": "Honda",
+ "page": "https://www.hondacarindia.com/honda-zrv",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "twilight-mist-black-pearl.webp",
+   "name": "Twilight Mist Black Pearl",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/zrv/Exterior/ZR-V_PURPLE_01_desk/ZR-V_PURPLE_01_desk_00.jpg"
+  },
+  {
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/zrv/Exterior/ZR-V_WHITE_01_desk/ZR-V_WHITE_01_desk_00.jpg"
+  },
+  {
+   "file": "crystal-black-pearl.webp",
+   "name": "Crystal Black Pearl",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/zrv/Exterior/ZR-V_BLACK_01_desk/ZR-V_BLACK_01_desk_00.jpg"
+  },
+  {
+   "file": "meteoroid-grey-metallic.webp",
+   "name": "Meteoroid Grey Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/2026/zrv/Exterior/ZR-V_GREY_01_desk/ZR-V_GREY_01_desk_00.jpg"
+  }
+ ],
+ "notes": "Colour list and image paths from the page's own 360-view data (Next.js page payload, 36-frame desktop spin set per colour); frame 00 (front three-quarter, facing left) for every colour. 1920x720 JPG on white, the car fills about the middle half of the frame. All 4 colours on the page have renders. Swatches on the site are two-colour gradients, so left out. A tighter 700x354 single frame per colour also exists at .../zrv/Exterior/carImage/ZR-V_Frame_00_<Colour>_24July26.jpg."
+}

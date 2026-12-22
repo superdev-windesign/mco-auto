@@ -1,0 +1,58 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/urbancruiser-ebella/",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "cafe-white-with-black.webp",
+   "name": "Cafe White",
+   "roof": "Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Artic-White%20DT-1050x350.webp"
+  },
+  {
+   "file": "sportin-red-with-black.webp",
+   "name": "Sportin Red",
+   "roof": "Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Opulent-Red-DT-1050x350.webp"
+  },
+  {
+   "file": "land-breeze-green-with-black.webp",
+   "name": "Land Breeze Green",
+   "roof": "Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Landbreeze-Green-DT-1050x350.webp"
+  },
+  {
+   "file": "enticing-silver-with-black.webp",
+   "name": "Enticing Silver",
+   "roof": "Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Splendid-Silver-DT-1050x350.webp"
+  },
+  {
+   "file": "cafe-white.webp",
+   "name": "Cafe White",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Artic-White-MT-1050x350.webp"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Bluish-Black-MT-1050x350.webp"
+  },
+  {
+   "file": "gaming-grey.webp",
+   "name": "Gaming Grey",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Grandeur-Grey-MT-1050x350.webp"
+  },
+  {
+   "file": "enticing-silver.webp",
+   "name": "Enticing Silver",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Splendid-Silver-MT-1050x350.webp"
+  },
+  {
+   "file": "sportin-red.webp",
+   "name": "Sportin Red",
+   "image": "https://static3.toyotabharat.com/images/showroom/a32/colors/Opulent-Red-MT-1050x350.webp"
+  }
+ ],
+ "notes": "Colour tabs on the Urban Cruiser Ebella page: 4 dual tone ('<colour> Dual Tone') and 5 monotone. The page does not name the roof colour of the dual tones; the renders show a black roof, so the roof is written as 'Black'. CDN file names use Maruti colour names (Artic White, Opulent Red, Splendid Silver, Grandeur Grey, Landbreeze Green) but the page labels them with the Toyota names used here."
+}

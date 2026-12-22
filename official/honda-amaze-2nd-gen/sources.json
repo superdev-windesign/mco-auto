@@ -1,0 +1,34 @@
+{
+ "brand_credit": "Honda",
+ "page": "https://www.hondacarindia.com/honda-amaze-2g",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "image": "https://www.hondacarindia.com/web-data/models/all360Image/hondaAmaze/exterior/white/Amaze_22_360_v5_white08.png"
+  },
+  {
+   "file": "lunar-silver-metallic.webp",
+   "name": "Lunar Silver Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/all360Image/hondaAmaze/exterior/silver_new/AR_PK_Honda_Amaze_2nd-Gen_ext_360_0-71_V-109.png"
+  },
+  {
+   "file": "meteoroid-grey-metallic.webp",
+   "name": "Meteoroid Grey Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/all360Image/hondaAmaze/exterior/modern_steel/Amaze_22_360_v5_modernsteel08.png"
+  },
+  {
+   "file": "radiant-red-metallic.webp",
+   "name": "Radiant Red Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/all360Image/hondaAmaze/exterior/red/Amaze_22_360_v5_red08.png"
+  },
+  {
+   "file": "golden-brown-metallic.webp",
+   "name": "Golden Brown Metallic",
+   "image": "https://www.hondacarindia.com/web-data/models/all360Image/hondaAmaze/exterior/brown/Amaze_22_360_v5_brown08.png"
+  }
+ ],
+ "notes": "2nd-generation Amaze, still listed on its own India page (/honda-amaze-2g). Colour list and image paths from the page's own 360-view data (72 frames per colour); viewId 8 (front three-quarter, facing left) for 4 colours, 1920x1080 transparent PNG. Lunar Silver Metallic is a separate, older render set (file names AR_PK_..._V-1NN, 980x553 palette PNG, transparent, lower trim with different wheels, car larger in frame, angles offset): its viewId 10 (V-109) was used because it matches the angle of the others; viewId 8 was more frontal. The page calls the grey 'Meteoroid Grey Metallic' (CDN folder modern_steel)."
+}

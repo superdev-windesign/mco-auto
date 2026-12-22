@@ -1,0 +1,57 @@
+{
+ "brand_credit": "Toyota",
+ "page": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "lucent-orange.webp",
+   "name": "Lucent Orange",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Lucent_Orange_All_color_1920x625px.webp"
+  },
+  {
+   "file": "cafe-white.webp",
+   "name": "Cafe White",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Cafe_white_All_color_1920x625px.webp"
+  },
+  {
+   "file": "enticing-silver.webp",
+   "name": "Enticing Silver",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Enticing_silver_All_color_1920x625px.webp"
+  },
+  {
+   "file": "gaming-grey.webp",
+   "name": "Gaming Grey",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Gaming_grey_All_color_1920x625px.webp"
+  },
+  {
+   "file": "sportin-red.webp",
+   "name": "Sportin Red",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Sportin_red_All_color_1920x625px.webp"
+  },
+  {
+   "file": "bluish-black.webp",
+   "name": "Bluish Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Blueish_Black_All_color_1920x625px.webp"
+  },
+  {
+   "file": "sportin-red-with-midnight-black.webp",
+   "name": "Sportin Red",
+   "roof": "Midnight Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Sportin_red_dualtone_All_color_1920x625px.webp"
+  },
+  {
+   "file": "enticing-silver-with-midnight-black.webp",
+   "name": "Enticing Silver",
+   "roof": "Midnight Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Enticing_silver_dual_tone_All_color_1920x625px.webp"
+  },
+  {
+   "file": "cafe-white-with-midnight-black.webp",
+   "name": "Cafe White",
+   "roof": "Midnight Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Cafe_white_dual_tone_All_color_1920x625px.webp"
+  }
+ ],
+ "notes": "Colour list and image URLs from the page's own colour picker data (js/d27/d27-colors.js). 9 colours: 6 monotone, 3 dual tone listed as '<colour> X MIDNIGHT BLACK' (roof). Names shown in capitals on the site (e.g. 'CAFÉ WHITE'), written here in title case. Only one pose offered: front three-quarter facing RIGHT. Swatches on the site are CSS gradients, not single hex values, so left out."
+}
