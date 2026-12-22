@@ -1,0 +1,44 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/carens-clavis-ev/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "ivory-silver-matte.webp",
+   "name": "Ivory Silver Matte",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/ism/07-d.png"
+  },
+  {
+   "file": "imperial-blue.webp",
+   "name": "Imperial Blue",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/mpb/07-d.png"
+  },
+  {
+   "file": "pewter-olive.webp",
+   "name": "Pewter Olive",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/ewe/07-d.png"
+  },
+  {
+   "file": "glacier-white-pearl.webp",
+   "name": "Glacier White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/gwp/07-d.png"
+  },
+  {
+   "file": "gravity-grey.webp",
+   "name": "Gravity Grey",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/kdg/07-d.png"
+  },
+  {
+   "file": "aurora-black-pearl.webp",
+   "name": "Aurora Black Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/abp/07-d.png"
+  },
+  {
+   "file": "dark-gun-metal.webp",
+   "name": "Dark Gun Metal",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt019/exterior/k2g/07-d.png"
+  }
+ ],
+ "notes": "Official Kia India 360 viewer, frame 07 of 36, '-d' size (largest), transparent PNG 1600x800. Six colours from trim xyw7zhz7ztt021 (GTX+ plate); Dark Gun Metal only exists on trim xyw7zhz7ztt019 (X-Line plate), so it comes from there."
+}

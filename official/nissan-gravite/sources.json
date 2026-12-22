@@ -1,0 +1,29 @@
+{
+ "brand_credit": "Nissan",
+ "page": "https://www.nissan.in/vehicles/new/nissan-gravite.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "blade-silver.webp",
+   "name": "Blade Silver",
+   "image": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/gravite/overview/1-Gravite-V.-Image-670x372.jpg"
+  },
+  {
+   "file": "storm-white.webp",
+   "name": "Storm White",
+   "image": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/gravite/overview/5-Gravite-V.-Image-670x372.jpg"
+  },
+  {
+   "file": "forest-green.webp",
+   "name": "Forest Green",
+   "image": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/gravite/overview/3-Gravite-V.-Image-670x372-17feb-v2.jpg"
+  },
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/gravite/overview/2-Gravite-V.-Image-670x372.jpg"
+  }
+ ],
+ "notes": "No colour picker on the Gravite page. These are the official white-background renders from the page's variant cards (Acenta = silver, Visia = white, Tekna = green, N-Connecta = dark), only 670x372 (largest served). The page lists five colours: Forest Green, Onyx Black, Blade Silver, Storm White, Metallic Grey; the names here are matched by eye to that list. photo-1 is a dark charcoal car that could be Onyx Black or Metallic Grey, so it has no name. Not used: the Launch Edition card (green with decals) and the 2560x1440 scene banners (car facing right in a landscape). No render for the fifth colour."
+}

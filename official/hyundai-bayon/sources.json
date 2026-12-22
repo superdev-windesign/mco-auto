@@ -1,0 +1,61 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/bayon/highlights",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "fiery-red.webp",
+   "name": "Fiery Red",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/fiery-red/pc/fiery-red_5.png"
+  },
+  {
+   "file": "fiery-red-with-titanium-black.webp",
+   "name": "Fiery Red",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/fiery-red-dual-tone/pc/fiery-red-dual-tone_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "ecotronic-grey.webp",
+   "name": "Ecotronic Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "golden-bronze.webp",
+   "name": "Golden Bronze",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/golden-bronze/pc/golden-bronze_5.png"
+  },
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/abyss-black/pc/abyss-black_5.png"
+  },
+  {
+   "file": "classy-blue.webp",
+   "name": "Classy Blue",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/classy-blue/pc/classy-blue_5.png"
+  },
+  {
+   "file": "titanium-black-matte.webp",
+   "name": "Titanium Black Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/titanium-black-matte/pc/titanium-black-matte_5.png"
+  },
+  {
+   "file": "classy-blue-matte.webp",
+   "name": "Classy Blue Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/classy-blue-matte/pc/classy-blue-matte_5.png"
+  },
+  {
+   "file": "atlas-white-with-titanium-black.webp",
+   "name": "Atlas White",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/bayon/360/altas-white-dual-tone/pc/altas-white-dual-tone_5.png"
+  }
+ ],
+ "notes": "Official Hyundai India colour carousel on the model page (360 viewer images), frame 5 of 36, 'pc' size (largest served), transparent PNG 1120x425. Ecotronic Grey is stored as titan-grey and Titanium Black as abyss-black on the CDN; names follow the site's colour labels."
+}

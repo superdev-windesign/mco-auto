@@ -1,0 +1,75 @@
+{
+ "brand_credit": "Renault",
+ "page": "https://www.renault.co.in/cars/renault-duster/configurator.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "sunset-red.webp",
+   "name": "Sunset Red",
+   "image": "https://3dv2.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=163991d8-f044-ed4a-9d85-1c32066e7b27"
+  },
+  {
+   "file": "moonlight-silver.webp",
+   "name": "Moonlight Silver",
+   "image": "https://3dv2.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=c5e43f35-1e80-1f85-ae45-650a35f31b1b"
+  },
+  {
+   "file": "mountain-jade-green.webp",
+   "name": "Mountain Jade Green",
+   "image": "https://3dv1.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=46d29aa3-58ae-98bc-168e-990c683bc75f"
+  },
+  {
+   "file": "river-blue.webp",
+   "name": "River Blue",
+   "image": "https://3dv1.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=1de6a787-ed13-f370-6b74-fcbe67335402"
+  },
+  {
+   "file": "stealth-black.webp",
+   "name": "Stealth Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=cfd3ed52-8fb7-c34c-d60c-69b6b32e92bf"
+  },
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "image": "https://3dv2.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=23d3ff9f-ea48-04a8-3472-5054201d89bf"
+  },
+  {
+   "file": "mountain-jade-green-with-stealth-black.webp",
+   "name": "Mountain Jade Green",
+   "roof": "Stealth Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=300f71d2-ee03-7898-9f22-972bd3d196ab"
+  },
+  {
+   "file": "river-blue-with-stealth-black.webp",
+   "name": "River Blue",
+   "roof": "Stealth Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=553d495c-e654-4167-e5c0-ef1efaebdf18"
+  },
+  {
+   "file": "sunset-red-with-stealth-black.webp",
+   "name": "Sunset Red",
+   "roof": "Stealth Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=78967f34-55f4-6e62-4efc-2de011911e0a"
+  },
+  {
+   "file": "pearl-white-with-stealth-black.webp",
+   "name": "Pearl White",
+   "roof": "Stealth Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=e7903f79-9bc3-cd07-f886-a1028f7e5685"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://3dv2.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=f92b8a8a-5f8d-a5ec-d386-b8ce6c64b742"
+  },
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://3dv2.renault.com/Image?databaseId=c86adb4f-37cb-45cd-b7e1-917742c3d865&snapshotId=f5fb8a10-f0d8-0674-cd0c-919e3274f3e6"
+  }
+ ],
+ "notes": "New-generation Duster (configuration X1324, M2025). Renders from the renault.co.in configurator's own 3D renderer (3dv.renault.com), bookmark set RSITE frame 2 (front three-quarter; frame 0 of this set is a rear view), profile 1920x1080_169_png, PNG with alpha and soft ground shadow. Colour names and codes from Renault's rplug presentation data (in.co.rplug.renault.com/pres/BAE_), which writes them in lower case; capitalised here. All colours rendered on the configurator's default base version (black steel wheels); the paint code was swapped in the page's own configuration. Extras: RSITE frames 0 (rear) and 5 (dashboard)."
+}

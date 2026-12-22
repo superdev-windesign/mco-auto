@@ -1,0 +1,49 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/sorento/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "imperial-blue.webp",
+   "name": "Imperial Blue",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/mpb/07-d.png"
+  },
+  {
+   "file": "dark-gun-metal-matte.webp",
+   "name": "Dark Gun Metal (Matte)",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/k2g/07-d.png"
+  },
+  {
+   "file": "gravity-gray.webp",
+   "name": "Gravity Gray",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/kdg/07-d.png"
+  },
+  {
+   "file": "pewter-olive.webp",
+   "name": "Pewter Olive",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/ewe/07-d.png"
+  },
+  {
+   "file": "aurora-black-pearl.webp",
+   "name": "Aurora Black Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/abp/07-d.png"
+  },
+  {
+   "file": "ivory-silver-gloss.webp",
+   "name": "Ivory Silver Gloss",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/isg/07-d.png"
+  },
+  {
+   "file": "magma-red.webp",
+   "name": "Magma Red",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/ar2/07-d.png"
+  },
+  {
+   "file": "glacier-white-pearl.webp",
+   "name": "Glacier White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sorento/5gw7d5g1fev1ee018/exterior/gwp/07-d.png"
+  }
+ ],
+ "notes": "Official Kia India 360 viewer, frame 07 of 36, '-d' size (largest), transparent PNG 1600x800 with a soft semi-transparent floor shadow. All colours from trim 5gw7d5g1fev1ee018 (Sorento HEV plate). The page's second trim tab only lists Aurora Black Pearl from a different code (5gw62hc5npp028, 'Sorento' plate); not used, as the same colour is already in the set."
+}

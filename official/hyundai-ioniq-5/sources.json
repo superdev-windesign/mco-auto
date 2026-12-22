@@ -1,0 +1,29 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/highlights",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "gravity-gold-matte.webp",
+   "name": "Gravity Gold Matte",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/360/gravity-gold-matte/pc/gravity-gold-matte_5.png"
+  },
+  {
+   "file": "midnight-black-pearl.webp",
+   "name": "Midnight Black Pearl",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/360/midnight-black-pearl/pc/midnight-black-pearl_5.png"
+  },
+  {
+   "file": "optic-white.webp",
+   "name": "Optic White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/360/optic-white/pc/optic-white_5.png"
+  }
+ ],
+ "notes": "Official Hyundai India colour carousel on the model page (360 viewer images), frame 5 of 36, 'pc' size (largest served), transparent PNG 1120x425. The site writes the names in sentence case; capitalised here."
+}

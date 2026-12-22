@@ -1,0 +1,19 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/carnival/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "glacier-white-pearl.webp",
+   "name": "Glacier White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/carnival/8tb72hc5jgg000/exterior/gwp/07-d.png"
+  },
+  {
+   "file": "fusion-black.webp",
+   "name": "Fusion Black",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/carnival/8tb72hc5jgg000/exterior/fsb/07-d.png"
+  }
+ ],
+ "notes": "Official Kia India 360 viewer, frame 07 of 36, '-d' size (largest), transparent PNG 1600x800. The site offers only two colours."
+}

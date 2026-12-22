@@ -1,0 +1,34 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/ev9/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "ocean-blue.webp",
+   "name": "Ocean Blue",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/obg/07-d.png"
+  },
+  {
+   "file": "aurora-black-pearl.webp",
+   "name": "Aurora Black Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/abp/07-d.png"
+  },
+  {
+   "file": "snow-white-pearl.webp",
+   "name": "Snow White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/swp/07-d.png"
+  },
+  {
+   "file": "panthera-metal.webp",
+   "name": "Panthera Metal",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/p2m/07-d.png"
+  },
+  {
+   "file": "pebble-gray.webp",
+   "name": "Pebble Gray",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/dfg/07-d.png"
+  }
+ ],
+ "notes": "Official Kia India 360 viewer, frame 07 of 36, '-d' size (largest), transparent PNG 1920x1080 (GT-Line)."
+}

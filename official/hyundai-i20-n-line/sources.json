@@ -1,0 +1,35 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/highlights",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/360/abyss-black/pc/abyss-black_5.png"
+  },
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "starry-night.webp",
+   "name": "Starry Night",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/360/starry-night/pc/starry-night_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/360/polar-white/pc/polar-white_5.png"
+  },
+  {
+   "file": "thunder-blue-with-black.webp",
+   "name": "Thunder Blue",
+   "roof": "Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/360/thunder-blue/pc/thunder-blue_5.png"
+  }
+ ],
+ "notes": "The i20 N Line pages no longer show a colour picker or 360 viewer (the trim API returns an empty list). The renders are on Hyundai India's own CDN in the same 360 folder layout as the other models (frame 5, 'pc' size, transparent 1120x425); folder names were found by trying the known colour folder names, not linked from the page. Names follow the colour list in the page's own FAQ (Starry Night, Titan Grey, Atlas White, Titanium Black, Thunder Blue with black roof, Atlas White with black roof). CDN folder 'abyss-black' = Titanium Black, 'polar-white' = Atlas White (assumed). Thunder Blue is sold only with a black roof per the FAQ; the roof is barely visible in this pose. No render found for Atlas White with black roof."
+}

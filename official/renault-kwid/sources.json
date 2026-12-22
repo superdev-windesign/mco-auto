@@ -1,0 +1,70 @@
+{
+ "brand_credit": "Renault",
+ "page": "https://www.renault.co.in/cars/renault-kwid/configurator.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "zanskar-blue.webp",
+   "name": "Zanskar Blue",
+   "image": "https://3dv1.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=1663107d-1dac-9f62-ac3a-3af08b6edee8"
+  },
+  {
+   "file": "moonlight-silver.webp",
+   "name": "Moonlight Silver",
+   "image": "https://3dv2.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=d0b81443-686d-3257-ca45-b3ff6ba5a4c8"
+  },
+  {
+   "file": "outback-bronze.webp",
+   "name": "Outback Bronze",
+   "image": "https://3dv1.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=ddf15c2b-b9ba-a205-2d30-5b3ff4cd9b5f"
+  },
+  {
+   "file": "fiery-red.webp",
+   "name": "Fiery Red",
+   "image": "https://3dv1.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=95b1b761-fd16-1bc9-0f57-3a68508b54cd"
+  },
+  {
+   "file": "ice-cool-white.webp",
+   "name": "Ice Cool White",
+   "image": "https://3dv2.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=56568b45-c488-d079-747b-f8e6ffe4509b"
+  },
+  {
+   "file": "zanskar-blue-with-mystery-black.webp",
+   "name": "Zanskar Blue",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=6704e9fc-5416-248b-7817-5f8b8f4bcaaa"
+  },
+  {
+   "file": "ice-cool-white-with-mystery-black.webp",
+   "name": "Ice Cool White",
+   "roof": "Mystery Black",
+   "image": "https://3dv2.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=d4115ab0-9eac-c5ac-89b2-017b9365b560"
+  },
+  {
+   "file": "fiery-red-with-mystery-black.webp",
+   "name": "Fiery Red",
+   "roof": "Mystery Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=e2b97686-121e-856d-dfd0-54574c061c3c"
+  },
+  {
+   "file": "moonlight-silver-with-mystery-black.webp",
+   "name": "Moonlight Silver",
+   "roof": "Mystery Black",
+   "image": "https://3dv1.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=c10adc47-4e90-6d66-0255-d1684cbffd7e"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://3dv1.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=6d0cd5e4-a94b-8e0c-6e9e-d49b9682033a"
+  },
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://3dv1.renault.com/Image?databaseId=fa0c650f-f80a-495c-81e3-95c0a4390b66&snapshotId=a7e264ff-6895-4554-31eb-403803c88181"
+  }
+ ],
+ "notes": "Renders from the renault.co.in configurator's own 3D renderer (3dv.renault.com), bookmark set RSITE frame 0 (front three-quarter), profile 1920x1080_169_png, PNG with alpha and soft ground shadow. Colour names and codes from Renault's rplug presentation data (in.co.rplug.renault.com/pres/BAE0). All colours rendered on the configurator's default version (steel wheels with covers); the paint code was swapped in the page's own configuration. Extras: RSITE frames 1 (rear) and 3 (dashboard) of the default colour (first colour in the list)."
+}

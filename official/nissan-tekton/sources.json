@@ -1,0 +1,39 @@
+{
+ "brand_credit": "Nissan",
+ "page": "https://www.nissan.in/cf/vehicles/new/tekton",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/cf/api/assets/f/288274551197823/1920x1080/51bbd3ae91/acenta-160-red.png"
+  },
+  {
+   "file": "photo-2.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/cf/api/assets/f/288274551197823/1920x1080/10c2eb7158/n-connecta-160-black.png"
+  },
+  {
+   "file": "photo-3.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/cf/api/assets/f/288274551197823/1910x1075/a6d3225d07/tekna-160-blue.png"
+  },
+  {
+   "file": "photo-4.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/cf/api/assets/f/288274551197823/1920x1080/0bbb5f3e22/tekna-160-moon.png"
+  },
+  {
+   "file": "photo-5.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/cf/api/assets/f/288274551197823/1920x1080/2e7fdc8f44/visia-silver.png"
+  },
+  {
+   "file": "photo-6.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/cf/api/assets/f/288274551197823/1913x1076/c912c9b74b/visia-white.png"
+  }
+ ],
+ "notes": "No colour picker on the Tekton page and no official colour names anywhere on it. These are the official transparent renders from the page's 'Which version is right for you?' variant cards (Nissan CF asset CDN, original size ~1920x1080), all the same front three-quarter pose facing right. Colours by file name only: photo-1 acenta red, photo-2 n-connecta black, photo-3 tekna blue, photo-4 tekna 'moon' (very close to photo-3, a slightly greyer dark blue), photo-5 visia silver, photo-6 visia white. Visia renders have steel wheels, the others alloys. The page's banner shows a person next to the car, so it was not used."
+}

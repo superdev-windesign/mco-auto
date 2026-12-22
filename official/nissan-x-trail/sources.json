@@ -1,0 +1,21 @@
+{
+ "brand_credit": "Nissan",
+ "page": "https://www.nissan.in/vehicles/new/x-trail.html",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "photo-1.webp",
+   "name": "",
+   "image": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/overview/Nissan-X-Trail-VLP-Desktop-2880-x-2048.KV-8Jan.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/overview/Insect/VLP-Section-Desktop-2880-x-2048-D-18-Nov.jpg"
+  }
+ ],
+ "notes": "No colour picker or colour renders on the X-Trail page. photo-1 is the official desktop key visual (2880x2048): a champagne/beige X-Trail, front three-quarter facing right, whole car in frame but fairly small, dark studio set, small Nissan badge graphic at the right. The page also has a transparent side-view PNG ('Nissan X-TRAIL Side Angle.png'), not used because it is a side view. Current 4th-generation X-Trail."
+}

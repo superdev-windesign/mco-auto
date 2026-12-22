@@ -1,0 +1,54 @@
+{
+ "brand_credit": "Kia",
+ "page": "https://www.kia.com/in/our-vehicles/syros-ev/showroom.html",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "ivory-silver-matte.webp",
+   "name": "Ivory Silver Matte",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/ism/07-d.png"
+  },
+  {
+   "file": "gravity-grey.webp",
+   "name": "Gravity Grey",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/kdg/07-d.png"
+  },
+  {
+   "file": "glacier-white-pearl.webp",
+   "name": "Glacier White Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/gwp/07-d.png"
+  },
+  {
+   "file": "ivory-silver-gloss.webp",
+   "name": "Ivory Silver Gloss",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/isg/07-d.png"
+  },
+  {
+   "file": "aurora-black-pearl.webp",
+   "name": "Aurora Black Pearl",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/abp/07-d.png"
+  },
+  {
+   "file": "frost-blue.webp",
+   "name": "Frost Blue",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/ebb/07-d.png"
+  },
+  {
+   "file": "magma-red.webp",
+   "name": "Magma Red",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/ar2/07-d.png"
+  },
+  {
+   "file": "pewter-olive.webp",
+   "name": "Pewter Olive",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zpp078/exterior/ewe/07-d.png"
+  },
+  {
+   "file": "matte-graphite.webp",
+   "name": "Matte Graphite",
+   "image": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros_ev/8bw5zhz7zhh036/exterior/k2g/07-d.png"
+  }
+ ],
+ "notes": "Official Kia India 360 viewer, frame 07 of 36, '-d' size (largest), transparent PNG 1600x800. Most colours from trim 8bw5zhz7zpp078 (green EV plate); Matte Graphite only exists on trim 8bw5zhz7zhh036, so it comes from there (same pose)."
+}

@@ -1,0 +1,52 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/highlights",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "hazel-blue.webp",
+   "name": "Hazel Blue",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/hazel-blue/pc/hazel-blue_5.png"
+  },
+  {
+   "file": "dragon-red.webp",
+   "name": "Dragon Red",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/dragon-red/pc/dragon-red_5.png"
+  },
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "titanium-black.webp",
+   "name": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/abyss-black/pc/abyss-black_5.png"
+  },
+  {
+   "file": "hazel-blue-with-titanium-black.webp",
+   "name": "Hazel Blue",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/hazel-blue-dual-tone/pc/hazel-blue-dual-tone_5.png"
+  },
+  {
+   "file": "dragon-red-with-titanium-black.webp",
+   "name": "Dragon Red",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/dragon-red-dual-tone/pc/dragon-red-dual-tone_5.png"
+  },
+  {
+   "file": "atlas-white-with-titanium-black.webp",
+   "name": "Atlas White",
+   "roof": "Titanium Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/360/atlas-white-dual-tone/pc/atlas-white-dual-tone_5.png"
+  }
+ ],
+ "notes": "Official Hyundai India colour carousel on the model page (360 viewer images), frame 5 of 36, 'pc' size (largest served), transparent PNG 1120x425. New-generation VENUE N Line. Roof names as the site shows them (the image file names say Abyss Black, the site's label says Titanium Black)."
+}

@@ -1,0 +1,41 @@
+{
+ "brand_credit": "Hyundai",
+ "page": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/highlights",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "abyss-black.webp",
+   "name": "Abyss Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/360/abyss-black/pc/abyss-black_5.png"
+  },
+  {
+   "file": "atlas-white.webp",
+   "name": "Atlas White",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/360/atlas-white/pc/atlas-white_5.png"
+  },
+  {
+   "file": "atlas-white-with-abyss-black.webp",
+   "name": "Atlas White",
+   "roof": "Abyss Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/360/altas-white-dual-tone/pc/altas-white-dual-tone_5.png"
+  },
+  {
+   "file": "titan-grey.webp",
+   "name": "Titan Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/360/titan-grey/pc/titan-grey_5.png"
+  },
+  {
+   "file": "shadow-grey.webp",
+   "name": "Shadow Grey",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/360/shadow-grey/pc/shadow-grey_5.png"
+  },
+  {
+   "file": "thunder-blue-with-abyss-black.webp",
+   "name": "Thunder Blue",
+   "roof": "Abyss Black",
+   "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/360/thunder-blue/pc/thunder-blue_5.png"
+  }
+ ],
+ "notes": "The CRETA N Line pages no longer show a colour picker or 360 viewer (the trim API returns an empty list). The renders are on Hyundai India's own CDN in the same 360 folder layout as the other models (frame 5, 'pc' size, transparent 1120x425); folder names were found by trying the known colour folder names, not linked from the page. Names follow the colour list in the page's own schema data: Atlas White with Abyss Black, Titan Grey, Atlas White, Shadow Grey, Abyss Black, Thunder blue with abyss black roof. In these renders the mono-tone Atlas White also shows a black roof/pillars, so it looks almost the same as the dual-tone. A CDN folder 'abyss-black-matte' also exists but is not in the site's colour list and is rendered at a different camera distance; not used."
+}
