@@ -1,14 +1,34 @@
 {
  "brand_credit": "Toyota",
  "page": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
- "pose": "right",
+ "pose": "side",
  "transparent": true,
  "colours": [
   {
-   "file": "photo-1.webp",
-   "name": "",
-   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/muscle-to-lead-car.webp"
+   "file": "platinum-white-pearl.webp",
+   "name": "Platinum White Pearl",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-001.webp"
+  },
+  {
+   "file": "sparkling-black-crystal-shine.webp",
+   "name": "Sparkling Black Crystal Shine",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-01.webp"
+  },
+  {
+   "file": "super-white.webp",
+   "name": "Super White",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-03.webp"
+  },
+  {
+   "file": "attitude-black.webp",
+   "name": "Attitude Black",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-04.webp"
+  },
+  {
+   "file": "avant-garde-bronze.webp",
+   "name": "Avant-Garde Bronze",
+   "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-05.webp"
   }
  ],
- "notes": "Black Fortuner, transparent cut-out with a dust cloud and ground shadow baked in (not a clean plain background). 1600x840 is the largest the page serves. /showroom/fortuner/ redirects to an error page; the model page is index-fortuner.html. Colour pickers on the page are side views only, so no extra colours."
+ "notes": "Side view (car faces left), 1010x390, the largest the colour section serves. These are the 5 colours the page's colour tabs show; Silver Metallic and two more renders exist on the CDN but are commented out of the page, so they were left out. The page has no clean front three-quarter studio picture: its front shots have dust clouds, a text banner (GR-S) or are rear views, so no fortuner-front was added."
 }
