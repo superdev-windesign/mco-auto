@@ -1,0 +1,40 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/mgastor",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "glaze-red.webp",
+   "name": "Glaze Red",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0338?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "havana-grey.webp",
+   "name": "Havana Grey",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0339?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "aurora-silver.webp",
+   "name": "Aurora Silver",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0340?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "candy-white.webp",
+   "name": "Candy White",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0341?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "starry-black.webp",
+   "name": "Starry Black",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0342?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "candy-white-with-black.webp",
+   "name": "Candy White",
+   "roof": "Black",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0343?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "From the colour selector on the India Astor page (codes ECL_GR, ECL_HG, ECL_AS, ECL_CW, ECL_SB, ECL_WB). Scene7 png-alpha at scl=1, which is the stored size 850x560 (largest available), transparent. The car fills the frame almost edge to edge but is whole. The dual tone is labelled 'MG Astor Candy White with Black Dual Tone' (black roof). No hex shown, so no swatch. The page's variant cards use a second, smaller-scale side-on 3/4 shot (as-img-dsc-277 to 281, 0347) with different alloys; not used, to keep one pose."
+}

@@ -1,0 +1,29 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgselect.co.in/m9",
+ "pose": "right",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "metal-black.webp",
+   "name": "Metal Black",
+   "swatch": "#121212",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/metal-black?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pearl-white-with-black.webp",
+   "name": "Pearl White",
+   "roof": "Black",
+   "swatch": "#e8e8e8",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/pearl-white?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "concrete-grey-with-black.webp",
+   "name": "Concrete Grey",
+   "roof": "Black",
+   "swatch": "#b2b1b4",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/concrete-grey?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "M9 is sold through MG Select (mgselect.co.in, MG India's premium channel), not mgmotor.co.in. From the M9 page's colour section; Scene7 png-alpha at scl=1, stored size 2415x919, transparent. Site names are 'Metal Black', 'Pearl White with Black Roof', 'Concrete Grey with Black Roof'. Pose is a low front three-quarter, nose to the RIGHT; the car is cropped tight, with the bumper ends touching the left and right edges by a few pixels. Swatch hex from the colour tabs' body-color style."
+}

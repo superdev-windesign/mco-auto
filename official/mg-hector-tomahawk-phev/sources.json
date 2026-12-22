@@ -1,0 +1,52 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/hector-tomahawk/phev",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "aurora-silver.webp",
+   "name": "Aurora Silver",
+   "swatch": "#d1d1db",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/001-hw-phev-aurora-silver?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "celadon-blue.webp",
+   "name": "Celadon Blue",
+   "swatch": "#042343",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/002-hw-phev-caledon-blue?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "swatch": "#e3e8e5",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/003-hw-phev-pearl-white?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "shadow-gold.webp",
+   "name": "Shadow Gold",
+   "swatch": "#aca7a0",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/004-hw-phev-shadow-gold?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "starry-black.webp",
+   "name": "Starry Black",
+   "swatch": "#242020",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/005-hw-phev-starry-black?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "turquoise-green.webp",
+   "name": "Turquoise Green",
+   "swatch": "#2f444d",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/006-hw-phev-turquoise-green?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "turquoise-green-with-pearl-white.webp",
+   "name": "Turquoise Green",
+   "roof": "Pearl White",
+   "swatch": "#2f444d",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/007-hw-phev-turquoise-green-pearl-white-roof?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "From the colour selector on the India Hector Tomahawk PHEV page (Adobe Scene7). Each requested as fmt=png-alpha&scl=1 (stored original size), transparent. The stored sizes differ (Aurora Silver, Celadon Blue, Pearl White 3200x1800; Shadow Gold, Starry Black 3733x2100; both Turquoise Green 4267x2400) but the framing is proportionally identical, so they line up when scaled to the same width. The site's two-tone is 'Turquoise Green & Pearl White' (white roof). Swatch hex converted from the selector's data-swatch-color rgb values (body colour). Renders carry a 'HECTOR TOMAHAWK PHEV' number plate."
+}

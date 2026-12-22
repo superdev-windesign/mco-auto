@@ -1,0 +1,14 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.com/models/range/kodiaq",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "velvet-red.webp",
+   "name": "Velvet Red",
+   "image": "https://cdn.skoda-auto.com/images/sites/encom-v2/f4d5491e-c57a-4753-8e0a-6ebda341ea44/4c616273e6aa904f63364f0036c04a66/GalleryModule/e222bc4116eb8deda8ad96fc53abeb63/9c27e7328af15a153a50f66e3890505cca66ff629ffca473521034fa2188fff5/Header_bp1920_1.webp"
+  }
+ ],
+ "notes": "The Kodiaq RS is not on skoda-auto.co.in (no India model page; /models/kodiaq-rs/kodiaq-rs is 404, and the India visualizer has no RS). No colour visualizer exists for the RS on the global site either (no RS slug), so this is the single official picture from the 'Škoda Kodiaq RS' gallery tile on the global Kodiaq page: driving on a road, front three-quarter, nose to the RIGHT, whole car in frame, 1920x1080 WebP (largest size the CDN serves). Colour from the page's alt text ('velvet red metallic'). It is a European left-hand-drive car."
+}

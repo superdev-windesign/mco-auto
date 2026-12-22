@@ -1,0 +1,33 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "swatch": "#E9EAEB",
+   "image": "https://mgmotor.scene7.com/is/content/mgmotor/majestor-pearl-white"
+  },
+  {
+   "file": "concrete-grey.webp",
+   "name": "Concrete Grey",
+   "swatch": "#9CA0A2",
+   "image": "https://mgmotor.scene7.com/is/content/mgmotor/majestor-concrete-grey"
+  },
+  {
+   "file": "metal-ash.webp",
+   "name": "Metal Ash",
+   "swatch": "#5C6265",
+   "image": "https://mgmotor.scene7.com/is/content/mgmotor/majestor-metal-ash"
+  },
+  {
+   "file": "metal-black.webp",
+   "name": "Metal Black",
+   "swatch": "#2E3234",
+   "image": "https://mgmotor.scene7.com/is/content/mgmotor/majestor-metal-black"
+  }
+ ],
+ "notes": "The India Majestor page's 'Configure Your Own Majestor' colour selector shows a short looping CGI video per colour (no still renders). Each picture is the first frame (frame 0) of that colour's desktop video, 1920x1080, saved as JPG q95; same pose in every colour, car on a bridge road, not transparent. Names and hex are the selector's own data-tooltip and dot colour; they match the page FAQ (Pearl White, Concrete Grey, Metal Black, Metal Ash). The 'Build Your Own' link goes to a real-time 3D configurator (cars.mgmotor.co.in/visualizer, ONE3D) with no stills, so it was not used."
+}

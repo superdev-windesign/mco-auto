@@ -1,0 +1,51 @@
+{
+ "brand_credit": "Volkswagen",
+ "page": "https://www.volkswagen.co.in/en/models/tayron.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "ultra-violet-metallic.webp",
+   "name": "Ultra Violet Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_b874cbddf9dfeda21c3c2deca30214c956d5c08935cd7815dbbf04af8e54c6b1/custturntable4kies/c61766f1355bdb17a7ef4ac3ea5939dd.png"
+  },
+  {
+   "file": "grenadilla-black-metallic.webp",
+   "name": "Grenadilla Black Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_e55c8d23ff614a76778283d7135fd16ffdd62e08e99e07dd6f0bcd62c7b9edaf/custturntable4kies/717bb2f6918027aca27f398e907b3876.png"
+  },
+  {
+   "file": "oryx-white-mother-of-pearl-effect.webp",
+   "name": "Oryx White Mother of Pearl Effect",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_22312d824ee6d504fc5b0accc23a22bac2a14f4741d6dad2f468200243f49c6a/custturntable4kies/7f2b5869267d10dfba80da8d56a6b1dd.png"
+  },
+  {
+   "file": "dolphin-grey-metallic.webp",
+   "name": "Dolphin Grey Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_eaa65a888f8d1827b1d4d0e213357eda7a4c98dd70067ddf58a0555a2eaf6776/custturntable4kies/da123578e53b3ce7a7fdce82fc08fb0d.png"
+  },
+  {
+   "file": "oyster-silver-metallic.webp",
+   "name": "Oyster Silver Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_9e085f7c4476300d3e116ddf9c68a6db3506f2daefcf9431fc054ec80b3b3199/custturntable4kies/036c7dcf7da7235082d982470b1166ff.png"
+  },
+  {
+   "file": "cipressino-green-metallic.webp",
+   "name": "Cipressino Green Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_bf64856bf01978390756c0baa9f273b6ae7336518c3c6290341440efee704da3/custturntable4kies/18cdc2537e55543642976e2d74bf664e.png"
+  },
+  {
+   "file": "nightshade-blue-metallic.webp",
+   "name": "Nightshade Blue Metallic",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_2be9ebec89cc2239be428bcba80b3392afe3461f9c3a58d6dee61600bf5b2243/custturntable4kies/e86176db33ef77012a1f0dc9e9ab5c66.png"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://r-media.volkswagen.com/persisted/4626c986-9aad-4a2e-95ee-fe872b21baf1/0.0.0/vehicle-mbt/57L-2026-MYU/v1_2be9ebec89cc2239be428bcba80b3392afe3461f9c3a58d6dee61600bf5b2243/custturntable23kies/35dbabfc26226e8b4039223695b7fcc9.png"
+  }
+ ],
+ "notes": "From the '360° Experience' visualizer on the India Tayron page (VW visualizer feature app, media-data for bundle 4626c986-9aad-4a2e-95ee-fe872b21baf1 with the page's own sort/exclude settings; images on r-media.volkswagen.com). The visualizer offers two trims (internal names 'Life 1.5 eTSI' and 'R-Line 1.5 eHybrid', European configs); the R-Line set was used because India sells the Tayron R-Line. Frame folder 4 (front three-quarter, nose to the left) for every colour. The CDN serves WebP (1920x1080) under a .png URL, so files are saved as .webp; outdoor beach scene, not transparent. The page shows colour tiles as images, so no hex swatch. Interior is only a 360 panorama, so no interior extra; rear extra is frame 23 in Nightshade Blue Metallic. The render's number plate reads 'TAYRON'."
+}

@@ -1,0 +1,59 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgmotor.co.in/vehicles/hector-tomahawk/ev",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "khaki-green.webp",
+   "name": "Khaki Green",
+   "swatch": "#7f927f",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/001-khaki-green-image?fmt=png-alpha&wid=4000&bfc=off"
+  },
+  {
+   "file": "aurora-silver.webp",
+   "name": "Aurora Silver",
+   "swatch": "#d1d1db",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/002-aurora-silver-image?fmt=png-alpha&wid=4000&bfc=off"
+  },
+  {
+   "file": "celadon-blue.webp",
+   "name": "Celadon Blue",
+   "swatch": "#042343",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/003-celadon-blue-image?fmt=png-alpha&wid=4000&bfc=off"
+  },
+  {
+   "file": "khaki-green-with-starry-black.webp",
+   "name": "Khaki Green",
+   "roof": "Starry Black",
+   "swatch": "#7f927f",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/004-khaki-green-s-black-image?fmt=png-alpha&wid=4000&bfc=off"
+  },
+  {
+   "file": "pearl-white.webp",
+   "name": "Pearl White",
+   "swatch": "#e3e8e5",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/005-pearl-white-image?fmt=png-alpha&wid=4000&bfc=off"
+  },
+  {
+   "file": "shadow-gold.webp",
+   "name": "Shadow Gold",
+   "swatch": "#aca7a0",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/006-shadow-gold-image?fmt=png-alpha&wid=4000&bfc=off"
+  },
+  {
+   "file": "shadow-gold-with-starry-black.webp",
+   "name": "Shadow Gold",
+   "roof": "Starry Black",
+   "swatch": "#aca7a0",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/007-shadow-gold-s-black-image?fmt=png-alpha&wid=4000&bfc=off"
+  },
+  {
+   "file": "starry-black.webp",
+   "name": "Starry Black",
+   "swatch": "#242020",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/008-starry-black-image?fmt=png-alpha&wid=4000&bfc=off"
+  }
+ ],
+ "notes": "From the colour selector on the India Hector Tomahawk EV page (Adobe Scene7, mgmotor.scene7.com). Stored originals are 8000x4500 but Scene7 refuses anything above about 4500 px wide, so all 8 were requested as fmt=png-alpha&wid=4000 (4000x2250, transparent, identical framing for every colour). Two-tone names on the site are 'Khaki Green & Starry Black Roof' and 'Shadow Gold & Starry Black Roof'. Swatch hex converted from the selector's own data-swatch-color rgb values (body colour). The renders carry a 'HECTOR TOMAHAWK EV' number plate."
+}

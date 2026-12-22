@@ -1,0 +1,27 @@
+{
+ "brand_credit": "Volkswagen",
+ "page": "https://www.volkswagen.co.in/en/models/golf-gti.html",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "kings-red-premium-metallic-with-black.webp",
+   "name": "Kings Red Premium Metallic",
+   "roof": "Black",
+   "image": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-model-page-banner?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD0xOTIwJmJmYz1vZmYmYzQ5Nw=="
+  },
+  {
+   "file": "moonstone-grey.webp",
+   "name": "Moonstone Grey",
+   "image": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-model-volkswagen041025?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ=="
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-new-gallery-image?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD0xOTIwJmJmYz1vZmYmYzQ5Nw=="
+  }
+ ],
+ "notes": "The India Golf GTI page has no colour picker or 360 viewer. Its structured data lists 4 colours: Grenadilla Black Metallic, Oryx White Premium Mother-of-Pearl Black, Moonstone Grey Black, Kings Red Premium Metallic Black (the 'Black' suffix is the black roof). These are two official photos from the page (India-registered cars on a banked test track), both front three-quarter with the nose to the LEFT and the whole car in frame, 1920x1080 WebP. The CDN signs every size request (a hash at the end of the encoded query), so only the sizes the page itself uses can be fetched; 1920 px is the largest. photo-1 is red, so named after the site's only red, Kings Red Premium Metallic with black roof. photo-2 is a light grey car named after the site's only grey, Moonstone Grey; its roof colour cannot be judged from the angle, so no roof is given. photo-1 is shot on the banking, so the horizon is tilted. No picture found for Grenadilla Black or Oryx White. The page also has a studio picture of a grey car facing right (golf-gti-safety-section-image), not used. Rear extra is the grey car from behind on a road."
+}

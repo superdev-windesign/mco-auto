@@ -1,0 +1,51 @@
+{
+ "brand_credit": "JSW Motors",
+ "page": "https://www.jswmotors.com/combat",
+ "pose": "right",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "nilgiri-green.webp",
+   "name": "Nilgiri Green",
+   "swatch": "#5f695e",
+   "image": "https://www.jswmotors.com/media_152d0859bbbb4b4de56f17f1f7f6a12b116570a3d.png"
+  },
+  {
+   "file": "kinnaur-silver.webp",
+   "name": "Kinnaur Silver",
+   "swatch": "#696967",
+   "image": "https://www.jswmotors.com/media_1d5e40a67e6e23a14df831f0ed7901849a45dbfde.png"
+  },
+  {
+   "file": "tawang-white.webp",
+   "name": "Tawang White",
+   "swatch": "#ffffff",
+   "image": "https://www.jswmotors.com/media_1b18c4ce68d657b518759940515feb0978220deae.png"
+  },
+  {
+   "file": "arakan-black.webp",
+   "name": "Arakan Black",
+   "swatch": "#000000",
+   "image": "https://www.jswmotors.com/media_197849da9968f4d84daba2c089d6bb829a5123ca8.png"
+  },
+  {
+   "file": "nubra-grey.webp",
+   "name": "Nubra Grey",
+   "swatch": "#4a4b50",
+   "image": "https://www.jswmotors.com/media_14ed99bffc727487bd7ec80e7f36cf9ed1f6a4a6a.png"
+  }
+ ],
+ "extra": [
+  {
+   "file": "interior.webp",
+   "kind": "interior",
+   "image": "https://www.jswmotors.com/media_1e0a823c439ad1f924e75a1f95d3b094d3fd66f73.png"
+  },
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://www.jswmotors.com/media_1b897370917d1403d1b9d015e23b387e70cbf6dec.png"
+  }
+ ],
+ "notes": "From the 'Design that commands attention' exterior colour tabs on the official India Combat page (jswmotors.com, Adobe Edge Delivery media files; the plain media URL without width/format parameters returns the original 2560x1441 PNG). Same front three-quarter pose in all five, nose to the RIGHT, car placed in a different outdoor mountain scene per colour (not white, not transparent). Names and hex are the tab labels and the hex values written next to them on the page. The page's alt text for the Nubra Grey picture says 'Black JSW Combat', but the picture is grey. Interior extra is the front cabin (right-hand drive, Blue-White theme), rear extra is the sage green car between a fuel pump and a charger at dusk."
+}

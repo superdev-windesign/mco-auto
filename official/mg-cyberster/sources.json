@@ -1,0 +1,37 @@
+{
+ "brand_credit": "MG",
+ "page": "https://www.mgselect.co.in/cyberster",
+ "pose": "left",
+ "transparent": true,
+ "colours": [
+  {
+   "file": "flare-red-with-black.webp",
+   "name": "Flare Red",
+   "roof": "Black",
+   "swatch": "#cf392f",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/Red?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "nuclear-yellow-with-black.webp",
+   "name": "Nuclear Yellow",
+   "roof": "Black",
+   "swatch": "#f8c55d",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/Yellow?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "andes-grey-with-red.webp",
+   "name": "Andes Grey",
+   "roof": "Red",
+   "swatch": "#8c9599",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/grey?fmt=png-alpha&scl=1&bfc=off"
+  },
+  {
+   "file": "modern-beige-with-red.webp",
+   "name": "Modern Beige",
+   "roof": "Red",
+   "swatch": "#ddd6c8",
+   "image": "https://mgmotor.scene7.com/is/image/mgmotor/beige?fmt=png-alpha&scl=1&bfc=off"
+  }
+ ],
+ "notes": "Cyberster is sold through MG Select (mgselect.co.in). From the Cyberster page's colour section; Scene7 png-alpha at scl=1, stored size 3840x2160, transparent with a soft floor shadow. Roof here is the soft-top colour, taken from the colour tab's roof-color style and visible in the render (black top on Flare Red and Nuclear Yellow, red top on Andes Grey and Modern Beige); the site's colour names do not mention the roof. Swatch hex from the tabs' body-color style. The site's fifth colour, Irises Cyan (#0FA6A6, image 'irises-cyan', 1920x1050), is a roof-down pure side view, not a front three-quarter, so it was left out."
+}

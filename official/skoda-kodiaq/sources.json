@@ -1,0 +1,46 @@
+{
+ "brand_credit": "Skoda",
+ "page": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq",
+ "pose": "left",
+ "transparent": false,
+ "colours": [
+  {
+   "file": "bronx-gold.webp",
+   "name": "Bronx Gold",
+   "swatch": "#BA9932",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/ps/ps7/exterior/desktop/day/13579/p4p4/f03/img.0031.jpg"
+  },
+  {
+   "file": "race-blue.webp",
+   "name": "Race Blue",
+   "swatch": "#225EB5",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/ps/ps7/exterior/desktop/day/13579/8x8x/f03/img.0031.jpg"
+  },
+  {
+   "file": "magic-black.webp",
+   "name": "Magic Black",
+   "swatch": "#1F201F",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/ps/ps7/exterior/desktop/day/13579/1z1z/f03/img.0031.jpg"
+  },
+  {
+   "file": "moon-white.webp",
+   "name": "Moon White",
+   "swatch": "#F4F4F4",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/ps/ps7/exterior/desktop/day/13579/2y2y/f03/img.0031.jpg"
+  },
+  {
+   "file": "graphite-grey.webp",
+   "name": "Graphite Grey",
+   "swatch": "#7F7F7F",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/ps/ps7/exterior/desktop/day/13579/5x5x/f03/img.0031.jpg"
+  }
+ ],
+ "extra": [
+  {
+   "file": "rear.webp",
+   "kind": "rear",
+   "image": "https://api-vz2-ad.skoda-auto.com/content/dam/visualizer/global/ps/ps7/exterior/desktop/day/13579/8x8x/f03/img.0003.jpg"
+  }
+ ],
+ "notes": "From the colour visualizer embedded on the India Kodiaq page (Visualizer2Module, slug 'kodiaq-in', importer bid 663 India, 'Kodiaq India', model year 2025, Selection L&K, mbv PS7; API visualizer.skoda-auto.com/663/en-in). Frame img.0031 of 36 (front three-quarter, nose to the left) for every colour, the only wheel offered (18-inch Mazeno). JPG 1920x1080 in an outdoor house/forest scene, not white or transparent; largest size served. The India visualizer lists exactly 5 colours; names and hex are its own. Interior is only a 360 panorama, so no interior extra. Rear extra is frame img.0003 in Race Blue."
+}
