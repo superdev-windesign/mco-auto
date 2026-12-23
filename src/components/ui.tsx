@@ -1,6 +1,6 @@
-import { useState, type ReactNode } from 'react'
+import { useState, type MouseEvent, type ReactNode } from 'react'
 import { seatLabel } from '../lib/calc'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import {
   Accordion,
   AccordionItem,
@@ -185,14 +185,24 @@ export function StateSelect({ className = '', id = 'state', label }: { className
 }
 
 export function Breadcrumb({ items }: { items: [string, string?][] }) {
+  const nav = useNavigate()
+  // The DS draws plain links. A normal click stays inside the app; ctrl-click still opens a new tab.
+  const stay = (e: MouseEvent) => {
+    const href = (e.target as Element).closest('a')?.getAttribute('href')
+    if (!href || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+    e.preventDefault()
+    nav(href)
+  }
   return (
-    <DsBreadcrumb className="-ml-1 mb-4">
-      {items.map(([label, to], i) => (
-        <BreadcrumbItem key={i} href={to ? `#${to}` : undefined} current={i === items.length - 1}>
-          {label}
-        </BreadcrumbItem>
-      ))}
-    </DsBreadcrumb>
+    <div onClick={stay}>
+      <DsBreadcrumb className="-ml-1 mb-4">
+        {items.map(([label, to], i) => (
+          <BreadcrumbItem key={i} href={to} current={i === items.length - 1}>
+            {label}
+          </BreadcrumbItem>
+        ))}
+      </DsBreadcrumb>
+    </div>
   )
 }
 
