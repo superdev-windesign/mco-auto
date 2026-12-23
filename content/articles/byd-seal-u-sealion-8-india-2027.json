@@ -24,7 +24,7 @@
   "body": [
     {
       "type": "p",
-      "text": "BYD sells only electric cars in India today. That is set to change in the first quarter of 2027 with the Seal U, a family SUV that has both a petrol engine and a battery you can charge at home."
+      "text": "BYD sells only electric cars in India today. That is set to change with the Seal U, a family SUV that has both a petrol engine and a battery you can charge at home. BYD India showed it in June 2026 and planned to launch it by the end of the year. The launch is now expected in the first quarter of 2027."
     },
     {
       "type": "table",
@@ -56,12 +56,12 @@
         ],
         [
           "Battery",
-          "18.3 kWh",
+          "18.3 kWh (26.6 kWh also sold overseas)",
           "115 kWh"
         ],
         [
           "Power (overseas model)",
-          "Up to 323 hp",
+          "Up to 323 or 336 hp, sources differ",
           "643 hp"
         ]
       ]
@@ -72,7 +72,7 @@
     },
     {
       "type": "p",
-      "text": "In other markets it can drive up to 126 km on electricity alone, with a combined range of about 1,080 km. Those are overseas figures, so expect a different number in Indian tests. The idea is simple: electric for the daily commute, petrol for the highway trip."
+      "text": "Reports differ on how far it can go on electricity alone. CarWale says up to 70 km with the 18.3 kWh battery, Autocar India says up to 126 km, and Daily Jagran gives 140 km for the larger 26.6 kWh battery. With petrol added, the total is reported as 1,000 to 1,200 km. Wait for the Indian test figure. The idea is simple: electric for the daily commute, petrol for the highway trip."
     },
     {
       "type": "p",
@@ -84,11 +84,11 @@
     },
     {
       "type": "p",
-      "text": "This is a large, very quick electric SUV that would sit above the Sealion 7. BYD claims 0 to 100 km/h in 3.4 seconds and extremely fast charging, but that needs special chargers that India does not have yet."
+      "text": "This is a large, very quick electric SUV that would sit above the Sealion 7. BYD claims 0 to 100 km/h in 3.4 seconds and extremely fast charging, but that needs special chargers that India does not have yet. Only Autocar India has reported this plan so far, so treat it as less certain than the Seal U."
     },
     {
       "type": "verdict",
-      "text": "Nothing here is official for India yet. If you like the idea of a plug-in hybrid, look at the JSW Combat first and wait for BYD's real price before deciding."
+      "text": "The Seal U is officially coming, but its price and launch date are not announced. If you like the idea of a plug-in hybrid, look at the JSW Combat first and wait for BYD's real price before deciding."
     }
   ],
   "sources": [
@@ -99,6 +99,14 @@
     {
       "name": "Autocar India: JSW Combat",
       "url": "https://www.autocarindia.com/car-news/jsw-combat-launched-at-rs-4099-lakh-441491"
+    },
+    {
+      "name": "CarWale: Seal U",
+      "url": "https://www.carwale.com/news/byd-seal-u-introduced-in-india-with-plug-in-hybrid-powertrain/"
+    },
+    {
+      "name": "Daily Jagran: Seal U",
+      "url": "https://www.thedailyjagran.com/auto/news/byd-seal-u-phev-launch-in-2027-check-expected-range-features-and-specs-10338744"
     }
   ]
 }
