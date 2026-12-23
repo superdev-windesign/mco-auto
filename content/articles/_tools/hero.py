@@ -1,9 +1,10 @@
-"""Draw article hero graphics (1600x900 WebP) from heroes.json.
+"""Draw article images (1600x900 WebP) from heroes.json.
 
-Usage: python3 content/articles/_tools/hero.py <slug> [<slug> ...]
+Usage: python3 content/articles/_tools/hero.py <name> [<name> ...]
+A name is a slug, which draws hero.webp, or "<slug>/chart", which draws chart.webp for the article body.
 Needs Pillow, and Node with Playwright for Chromium.
 """
-import html, json, pathlib, subprocess, sys, tempfile
+import html, json, pathlib, re, subprocess, sys, tempfile
 from PIL import Image
 
 TOOLS = pathlib.Path(__file__).resolve().parent
@@ -23,6 +24,54 @@ def indian(n):
     return ",".join(parts + [tail])
 
 
+TONES = {
+    "blue": ("#d9effa", "#8fcbe8"), "green": ("#e4f5dc", "#a6d98c"), "orange": ("#ffeedd", "#f8c18e"),
+    "violet": ("#ebe6fb", "#bcaef0"), "yellow": ("#fdf4d3", "#f3d67a"), "pink": ("#fde6ef", "#f2a9c5"),
+}
+
+
+def car_picture(slug):
+    """The picture that stands for a car across the site: its first paint, or its cut-out."""
+    colours = json.loads((ROOT / "src/data/colours.json").read_text()).get(slug)
+    if colours:
+        return ROOT / f"public/cars/{slug}/colour-{colours['colours'][0]['file']}.webp"
+    images = (ROOT / "src/data/images.ts").read_text()
+    match = re.search(rf'"src": "(/cars/{re.escape(slug)}/[^"]+)", "kind": "cutout"', images)
+    if not match:
+        sys.exit(f"{slug} has no picture with its background removed")
+    return ROOT / "public" / match[1].lstrip("/")
+
+
+def cars(spec):
+    """Real cars on a studio floor under a short headline. With "vs", two cars face off."""
+    light, deep = TONES[spec["tone"]]
+    versus = spec.get("vs")
+    places = {
+        1: [(330, 940, 3)],
+        2: [(60, 720, 2), (820, 720, 2)] if versus else [(560, 900, 3), (70, 700, 2)],
+        3: [(410, 780, 3), (30, 590, 2), (980, 590, 2)],
+    }[len(spec["cars"])]
+    shown = ""
+    for slug, (left, width, depth) in zip(spec["cars"], places):
+        path = car_picture(slug)
+        w, h = Image.open(path).size
+        # Tall pictures are limited by height, so every car stays clear of the headline.
+        scale = min(width / w, (440 if depth == 3 else 360) / h)
+        x, floor = left + (width - w * scale) / 2, 72 if depth == 3 else 170 if not versus else 110
+        shown += (f'<div class="car" style="left:{x:.0f}px;bottom:{floor}px;width:{w * scale:.0f}px;z-index:{depth}">'
+                  f'<i></i><img src="{path.as_uri()}"></div>')
+    back = f"linear-gradient(100deg,{light} 50%,#e8edf2 50.1%)" if versus else f"radial-gradient(circle at 50% 62%,#fff 0,{light} 62%)"
+    return f"""<!doctype html><meta charset="utf-8"><style>
+*{{box-sizing:border-box;margin:0}}body{{width:1600px;height:900px;overflow:hidden;position:relative;background:{back};color:{INK};font-family:Inter,sans-serif;text-align:center}}
+body:before{{content:"";position:absolute;left:0;right:0;bottom:0;height:230px;background:linear-gradient({deep}88,{deep}22)}}
+h1{{position:absolute;top:104px;left:80px;right:80px;font-size:92px;letter-spacing:-.035em;line-height:1.05}}
+p{{position:absolute;top:216px;left:80px;right:80px;font-size:42px;color:{MUTED};font-weight:500}}
+.car{{position:absolute}}.car img{{display:block;width:100%;position:relative}}
+.car i{{position:absolute;left:5%;right:5%;bottom:-4px;height:40px;border-radius:50%;background:#0d1b2a;opacity:.42;filter:blur(16px)}}
+b{{position:absolute;z-index:4;left:730px;top:440px;width:140px;height:140px;border-radius:50%;background:{ACCENT};color:#fff;font-size:58px;display:grid;place-items:center;border:8px solid #fff}}
+</style><h1>{e(spec["title"])}</h1><p>{e(spec["sub"])}</p>{"<b>VS</b>" if versus else ""}{shown}"""
+
+
 def poster(spec):
     """An icon and a few large words. For articles without cars, so it must read well in a small card."""
     icon = (TOOLS / "icons" / f"{spec['icon']}.svg").read_text()
@@ -36,6 +85,8 @@ p{{font-size:52px;line-height:1.3;color:{MUTED};margin-top:36px;text-wrap:balanc
 
 
 def page(spec):
+    if spec["kind"] == "cars":
+        return cars(spec)
     if spec["kind"] == "bars":
         top = max(v for _, v in spec["rows"])
         fmt = lambda v: spec.get("prefix", "") + (indian(v) if v >= 1000 else f"{v:g}") + spec["suffix"]
@@ -66,12 +117,13 @@ const p=await b.newPage({viewport:{width:1600,height:900}});await p.goto('file:/
 await p.screenshot({path:process.argv[2]});await b.close()})()"""
 
 specs = json.loads((TOOLS / "heroes.json").read_text())
-for slug in sys.argv[1:]:
-    out = ROOT / "public/articles" / slug / "hero.webp"
+for name in sys.argv[1:]:
+    slug, _, file = name.partition("/")
+    out = ROOT / "public/articles" / slug / f"{file or 'hero'}.webp"
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
         src, png = f"{d}/hero.html", f"{d}/hero.png"
-        pathlib.Path(src).write_text(page(specs[slug]))
+        pathlib.Path(src).write_text(page(specs[name]))
         subprocess.run(["node", "-e", SHOT, src, png], check=True)
         Image.open(png).convert("RGB").save(out, "WEBP", quality=88)
     print(out.relative_to(ROOT), out.stat().st_size // 1024, "KB")

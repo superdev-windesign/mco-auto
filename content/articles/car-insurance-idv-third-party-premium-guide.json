@@ -14,9 +14,9 @@
   ],
   "hero": {
     "src": "articles/car-insurance-idv-third-party-premium-guide/hero.webp",
-    "alt": "Car insurance basics: IDV and third-party cover",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Signing car papers with a car key on the table",
+    "credit": "Photo: armmypicca / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -84,6 +84,12 @@
     {
       "type": "p",
       "text": "These figures do not include GST. Rates can be revised, so check your quote."
+    },
+    {
+      "type": "image",
+      "src": "articles/car-insurance-idv-third-party-premium-guide/photo.webp",
+      "alt": "Pen, form and a small red toy car",
+      "caption": "Photo: jofreepik / Freepik"
     },
     {
       "type": "h2",

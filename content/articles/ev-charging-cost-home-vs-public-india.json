@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/ev-charging-cost-home-vs-public-india/hero.webp",
-    "alt": "Charging cost per km at home and at fast chargers",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Electric car plugged in at a public charger",
+    "credit": "Photo: Frolopiaton Palm / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -92,6 +92,12 @@
     {
       "type": "p",
       "text": "Even with all fast charging, the EV is cheaper than petrol in this example. But the saving falls by more than a third, and a battery that is always fast charged can age sooner."
+    },
+    {
+      "type": "image",
+      "src": "articles/ev-charging-cost-home-vs-public-india/photo.webp",
+      "alt": "Public EV charging station",
+      "caption": "Photo: anisaandien / Freepik"
     },
     {
       "type": "h2",

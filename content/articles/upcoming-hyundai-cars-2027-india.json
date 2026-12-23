@@ -19,8 +19,8 @@
   ],
   "hero": {
     "src": "articles/upcoming-hyundai-cars-2027-india/hero.webp",
-    "alt": "Timeline of Hyundai launches expected in 2027",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Hyundai's plan for 2027. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -62,6 +62,12 @@
           "Development confirmed, timing may slip"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/upcoming-hyundai-cars-2027-india/chart.webp",
+      "alt": "Timeline of Hyundai launches expected in 2027",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

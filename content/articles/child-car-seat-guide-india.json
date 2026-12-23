@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/child-car-seat-guide-india/hero.webp",
-    "alt": "Child car seat guide by age",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Parent fastening a child into a car seat",
+    "credit": "Photo: Bizon / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -62,6 +62,12 @@
         "Never put a rear-facing seat in front of an active airbag. The airbag can kill the child.",
         "The centre is far from the doors, but choose the position where the seat fits most firmly."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/child-car-seat-guide-india/photo.webp",
+      "alt": "Child in a car seat on the back seat",
+      "caption": "Photo: volody10 / Freepik"
     },
     {
       "type": "h2",

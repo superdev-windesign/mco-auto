@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/mild-strong-plug-in-hybrid-difference/hero.webp",
-    "alt": "Battery size: plug-in hybrids about 20 kWh, strong hybrid 1.4 kWh",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Mild, strong or plug-in? Three hybrids, three results",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -60,6 +60,12 @@
           "MG Hector Tomahawk PHEV, JSW Combat"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/mild-strong-plug-in-hybrid-difference/chart.webp",
+      "alt": "Battery size: plug-in hybrids about 20 kWh, strong hybrid 1.4 kWh",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

@@ -14,9 +14,9 @@
   ],
   "hero": {
     "src": "articles/car-loan-rates-december-2026-repo-hike/hero.webp",
-    "alt": "Car loan rates start from about 8% after the RBI rate increase",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Toy cars next to stacks of coins",
+    "credit": "Photo: chormail / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -75,6 +75,12 @@
     {
       "type": "p",
       "text": "The lowest rate goes to people with a high credit score. Your own offer may be higher."
+    },
+    {
+      "type": "image",
+      "src": "articles/car-loan-rates-december-2026-repo-hike/photo.webp",
+      "alt": "Two toy cars, coins and a calculator",
+      "caption": "Photo: lenadig / Freepik"
     },
     {
       "type": "h2",

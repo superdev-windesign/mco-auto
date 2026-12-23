@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/diesel-suvs-under-15-lakh-worth-buying/hero.webp",
-    "alt": "Bar chart of diesel SUV starting prices",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Diesel SUVs under ₹15 lakh. Who should still buy one?",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -82,6 +82,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/diesel-suvs-under-15-lakh-worth-buying/chart.webp",
+      "alt": "Bar chart of diesel SUV starting prices",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/car-ownership-rc-transfer-process/hero.webp",
-    "alt": "RC transfer: 14 days to apply in the same state",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Seller handing over a car key and shaking hands",
+    "credit": "Photo: shisuka / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -65,6 +65,12 @@
         "Late applications can attract a fee, often ₹500 a month for cars.",
         "The insurance must also move to the buyer within 14 days."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/car-ownership-rc-transfer-process/photo.webp",
+      "alt": "Car key being passed over signed papers",
+      "caption": "Photo: armmypicca / Freepik"
     },
     {
       "type": "h2",

@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/zero-depreciation-insurance-worth-it/hero.webp",
-    "alt": "Zero depreciation insurance pays full value for parts",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Body shop worker repairing a car's front panel",
+    "credit": "Photo: pongmoji / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -70,6 +70,12 @@
     {
       "type": "p",
       "text": "Modern bumpers, grilles and lamp housings are mostly plastic, so the 50% line hurts the most."
+    },
+    {
+      "type": "image",
+      "src": "articles/zero-depreciation-insurance-worth-it/photo.webp",
+      "alt": "Car bumper in a paint booth",
+      "caption": "Photo: user15697595 / Freepik"
     },
     {
       "type": "h2",

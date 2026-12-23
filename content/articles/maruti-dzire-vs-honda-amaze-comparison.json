@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/maruti-dzire-vs-honda-amaze-comparison/hero.webp",
-    "alt": "Claimed mileage: Dzire 26.13 kmpl, Amaze 19.46 kmpl",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Dzire or Amaze? Two sedans, one family budget",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -84,6 +84,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/maruti-dzire-vs-honda-amaze-comparison/chart.webp",
+      "alt": "Claimed mileage: Dzire 26.13 kmpl, Amaze 19.46 kmpl",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

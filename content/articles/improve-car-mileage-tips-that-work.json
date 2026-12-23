@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/improve-car-mileage-tips-that-work/hero.webp",
-    "alt": "Eight habits for better car mileage",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Checking tyre pressure with a gauge",
+    "credit": "Photo: pixel-shot.com / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -38,6 +38,12 @@
     {
       "type": "p",
       "text": "The number on the dashboard is an estimate and is often a little optimistic."
+    },
+    {
+      "type": "image",
+      "src": "articles/improve-car-mileage-tips-that-work/photo.webp",
+      "alt": "Fuel gauge and speedometer of a car",
+      "caption": "Photo: deksaplan / Freepik"
     },
     {
       "type": "h2",

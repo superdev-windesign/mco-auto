@@ -14,9 +14,9 @@
   ],
   "hero": {
     "src": "articles/how-much-car-can-i-afford-20-4-10-rule/hero.webp",
-    "alt": "The 20/4/10 rule for car budgets",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Indian family with their new car",
+    "credit": "Photo: stockimagefactorycom / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -75,6 +75,12 @@
     {
       "type": "p",
       "text": "Those budgets look small, and that is the honest part of this exercise. With ₹1 lakh a month, a strict version of the rule points to a car of around ₹5 lakh on the road."
+    },
+    {
+      "type": "image",
+      "src": "articles/how-much-car-can-i-afford-20-4-10-rule/photo.webp",
+      "alt": "Calculator, coins and a toy car",
+      "caption": "Photo: FREEMAN777 / Freepik"
     },
     {
       "type": "h2",

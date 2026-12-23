@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/traffic-fines-india-list-car-drivers/hero.webp",
-    "alt": "Traffic fines for car drivers in India",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Traffic on a busy city road in India",
+    "credit": "Photo: wirestock_creators / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -102,6 +102,12 @@
         "PUC. It is a small paper with one of the biggest fines.",
         "Giving the car to a teenager. The owner is punished, and the registration can be cancelled for 12 months."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/traffic-fines-india-list-car-drivers/photo.webp",
+      "alt": "Driver putting on a seat belt",
+      "caption": "Photo: syda_productions / Freepik"
     },
     {
       "type": "h2",

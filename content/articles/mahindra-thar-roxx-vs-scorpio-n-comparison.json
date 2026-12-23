@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/mahindra-thar-roxx-vs-scorpio-n-comparison/hero.webp",
-    "alt": "Length: Scorpio N 4,662 mm, Thar Roxx 4,428 mm",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Thar Roxx or Scorpio N? Two tough SUVs, two different jobs",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -79,6 +79,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/mahindra-thar-roxx-vs-scorpio-n-comparison/chart.webp",
+      "alt": "Length: Scorpio N 4,662 mm, Thar Roxx 4,428 mm",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

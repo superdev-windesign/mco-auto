@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/home-ev-charger-installation-guide-india/hero.webp",
-    "alt": "Home EV charger guide: cost, load and permission",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "EV charger with its cable plugged in, fitted on a wall",
+    "credit": "Photo: Frolopiaton Palm / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -59,6 +59,12 @@
     {
       "type": "p",
       "text": "If you drive 50 km a day you use roughly 8 kWh. A 3.3 kW charger puts that back in under three hours. Many owners do not need a wall box at all, so try the portable charger first."
+    },
+    {
+      "type": "image",
+      "src": "articles/home-ev-charger-installation-guide-india/photo.webp",
+      "alt": "Electric car charging from a wall box in a garage",
+      "caption": "Photo: Who is Danny / Freepik"
     },
     {
       "type": "h2",

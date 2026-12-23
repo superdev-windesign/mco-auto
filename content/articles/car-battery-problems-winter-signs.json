@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/car-battery-problems-winter-signs/hero.webp",
-    "alt": "A car battery usually lasts three to five years",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Mechanic testing a car battery with a meter",
+    "credit": "Photo: uflypro / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -35,6 +35,12 @@
         "The battery light stays on. This can also mean a charging fault.",
         "The case is swollen, or you notice a smell like rotten eggs. Stop using it and get it replaced."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/car-battery-problems-winter-signs/photo.webp",
+      "alt": "Hands connecting clamps to a car battery",
+      "caption": "Photo: fongbeerredhot / Freepik"
     },
     {
       "type": "h2",

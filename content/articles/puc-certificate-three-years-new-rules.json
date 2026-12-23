@@ -14,9 +14,9 @@
   ],
   "hero": {
     "src": "articles/puc-certificate-three-years-new-rules/hero.webp",
-    "alt": "PUC certificate valid for 3 years for BS6 private cars up to 6 years old",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Car in a testing bay",
+    "credit": "Photo: zblaster / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -65,6 +65,12 @@
           "3 months"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/puc-certificate-three-years-new-rules/photo.webp",
+      "alt": "Exhaust pipe of a car",
+      "caption": "Photo: welcomia / Freepik"
     },
     {
       "type": "h2",

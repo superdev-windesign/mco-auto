@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/car-sales-november-2026-india/hero.webp",
-    "alt": "Bar chart of November 2026 dispatches led by Maruti Suzuki with 1,92,021 units",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "November 2026 car sales. Who sold the most?",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -90,6 +90,12 @@
           "+42.9%"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/car-sales-november-2026-india/chart.webp",
+      "alt": "Bar chart of November 2026 dispatches led by Maruti Suzuki with 1,92,021 units",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

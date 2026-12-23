@@ -17,14 +17,20 @@
   ],
   "hero": {
     "src": "articles/best-cng-cars-under-10-lakh-december-2026/hero.webp",
-    "alt": "Bar chart of the highest claimed CNG mileage among cars under ₹10 lakh",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Best CNG cars under ₹10 lakh. Mileage, boot space and safety",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
     {
       "type": "p",
       "text": "CNG suits people who drive a lot. In Delhi a kilogram costs ₹86.98 against ₹102.12 for a litre of petrol, and a CNG car goes further on each kilogram. The saving is real, but you give up boot space and some power. A factory-fitted kit also keeps the car's warranty simple."
+    },
+    {
+      "type": "image",
+      "src": "articles/best-cng-cars-under-10-lakh-december-2026/chart.webp",
+      "alt": "Bar chart of the highest claimed CNG mileage among cars under ₹10 lakh",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

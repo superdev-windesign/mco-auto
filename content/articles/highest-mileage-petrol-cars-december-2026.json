@@ -18,8 +18,8 @@
   ],
   "hero": {
     "src": "articles/highest-mileage-petrol-cars-december-2026/hero.webp",
-    "alt": "Bar chart of highest claimed petrol mileage led by the Duster hybrid at 29 kmpl",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Highest-mileage petrol cars. Hybrids and small cars, ranked",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -89,6 +89,12 @@
     {
       "type": "p",
       "text": "*At ₹102.12 per litre in Delhi, using claimed mileage. Real figures are usually lower. Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/highest-mileage-petrol-cars-december-2026/chart.webp",
+      "alt": "Bar chart of highest claimed petrol mileage led by the Duster hybrid at 29 kmpl",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

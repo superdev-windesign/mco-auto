@@ -18,8 +18,8 @@
   ],
   "hero": {
     "src": "articles/upcoming-honda-cars-2027-india/hero.webp",
-    "alt": "Timeline of Honda launches expected in 2027",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Honda's plan for 2027. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -55,6 +55,12 @@
           "₹9 to 14 lakh"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/upcoming-honda-cars-2027-india/chart.webp",
+      "alt": "Timeline of Honda launches expected in 2027",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/best-7-seater-cars-under-15-lakh-guide/hero.webp",
-    "alt": "Bar chart of 7-seater starting prices from Triber to XUV 7XO",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "7-seaters under ₹15 lakh. Which third row can adults use?",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -94,6 +94,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/best-7-seater-cars-under-15-lakh-guide/chart.webp",
+      "alt": "Bar chart of 7-seater starting prices from Triber to XUV 7XO",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

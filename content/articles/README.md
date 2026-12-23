@@ -39,7 +39,10 @@ Direct requests to many of these sites are blocked, so use web search and web fe
 
 ## Image rules
 
-- Allowed: our own graphics (`_tools/hero.py`), Motor Cosmo's cleaned car images, and licensed stock such as Freepik for general subjects (tyres, roads, charging). Record the credit in `hero.credit`, and the licence in the plan file.
+- **Every article gets a real picture as its hero.** An article about specific cars gets a `cars` hero (up to 3 of the site's own cut-out cars under a short headline, or 2 with `vs` for a Comparison). If the picture shows the present model in place of a new or special one, say "Current models shown" in the sub line. Any other article gets a Freepik photo.
+- Add one picture in the body too: a chart of the article's main numbers, or a second Freepik photo.
+- Freepik: `_tools/freepik.py` searches and downloads. Look at every photo before using it. Reject AI-made pictures (also those with a small star mark in a corner), foreign-language signs, and anything that shows what the article warns against. Prefer Indian roads and people. Credit is "Photo: <author> / Freepik". Add each photo to `_plans/photo-licences.md`.
+- If Freepik answers 401, the key is missing. Use a `poster` graphic for that run and tell Jitu.
 - Not allowed: photos from the news sites, brand press photos, and AI-generated images of real cars.
 - API keys never go into this repo. It is public.
 
@@ -73,4 +76,4 @@ Never change a slug after publishing. The rules the server applies are in `serve
 
 Body blocks: `p`, `h2` and `verdict` {text}, `list` {items}, `table` {head, rows, no empty cells}, `image` {src, alt, caption}, `faq` {items: [{q, a}]}.
 
-For a graphic hero, add an entry to `_tools/heroes.json` and run `python3 content/articles/_tools/hero.py <slug>`. Kinds: `bars` for comparing up to 7 numbers, `timeline` for 3 dates, and `poster` (an icon and a few large words) for articles without cars. Icons are in `_tools/icons`, from Lucide.
+For a drawn image, add an entry to `_tools/heroes.json` and run `python3 content/articles/_tools/hero.py <slug>` for the hero, or `<slug>/chart` for a chart in the body. Kinds: `cars` {cars, title, sub, tone, vs}, `bars` for comparing up to 7 numbers, `timeline` for 3 dates, and `poster` (an icon and a few large words). Icons are in `_tools/icons`, from Lucide.

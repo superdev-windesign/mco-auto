@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/petrol-diesel-cng-hybrid-ev-cost-per-km/hero.webp",
-    "alt": "Bar chart of fuel cost per km by fuel type",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "What does 1 km cost? Petrol, diesel, CNG, hybrid and EV",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -76,6 +76,12 @@
           "₹1.14"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/petrol-diesel-cng-hybrid-ev-cost-per-km/chart.webp",
+      "alt": "Bar chart of fuel cost per km by fuel type",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",
