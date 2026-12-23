@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/hsrp-number-plate-guide-india/hero.webp",
-    "alt": "HSRP plate guide: cost, booking and fake sites",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Blank number plate on the back of a car",
+    "credit": "Photo: tqs / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -35,6 +35,12 @@
         "Snap locks that break if someone removes the plate.",
         "A separate sticker with vehicle details on the windscreen."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/hsrp-number-plate-guide-india/photo.webp",
+      "alt": "Person fitting a number plate on a car",
+      "caption": "Photo: user33154880 / Freepik"
     },
     {
       "type": "h2",

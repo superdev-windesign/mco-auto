@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/tata-punch-vs-hyundai-exter-comparison/hero.webp",
-    "alt": "Automatic from ₹7.80 lakh in the Punch and ₹7 lakh in the Exter",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Punch or Exter? Small SUVs, big decision",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -84,6 +84,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/tata-punch-vs-hyundai-exter-comparison/chart.webp",
+      "alt": "Automatic from ₹7.80 lakh in the Punch and ₹7 lakh in the Exter",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

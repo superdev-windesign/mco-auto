@@ -18,14 +18,20 @@
   ],
   "hero": {
     "src": "articles/maruti-fronx-facelift-cng-spied/hero.webp",
-    "alt": "Bar chart comparing claimed CNG mileage of Baleno and Fronx",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Fronx CNG facelift spotted. More mileage on the way? Current cars shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
     {
       "type": "p",
       "text": "A camouflaged Maruti Fronx with a CNG sticker has been photographed on a truck near Delhi. It has new black five-spoke wheels and what look like sharper tail lamps. The cabin was not visible."
+    },
+    {
+      "type": "image",
+      "src": "articles/maruti-fronx-facelift-cng-spied/chart.webp",
+      "alt": "Bar chart comparing claimed CNG mileage of Baleno and Fronx",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/bh-number-plate-who-can-apply-tax/hero.webp",
-    "alt": "BH number plate: one registration for all of India",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Indian family sitting at the open boot of their car before a trip",
+    "credit": "Photo: nightunter / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -37,6 +37,12 @@
     {
       "type": "p",
       "text": "Business owners and self-employed people without such an employer do not qualify. Only private vehicles are allowed."
+    },
+    {
+      "type": "image",
+      "src": "articles/bh-number-plate-who-can-apply-tax/photo.webp",
+      "alt": "Car with a roof box on a mountain highway",
+      "caption": "Photo: alexgolovinphotography / Freepik"
     },
     {
       "type": "h2",

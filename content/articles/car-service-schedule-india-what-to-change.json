@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/car-service-schedule-india-what-to-change/hero.webp",
-    "alt": "Car service schedule by distance",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Mechanic pouring engine oil during a service",
+    "credit": "Photo: uflypro / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -78,6 +78,12 @@
     {
       "type": "p",
       "text": "There is no engine oil, but service is not zero. An EV needs an AC filter, brake fluid, tyre rotation and, much later, battery coolant. Hyundai lists brake fluid for the Creta Electric at 20,000 km or two years."
+    },
+    {
+      "type": "image",
+      "src": "articles/car-service-schedule-india-what-to-change/photo.webp",
+      "alt": "Mechanic checking under the bonnet",
+      "caption": "Photo: zinkevych / Freepik"
     },
     {
       "type": "h2",

@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/no-claim-bonus-car-insurance-explained/hero.webp",
-    "alt": "No-claim bonus gives up to 50% off own-damage premium",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Smiling driver giving a thumbs up from the car",
+    "credit": "Photo: TriangleProd / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -66,6 +66,12 @@
     {
       "type": "p",
       "text": "A useful rule: compare the repair bill with the bonus you would lose over the next two or three years, plus the compulsory amount you pay in every claim."
+    },
+    {
+      "type": "image",
+      "src": "articles/no-claim-bonus-car-insurance-explained/photo.webp",
+      "alt": "Driver holding a car key",
+      "caption": "Photo: hryshchyshen / Freepik"
     },
     {
       "type": "h2",

@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/used-car-checklist-india/hero.webp",
-    "alt": "Used car checklist: papers, body and test drive",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Checking under the bonnet of a car",
+    "credit": "Photo: standret / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -35,6 +35,12 @@
         "Check pending challans and unpaid highway toll. They can block the transfer.",
         "See the insurance policy. A sudden drop in the no-claim bonus means there was a claim."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/used-car-checklist-india/photo.webp",
+      "alt": "Man noting damage at the front of a used car",
+      "caption": "Photo: korrawinj / Freepik"
     },
     {
       "type": "h2",

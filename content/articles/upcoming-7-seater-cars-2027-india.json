@@ -18,8 +18,8 @@
   ],
   "hero": {
     "src": "articles/upcoming-7-seater-cars-2027-india/hero.webp",
-    "alt": "Timeline of 7-seat cars expected in 2027",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "New 7-seaters in 2027. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -85,6 +85,12 @@
           "Not known"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/upcoming-7-seater-cars-2027-india/chart.webp",
+      "alt": "Timeline of 7-seat cars expected in 2027",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

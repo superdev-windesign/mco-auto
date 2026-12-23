@@ -18,8 +18,8 @@
   ],
   "hero": {
     "src": "articles/electric-car-launches-2027-india-list/hero.webp",
-    "alt": "Bar chart of expected starting prices of EVs due in 2027",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "12 electric cars for 2027. Expected prices and timing",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -96,6 +96,12 @@
           "July to September, not confirmed"
         ]
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/electric-car-launches-2027-india-list/chart.webp",
+      "alt": "Bar chart of expected starting prices of EVs due in 2027",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

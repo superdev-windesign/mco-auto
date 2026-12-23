@@ -18,8 +18,8 @@
   ],
   "hero": {
     "src": "articles/automatic-cars-under-10-lakh-buying-guide/hero.webp",
-    "alt": "Bar chart of the cheapest automatic variant of seven cars",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Automatics under ₹10 lakh. The ones worth paying for",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -101,6 +101,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/automatic-cars-under-10-lakh-buying-guide/chart.webp",
+      "alt": "Bar chart of the cheapest automatic variant of seven cars",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

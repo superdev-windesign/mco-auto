@@ -14,9 +14,9 @@
   ],
   "hero": {
     "src": "articles/e20-petrol-old-car-what-to-do/hero.webp",
-    "alt": "E20 petrol advice for older cars",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Filling petrol in a car",
+    "credit": "Photo: Yulia Raneva / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -39,6 +39,12 @@
     {
       "type": "p",
       "text": "These statements come from the government and carmakers. Some owners report larger mileage losses. We have not run our own test."
+    },
+    {
+      "type": "image",
+      "src": "articles/e20-petrol-old-car-what-to-do/photo.webp",
+      "alt": "Fuel nozzle in a car's tank",
+      "caption": "Photo: Creativebird / Freepik"
     },
     {
       "type": "h2",

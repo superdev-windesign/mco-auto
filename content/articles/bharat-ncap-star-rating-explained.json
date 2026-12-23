@@ -18,14 +18,20 @@
   ],
   "hero": {
     "src": "articles/bharat-ncap-star-rating-explained/hero.webp",
-    "alt": "Bar chart of Bharat NCAP adult safety scores",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "How a car earns 5 stars. Bharat NCAP, explained",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
     {
       "type": "p",
       "text": "Stars on a car advertisement are easy to like and easy to misread. Bharat NCAP is India's own crash test programme. It gives one rating for adults and another for children, and two five-star cars can have quite different scores."
+    },
+    {
+      "type": "image",
+      "src": "articles/bharat-ncap-star-rating-explained/chart.webp",
+      "alt": "Bar chart of Bharat NCAP adult safety scores",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

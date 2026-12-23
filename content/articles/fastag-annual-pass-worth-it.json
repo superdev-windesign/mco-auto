@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/fastag-annual-pass-worth-it/hero.webp",
-    "alt": "FASTag annual pass costs about ₹15 per crossing",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Row of toll lanes on a highway",
+    "credit": "Photo: proxima13 / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -58,6 +58,12 @@
     {
       "type": "p",
       "text": "A return trip through one plaza counts as two crossings. So a person who drives home every weekend through one ₹85 plaza recovers the cost in about 19 weekends."
+    },
+    {
+      "type": "image",
+      "src": "articles/fastag-annual-pass-worth-it/photo.webp",
+      "alt": "Highway toll plaza seen from above",
+      "caption": "Photo: valtron84 / Freepik"
     },
     {
       "type": "h2",

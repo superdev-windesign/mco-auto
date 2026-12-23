@@ -13,9 +13,9 @@
   ],
   "hero": {
     "src": "articles/scrap-old-car-benefits-rules-india/hero.webp",
-    "alt": "Rules for 15-year-old cars: fitness test or scrapping",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Scrapyard full of old cars seen from above",
+    "credit": "Photo: photoikigai / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -46,6 +46,12 @@
     {
       "type": "p",
       "text": "The NCR rules have been argued in court more than once, so check the latest position before you sell or scrap."
+    },
+    {
+      "type": "image",
+      "src": "articles/scrap-old-car-benefits-rules-india/photo.webp",
+      "alt": "Rusted cars stacked at a scrapyard",
+      "caption": "Photo: benoklar / Freepik"
     },
     {
       "type": "h2",

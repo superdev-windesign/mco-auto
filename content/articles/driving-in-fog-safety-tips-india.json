@@ -14,9 +14,9 @@
   ],
   "hero": {
     "src": "articles/driving-in-fog-safety-tips-india/hero.webp",
-    "alt": "Fog driving advice: use low beam and slow down",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Car with headlamps on along a foggy road",
+    "credit": "Photo: Miva Magic / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -35,6 +35,12 @@
         "Check that both fog lamps, tail lamps and brake lamps work.",
         "Fill the washer tank and carry a torch and a warning triangle."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/driving-in-fog-safety-tips-india/photo.webp",
+      "alt": "Headlamps of cars in dense fog",
+      "caption": "Photo: user4266146 / Freepik"
     },
     {
       "type": "h2",

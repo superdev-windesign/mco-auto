@@ -18,8 +18,8 @@
   ],
   "hero": {
     "src": "articles/long-range-electric-suvs-under-25-lakh/hero.webp",
-    "alt": "Bar chart of claimed range of electric SUVs under ₹25 lakh",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Long-range EVs, under ₹25 lakh. 7 picks for the highway",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -95,6 +95,12 @@
     {
       "type": "p",
       "text": "The last column is our planning figure, not a test result. Speed, load, hills and weather all change it."
+    },
+    {
+      "type": "image",
+      "src": "articles/long-range-electric-suvs-under-25-lakh/chart.webp",
+      "alt": "Bar chart of claimed range of electric SUVs under ₹25 lakh",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

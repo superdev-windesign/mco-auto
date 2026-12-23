@@ -18,8 +18,8 @@
   ],
   "hero": {
     "src": "articles/honda-alpha-ev-price-range-variants/hero.webp",
-    "alt": "Honda Alpha prices: Core ₹18.99 lakh, Pro ₹19.99 lakh, Ultra ₹20.99 lakh",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Honda Alpha: which variant? ₹18.99 to 20.99 lakh, 502 km claimed",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -59,6 +59,12 @@
     {
       "type": "p",
       "text": "With battery rental you also pay ₹3.89 for every km. At 1,000 km a month that is ₹3,890, before the cost of charging."
+    },
+    {
+      "type": "image",
+      "src": "articles/honda-alpha-ev-price-range-variants/chart.webp",
+      "alt": "Honda Alpha prices: Core ₹18.99 lakh, Pro ₹19.99 lakh, Ultra ₹20.99 lakh",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

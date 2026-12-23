@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/cars-with-biggest-boot-under-15-lakh/hero.webp",
-    "alt": "Bar chart of the biggest boots led by the Tata Sierra at 622 litres",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Biggest boots under ₹15 lakh. Room for the whole family's bags",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -112,6 +112,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/cars-with-biggest-boot-under-15-lakh/chart.webp",
+      "alt": "Bar chart of the biggest boots led by the Tata Sierra at 622 litres",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/tata-nexon-vs-maruti-brezza-comparison/hero.webp",
-    "alt": "Tata Nexon boot 382 litres, Maruti Brezza 328 litres",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Nexon or Brezza? India's closest small-SUV fight",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -84,6 +84,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/tata-nexon-vs-maruti-brezza-comparison/chart.webp",
+      "alt": "Tata Nexon boot 382 litres, Maruti Brezza 328 litres",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",

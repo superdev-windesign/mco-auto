@@ -14,9 +14,9 @@
   ],
   "hero": {
     "src": "articles/car-insurance-claim-steps-after-accident/hero.webp",
-    "alt": "Steps for a car insurance claim after an accident",
-    "credit": "Graphic: Motor Cosmo",
-    "kind": "graphic"
+    "alt": "Driver on the phone next to two cars after a collision",
+    "credit": "Photo: tiko33 / Freepik",
+    "kind": "photo"
   },
   "body": [
     {
@@ -35,6 +35,12 @@
         "Note the other driver's name, phone, registration number and insurer.",
         "Do not sign anything or agree to pay on the spot."
       ]
+    },
+    {
+      "type": "image",
+      "src": "articles/car-insurance-claim-steps-after-accident/photo.webp",
+      "alt": "Person writing a damage report beside a car",
+      "caption": "Photo: chanakonlaorob / Freepik"
     },
     {
       "type": "h2",

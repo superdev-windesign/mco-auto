@@ -17,8 +17,8 @@
   ],
   "hero": {
     "src": "articles/hyundai-creta-vs-kia-seltos-comparison/hero.webp",
-    "alt": "Kia Seltos wheelbase 2,690 mm, Hyundai Creta 2,610 mm",
-    "credit": "Graphic: Motor Cosmo",
+    "alt": "Seltos or Creta? Same engines, different cars",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
     "kind": "graphic"
   },
   "body": [
@@ -84,6 +84,12 @@
     {
       "type": "p",
       "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/hyundai-creta-vs-kia-seltos-comparison/chart.webp",
+      "alt": "Kia Seltos wheelbase 2,690 mm, Hyundai Creta 2,610 mm",
+      "caption": "Chart: Motor Cosmo"
     },
     {
       "type": "h2",
