@@ -1,0 +1,127 @@
+{
+  "slug": "hyundai-creta-which-variant-to-buy",
+  "section": "blog",
+  "title": "Hyundai Creta: which variant should you buy? E to King explained",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Creta costs ₹10.96 to 20.33 lakh. We show what each step adds and why the EX (O) and SX are the sweet spots.",
+  "cars": [
+    "hyundai-creta"
+  ],
+  "tags": [
+    "Hyundai Creta",
+    "variants"
+  ],
+  "hero": {
+    "src": "articles/hyundai-creta-which-variant-to-buy/hero.webp",
+    "alt": "Bar chart of Hyundai Creta petrol manual variant prices",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The Creta has a long list of variants, and the price nearly doubles from bottom to top. All of them have six airbags and stability control, so you are paying for comfort, engines and gearboxes."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Variant",
+        "Petrol manual",
+        "What you gain over the one below"
+      ],
+      "rows": [
+        [
+          "E",
+          "₹10.96 lakh",
+          "Six airbags, stability control, rear AC vents, tyre pressure monitor"
+        ],
+        [
+          "EX",
+          "₹12.12 lakh",
+          "Touchscreen, wireless phone mirroring, push-button start"
+        ],
+        [
+          "EX (O)",
+          "₹13.19 lakh",
+          "Panoramic sunroof, rear camera, LED headlamps, automatic option"
+        ],
+        [
+          "S (O)",
+          "₹14.26 lakh",
+          "Automatic climate control, cruise control, alloy wheels"
+        ],
+        [
+          "SX",
+          "₹15.09 lakh",
+          "Digital driver display, wireless charger, connected features"
+        ],
+        [
+          "SX Premium",
+          "₹16.39 lakh",
+          "Ventilated seats, powered driver seat, 360-degree camera, branded audio"
+        ],
+        [
+          "King",
+          "₹17.28 lakh",
+          "Level 2 driver assistance"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Which one for you?"
+    },
+    {
+      "type": "p",
+      "text": "On a budget: EX (O). It adds the things you notice daily, such as the camera and better lights, for about ₹1.07 lakh over the EX."
+    },
+    {
+      "type": "p",
+      "text": "Best value overall: SX. It has nearly everything, but only with the 1.5-litre petrol and a manual gearbox. If you want an automatic with similar equipment, you must move up to the SX Premium iVT at ₹17.84 lakh."
+    },
+    {
+      "type": "p",
+      "text": "Automatic on a budget: EX (O) iVT at ₹14.55 lakh. Diesel automatic starts with the EX (O) at ₹16.23 lakh."
+    },
+    {
+      "type": "p",
+      "text": "Fast one: the 158 bhp turbo comes only as the King with a DCT, at ₹19.91 lakh."
+    },
+    {
+      "type": "h2",
+      "text": "One thing to consider"
+    },
+    {
+      "type": "p",
+      "text": "A new-generation Creta is expected around the middle of 2027. The present car will not become bad overnight, but it is a reason to bargain hard now and to avoid the most expensive variants, which usually lose the most value."
+    },
+    {
+      "type": "verdict",
+      "text": "Buy the SX if you are happy with a manual, or the EX (O) iVT if you need an automatic. The King is hard to justify this close to a new model."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Hyundai Creta",
+      "url": "https://www.cardekho.com/hyundai/creta"
+    },
+    {
+      "name": "CarDekho: E vs EX",
+      "url": "https://www.cardekho.com/news/general/2026-hyundai-creta-e-vs-ex-is-spending-rs-116-lakh-more-worth-it-37170.htm"
+    },
+    {
+      "name": "CarDekho: EX vs EX (O)",
+      "url": "https://www.cardekho.com/news/general/hyundai-creta-ex-vs-ex-o-is-the-rs-107-lakh-upgrade-worth-it-37174.htm"
+    },
+    {
+      "name": "Autocar India: next Creta",
+      "url": "https://www.autocarindia.com/car-news/upcoming-hyundai-launches-and-debuts-in-2027-441632"
+    }
+  ]
+}

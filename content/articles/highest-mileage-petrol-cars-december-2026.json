@@ -1,0 +1,136 @@
+{
+  "slug": "highest-mileage-petrol-cars-december-2026",
+  "section": "blog",
+  "title": "Highest-mileage petrol cars in India: hybrids lead, but small cars cost far less",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Renault Duster hybrid claims 29 kmpl. A Maruti Swift claims 26.25 at a third of the price. Which one actually saves money?",
+  "cars": [
+    "renault-duster",
+    "maruti-swift",
+    "maruti-victoris"
+  ],
+  "tags": [
+    "mileage",
+    "hybrid",
+    "petrol"
+  ],
+  "hero": {
+    "src": "articles/highest-mileage-petrol-cars-december-2026/hero.webp",
+    "alt": "Bar chart of highest claimed petrol mileage led by the Duster hybrid at 29 kmpl",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Two kinds of car top the mileage charts. Strong hybrids switch their engine off in slow traffic and use a battery. Small Maruti hatchbacks and sedans are simply light. Both save fuel, but the money works out very differently."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Claimed mileage",
+        "Price from",
+        "Fuel cost per 1,000 km*"
+      ],
+      "rows": [
+        [
+          "Renault Duster hybrid",
+          "29 kmpl",
+          "₹16.99 lakh",
+          "₹3,521"
+        ],
+        [
+          "Maruti Victoris hybrid",
+          "28.65 kmpl",
+          "₹16.43 lakh",
+          "₹3,564"
+        ],
+        [
+          "Toyota Hyryder hybrid",
+          "27.97 kmpl",
+          "₹17.18 lakh",
+          "₹3,651"
+        ],
+        [
+          "Honda City hybrid",
+          "27.26 kmpl",
+          "₹21.36 lakh",
+          "₹3,746"
+        ],
+        [
+          "Maruti Swift",
+          "26.25 kmpl",
+          "₹5.84 lakh",
+          "₹3,890"
+        ],
+        [
+          "Maruti Dzire",
+          "26.13 kmpl",
+          "₹6.34 lakh",
+          "₹3,908"
+        ],
+        [
+          "Maruti Celerio",
+          "26 kmpl",
+          "₹4.7 lakh",
+          "₹3,928"
+        ],
+        [
+          "Maruti Wagon R",
+          "25.19 kmpl",
+          "₹4.99 lakh",
+          "₹4,054"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*At ₹102.12 per litre in Delhi, using claimed mileage. Real figures are usually lower. Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Does a hybrid pay back?"
+    },
+    {
+      "type": "p",
+      "text": "Take the Victoris. The hybrid starts at ₹16.43 lakh and claims 28.65 kmpl. The regular petrol claims 21.18 kmpl. On those figures the hybrid saves about ₹1,257 per 1,000 km. If the hybrid costs ₹2 lakh more than a similar petrol automatic, you need about 159,000 km to recover it. In heavy city traffic, hybrids save more than this simple sum suggests."
+    },
+    {
+      "type": "h2",
+      "text": "Who should buy what"
+    },
+    {
+      "type": "list",
+      "items": [
+        "City driving over 1,500 km a month: a strong hybrid makes sense.",
+        "Short trips and a limited budget: Swift, Dzire or Celerio.",
+        "Mostly highways: the hybrid advantage shrinks. A diesel may suit you better."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "For most buyers, the Dzire is the smartest high-mileage car: cheap to buy, cheap to run and rated five stars. Go hybrid only if you drive a lot in the city."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Maruti Swift",
+      "url": "https://www.cardekho.com/maruti/swift"
+    },
+    {
+      "name": "CarDekho: Maruti Dzire",
+      "url": "https://www.cardekho.com/maruti/dzire"
+    },
+    {
+      "name": "CarToq: Duster hybrid",
+      "url": "https://www.cartoq.com/car-news/strong-hybrid-vs-plug-in-hybrid-differences/"
+    },
+    {
+      "name": "V3Cars: fuel prices",
+      "url": "https://www.v3cars.com/fuel-price-in-india"
+    }
+  ]
+}

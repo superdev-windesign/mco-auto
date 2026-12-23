@@ -1,0 +1,122 @@
+{
+  "slug": "bh-number-plate-who-can-apply-tax",
+  "section": "blog",
+  "title": "BH number plate: who can get it, how much tax you pay and when it is not worth it",
+  "date": "2026-12-23",
+  "cat": "Rules & documents",
+  "author": "Motor Cosmo Desk",
+  "summary": "Move states for work? BH registration saves you from re-registering the car. You pay road tax for two years at a time.",
+  "cars": [],
+  "tags": [
+    "BH series",
+    "registration"
+  ],
+  "hero": {
+    "src": "articles/bh-number-plate-who-can-apply-tax/hero.webp",
+    "alt": "BH number plate: one registration for all of India",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Normally, if you move to another state for good, you must register your car again and pay road tax there. A BH, or Bharat, series plate avoids this. It is made for people whose job moves them around."
+    },
+    {
+      "type": "h2",
+      "text": "Who can apply"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Central and state government employees, and defence staff.",
+        "Employees of public sector companies and banks.",
+        "Private-sector employees whose company has offices in at least four states or union territories. You do not need to have worked in all of them."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Business owners and self-employed people without such an employer do not qualify. Only private vehicles are allowed."
+    },
+    {
+      "type": "h2",
+      "text": "Road tax"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Invoice price, without GST",
+        "Petrol, CNG, hybrid",
+        "Diesel",
+        "Electric"
+      ],
+      "rows": [
+        [
+          "Below ₹10 lakh",
+          "8%",
+          "10%",
+          "6%"
+        ],
+        [
+          "₹10 to 20 lakh",
+          "10%",
+          "12%",
+          "8%"
+        ],
+        [
+          "Above ₹20 lakh",
+          "12%",
+          "14%",
+          "10%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The rate is for 15 years, and you pay two years at a time. Autocar India reports a formula that also adds a 25% surcharge."
+    },
+    {
+      "type": "p",
+      "text": "Example: a petrol car with an invoice price of ₹9 lakh before GST. The full tax at 8% is ₹72,000. With the surcharge it is ₹90,000, and the share for two years is ₹12,000."
+    },
+    {
+      "type": "h2",
+      "text": "Is it cheaper?"
+    },
+    {
+      "type": "p",
+      "text": "The first payment is much smaller than a full state road tax. Over 15 years, the total may be similar or higher, depending on your state. Compare it with your state's rate, especially if you plan to stay in one place."
+    },
+    {
+      "type": "h2",
+      "text": "How to apply"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tell the dealer before billing that you want a BH number.",
+        "Give your official ID, or Form 60 signed by your private employer.",
+        "The dealer applies on Vahan. After approval you pay tax for two years, and the number is issued by the system.",
+        "Pay the next instalment on time. The late fee is ₹100 a day after a short grace period."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "You cannot choose a fancy number. If you sell to someone who does not qualify, the car must move to a normal state number."
+    },
+    {
+      "type": "verdict",
+      "text": "Excellent if you are likely to change states within five years. If you will stay in one state, normal registration is simpler and makes resale easier."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/auto-features/bh-number-plate-eligibility-cost-and-how-to-apply-441242"
+    },
+    {
+      "name": "Zurich Kotak",
+      "url": "https://www.zurichkotak.com/knowledge-center/car-insurance/bh-number-plate"
+    }
+  ]
+}

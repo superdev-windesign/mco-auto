@@ -1,0 +1,142 @@
+{
+  "slug": "tata-punch-vs-hyundai-exter-comparison",
+  "section": "blog",
+  "title": "Tata Punch vs Hyundai Exter: small SUVs at ₹5.8 lakh, compared",
+  "date": "2026-12-23",
+  "cat": "Comparison",
+  "author": "Motor Cosmo Desk",
+  "summary": "They start just ₹1,000 apart. The Punch has a 5-star rating and a turbo. The Exter has a smoother four-cylinder engine.",
+  "cars": [
+    "tata-punch",
+    "hyundai-exter"
+  ],
+  "tags": [
+    "Punch",
+    "Exter",
+    "comparison"
+  ],
+  "hero": {
+    "src": "articles/tata-punch-vs-hyundai-exter-comparison/hero.webp",
+    "alt": "Automatic from ₹7.80 lakh in the Punch and ₹7 lakh in the Exter",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "For a first car, these two are often on the same list. Both were updated in 2026, both have six airbags on every variant, and both offer petrol and CNG."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Tata Punch",
+        "Hyundai Exter"
+      ],
+      "rows": [
+        [
+          "Starting price",
+          "₹5.8 lakh",
+          "₹5.81 lakh"
+        ],
+        [
+          "Length",
+          "3,876 mm",
+          "3,830 mm"
+        ],
+        [
+          "Wheelbase",
+          "2,445 mm",
+          "2,450 mm"
+        ],
+        [
+          "Boot",
+          "366 litres",
+          "391 litres"
+        ],
+        [
+          "Petrol engine",
+          "1.2-litre, 3 cylinders, 88 PS",
+          "1.2-litre, 4 cylinders, 82 bhp"
+        ],
+        [
+          "Turbo option",
+          "120 PS, from ₹8.52 lakh",
+          "No"
+        ],
+        [
+          "CNG from",
+          "₹6.9 lakh",
+          "₹7.04 lakh"
+        ],
+        [
+          "CNG automatic",
+          "Yes, from ₹8.84 lakh",
+          "No"
+        ],
+        [
+          "Crash rating",
+          "5 stars",
+          "Not on the Bharat NCAP list"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Driving and refinement"
+    },
+    {
+      "type": "p",
+      "text": "A four-cylinder engine is naturally smoother than a three-cylinder one, so the Exter should feel calmer at a traffic light. The Punch answers with a turbo that has far more pull, useful on hills or with a full car."
+    },
+    {
+      "type": "h2",
+      "text": "Space and features"
+    },
+    {
+      "type": "p",
+      "text": "The Exter has a slightly bigger boot, 391 against 366 litres. The Punch gets a 10.25-inch screen and a 360-degree camera on higher variants, which the Exter does not list. Both offer a regular sunroof."
+    },
+    {
+      "type": "h2",
+      "text": "Safety"
+    },
+    {
+      "type": "p",
+      "text": "This is the clearest difference. The Punch scored 30.58 out of 32 for adults and 45 out of 49 for children in Bharat NCAP. The Exter has the same number of airbags, but there is no Bharat NCAP score to compare."
+    },
+    {
+      "type": "h2",
+      "text": "Which variant?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Punch: the Pure Plus at ₹7.22 lakh adds the screen, rear camera and cruise control.",
+        "Exter: the HX3 at ₹6.37 lakh is good value, and its AMT at ₹7 lakh is the cheaper automatic."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Pick the Punch for safety, engine choice and CNG with an automatic. Pick the Exter for a smooth, simple city car, especially if you want the cheaper automatic."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Tata Punch",
+      "url": "https://www.cardekho.com/tata/punch"
+    },
+    {
+      "name": "CarDekho: Hyundai Exter",
+      "url": "https://www.cardekho.com/hyundai/exter"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    }
+  ]
+}

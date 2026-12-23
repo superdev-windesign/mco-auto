@@ -1,0 +1,94 @@
+{
+  "slug": "upcoming-honda-cars-2027-india",
+  "section": "news",
+  "title": "Honda's 2027 plan for India: Prelude, Avancier and a new sub-4 metre SUV",
+  "date": "2026-12-23",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "Honda is expected to bring a hybrid coupe, a large six-seat SUV and a small SUV. Only the small one is officially confirmed so far.",
+  "cars": [
+    "honda-elevate",
+    "honda-amaze",
+    "honda-city"
+  ],
+  "tags": [
+    "Honda",
+    "upcoming",
+    "2027"
+  ],
+  "hero": {
+    "src": "articles/upcoming-honda-cars-2027-india/hero.webp",
+    "alt": "Timeline of Honda launches expected in 2027",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Honda has just launched its first electric car in India, the Alpha. Next year it is expected to cover both ends of the market, with two expensive imports and one small SUV that could matter far more to its sales."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Model",
+        "Type",
+        "Expected window",
+        "Expected price"
+      ],
+      "rows": [
+        [
+          "Prelude",
+          "Two-door hybrid coupe",
+          "April to June 2027",
+          "₹70 to 80 lakh"
+        ],
+        [
+          "Avancier",
+          "Three-row hybrid SUV, six seats",
+          "July to September 2027",
+          "₹55 to 65 lakh"
+        ],
+        [
+          "New compact SUV",
+          "Under 4 metres",
+          "October to December 2027",
+          "₹9 to 14 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The small SUV is the big one"
+    },
+    {
+      "type": "p",
+      "text": "Honda has confirmed a sub-4 metre SUV. It would be the brand's second car under four metres after the Amaze, which means it can qualify for the lower 18% GST slab if the engine is small enough. A 1.2-litre engine with petrol, hybrid and CNG options has been reported, but Honda has not confirmed any of that."
+    },
+    {
+      "type": "p",
+      "text": "The segment is tough. The Nexon, Brezza, Venue, Sonet, XUV 3XO and Kylaq are all strong sellers, and several have been updated in the past year."
+    },
+    {
+      "type": "h2",
+      "text": "Prelude and Avancier"
+    },
+    {
+      "type": "p",
+      "text": "The Prelude will come as a small batch of imported cars with a 2.0-litre hybrid system of about 200 hp. Work on fuel compatibility and tyres for India was still going on. The Avancier is a large SUV with a two-motor hybrid system and all-wheel drive."
+    },
+    {
+      "type": "verdict",
+      "text": "If you want a Honda SUV on a budget, the compact model is worth watching, but it is about a year away. The Elevate remains the sensible Honda SUV to buy now."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India: Honda in 2027",
+      "url": "https://www.autocarindia.com/car-news/upcoming-honda-launches-and-debuts-in-2027-441636"
+    },
+    {
+      "name": "Auto Punditz: 2027 launch calendar",
+      "url": "https://www.autopunditz.com/post/upcoming-cars-and-bikes-in-india-in-2027-quarter-wise-launch-calendar"
+    }
+  ]
+}

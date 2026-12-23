@@ -1,0 +1,142 @@
+{
+  "slug": "traffic-fines-india-list-car-drivers",
+  "section": "blog",
+  "title": "Traffic fines for car drivers in India: the ones that cost ₹10,000 and more",
+  "date": "2026-12-23",
+  "cat": "Rules & documents",
+  "author": "Motor Cosmo Desk",
+  "summary": "Drunk driving, a missing PUC and blocking an ambulance are the costly ones. See the common fines and how to check a challan.",
+  "cars": [],
+  "tags": [
+    "traffic fines",
+    "challan"
+  ],
+  "hero": {
+    "src": "articles/traffic-fines-india-list-car-drivers/hero.webp",
+    "alt": "Traffic fines for car drivers in India",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Cameras now send challans without a policeman stopping you, so many drivers learn about a fine months later. These are the common ones under the Motor Vehicles Act. States can set their own amounts within central limits, so yours may differ."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Offence",
+        "Fine, first time",
+        "Repeat"
+      ],
+      "rows": [
+        [
+          "No seat belt",
+          "₹1,000",
+          "₹1,000"
+        ],
+        [
+          "Child under 14 not secured",
+          "₹1,000",
+          "₹1,000"
+        ],
+        [
+          "No insurance",
+          "₹2,000",
+          "₹4,000"
+        ],
+        [
+          "Speeding, car",
+          "₹1,000 to 2,000",
+          "Licence action possible"
+        ],
+        [
+          "Jumping a red light",
+          "₹1,000 to 5,000",
+          "Higher"
+        ],
+        [
+          "Using a phone while driving",
+          "Up to ₹5,000",
+          "Up to ₹10,000"
+        ],
+        [
+          "Dangerous driving",
+          "Up to ₹5,000 or court",
+          "Higher"
+        ],
+        [
+          "No valid PUC certificate",
+          "Up to ₹10,000",
+          "Up to ₹10,000"
+        ],
+        [
+          "Not giving way to an emergency vehicle",
+          "₹10,000",
+          "₹10,000"
+        ],
+        [
+          "Drunk driving",
+          "Up to ₹10,000, jail up to 6 months",
+          "₹15,000, jail up to 2 years"
+        ],
+        [
+          "Letting a minor drive",
+          "₹25,000 and jail up to 3 years for the owner or guardian",
+          "Court"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Published lists differ for some offences, such as red lights and speeding, because states and vehicle types differ. Your challan shows the exact amount."
+    },
+    {
+      "type": "h2",
+      "text": "Fines people forget"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The rear seat belt. The rule covers all passengers.",
+        "PUC. It is a small paper with one of the biggest fines.",
+        "Giving the car to a teenager. The owner is punished, and the registration can be cancelled for 12 months."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to check and pay"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Open the official e-challan page on Parivahan and enter your vehicle number.",
+        "Look at the photo, date and place. Check that it is your car.",
+        "Pay on the same site and save the receipt.",
+        "If it is wrong, raise a complaint there with proof. Do not ignore it, because unpaid challans can block an RC transfer."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Be careful with messages that contain a challan link or an app file. Fraudsters use them often. Type the official address yourself."
+    },
+    {
+      "type": "verdict",
+      "text": "Seat belts for everyone, papers in DigiLocker, phone on a mount. These three habits avoid most fines in this list."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Spinny",
+      "url": "https://www.spinny.com/blog/traffic-fines-in-india/"
+    },
+    {
+      "name": "Cars24",
+      "url": "https://www.cars24.com/news/auto-trends/new-traffic-rules-in-india/"
+    },
+    {
+      "name": "CarToq: child seats",
+      "url": "https://www.cartoq.com/car-life/child-car-seat-safety-mvd-officer-guide/"
+    }
+  ]
+}

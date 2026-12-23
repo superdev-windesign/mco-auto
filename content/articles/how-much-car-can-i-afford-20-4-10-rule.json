@@ -1,0 +1,131 @@
+{
+  "slug": "how-much-car-can-i-afford-20-4-10-rule",
+  "section": "blog",
+  "title": "How much car can you afford? The 20/4/10 rule with Indian salaries",
+  "date": "2026-12-23",
+  "cat": "Finance & insurance",
+  "author": "Motor Cosmo Desk",
+  "summary": "Put 20% down, repay in 4 years and keep the EMI near 10% of income. We show the budget for salaries from ₹50,000 to ₹2 lakh.",
+  "cars": [],
+  "tags": [
+    "budget",
+    "EMI",
+    "car loan"
+  ],
+  "hero": {
+    "src": "articles/how-much-car-can-i-afford-20-4-10-rule/hero.webp",
+    "alt": "The 20/4/10 rule for car budgets",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "A bank will often lend more than you should borrow. The 20/4/10 rule is an old way to set your own limit: pay at least 20% upfront, take a loan of four years or less, and keep the monthly cost at 10% of income."
+    },
+    {
+      "type": "h2",
+      "text": "What it means in rupees"
+    },
+    {
+      "type": "p",
+      "text": "We used a rate of 9% and counted only the EMI in the 10%."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Monthly take-home",
+        "EMI limit",
+        "Loan possible",
+        "On-road budget"
+      ],
+      "rows": [
+        [
+          "₹50,000",
+          "₹5,000",
+          "₹2,01,000",
+          "₹2,51,000"
+        ],
+        [
+          "₹75,000",
+          "₹7,500",
+          "₹3,01,000",
+          "₹3,77,000"
+        ],
+        [
+          "₹1,00,000",
+          "₹10,000",
+          "₹4,02,000",
+          "₹5,02,000"
+        ],
+        [
+          "₹1,50,000",
+          "₹15,000",
+          "₹6,03,000",
+          "₹7,53,000"
+        ],
+        [
+          "₹2,00,000",
+          "₹20,000",
+          "₹8,04,000",
+          "₹10,05,000"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Those budgets look small, and that is the honest part of this exercise. With ₹1 lakh a month, a strict version of the rule points to a car of around ₹5 lakh on the road."
+    },
+    {
+      "type": "h2",
+      "text": "A practical version for India"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Raise the down payment to 30 or 40%. This is the best way to afford a better car.",
+        "Allow the EMI to reach 15% if you have no home loan or other EMI.",
+        "Go up to five years, but not seven. You may still be paying when the car needs new tyres and a big service.",
+        "Keep six months of expenses aside before you pay the down payment."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Count the full monthly cost"
+    },
+    {
+      "type": "p",
+      "text": "For a ₹10 lakh petrol car driven 1,000 km a month, fuel is around ₹7,000. Add insurance, service, parking and tolls. Total running cost can easily match the EMI. Our ownership cost tool can work it out for your car."
+    },
+    {
+      "type": "h2",
+      "text": "Still want the bigger car?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Look at a two to three-year-old used car of the same model.",
+        "Choose a middle variant instead of the top one.",
+        "Wait six months and add to the down payment."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Use 20/4/10 as a warning light and not as law. If your EMI crosses 15% of your income, pick a cheaper car. You will enjoy it more."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cars24",
+      "url": "https://cars24.com/article/20-4-10-rule-for-car-buying"
+    },
+    {
+      "name": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/latest-updates/how-can-the-20-4-10-budgeting-rule-help-in-your-car-buying-decision/article-194431/"
+    },
+    {
+      "name": "Goodreturns: loan rates",
+      "url": "https://www.goodreturns.in/personal-finance/car-loan-interest-rates-dec-2026-get-rs-5-lac-car-loan-at-8-interest-check-latest-emi-processi-1553917.html"
+    }
+  ]
+}

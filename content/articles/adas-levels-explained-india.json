@@ -1,0 +1,117 @@
+{
+  "slug": "adas-levels-explained-india",
+  "section": "blog",
+  "title": "ADAS Level 1, 2 and 2+ explained: what your car can do and what it can't",
+  "date": "2026-12-23",
+  "cat": "Safety",
+  "author": "Motor Cosmo Desk",
+  "summary": "Lane assist and automatic braking help, but no car sold in India drives itself. A plain guide with examples.",
+  "cars": [
+    "mahindra-xuv-3xo",
+    "hyundai-creta",
+    "tata-harrier"
+  ],
+  "tags": [
+    "ADAS",
+    "safety"
+  ],
+  "hero": {
+    "src": "articles/adas-levels-explained-india/hero.webp",
+    "alt": "ADAS levels explained for Indian buyers",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Salespeople love to say Level 2. The number describes how much of the driving the car can help with at the same time. It does not describe how good the system is, and in every level you can buy in India, you are the driver."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Level",
+        "What the car can do",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "0",
+          "Only warns you, for example about a car in the blind spot",
+          "Maruti Brezza"
+        ],
+        [
+          "1",
+          "Helps with steering or with speed, one at a time",
+          "Honda Amaze, Kia Sonet"
+        ],
+        [
+          "2",
+          "Steers and controls speed together on clear, marked roads",
+          "Hyundai Creta, Tata Harrier, Mahindra XUV 3XO"
+        ],
+        [
+          "2+",
+          "A marketing name for a smoother Level 2, such as assisted lane changes",
+          "Kia Seltos, Mahindra BE 6"
+        ],
+        [
+          "3",
+          "Drives itself in limited conditions, and you may look away",
+          "Not available in India"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The features that matter most"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Automatic emergency braking: brakes if you are about to hit something. The most useful of all.",
+        "Blind-spot alert: very helpful on wide highways.",
+        "Rear cross-traffic alert: warns you when reversing out of a parking space.",
+        "Adaptive cruise control: keeps a set gap from the car in front. Good on expressways."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where it struggles in India"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Faded or missing lane lines.",
+        "Bikes and autos that cut in close. The system may brake suddenly, and the car behind may not.",
+        "Heavy rain, fog, or a dirty windscreen or radar.",
+        "Animals and people crossing at unexpected places."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three habits"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Learn to adjust or switch off each feature before a long trip.",
+        "Keep your hands on the wheel, always.",
+        "After a windscreen or bumper repair, ask the workshop to recalibrate the camera or radar."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "ADAS is a good second pair of eyes for highway drivers. Buy it for emergency braking and blind-spot alerts, and never as a reason to pay less attention."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/auto-features/different-levels-of-adas-explained-441364"
+    },
+    {
+      "name": "Hyundai India",
+      "url": "https://www.hyundai.com/in/en/blog/adas-level-1-vs-level-2"
+    }
+  ]
+}

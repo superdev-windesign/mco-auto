@@ -1,0 +1,131 @@
+{
+  "slug": "maruti-dzire-vs-honda-amaze-comparison",
+  "section": "blog",
+  "title": "Maruti Dzire vs Honda Amaze: mileage or a smoother automatic?",
+  "date": "2026-12-23",
+  "cat": "Comparison",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Dzire is cheaper and goes further on a litre. The Amaze has a CVT, driver assistance and a bigger boot.",
+  "cars": [
+    "maruti-dzire",
+    "honda-amaze"
+  ],
+  "tags": [
+    "Dzire",
+    "Amaze",
+    "sedan"
+  ],
+  "hero": {
+    "src": "articles/maruti-dzire-vs-honda-amaze-comparison/hero.webp",
+    "alt": "Claimed mileage: Dzire 26.13 kmpl, Amaze 19.46 kmpl",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Small sedans are losing buyers to SUVs, but they remain sensible. They are efficient, easy to drive and have a proper closed boot. These two are the ones to compare."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Maruti Dzire",
+        "Honda Amaze"
+      ],
+      "rows": [
+        [
+          "Starting price",
+          "₹6.34 lakh",
+          "₹7.65 lakh"
+        ],
+        [
+          "Length",
+          "3,995 mm",
+          "3,995 mm"
+        ],
+        [
+          "Wheelbase",
+          "2,450 mm",
+          "2,470 mm"
+        ],
+        [
+          "Boot",
+          "382 litres",
+          "416 litres"
+        ],
+        [
+          "Claimed petrol mileage",
+          "26.13 kmpl",
+          "19.46 kmpl"
+        ],
+        [
+          "CNG",
+          "Yes, from ₹8.21 lakh",
+          "No factory CNG listed"
+        ],
+        [
+          "Automatic",
+          "AMT from ₹7.75 lakh",
+          "CVT from ₹8.7 lakh"
+        ],
+        [
+          "Adult crash score",
+          "29.46 of 32",
+          "28.33 of 32"
+        ],
+        [
+          "Child crash score",
+          "41.57 of 49",
+          "40.81 of 49"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Running cost"
+    },
+    {
+      "type": "p",
+      "text": "On claimed figures and Delhi petrol at ₹102.12, the Dzire uses about ₹3,908 of petrol per 1,000 km and the Amaze ₹5,248. If you drive 12,000 km a year, that is a difference of about ₹16,074 a year."
+    },
+    {
+      "type": "h2",
+      "text": "In traffic"
+    },
+    {
+      "type": "p",
+      "text": "The Amaze's CVT has no gear steps, so it creeps smoothly. The Dzire's AMT is cheaper and more efficient but can feel slow to change gear. If you spend two hours a day in jams, drive both before you decide."
+    },
+    {
+      "type": "h2",
+      "text": "Equipment"
+    },
+    {
+      "type": "p",
+      "text": "The top Dzire has a sunroof and a 360-degree camera, neither of which the Amaze offers. The Amaze ZX has driver assistance such as automatic emergency braking, which the Dzire does not list. Both have six airbags as standard. For child protection, the Amaze has four stars and the Dzire five."
+    },
+    {
+      "type": "verdict",
+      "text": "The Dzire is the right choice for most people because of its price, mileage and CNG option. Choose the Amaze CVT if you want the smoothest automatic in this class."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Maruti Dzire",
+      "url": "https://www.cardekho.com/maruti/dzire"
+    },
+    {
+      "name": "CarDekho: Honda Amaze",
+      "url": "https://www.cardekho.com/honda/amaze"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "gst-on-cars-2026-explained",
+  "section": "blog",
+  "title": "GST on cars explained: why a 3.99 metre car can be taxed at 18% and a longer one at 40%",
+  "date": "2026-12-23",
+  "cat": "Finance & insurance",
+  "author": "Motor Cosmo Desk",
+  "summary": "Length and engine size decide the tax on your car. We show the slabs with examples, and why some variants cost more than expected.",
+  "cars": [
+    "maruti-brezza",
+    "hyundai-creta",
+    "tata-nexon-ev"
+  ],
+  "tags": [
+    "GST",
+    "car price"
+  ],
+  "hero": {
+    "src": "articles/gst-on-cars-2026-explained/hero.webp",
+    "alt": "GST on cars: 18% or 40% depending on length and engine size",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "GST is already inside the ex-showroom price, so you never see it as a separate shock. But it explains a lot of odd pricing. Since 22 September 2025, cars fall into two main groups, and the old extra cess is gone."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type of car",
+        "GST"
+      ],
+      "rows": [
+        [
+          "Petrol, CNG or LPG, up to 1,200 cc and up to 4 metres long",
+          "18%"
+        ],
+        [
+          "Diesel, up to 1,500 cc and up to 4 metres long",
+          "18%"
+        ],
+        [
+          "Any car over those limits, including most SUVs",
+          "40%"
+        ],
+        [
+          "Hybrids",
+          "18% if within the size limits, otherwise 40%"
+        ],
+        [
+          "Electric cars",
+          "5%"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Both conditions must be met"
+    },
+    {
+      "type": "p",
+      "text": "A car has to be short enough and have a small enough engine. The Maruti Brezza shows this well. It is under four metres. With the 1.0-litre turbo it fits the 18% group, but with the 1.5-litre petrol it goes over 1,200 cc and is taxed at 40%."
+    },
+    {
+      "type": "h2",
+      "text": "What the tax does to the price"
+    },
+    {
+      "type": "p",
+      "text": "Imagine a car with a factory and dealer price of ₹8 lakh before tax. At 18% it costs ₹9.44 lakh. At 40% it costs ₹11.2 lakh. That is why so many cars are designed to be exactly 3,995 mm long."
+    },
+    {
+      "type": "h2",
+      "text": "How to use this when buying"
+    },
+    {
+      "type": "list",
+      "items": [
+        "If you compare two engines in the same small SUV, check whether one crosses the limit. The smaller turbo may be both cheaper and quicker.",
+        "An electric car gets a large tax advantage. That narrows the price gap with petrol.",
+        "Road tax and insurance are calculated on top of the ex-showroom price, so a higher GST raises those too.",
+        "Do not let anyone add GST to an ex-showroom price. It is already included."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "If two cars suit you equally, the one in the 18% group usually gives more car for the money. Just do not choose a cramped car only to save tax."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is there GST on road tax?",
+          "a": "No. Road tax goes to the state and is separate."
+        },
+        {
+          "q": "Is GST charged on insurance and accessories?",
+          "a": "Yes, they carry their own GST. Ask for a bill that shows each item separately."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "PIB factsheet",
+      "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149276"
+    },
+    {
+      "name": "ClearTax",
+      "url": "https://cleartax.in/s/gst-on-cars"
+    },
+    {
+      "name": "Business Standard: EV rate",
+      "url": "https://www.business-standard.com/industry/auto/ev-makers-relieved-gst-stays-5-per-cent-125090400913_1.html"
+    }
+  ]
+}

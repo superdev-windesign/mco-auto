@@ -1,0 +1,130 @@
+{
+  "slug": "zero-depreciation-insurance-worth-it",
+  "section": "blog",
+  "title": "Zero depreciation cover: what it pays for, and when to stop buying it",
+  "date": "2026-12-23",
+  "cat": "Finance & insurance",
+  "author": "Motor Cosmo Desk",
+  "summary": "A normal policy cuts 50% from plastic parts. Zero dep pays in full for about 15% more premium. Best for cars under five years old.",
+  "cars": [],
+  "tags": [
+    "insurance",
+    "zero depreciation"
+  ],
+  "hero": {
+    "src": "articles/zero-depreciation-insurance-worth-it/hero.webp",
+    "alt": "Zero depreciation insurance pays full value for parts",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "You have a full insurance policy, your bumper breaks, and the insurer pays only half. That is not a mistake. Parts lose value with age, and a normal policy deducts it. Zero depreciation is the add-on that removes this cut."
+    },
+    {
+      "type": "h2",
+      "text": "What a normal policy deducts"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Part",
+        "Deduction"
+      ],
+      "rows": [
+        [
+          "Plastic, rubber and nylon parts",
+          "50%"
+        ],
+        [
+          "Fibreglass parts",
+          "30%"
+        ],
+        [
+          "Glass",
+          "Nothing"
+        ],
+        [
+          "Metal parts, 6 months to 1 year old",
+          "5%"
+        ],
+        [
+          "Metal parts, 1 to 2 years",
+          "10%"
+        ],
+        [
+          "Metal parts, 2 to 3 years",
+          "15%"
+        ],
+        [
+          "Metal parts, 3 to 4 years",
+          "25%"
+        ],
+        [
+          "Metal parts, 4 to 5 years",
+          "35%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Modern bumpers, grilles and lamp housings are mostly plastic, so the 50% line hurts the most."
+    },
+    {
+      "type": "h2",
+      "text": "A simple example"
+    },
+    {
+      "type": "p",
+      "text": "A repair costs ₹40,000, of which ₹24,000 is for plastic parts. A normal policy cuts ₹12,000 for those alone, and you pay that plus the compulsory amount. With zero dep you pay only the compulsory amount. The add-on costs roughly 15% more in premium."
+    },
+    {
+      "type": "h2",
+      "text": "What it does not cover"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tyres and battery, in most policies.",
+        "Engine damage from driving through water. That needs an engine protection add-on.",
+        "Normal wear, breakdowns, and driving without a valid licence.",
+        "More claims than the policy allows. Many limit the number per year, so read that line."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to buy and when to stop"
+    },
+    {
+      "type": "list",
+      "items": [
+        "New to five years old: worth it for almost everyone.",
+        "Luxury cars: worth it for as long as the insurer offers it, because parts are expensive.",
+        "Over five years: few insurers offer it, and the premium rises. Compare it with the car's insured value."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Remember that a total loss is a different matter. If the car is stolen or destroyed, you get the insured declared value, which falls every year. Zero dep does not raise that amount."
+    },
+    {
+      "type": "verdict",
+      "text": "Buy it for the first five years. After that, compare the extra premium with one likely bumper repair and decide with numbers."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Digit Insurance",
+      "url": "https://www.godigit.com/motor-insurance/car-insurance/zero-depreciation-car-insurance"
+    },
+    {
+      "name": "Zurich Kotak",
+      "url": "https://www.zurichkotak.com/motor-insurance/car-insurance/zero-depreciation"
+    },
+    {
+      "name": "Policybazaar: insured value",
+      "url": "https://www.policybazaar.com/motor-insurance/car-insurance/idv-calculator"
+    }
+  ]
+}

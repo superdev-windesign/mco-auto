@@ -1,0 +1,157 @@
+{
+  "slug": "automatic-cars-under-10-lakh-buying-guide",
+  "section": "blog",
+  "title": "Automatic cars under ₹10 lakh: cheapest options and the ones worth paying for",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "You can buy an automatic from ₹4.82 lakh. We explain which gearbox you get at each price, and our picks for city traffic.",
+  "cars": [
+    "honda-amaze",
+    "skoda-kylaq",
+    "tata-punch"
+  ],
+  "tags": [
+    "automatic",
+    "AMT",
+    "CVT"
+  ],
+  "hero": {
+    "src": "articles/automatic-cars-under-10-lakh-buying-guide/hero.webp",
+    "alt": "Bar chart of the cheapest automatic variant of seven cars",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "If your commute is mostly traffic, an automatic is the best upgrade you can buy. Under ₹10 lakh most cars use an AMT, which is a manual gearbox that changes gears by itself. A few offer a smoother CVT or a regular automatic, and that difference matters more than any screen size."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Automatic from",
+        "Gearbox type",
+        "Crash rating"
+      ],
+      "rows": [
+        [
+          "Maruti Wagon R",
+          "₹5.99 lakh",
+          "AMT",
+          "1 star"
+        ],
+        [
+          "Tata Tiago",
+          "₹6 lakh",
+          "AMT",
+          "Not confirmed"
+        ],
+        [
+          "Nissan Magnite",
+          "₹6.3 lakh",
+          "AMT",
+          "5 stars"
+        ],
+        [
+          "Hyundai Exter",
+          "₹7 lakh",
+          "AMT",
+          "Not confirmed"
+        ],
+        [
+          "Maruti Dzire",
+          "₹7.75 lakh",
+          "AMT",
+          "5 stars"
+        ],
+        [
+          "Tata Punch",
+          "₹7.8 lakh",
+          "AMT",
+          "5 stars"
+        ],
+        [
+          "Honda Amaze",
+          "₹8.7 lakh",
+          "CVT",
+          "5 stars (adult)"
+        ],
+        [
+          "Hyundai i20",
+          "₹8.88 lakh",
+          "CVT type",
+          "3 stars"
+        ],
+        [
+          "Tata Nexon",
+          "₹8.97 lakh",
+          "AMT",
+          "5 stars"
+        ],
+        [
+          "Skoda Kylaq",
+          "₹9.29 lakh",
+          "6-speed torque converter",
+          "5 stars"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Our picks"
+    },
+    {
+      "type": "p",
+      "text": "Smoothest in traffic: Honda Amaze CVT. There are no gear steps to feel, and the cheapest variant already has six airbags."
+    },
+    {
+      "type": "p",
+      "text": "Best for highway and city: Skoda Kylaq automatic. A torque converter with a turbo engine is rare at this price. It costs more, but it feels like a bigger car's gearbox."
+    },
+    {
+      "type": "p",
+      "text": "Best value: Maruti Dzire AMT or Tata Punch AMT. Expect a small pause between gears when you accelerate hard. Drive gently and it settles down."
+    },
+    {
+      "type": "h2",
+      "text": "How to test an automatic"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Crawl in slow traffic for ten minutes. Jerks are easiest to notice here.",
+        "Stop on a slope and move off. Check that hill hold works.",
+        "Overtake at 60 km/h and see how quickly the gearbox responds.",
+        "Try parking in a tight spot."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Buy the Amaze CVT if you live in heavy traffic, and the Kylaq if you also travel on highways. Choose an AMT when price and mileage matter most."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India: gearboxes explained",
+      "url": "https://www.autocarindia.com/auto-features/different-types-of-automatic-gearboxes-explained-440531"
+    },
+    {
+      "name": "CarDekho: Honda Amaze",
+      "url": "https://www.cardekho.com/honda/amaze"
+    },
+    {
+      "name": "CarDekho: Tata Punch",
+      "url": "https://www.cardekho.com/tata/punch"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "e20-petrol-old-car-what-to-do",
+  "section": "blog",
+  "title": "E20 petrol in an older car: mileage loss, parts at risk and warranty, explained",
+  "date": "2026-12-23",
+  "cat": "Maintenance",
+  "author": "Motor Cosmo Desk",
+  "summary": "The government puts the mileage drop at around 3 to 5% for older cars. Some 2005 to 2016 vehicles may need new rubber parts.",
+  "cars": [],
+  "tags": [
+    "E20",
+    "petrol",
+    "old car"
+  ],
+  "hero": {
+    "src": "articles/e20-petrol-old-car-what-to-do/hero.webp",
+    "alt": "E20 petrol advice for older cars",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "E20 is petrol with 20% ethanol, and it is now the normal fuel at Indian pumps. Cars built from 2023 onwards are generally made for it. If yours is older, you have probably heard worrying stories. Here is what is known."
+    },
+    {
+      "type": "h2",
+      "text": "What has been said officially"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Mileage: the government told Parliament in July 2026 that some older cars designed for E10 may lose around 3 to 5%.",
+        "Damage: it said a large carmaker serviced 2.84 crore vehicles in a year, including 1.5 crore older ones, and found no damage caused by E20.",
+        "Parts: some BS3 vehicles made between 2005 and 2016 may need certain rubber parts and gaskets replaced. This can be done during normal service.",
+        "Warranty: the industry has said that warranties stay valid for cars using E20."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These statements come from the government and carmakers. Some owners report larger mileage losses. We have not run our own test."
+    },
+    {
+      "type": "h2",
+      "text": "Why mileage drops"
+    },
+    {
+      "type": "p",
+      "text": "Ethanol holds less energy than petrol, so the engine needs a little more of it for the same work. Engines tuned for E20 can recover part of that."
+    },
+    {
+      "type": "h2",
+      "text": "What to do, by age of car"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Your car",
+        "Suggested action"
+      ],
+      "rows": [
+        [
+          "2023 or newer",
+          "Look for an E20 label near the fuel lid. No change needed"
+        ],
+        [
+          "2017 to 2022",
+          "Use it normally. Ask your service centre for the maker's advice on your model"
+        ],
+        [
+          "2005 to 2016",
+          "Ask for a check of fuel hoses, seals and gaskets at the next service"
+        ],
+        [
+          "Classic or rarely used",
+          "Do not leave old fuel in the tank for months. Ethanol attracts water"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Signs to watch for"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A smell of petrol near the car.",
+        "Hard starting or rough idling.",
+        "A check-engine light.",
+        "Damp or cracked fuel hoses."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you see any of these, visit a workshop soon. A fuel leak is a fire risk with any petrol."
+    },
+    {
+      "type": "h2",
+      "text": "Is there another choice?"
+    },
+    {
+      "type": "p",
+      "text": "Some premium petrols have less ethanol, but they cost much more, and the blend is not the same at every pump. For most cars the extra cost is more than the mileage you regain."
+    },
+    {
+      "type": "verdict",
+      "text": "Do not panic and do not buy additives. Measure your mileage, get hoses checked if the car is over ten years old, and follow the advice of your carmaker."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/india/story/no-damage-but-3-5-lower-mileage-govt-admits-e20-impact-on-pre-2023-vehicles-544012-2026-07-20"
+    },
+    {
+      "name": "Smartprix",
+      "url": "https://www.smartprix.com/bytes/the-government-has-finally-clarified-which-old-vehicles-actually-need-work-done-for-e20-petrol/"
+    },
+    {
+      "name": "Autocar India: warranty",
+      "url": "https://www.autocarindia.com/industry/warranties-valid-even-on-e20-fuel-says-govt-and-industry-panel-436940"
+    }
+  ]
+}

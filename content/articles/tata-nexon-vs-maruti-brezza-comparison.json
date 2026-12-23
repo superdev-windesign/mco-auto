@@ -1,0 +1,153 @@
+{
+  "slug": "tata-nexon-vs-maruti-brezza-comparison",
+  "section": "blog",
+  "title": "Tata Nexon vs Maruti Brezza: 48 units apart in sales, very different to own",
+  "date": "2026-12-23",
+  "cat": "Comparison",
+  "author": "Motor Cosmo Desk",
+  "summary": "Both have five stars and start near ₹7.5 lakh. One has more features and fuels, the other a wide service network.",
+  "cars": [
+    "tata-nexon",
+    "maruti-brezza"
+  ],
+  "tags": [
+    "Nexon",
+    "Brezza",
+    "comparison"
+  ],
+  "hero": {
+    "src": "articles/tata-nexon-vs-maruti-brezza-comparison/hero.webp",
+    "alt": "Tata Nexon boot 382 litres, Maruti Brezza 328 litres",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "In November 2026 the Brezza sold 18,368 units and the Nexon 18,320. Buyers cannot decide either. The two cars are the same length and have the same star rating, so the choice comes down to what you value."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Tata Nexon",
+        "Maruti Brezza"
+      ],
+      "rows": [
+        [
+          "Starting price",
+          "₹7.45 lakh",
+          "₹7.55 lakh"
+        ],
+        [
+          "Length",
+          "3,995 mm",
+          "3,995 mm"
+        ],
+        [
+          "Wheelbase",
+          "2,498 mm",
+          "2,500 mm"
+        ],
+        [
+          "Boot",
+          "382 litres",
+          "328 litres"
+        ],
+        [
+          "Ground clearance",
+          "208 mm",
+          "198 mm"
+        ],
+        [
+          "Fuels",
+          "Petrol, diesel, CNG",
+          "Petrol, CNG"
+        ],
+        [
+          "CNG from",
+          "₹8.4 lakh",
+          "₹9.45 lakh"
+        ],
+        [
+          "Automatic from",
+          "₹8.97 lakh",
+          "₹10.61 lakh"
+        ],
+        [
+          "Adult crash score",
+          "29.41 of 32",
+          "30.41 of 32"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Where the Nexon wins"
+    },
+    {
+      "type": "list",
+      "items": [
+        "More choice: petrol, diesel and CNG, with manual, AMT and dual-clutch gearboxes.",
+        "A panoramic sunroof from ₹9.77 lakh. The Brezza has a regular one.",
+        "A larger boot and more ground clearance.",
+        "Level 2 driver assistance on the top variant."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where the Brezza wins"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A torque-converter automatic, which is smoother than an AMT.",
+        "A head-up display, and blind-spot and rear-traffic alerts on the top variant.",
+        "Maruti's service network, useful in small towns.",
+        "A turbo-petrol manual that costs less than the similar Nexon at the top end."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Watch the tax"
+    },
+    {
+      "type": "p",
+      "text": "The Brezza's older 1.5-litre petrol falls in a higher tax slab because the engine is above 1,200 cc. That is why the automatic, which uses this engine, looks expensive. The 1.0-litre turbo is taxed at the lower rate."
+    },
+    {
+      "type": "h2",
+      "text": "A new Nexon is coming"
+    },
+    {
+      "type": "p",
+      "text": "A next-generation Nexon is reported for early 2027. If you like the current one, use that to negotiate."
+    },
+    {
+      "type": "verdict",
+      "text": "The Nexon is the better-equipped car and suits most buyers. Choose the Brezza for a smooth automatic, or if the nearest Tata workshop is far away."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/auto-features/maruti-brezza-zxi-vs-tata-nexon-fearless-ps-which-should-you-buy-440971"
+    },
+    {
+      "name": "CarDekho: Tata Nexon",
+      "url": "https://www.cardekho.com/tata/nexon"
+    },
+    {
+      "name": "CarDekho: Maruti Brezza",
+      "url": "https://www.cardekho.com/maruti/brezza"
+    },
+    {
+      "name": "CarToq: November sales",
+      "url": "https://www.cartoq.com/car-news/hyundai-top-10-selling-cars-november/"
+    }
+  ]
+}

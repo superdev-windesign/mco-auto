@@ -1,0 +1,154 @@
+{
+  "slug": "petrol-diesel-cng-hybrid-ev-cost-per-km",
+  "section": "blog",
+  "title": "Petrol, diesel, CNG, hybrid or EV: cost per km in December 2026",
+  "date": "2026-12-23",
+  "cat": "Ownership",
+  "author": "Motor Cosmo Desk",
+  "summary": "With petrol at ₹102 in Delhi, fuel type matters. We compare cost per km and show which one fits your monthly distance.",
+  "cars": [
+    "maruti-dzire",
+    "tata-nexon",
+    "maruti-victoris"
+  ],
+  "tags": [
+    "running cost",
+    "fuel"
+  ],
+  "hero": {
+    "src": "articles/petrol-diesel-cng-hybrid-ev-cost-per-km/hero.webp",
+    "alt": "Bar chart of fuel cost per km by fuel type",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Fuel is the cost you feel every week. In Delhi on 22 December 2026, petrol was ₹102.12 a litre, diesel ₹95.20 and CNG ₹86.98 a kilogram. We used those prices to compare the main fuel types."
+    },
+    {
+      "type": "p",
+      "text": "Real mileage is lower than the claimed figure, so we cut every claim by 25%. That is our assumption, not a test result."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type and example",
+        "Claimed",
+        "Cost per km, claimed",
+        "Cost per km, minus 25%"
+      ],
+      "rows": [
+        [
+          "Petrol compact SUV (Nexon)",
+          "17.44 kmpl",
+          "₹5.86",
+          "₹7.81"
+        ],
+        [
+          "Diesel compact SUV (Nexon)",
+          "24.08 kmpl",
+          "₹3.95",
+          "₹5.27"
+        ],
+        [
+          "CNG sedan (Dzire)",
+          "36.47 km/kg",
+          "₹2.38",
+          "₹3.18"
+        ],
+        [
+          "Petrol sedan (Dzire)",
+          "26.13 kmpl",
+          "₹3.91",
+          "₹5.21"
+        ],
+        [
+          "Strong hybrid SUV (Victoris)",
+          "28.65 kmpl",
+          "₹3.56",
+          "₹4.75"
+        ],
+        [
+          "EV charged at home",
+          "About 7 km per unit",
+          "₹1.14",
+          "₹1.14"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which one suits you?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Monthly distance",
+        "Usually the best fit"
+      ],
+      "rows": [
+        [
+          "Under 800 km",
+          "Petrol. The lower price beats any fuel saving"
+        ],
+        [
+          "800 to 1,500 km",
+          "CNG for value, strong hybrid for city comfort"
+        ],
+        [
+          "Over 1,500 km, mostly city",
+          "CNG, or an EV if you can charge at home"
+        ],
+        [
+          "Over 1,500 km, mostly highway",
+          "Diesel, or a long-range EV"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Costs people forget"
+    },
+    {
+      "type": "list",
+      "items": [
+        "CNG: less boot space and queues at the pump.",
+        "Diesel: a 10-year limit in Delhi-NCR and higher service bills.",
+        "Hybrid: about ₹2 lakh or more extra at purchase.",
+        "EV: a home charger, and higher cost when you depend on fast charging.",
+        "All: insurance, tyres and resale. These can be larger than the fuel difference."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Do your own sum"
+    },
+    {
+      "type": "p",
+      "text": "Take the extra price of the cheaper-to-run car and divide it by the saving per km. That gives the distance you must drive to break even. If it is longer than you will keep the car, buy the simpler option."
+    },
+    {
+      "type": "verdict",
+      "text": "CNG gives the lowest running cost without changing your habits. An EV is cheaper still if you can plug in at home. For low use, buy petrol and do not worry about it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "V3Cars: fuel prices",
+      "url": "https://www.v3cars.com/fuel-price-in-india"
+    },
+    {
+      "name": "MeraEV: charging costs",
+      "url": "https://www.meraev.com/blog/ev-charging-cost-in-india-full-guide"
+    },
+    {
+      "name": "CarDekho: Maruti Dzire",
+      "url": "https://www.cardekho.com/maruti/dzire"
+    },
+    {
+      "name": "CarDekho: Tata Nexon",
+      "url": "https://www.cardekho.com/tata/nexon"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "car-insurance-claim-steps-after-accident",
+  "section": "blog",
+  "title": "Car accident? Follow these steps so your insurance claim is not rejected",
+  "date": "2026-12-23",
+  "cat": "Finance & insurance",
+  "author": "Motor Cosmo Desk",
+  "summary": "What to do in the first hour, when you need an FIR, and how cashless and reimbursement claims work.",
+  "cars": [],
+  "tags": [
+    "insurance",
+    "claim",
+    "accident"
+  ],
+  "hero": {
+    "src": "articles/car-insurance-claim-steps-after-accident/hero.webp",
+    "alt": "Steps for a car insurance claim after an accident",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "After a crash it is hard to think clearly. Save this page. People come first, then evidence, then the insurer, and repairs only at the end."
+    },
+    {
+      "type": "h2",
+      "text": "In the first hour"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Move to a safe place, switch on the hazard lights and check for injuries. Dial 112 for emergency help.",
+        "Take photos before moving the cars, if it is safe: the road, number plates and damage from several angles.",
+        "Note the other driver's name, phone, registration number and insurer.",
+        "Do not sign anything or agree to pay on the spot."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Call your insurer the same day"
+    },
+    {
+      "type": "p",
+      "text": "Insurers want to be told as soon as possible, usually within 24 to 48 hours. You will get a claim number. A surveyor then inspects the car. Do not start repairs before that, because damage that cannot be inspected is a common reason for rejection."
+    },
+    {
+      "type": "h2",
+      "text": "When is an FIR needed?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Situation",
+        "FIR"
+      ],
+      "rows": [
+        [
+          "Small damage to your own car",
+          "Usually not needed"
+        ],
+        [
+          "Someone is hurt or killed",
+          "Yes"
+        ],
+        [
+          "Damage to another person's vehicle or property",
+          "Yes, in most cases"
+        ],
+        [
+          "Theft",
+          "Yes, at once"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cashless or reimbursement"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Cashless: go to a garage in the insurer's network. The insurer pays the garage. You pay the compulsory amount and anything not covered.",
+        "Reimbursement: use any garage, pay the full bill, then claim. Keep every original bill and receipt."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Papers to keep ready"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Claim form and policy copy",
+        "Registration certificate and driving licence",
+        "Photos of the damage",
+        "Repair estimate and bills",
+        "FIR copy, if one was filed"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why claims get rejected"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The driver had no valid licence or had been drinking.",
+        "The policy had expired.",
+        "The car was used as a taxi on a private policy.",
+        "The engine was started again after water entered it.",
+        "Facts in the claim form did not match the photos."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Take photos, call early and do not repair before the survey. For small dents, compare the bill with the no-claim bonus you would lose before you claim."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bajaj General Insurance",
+      "url": "https://www.bajajgeneralinsurance.com/blog/motor-insurance-articles/how-to-claim-car-insurance.html"
+    },
+    {
+      "name": "Telangana Today",
+      "url": "https://telanganatoday.com/how-to-file-a-car-insurance-claim-in-india-after-an-accident"
+    },
+    {
+      "name": "Digit Insurance",
+      "url": "https://www.godigit.com/motor-insurance/car-insurance/zero-depreciation-car-insurance"
+    }
+  ]
+}

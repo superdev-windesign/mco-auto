@@ -1,0 +1,136 @@
+{
+  "slug": "car-ownership-rc-transfer-process",
+  "section": "blog",
+  "title": "RC transfer when you buy or sell a used car: forms, fees and deadlines",
+  "date": "2026-12-23",
+  "cat": "Rules & documents",
+  "author": "Motor Cosmo Desk",
+  "summary": "You have 14 days to apply in the same state and 45 days for another. Sellers who skip this can get the buyer's challans.",
+  "cars": [],
+  "tags": [
+    "RC transfer",
+    "used car"
+  ],
+  "hero": {
+    "src": "articles/car-ownership-rc-transfer-process/hero.webp",
+    "alt": "RC transfer: 14 days to apply in the same state",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Handing over the keys does not change the owner. Until the registration certificate shows the buyer's name, the seller remains the legal owner, with every challan and accident notice that follows. The process is mostly online now."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Form",
+        "Purpose",
+        "Who"
+      ],
+      "rows": [
+        [
+          "Form 29",
+          "Tells the transport office about the sale",
+          "Seller"
+        ],
+        [
+          "Form 30",
+          "Applies for transfer of ownership",
+          "Buyer"
+        ],
+        [
+          "Form 28",
+          "No-objection letter for another state or office",
+          "Seller"
+        ],
+        [
+          "Form 35",
+          "Removes the bank's name after a loan is closed",
+          "Owner and bank"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Deadlines and fees"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Same state: apply within 14 days.",
+        "Another state: within 45 days.",
+        "Central fee for a private car: ₹300, plus smart card and state charges.",
+        "Late applications can attract a fee, often ₹500 a month for cars.",
+        "The insurance must also move to the buyer within 14 days."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Before you start"
+    },
+    {
+      "type": "p",
+      "text": "Clear challans, road tax and highway toll dues. A no-objection letter can be refused if toll is unpaid. If there was a loan, close it and get the bank's papers first."
+    },
+    {
+      "type": "h2",
+      "text": "Online steps"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Open Vahan on the Parivahan website and enter the registration number.",
+        "Verify with the last five digits of the chassis number and an OTP.",
+        "Choose transfer of ownership and enter the buyer's details exactly as on the ID.",
+        "Sign the forms online with Aadhaar, or upload signed copies.",
+        "Pay the fee and save the application number.",
+        "Visit the transport office if your state asks for an inspection or original papers."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In the same state it usually takes three to four weeks. Transfers between states can take one to three months."
+    },
+    {
+      "type": "h2",
+      "text": "For sellers"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Remove the FASTag from the windscreen and close it.",
+        "Ask your insurer for a no-claim bonus certificate.",
+        "Keep a signed delivery note with date, time and a copy of the buyer's ID.",
+        "Check the status online after a month. Do not rely on a promise."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "For buyers"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Do not accept blank signed forms.",
+        "Hold back a small part of the payment until the transfer is submitted.",
+        "If the car comes from another state, add the new road tax to your budget."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Submit the application on the day of sale, together. It takes less than an hour and protects both of you."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/auto-features/how-to-transfer-vehicle-ownership-in-india-process-documents-fees-explained-441160"
+    },
+    {
+      "name": "Spinny",
+      "url": "https://www.spinny.com/blog/rc-transfer-of-vehicle-ownership/"
+    }
+  ]
+}

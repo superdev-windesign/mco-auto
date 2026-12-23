@@ -1,0 +1,114 @@
+{
+  "slug": "child-car-seat-guide-india",
+  "section": "blog",
+  "title": "Child car seats in India: which type for which age, and where to fit it",
+  "date": "2026-12-23",
+  "cat": "Safety",
+  "author": "Motor Cosmo Desk",
+  "summary": "Rear-facing up to about 3 years, then forward-facing, then a booster. Holding a child in your lap is not safe, even at 40 km/h.",
+  "cars": [],
+  "tags": [
+    "child safety",
+    "ISOFIX"
+  ],
+  "hero": {
+    "src": "articles/child-car-seat-guide-india/hero.webp",
+    "alt": "Child car seat guide by age",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Many Indian parents hold a small child in their arms in the car. In a crash, no one can hold on. Even at city speeds, a 10 kg child is thrown forward with a force many times their weight. A child seat is the only thing that works."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Age (approximate)",
+        "Seat type",
+        "Direction"
+      ],
+      "rows": [
+        [
+          "Birth to 3 years",
+          "Infant or convertible seat",
+          "Facing the rear"
+        ],
+        [
+          "3 to 7 years",
+          "Child seat with its own harness",
+          "Facing the front"
+        ],
+        [
+          "7 to about 13 years",
+          "Booster, used with the car's belt",
+          "Facing the front"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Age is only a guide. Height and weight decide, so follow the limits printed on the seat. Keep a small child facing the rear for as long as the seat allows, because it supports the head and neck."
+    },
+    {
+      "type": "h2",
+      "text": "Where to put it"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Always on the back seat.",
+        "Never put a rear-facing seat in front of an active airbag. The airbag can kill the child.",
+        "The centre is far from the doors, but choose the position where the seat fits most firmly."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "ISOFIX or seat belt?"
+    },
+    {
+      "type": "p",
+      "text": "ISOFIX points are metal anchors between the seat back and cushion. The child seat clicks into them, so it is easier to fit correctly. Look for the small tag on the rear seat of your car. Without ISOFIX, a seat fitted with the belt also works if you pull it tight. It should not move more than about 2 to 3 cm."
+    },
+    {
+      "type": "h2",
+      "text": "Before you buy"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check for the R44 or the newer R129 safety label.",
+        "Try it in your own car, and with your child.",
+        "Avoid second-hand seats with an unknown history. One crash can weaken a seat without visible damage.",
+        "Remove thick jackets before fastening the harness."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The law"
+    },
+    {
+      "type": "p",
+      "text": "Section 194B of the Motor Vehicles Act sets a fine of ₹1,000 for carrying a child under 14 without a seat belt or a child restraint. The fine is small. The risk is not."
+    },
+    {
+      "type": "verdict",
+      "text": "Buy the seat before you buy the sunroof. A properly fitted basic seat, used on every trip, is better than an expensive one left at home."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarToq: officer's guide",
+      "url": "https://www.cartoq.com/car-life/child-car-seat-safety-mvd-officer-guide/"
+    },
+    {
+      "name": "Digit: ISOFIX",
+      "url": "https://www.godigit.com/car-parts-guides/what-are-isofix-car-seats"
+    },
+    {
+      "name": "Spinny: child points in Bharat NCAP",
+      "url": "https://www.spinny.com/blog/bharat-ncap-india-car-crash-safety-test/"
+    }
+  ]
+}

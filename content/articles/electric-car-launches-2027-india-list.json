@@ -1,0 +1,143 @@
+{
+  "slug": "electric-car-launches-2027-india-list",
+  "section": "news",
+  "title": "12 electric cars expected in India in 2027, sorted by price",
+  "date": "2026-12-23",
+  "cat": "EV",
+  "author": "Motor Cosmo Desk",
+  "summary": "From an updated MG Comet to the Tata Safari EV, here are the EVs reported for next year, with expected prices and timing.",
+  "cars": [
+    "tata-nexon-ev",
+    "mg-windsor-ev",
+    "mg-comet-ev"
+  ],
+  "tags": [
+    "EV",
+    "upcoming",
+    "2027"
+  ],
+  "hero": {
+    "src": "articles/electric-car-launches-2027-india-list/hero.webp",
+    "alt": "Bar chart of expected starting prices of EVs due in 2027",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Next year could be the busiest yet for electric cars in India. We have put the reported launches in one table, starting with the most affordable. Every price here is an estimate until the company announces it."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Electric car",
+        "Expected price",
+        "Reported timing"
+      ],
+      "rows": [
+        [
+          "MG Comet facelift",
+          "₹8 to 10 lakh",
+          "January to March"
+        ],
+        [
+          "Hyundai Ioniq P",
+          "₹9.8 to 13 lakh",
+          "January to March"
+        ],
+        [
+          "New Tata Nexon EV",
+          "₹13 to 18 lakh",
+          "January to March"
+        ],
+        [
+          "Renault Bridger Electric",
+          "₹13.25 to 16.75 lakh",
+          "October to December"
+        ],
+        [
+          "VinFast VF5",
+          "₹15 to 17 lakh",
+          "January to March"
+        ],
+        [
+          "MG Windsor facelift",
+          "₹15 to 20 lakh",
+          "January to March"
+        ],
+        [
+          "Maruti electric MPV",
+          "₹18 to 23 lakh",
+          "2027, reports differ on the month"
+        ],
+        [
+          "JSW SUV based on Jaecoo J5",
+          "About ₹20 lakh",
+          "2027"
+        ],
+        [
+          "Mahindra BE.07 (Beacon)",
+          "₹20 to 30 lakh",
+          "January debut"
+        ],
+        [
+          "Tata Safari EV",
+          "₹23 to 32 lakh",
+          "January to March"
+        ],
+        [
+          "JSW SUV based on iCar V23",
+          "About ₹25 lakh",
+          "July to September"
+        ],
+        [
+          "MG electric MPV",
+          "About ₹25 lakh",
+          "July to September, not confirmed"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Best for families"
+    },
+    {
+      "type": "p",
+      "text": "Three-row electric cars have been rare and expensive. The Safari EV, the Mahindra and Maruti's MPV would give large families a real choice. Maruti's car is expected to use the e Vitara's 49 and 61 kWh batteries."
+    },
+    {
+      "type": "h2",
+      "text": "Best for city drivers"
+    },
+    {
+      "type": "p",
+      "text": "Watch the Ioniq P and the new Nexon EV. Both are reported for the first quarter and will compete with the Punch EV and XUV 3XO EV that are already on sale."
+    },
+    {
+      "type": "h2",
+      "text": "If you own an EV now"
+    },
+    {
+      "type": "p",
+      "text": "New models can pull down resale values of older ones. If you plan to change your EV in 2027, get a price for it before the new version arrives."
+    },
+    {
+      "type": "verdict",
+      "text": "If you want a small EV and can wait until March, wait. If you need a car now, today's Punch EV and Windsor are proven choices, and a launch date is never a delivery date."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/upcoming-7-seater-cars-india-2027/"
+    },
+    {
+      "name": "Auto Punditz",
+      "url": "https://www.autopunditz.com/post/upcoming-cars-and-bikes-in-india-in-2027-quarter-wise-launch-calendar"
+    }
+  ]
+}

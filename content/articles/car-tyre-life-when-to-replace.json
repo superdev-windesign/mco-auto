@@ -1,0 +1,109 @@
+{
+  "slug": "car-tyre-life-when-to-replace",
+  "section": "blog",
+  "title": "Car tyres: when to replace them, how to read the date, and how to make them last",
+  "date": "2026-12-23",
+  "cat": "Maintenance",
+  "author": "Motor Cosmo Desk",
+  "summary": "Most tyres last 40,000 to 50,000 km or about five years. Check the tread, the date code and the pressure in two minutes.",
+  "cars": [],
+  "tags": [
+    "tyres",
+    "maintenance"
+  ],
+  "hero": {
+    "src": "articles/car-tyre-life-when-to-replace/hero.webp",
+    "alt": "Replace tyres at 1.6 mm of tread",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Your car touches the road through four patches, each about the size of your palm. Brakes, airbags and driver assistance all depend on them. Yet tyres are often checked only when one goes flat."
+    },
+    {
+      "type": "h2",
+      "text": "Replace them when"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The tread is down to 1.6 mm. Look for small raised bars in the grooves. If the tread is level with them, the tyre is finished.",
+        "They are five to six years old, even if the tread looks fine. Rubber hardens with age and heat.",
+        "You see a bulge or a deep cut on the side. This cannot be repaired safely."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Do not wait for the legal limit before the monsoon. Grip on a wet road falls well before 1.6 mm, so think about new tyres at around 3 mm."
+    },
+    {
+      "type": "h2",
+      "text": "Read the date code"
+    },
+    {
+      "type": "p",
+      "text": "Find the letters DOT on the side of the tyre. The last four digits are the week and year. For example, 5024 means the 50th week of 2024. When you buy new tyres, ask for ones made in the last six months to a year."
+    },
+    {
+      "type": "h2",
+      "text": "Make them last longer"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Habit",
+        "How often"
+      ],
+      "rows": [
+        [
+          "Check pressure when cold, including the spare",
+          "Every month and before a long trip"
+        ],
+        [
+          "Rotate the tyres",
+          "Every 5,000 to 10,000 km, as your manual says"
+        ],
+        [
+          "Check alignment",
+          "If the car pulls to one side or tyres wear unevenly"
+        ],
+        [
+          "Look for nails and cuts",
+          "Every fuel stop takes ten seconds"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The right pressure is on a sticker inside the driver's door frame. The number printed on the tyre is the maximum, and it is not the one to use."
+    },
+    {
+      "type": "h2",
+      "text": "Buying new tyres"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Keep the size recommended by the car maker.",
+        "Replace in pairs at least, on the same axle.",
+        "If you replace only two, most experts advise fitting the new ones at the rear, for stability in the wet."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Check pressure once a month and the date once a year. If your tyres are over five years old, start saving for a new set before the next monsoon."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Spinny",
+      "url": "https://www.spinny.com/blog/average-car-tyre-life/"
+    },
+    {
+      "name": "Acko Drive",
+      "url": "https://ackodrive.com/car-guide/life-of-car-tyres/"
+    }
+  ]
+}

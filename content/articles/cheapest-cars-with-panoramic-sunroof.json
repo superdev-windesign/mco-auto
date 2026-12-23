@@ -1,0 +1,131 @@
+{
+  "slug": "cheapest-cars-with-panoramic-sunroof",
+  "section": "blog",
+  "title": "Cheapest cars with a panoramic sunroof, and the hidden costs to know first",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Tata Nexon brings a panoramic sunroof below ₹10 lakh. We list the lowest-priced options and the downsides that dealers skip.",
+  "cars": [
+    "tata-nexon",
+    "kia-syros",
+    "renault-duster"
+  ],
+  "tags": [
+    "sunroof",
+    "features"
+  ],
+  "hero": {
+    "src": "articles/cheapest-cars-with-panoramic-sunroof/hero.webp",
+    "alt": "Bar chart of the cheapest cars with a panoramic sunroof",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "A panoramic sunroof is a large glass panel that reaches over the rear seats. It makes a cabin feel open, and it is often the feature children ask for first. It has also become far cheaper."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Cheapest variant with it",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Tata Nexon",
+          "Pure Plus PS",
+          "₹9.77 lakh"
+        ],
+        [
+          "Kia Syros",
+          "HTK Plus Turbo",
+          "₹10.76 lakh"
+        ],
+        [
+          "MG Astor",
+          "Shine",
+          "₹11.34 lakh"
+        ],
+        [
+          "Mahindra XUV 3XO",
+          "AX7 Turbo",
+          "₹12.2 lakh"
+        ],
+        [
+          "Renault Duster",
+          "Adventure 1.0 Turbo",
+          "₹12.99 lakh"
+        ],
+        [
+          "Hyundai Creta",
+          "EX (O)",
+          "₹13.19 lakh"
+        ],
+        [
+          "Maruti Victoris",
+          "ZXI (O)",
+          "₹13.69 lakh"
+        ],
+        [
+          "Tata Sierra",
+          "Pure L (O)",
+          "₹14.39 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "What the brochure leaves out"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Heat: more glass means more sun. In an Indian summer you will keep the shade closed most of the day.",
+        "Headroom: the frame can lower the roof a little. Tall passengers should check the back seat.",
+        "Care: drain channels need cleaning, or water can enter in the monsoon.",
+        "Repair: a large glass panel costs much more to replace than a normal roof repair. Ask if your insurance covers it."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Please keep heads inside"
+    },
+    {
+      "type": "p",
+      "text": "Standing out of a sunroof in a moving car is dangerous. One hard brake is enough to cause a serious injury, and police can fine you for it. Use it for light and air only."
+    },
+    {
+      "type": "h2",
+      "text": "A simple way to decide"
+    },
+    {
+      "type": "p",
+      "text": "Compare the variant with the sunroof to the one just below it. If the same money could buy an automatic gearbox, a rear camera or a better engine, take that instead. You will use it every day."
+    },
+    {
+      "type": "verdict",
+      "text": "The Nexon Pure Plus PS is the cheapest way to get one, on a car with a five-star rating. Buy it because you like the car, with the roof as a bonus."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Tata Nexon",
+      "url": "https://www.cardekho.com/tata/nexon"
+    },
+    {
+      "name": "Autocar India: Brezza vs Nexon",
+      "url": "https://www.autocarindia.com/auto-features/maruti-brezza-zxi-vs-tata-nexon-fearless-ps-which-should-you-buy-440971"
+    },
+    {
+      "name": "CarDekho: Hyundai Creta",
+      "url": "https://www.cardekho.com/hyundai/creta"
+    }
+  ]
+}

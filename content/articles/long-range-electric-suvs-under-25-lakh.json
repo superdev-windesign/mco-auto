@@ -1,0 +1,151 @@
+{
+  "slug": "long-range-electric-suvs-under-25-lakh",
+  "section": "blog",
+  "title": "Long-range electric SUVs under ₹25 lakh: 7 picks for highway drivers",
+  "date": "2026-12-23",
+  "cat": "EV guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Mahindra BE 6 claims 683 km for ₹24.45 lakh. See which electric SUVs can do a Mumbai to Pune return without charging.",
+  "cars": [
+    "mahindra-be-6",
+    "tata-sierra-ev",
+    "mahindra-xev-9s"
+  ],
+  "tags": [
+    "EV",
+    "range",
+    "highway"
+  ],
+  "hero": {
+    "src": "articles/long-range-electric-suvs-under-25-lakh/hero.webp",
+    "alt": "Bar chart of claimed range of electric SUVs under ₹25 lakh",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "For regular highway trips, a bigger battery is worth paying for. It means fewer stops and less worry when a charger is busy. These variants stay under ₹25 lakh and claim more than 500 km."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Electric SUV",
+        "Variant",
+        "Price",
+        "Claimed range",
+        "70% of claim"
+      ],
+      "rows": [
+        [
+          "Mahindra BE 6",
+          "FE 79",
+          "₹24.45 lakh",
+          "683 km",
+          "480 km"
+        ],
+        [
+          "Mahindra XEV 9S",
+          "Pack One Above 79 7-Seater",
+          "₹22.65 lakh",
+          "679 km",
+          "480 km"
+        ],
+        [
+          "Tata Sierra EV",
+          "Adventure 75 RWD",
+          "₹22.29 lakh",
+          "665 km",
+          "470 km"
+        ],
+        [
+          "Maruti e Vitara",
+          "Zeta",
+          "₹17.94 lakh",
+          "543 km",
+          "380 km"
+        ],
+        [
+          "Tata Harrier EV",
+          "Adventure 65",
+          "₹21.89 lakh",
+          "538 km",
+          "380 km"
+        ],
+        [
+          "Hyundai Creta Electric",
+          "Executive (O) LR",
+          "₹20 lakh",
+          "510 km",
+          "360 km"
+        ],
+        [
+          "Tata Curvv EV",
+          "Accomplished X 55",
+          "₹17.29 lakh",
+          "502 km",
+          "350 km"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "p",
+      "text": "The last column is our planning figure, not a test result. Speed, load, hills and weather all change it."
+    },
+    {
+      "type": "h2",
+      "text": "The real question: how fast does it charge?"
+    },
+    {
+      "type": "p",
+      "text": "On a long trip, charging speed matters as much as range. Ask for the time from 20% to 80%, and the highest power the car accepts. Then check which chargers on your route offer that power. A car that takes 150 kW is no quicker on a 30 kW charger."
+    },
+    {
+      "type": "h2",
+      "text": "Our picks"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Seven seats: Mahindra XEV 9S. It is the only three-row car here.",
+        "Best value for range: Maruti e Vitara with the 61 kWh battery at ₹17.94 lakh.",
+        "Best for space: Tata Sierra EV, with a 622-litre boot.",
+        "Driver's choice: Mahindra BE 6."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Trip example"
+    },
+    {
+      "type": "p",
+      "text": "Mumbai to Pune and back is about 300 km. Every car in the table should manage it on one charge with the 70% rule. Delhi to Jaipur and back, about 540 km, needs at least one stop in most of them."
+    },
+    {
+      "type": "verdict",
+      "text": "The XEV 9S gives the most car for the money if you need space. For a smaller family, the Sierra EV with the 75 kWh battery is the balanced choice."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Mahindra BE 6",
+      "url": "https://www.cardekho.com/mahindra/be-6"
+    },
+    {
+      "name": "CarDekho: Tata Sierra EV",
+      "url": "https://www.cardekho.com/tata/sierra-ev"
+    },
+    {
+      "name": "CarDekho: Hyundai Creta Electric",
+      "url": "https://www.cardekho.com/hyundai/creta-electric"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    }
+  ]
+}

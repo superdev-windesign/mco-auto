@@ -1,0 +1,168 @@
+{
+  "slug": "cars-with-biggest-boot-under-15-lakh",
+  "section": "blog",
+  "title": "Cars with the biggest boot under ₹15 lakh, from ₹7.59 lakh onwards",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "Airport runs, prams, wedding shopping: these cars swallow the most luggage without a third row in the way.",
+  "cars": [
+    "tata-sierra",
+    "hyundai-verna",
+    "skoda-kylaq"
+  ],
+  "tags": [
+    "boot space",
+    "family"
+  ],
+  "hero": {
+    "src": "articles/cars-with-biggest-boot-under-15-lakh/hero.webp",
+    "alt": "Bar chart of the biggest boots led by the Tata Sierra at 622 litres",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Boot size is one of the easiest things to get wrong when buying a car. A sedan can beat many SUVs, and a CNG tank can take away half of what the brochure promises. Here are the largest boots among five-seat cars that start under ₹15 lakh."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Boot",
+        "Type",
+        "Starts at"
+      ],
+      "rows": [
+        [
+          "Tata Sierra",
+          "622 litres",
+          "SUV",
+          "₹11.59 lakh"
+        ],
+        [
+          "MG Windsor EV",
+          "604 litres",
+          "Electric",
+          "₹14.85 lakh"
+        ],
+        [
+          "MG Hector",
+          "587 litres",
+          "SUV",
+          "₹12.14 lakh"
+        ],
+        [
+          "Hyundai Verna",
+          "528 litres",
+          "Sedan",
+          "₹10.99 lakh"
+        ],
+        [
+          "Skoda Slavia",
+          "521 litres",
+          "Sedan",
+          "₹10 lakh"
+        ],
+        [
+          "Renault Duster",
+          "518 litres",
+          "SUV",
+          "₹10.49 lakh"
+        ],
+        [
+          "Nissan Tekton",
+          "518 litres",
+          "SUV",
+          "₹10.49 lakh"
+        ],
+        [
+          "Honda City",
+          "506 litres",
+          "Sedan",
+          "₹12 lakh"
+        ],
+        [
+          "Tata Curvv",
+          "500 litres",
+          "Coupe SUV",
+          "₹10 lakh"
+        ],
+        [
+          "Citroen Basalt",
+          "470 litres",
+          "Coupe SUV",
+          "₹8.55 lakh"
+        ],
+        [
+          "Kia Syros",
+          "465 litres",
+          "Compact SUV",
+          "₹8.42 lakh"
+        ],
+        [
+          "Skoda Kylaq",
+          "446 litres",
+          "Compact SUV",
+          "₹7.59 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Litres are not everything"
+    },
+    {
+      "type": "p",
+      "text": "Makers do not all measure in the same way. Some count up to the parcel shelf and some up to the roof. The shape matters as well. A sedan boot is long but has a small opening, so a pram or a cooler may not go in. An SUV boot is taller and easier to load."
+    },
+    {
+      "type": "h2",
+      "text": "Best picks by budget"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Under ₹10 lakh: Skoda Kylaq, 446 litres in a car under four metres.",
+        "₹10 to 12 lakh: Renault Duster or Nissan Tekton for an SUV, Slavia or Verna for a sedan.",
+        "Up to ₹15 lakh: Tata Sierra, the largest here."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Check at the showroom"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Carry your biggest suitcase and try it.",
+        "Look at how high you must lift the bag.",
+        "Ask if the spare wheel is under the floor or inside the boot.",
+        "Fold the rear seat and see if the floor is flat."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Sierra has the most space, but the Kylaq is the surprise: more boot than many midsize SUVs, in a car that is easy to park."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Tata Sierra",
+      "url": "https://www.cardekho.com/tata/sierra"
+    },
+    {
+      "name": "Autocar India: boot of Brezza and Nexon",
+      "url": "https://www.autocarindia.com/auto-features/maruti-brezza-zxi-vs-tata-nexon-fearless-ps-which-should-you-buy-440971"
+    },
+    {
+      "name": "CarDekho: Kia Seltos",
+      "url": "https://www.cardekho.com/kia/seltos"
+    }
+  ]
+}

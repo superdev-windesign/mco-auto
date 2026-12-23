@@ -1,0 +1,121 @@
+{
+  "slug": "car-battery-problems-winter-signs",
+  "section": "blog",
+  "title": "Car won't start on a cold morning? Signs your 12V battery is dying and what a new one costs",
+  "date": "2026-12-23",
+  "cat": "Maintenance",
+  "author": "Motor Cosmo Desk",
+  "summary": "A car battery usually lasts three to five years. Spot the warning signs early and avoid paying more in an emergency.",
+  "cars": [],
+  "tags": [
+    "battery",
+    "winter"
+  ],
+  "hero": {
+    "src": "articles/car-battery-problems-winter-signs/hero.webp",
+    "alt": "A car battery usually lasts three to five years",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "A weak battery can hide all summer and fail on the first cold morning. The engine needs more effort to turn when it is cold, and the battery has less power to give. The signs usually appear weeks earlier."
+    },
+    {
+      "type": "h2",
+      "text": "Warning signs"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The engine turns slowly before it starts.",
+        "You hear clicks but the engine does not turn.",
+        "Headlamps go dim when the car is idling.",
+        "The battery light stays on. This can also mean a charging fault.",
+        "The case is swollen, or you notice a smell like rotten eggs. Stop using it and get it replaced."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What a new one costs"
+    },
+    {
+      "type": "p",
+      "text": "These are online prices in Delhi in December 2026, with the old battery returned."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type of car",
+        "Typical price"
+      ],
+      "rows": [
+        [
+          "Small petrol cars such as Swift, Baleno, Alto K10",
+          "₹2,800 to 4,200"
+        ],
+        [
+          "Diesel SUVs such as Creta diesel, XUV700, Fortuner",
+          "₹4,600 to 7,900"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Without the old battery, add about ₹800 to 1,800. Cars with automatic start-stop need a special battery, so do not fit a cheaper normal one."
+    },
+    {
+      "type": "h2",
+      "text": "Understand the warranty"
+    },
+    {
+      "type": "p",
+      "text": "A label that says 60 months may mean 30 months of free replacement and 30 months with a discount. Ask for the split, keep the bill and make sure the shop registers the serial number."
+    },
+    {
+      "type": "h2",
+      "text": "Make it last"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Drive at least once a week, long enough to recharge. A five-minute trip takes out more than it puts back.",
+        "Switch off lamps, AC and music before you stop the engine.",
+        "Keep the terminals clean and tight.",
+        "Unplug dashcams and chargers if the car will stand for days."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "If it dies today"
+    },
+    {
+      "type": "p",
+      "text": "With a manual gearbox, a push start may work on older cars. Do not push start an automatic. A jump start needs the cables connected in the right order, so follow your manual or call roadside assistance, which is free with many new cars and insurance policies."
+    },
+    {
+      "type": "verdict",
+      "text": "If your battery is over three years old, have it tested before winter. A planned change costs half the stress and often less money than a roadside one."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Do electric cars have a 12V battery?",
+          "a": "Yes. It runs the lights, locks and computers. If it goes flat, the car may not start even when the main battery is full."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Livguard",
+      "url": "https://www.livguard.com/blog/?p=319"
+    },
+    {
+      "name": "Ride N Repair: 2026 prices",
+      "url": "https://www.ridenrepair.com/blog-details/car-battery-replacement-cost-in-india-2026"
+    }
+  ]
+}

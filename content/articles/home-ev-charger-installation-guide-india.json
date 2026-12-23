@@ -1,0 +1,129 @@
+{
+  "slug": "home-ev-charger-installation-guide-india",
+  "section": "blog",
+  "title": "Home EV charger in India: cost, electrical load and society permission",
+  "date": "2026-12-23",
+  "cat": "EV guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "A normal 15A point is enough for some people. For a 7.2 kW wall box, budget ₹25,000 to 55,000. Here is what to check, step by step.",
+  "cars": [],
+  "tags": [
+    "EV charging",
+    "home charger"
+  ],
+  "hero": {
+    "src": "articles/home-ev-charger-installation-guide-india/hero.webp",
+    "alt": "Home EV charger guide: cost, load and permission",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Home charging is the main reason an electric car is cheap to run. Sort it out before you pay for the car, because the charger takes a day to fit but permission and extra load can take weeks."
+    },
+    {
+      "type": "h2",
+      "text": "Which charger do you need?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Charger",
+        "Adds overnight (10 hours)",
+        "Typical total cost"
+      ],
+      "rows": [
+        [
+          "Portable, 3.3 kW on a 15A point",
+          "About 30 kWh",
+          "₹6,000 to 15,000 for wiring"
+        ],
+        [
+          "7.2 kW wall box",
+          "A full charge for most cars",
+          "₹25,000 to 40,000"
+        ],
+        [
+          "7.2 kW with extra load or long cable",
+          "A full charge for most cars",
+          "₹40,000 to 55,000"
+        ],
+        [
+          "11 kW, three-phase",
+          "A full charge for large batteries",
+          "₹55,000 and above"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you drive 50 km a day you use roughly 8 kWh. A 3.3 kW charger puts that back in under three hours. Many owners do not need a wall box at all, so try the portable charger first."
+    },
+    {
+      "type": "h2",
+      "text": "Steps"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check the sanctioned load on your electricity bill. Many homes have only 3 to 5 kW, and a 7.2 kW charger needs more.",
+        "Ask your electricity company for extra load, or for a separate EV meter if your state has a lower EV rate.",
+        "Measure the distance from the meter to your parking spot. Cable is a big part of the cost.",
+        "Hire a licensed electrician. Ask for a dedicated circuit, proper earthing, and a safety switch that cuts power on leakage.",
+        "After fitting, charge for an hour and touch the plug. Warm is fine. Hot means stop and call the electrician."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Living in a flat"
+    },
+    {
+      "type": "p",
+      "text": "Apply to your housing society in writing. Share the electrician's plan, offer to pay for your own cable and meter, and keep copies. Some states have rules that support owners. Maharashtra, for example, issued a circular asking societies to give a no-objection letter within seven days if safety norms are met. If the society refuses, ask the car company for help before you go to the authorities."
+    },
+    {
+      "type": "h2",
+      "text": "Never do this"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Do not use an extension board or a 6A socket.",
+        "Do not skip earthing. The car may refuse to charge, and it is unsafe.",
+        "Do not run the cable where cars can drive over it."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Confirm parking, load and permission before booking the car. If you cannot charge at home or at work, an EV will cost more to run and need more planning."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Is the charger free with the car?",
+          "a": "Often a portable charger is included, and some variants include a wall box. Earthing and civil work are usually extra."
+        },
+        {
+          "q": "Can I use the charger in the rain?",
+          "a": "Wall boxes are protected against splashes, but a covered spot is better for the charger and for you."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "EV Care: installation cost",
+      "url": "https://ev.care/blog/ev-home-charger-installation-cost-india"
+    },
+    {
+      "name": "Bolt.Earth: apartments",
+      "url": "https://bolt.earth/blog/guide-to-ev-charging-in-apartment-complexes-all-you-need-to-know"
+    },
+    {
+      "name": "Tata.ev: charging support",
+      "url": "https://ev.tatamotors.com/charging-support.html"
+    }
+  ]
+}

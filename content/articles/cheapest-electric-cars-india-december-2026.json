@@ -1,0 +1,148 @@
+{
+  "slug": "cheapest-electric-cars-india-december-2026",
+  "section": "blog",
+  "title": "Electric cars under ₹15 lakh: 8 options and the daily distance each one suits",
+  "date": "2026-12-23",
+  "cat": "EV guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "From the ₹6.99 lakh Tiago EV to the MG Windsor. Match the battery to your real daily drive instead of the longest range.",
+  "cars": [
+    "tata-punch-ev",
+    "tata-tiago-ev",
+    "mg-windsor-ev"
+  ],
+  "tags": [
+    "EV",
+    "under 15 lakh"
+  ],
+  "hero": {
+    "src": "articles/cheapest-electric-cars-india-december-2026/hero.webp",
+    "alt": "Bar chart of claimed range for affordable electric cars",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "You do not need a 500 km range to go to work. Most city drivers cover under 50 km a day. A smaller battery costs less, charges faster at home and is easier on your budget. Choose by your longest regular drive."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Electric car",
+        "Starts at",
+        "Battery",
+        "Claimed range"
+      ],
+      "rows": [
+        [
+          "Tata Tiago EV",
+          "₹6.99 lakh",
+          "19.2 kWh",
+          "226 km"
+        ],
+        [
+          "MG Comet EV",
+          "₹7.9 lakh",
+          "17.3 kWh",
+          "230 km"
+        ],
+        [
+          "Tata Punch EV",
+          "₹9.89 lakh",
+          "30 kWh (40 kWh from ₹11.29 lakh)",
+          "468 km with 40 kWh"
+        ],
+        [
+          "Citroen eC3",
+          "₹12.09 lakh",
+          "Not confirmed",
+          "330 km"
+        ],
+        [
+          "Tata Nexon EV",
+          "₹12.49 lakh",
+          "30 kWh (45 kWh from ₹14.44 lakh)",
+          "275 km, or 489 km with 45 kWh"
+        ],
+        [
+          "Kia Syros EV",
+          "₹13.5 lakh",
+          "42 kWh",
+          "443 km"
+        ],
+        [
+          "Mahindra XUV 3XO EV",
+          "₹13.89 lakh",
+          "39.4 kWh",
+          "351 km"
+        ],
+        [
+          "MG Windsor EV",
+          "₹14.85 lakh",
+          "38 kWh",
+          "332 km"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "From claimed to real"
+    },
+    {
+      "type": "p",
+      "text": "Claimed range comes from a laboratory test. As a rule of thumb, plan with about 70% of it, and less on a fast highway or with the AC working hard. So a 226 km claim becomes roughly 160 km, which is still three days of city use."
+    },
+    {
+      "type": "h2",
+      "text": "Match the car to your day"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Up to 60 km a day, second car: Tiago EV or Comet. The Comet has only four seats and two doors.",
+        "Up to 120 km a day, one car for everything: Punch EV 40 or Nexon EV 45.",
+        "Large family space: Windsor EV, with a 604-litre boot.",
+        "Safety first: the Punch EV and Nexon EV have five stars in Bharat NCAP."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Think before you sign"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Can you charge at home or at work?",
+        "Is the price with battery included, or a battery rental plan?",
+        "Is a new model close? The Hyundai Ioniq P and a new Nexon EV are reported for early 2027."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Punch EV with the 40 kWh battery is the best balance of price, range and safety. If it will be a pure city car, the Tiago EV is hard to beat on cost."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Tata Tiago EV",
+      "url": "https://www.cardekho.com/tata/tiago-ev/price-in-new-delhi"
+    },
+    {
+      "name": "Autocar India: Tiago EV",
+      "url": "https://www.autocarindia.com/car-news/2026-tata-tiago-ev-launched-at-rs-699-lakh-439828"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    },
+    {
+      "name": "MeraEV: charging costs",
+      "url": "https://www.meraev.com/blog/ev-charging-cost-in-india-full-guide"
+    }
+  ]
+}
