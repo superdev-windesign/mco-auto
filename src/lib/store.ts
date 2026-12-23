@@ -205,6 +205,7 @@ export function useDB<T>(sel: (d: DB) => T): T {
       return () => listeners.delete(cb)
     },
     () => sel(db),
+    () => sel(db),
   )
 }
 

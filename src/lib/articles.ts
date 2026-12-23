@@ -26,6 +26,9 @@ const set = (next: ArticleList) => {
   listeners.forEach((l) => l())
 }
 
+/** For the page builder, which has the articles at hand. */
+export const setArticles = (list: ArticleCard[]) => set({ state: 'ready', list })
+
 export function loadArticles() {
   started = true
   if (current.state !== 'ready') set({ state: 'loading', list: [] })
@@ -44,6 +47,7 @@ export function useArticles(): ArticleList {
       listeners.add(cb)
       return () => listeners.delete(cb)
     },
+    () => current,
     () => current,
   )
 }

@@ -16,6 +16,8 @@ New articles go live without a build, a deploy or anyone's computer.
 - It needs no password or token, has no address of its own, and can write only to `html/live` and its cache.
 - If more than half of the articles vanish from the branch at once, it changes nothing and reports it.
 
+It also writes `/blog` and `/news` with a link to every article, `/feed.xml`, and tells Bing and the other [IndexNow](https://www.indexnow.org) engines about new and corrected articles. The IndexNow key is public by design: it is the file `public/<key>.txt`.
+
 ## Take an article down
 
 Delete its files on the branch `articles`. It is gone from the site within 5 minutes.

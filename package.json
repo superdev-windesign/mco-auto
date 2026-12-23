@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/prerender.tsx && NODE_ENV=production node .prerender/prerender.js",
+    "indexnow": "node scripts/indexnow.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "catalogue": "node scripts/catalogue.mjs"
@@ -21,6 +22,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.20.8",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^4.7.0",

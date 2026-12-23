@@ -25,6 +25,13 @@ export function About() {
           <li><b className="font-semibold">No paid rankings.</b> Our lists use a published scoring formula.</li>
           <li><b className="font-semibold">Plain language.</b> In English and Hindi.</li>
         </ul>
+        <h2 className="mt-8 text-2xl font-semibold">Where our numbers come from</h2>
+        <ul className="mt-3 grid gap-3 text-[17px]">
+          <li><b className="font-semibold">Prices and specs.</b> Collected per variant from carmakers' own sites and Indian car publications. Each car page says in which month we last checked it. Prices are ex-showroom, Delhi.</li>
+          <li><b className="font-semibold">On-road price.</b> Our estimate: ex-showroom price plus the state's road tax, registration, first-year insurance, TCS and FASTag. <Link to="/guides/how-on-road-price-is-calculated" className="font-medium text-accent-700 underline">How it is calculated</Link>.</li>
+          <li><b className="font-semibold">Cosmo score.</b> Safety counts for 36%, efficiency for 24%, space for 20% and value for money for 20%. It is a formula, the same for every car, and nobody can pay to change it.</li>
+          <li><b className="font-semibold">What we do not know.</b> A dash in a table means we could not confirm it. Spotted a mistake? <Link to="/contact" className="font-medium text-accent-700 underline">Tell us</Link> and we will correct it.</li>
+        </ul>
         <h2 className="mt-8 text-2xl font-semibold">Independence</h2>
         <p className="mt-3 text-[17px] leading-relaxed">Motor Cosmo is not affiliated with any carmaker. When you ask for a price or a test drive, we pass it only to a dealer for that car.</p>
         <Link to="/contact" className="btn-primary mt-8">Contact us</Link>

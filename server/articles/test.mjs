@@ -75,6 +75,33 @@ test('publishes article, picture, page, list and sitemap', async () => {
   assert.match(read('sitemap-articles.xml'), /motorcosmo\.in\/blog\/one</)
   assert.equal(JSON.parse(read('articles/one/article.json')).title, 'About one')
   assert.equal(read('articles/one/hero.webp').slice(0, 4), 'RIFF')
+  assert.match(read('blog.html'), /href="\/blog\/one"/)
+  assert.doesNotMatch(read('blog.html'), /\/news\/two"/)
+  assert.match(read('feed.xml'), /<link>https:\/\/motorcosmo\.in\/news\/two<\/link>/)
+})
+
+test('search engines hear about new and changed articles only, and a failure there does not stop publishing', async () => {
+  push(article('one'))
+  const { p, slugs } = setup()
+  const told = []
+  p.tell = async (paths) => void told.push(paths)
+  await p.round()
+  assert.deepEqual(told, [['/blog/one', '/news', '/blog']])
+  writeFileSync(p.shell, SHELL.replace('Site', 'New site'))
+  await p.round()
+  assert.equal(told.length, 1)
+  p.tell = async () => {
+    throw new Error('down')
+  }
+  push(article('two'))
+  assert.equal((await p.round()).error, undefined)
+  assert.deepEqual(slugs(), ['one', 'two'])
+})
+
+test('cars of a story become links when the build says their names', () => {
+  const html = renderPage(SHELL, article('one'), { 'tata-nexon': 'Tata Nexon' })
+  assert.match(html, /<a href="\/car\/tata-nexon"[^>]*>Tata Nexon<\/a>/)
+  assert.doesNotMatch(renderPage(SHELL, article('one')), /\/car\/tata-nexon"/)
 })
 
 test('does nothing when nothing changed, and rebuilds pages after a site deploy', async () => {

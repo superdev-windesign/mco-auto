@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto'
 import { mkdir, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { byNewest, imagesOf, pathOf, problems, renderPage, sitemap, toCard } from './lib.mjs'
+import { byNewest, feed, imagesOf, indexNow, pathOf, problems, renderList, renderPage, sitemap, toCard } from './lib.mjs'
 
 const MB = 1024 * 1024
 const LIMITS = { json: 200 * 1024, image: 0.6 * MB, articles: 5000 }
@@ -31,18 +31,19 @@ const readJson = async (path, fallback) => {
 let parts = 0
 async function put(path, data) {
   const buf = Buffer.from(data)
-  if ((await readOr(path, null))?.equals(buf)) return
+  if ((await readOr(path, null))?.equals(buf)) return false
   await mkdir(dirname(path), { recursive: true })
   // Written next to the target and then moved, so a visitor never gets half a file. The number keeps two
   // articles that use the same picture from sharing one unfinished file.
   const part = `${path}.${++parts}.tmp`
   await writeFile(part, buf)
   await rename(part, path)
+  return true
 }
 
 export class Publisher {
-  constructor({ repo, branch, live, cache, shell, log = console.log, api = 'https://api.github.com', raw = 'https://raw.githubusercontent.com', pause = 1000 }) {
-    Object.assign(this, { repo, branch, live, cache, shell, log, api, raw, pause })
+  constructor({ repo, branch, live, cache, shell, log = console.log, api = 'https://api.github.com', raw = 'https://raw.githubusercontent.com', pause = 1000, tell = async () => {} }) {
+    Object.assign(this, { repo, branch, live, cache, shell, log, api, raw, pause, tell })
     this.etag = ''
     this.commit = ''
     this.done = '' // commit + shell of the last complete round
@@ -131,6 +132,7 @@ export class Publisher {
     if (gone.length > 5 && gone.length > before.length / 2) throw new Error(`${gone.length} of ${before.length} articles are missing on GitHub. Nothing was changed.`)
 
     const ready = []
+    const changed = []
     const skipped = []
     let again = false
     const todo = [...texts]
@@ -149,7 +151,7 @@ export class Publisher {
             files.push([src, buf])
           }
           for (const [src, buf] of files) await put(join(this.live, src), buf)
-          await put(join(this.live, `articles/${slug}/article.json`), JSON.stringify(article))
+          if (await put(join(this.live, `articles/${slug}/article.json`), JSON.stringify(article))) changed.push(pathOf(article))
           ready.push(article)
         } catch (err) {
           again ||= Boolean(err.retry)
@@ -164,11 +166,17 @@ export class Publisher {
     await Promise.all([work(), work(), work(), work()])
 
     ready.sort(byNewest)
-    for (const a of ready) await put(join(this.live, `${pathOf(a)}.html`), renderPage(shell, a))
+    // The site's build leaves the names of all cars next to its pages.
+    const names = await readJson(join(dirname(this.shell), 'pages/names.json'), {})
+    for (const a of ready) await put(join(this.live, `${pathOf(a)}.html`), renderPage(shell, a, names))
+    for (const section of ['news', 'blog']) await put(join(this.live, `${section}.html`), renderList(shell, section, ready))
+    await put(join(this.live, 'feed.xml'), feed(ready))
     await put(join(this.live, 'articles/index.json'), JSON.stringify({ commit, articles: ready.map(toCard) }))
     await put(join(this.live, 'sitemap-articles.xml'), sitemap(ready.map((a) => ({ path: pathOf(a), date: a.updated ?? a.date }))))
     await this.tidy(ready, new Set([...texts.values(), ...images.values()].map((f) => f.sha)))
     this.status = { commit, published: new Date().toISOString(), count: ready.length, skipped }
+    // Search engines hear about new and corrected articles. If that fails they still find them in the sitemap.
+    if (changed.length) await this.tell([...changed, '/news', '/blog']).then(() => this.log(`told search engines about ${changed.length} articles`), (err) => this.log(`search engines not told: ${err.message}`))
     this.log(`published ${ready.length} articles from ${commit.slice(0, 7)}, ${skipped.length} skipped`)
     return again
   }
@@ -187,7 +195,7 @@ export class Publisher {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const { ARTICLES_REPO, ARTICLES_BRANCH = 'articles', LIVE_DIR, CACHE_DIR, SITE_SHELL, EVERY_MINUTES = '5' } = process.env
   if (!ARTICLES_REPO || !LIVE_DIR || !CACHE_DIR || !SITE_SHELL) throw new Error('Set ARTICLES_REPO, LIVE_DIR, CACHE_DIR and SITE_SHELL')
-  const publisher = new Publisher({ repo: ARTICLES_REPO, branch: ARTICLES_BRANCH, live: LIVE_DIR, cache: CACHE_DIR, shell: SITE_SHELL })
+  const publisher = new Publisher({ repo: ARTICLES_REPO, branch: ARTICLES_BRANCH, live: LIVE_DIR, cache: CACHE_DIR, shell: SITE_SHELL, tell: indexNow })
   await publisher.round()
   if (!process.argv.includes('--once')) {
     let busy = false

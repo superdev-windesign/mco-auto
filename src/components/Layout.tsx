@@ -36,6 +36,8 @@ import { BRANDS } from '../data/brands'
 import { useCars, findVariant } from '../lib/hooks'
 import { setLang, useLang, useT } from '../lib/i18n'
 import { lakh } from '../lib/format'
+import { applyHead } from '../lib/head'
+import { INSTAGRAM } from '../lib/seo'
 import { signOut, toggleCompare, update, useDB, useUser } from '../lib/store'
 import CarPic from './CarPic'
 import { linkTo, SECTIONS, type Section } from '../data/articles'
@@ -45,7 +47,7 @@ import IconTile, { type Hue, type IconType } from './IconTile'
 import { BrandLogo, StateSelect } from './ui'
 import { WA_NUMBER, waLink } from './widgets'
 
-export const INSTAGRAM = 'https://www.instagram.com/motorcosmo7/'
+export { INSTAGRAM }
 
 export function Logo() {
   return <img src="/brand/motorcosmo-logo.svg" alt="Motor Cosmo" className="h-8 w-auto sm:h-9" />
@@ -376,15 +378,9 @@ export default function Layout({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (loc.hash) document.getElementById(loc.hash.slice(1))?.scrollIntoView()
     else if (!first.current) window.scrollTo(0, 0)
+    // The first page came with its own head from the server; the ones opened after it need theirs set.
+    applyHead(loc.pathname, first.current)
     first.current = false
-    // One address per page for search engines, whatever filters the address carries.
-    let link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
-    if (!link) {
-      link = document.createElement('link')
-      link.rel = 'canonical'
-      document.head.append(link)
-    }
-    link.href = `https://motorcosmo.in${loc.pathname}`
   }, [loc.pathname, loc.hash])
   return (
     <div className="flex min-h-screen flex-col">

@@ -27,19 +27,10 @@ function articles(): Plugin {
     out.set('sitemap-articles.xml', sitemap(list.map((a) => ({ path: pathOf(a), date: a.updated ?? a.date }))))
     return out
   }
-  const pages = () => {
-    const slugs = (path: string, pattern: RegExp) => [...readFileSync(path, 'utf8').matchAll(pattern)].map((m) => m[1])
-    const cars: { slug: string }[] = JSON.parse(readFileSync('src/data/catalogue.json', 'utf8'))
-    const main = ['/', '/cars', '/brands', '/compare', '/on-road-price', '/news', '/blog', '/guides', '/price-changes', '/tools/car-match', '/tools/emi', '/tools/ownership-cost', '/about', '/contact', '/privacy']
-    return sitemap(
-      [...main, ...slugs('src/data/brands.ts', /slug: '([a-z0-9-]+)'/g).map((s) => `/brand/${s}`), ...slugs('src/data/guides.ts', /^\s*(?:\{ )?slug: '([a-z0-9-]+)'/gm).map((s) => `/guides/${s}`), ...cars.map((c) => `/car/${c.slug}`)].map((path) => ({ path })),
-    )
-  }
   return {
     name: 'articles',
     generateBundle() {
       for (const [fileName, source] of files()) this.emitFile({ type: 'asset', fileName, source })
-      this.emitFile({ type: 'asset', fileName: 'sitemap-site.xml', source: pages() })
     },
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
@@ -52,7 +43,9 @@ function articles(): Plugin {
   }
 }
 
-export default defineConfig({
+// `npm run build` runs this twice: once for the browser (dist), then for src/prerender.tsx (.prerender), which writes dist/pages.
+export default defineConfig(({ isSsrBuild }) => ({
   base: '/',
-  plugins: [react(), tailwindcss(), articles()],
-})
+  plugins: isSsrBuild ? [react()] : [react(), tailwindcss(), articles()],
+  build: isSsrBuild ? { outDir: '.prerender', copyPublicDir: false } : {},
+}))

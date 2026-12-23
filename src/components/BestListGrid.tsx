@@ -29,6 +29,14 @@ const LOOK: Record<string, [IconType, Hue]> = {
   'safest-cars-under-15-lakh': [ShieldStarIcon, 'lime'],
   'best-automatic-cars-under-10-lakh': [SettingsIcon, 'violet'],
   'best-hybrid-cars': [BoltIcon, 'yellow'],
+  'best-cars-under-8-lakh': [RupeeCircleIcon, 'lime'],
+  'best-cars-under-15-lakh': [RupeeCircleIcon, 'orange'],
+  'best-suv-under-10-lakh': [MountainIcon, 'cyan'],
+  'best-suv-under-20-lakh': [MountainIcon, 'pink'],
+  'best-diesel-cars': [GaugeUpIcon, 'orange'],
+  'best-automatic-suv-under-15-lakh': [SettingsIcon, 'lime'],
+  'cars-with-sunroof-under-10-lakh': [HeartIcon, 'yellow'],
+  'cars-with-adas-under-20-lakh': [ShieldStarIcon, 'violet'],
 }
 
 /** Ready-made shortlists, each with its own bright icon. */

@@ -5,6 +5,7 @@ import { CITIES } from '../data/states'
 import { onRoad } from '../lib/calc'
 import { lakh } from '../lib/format'
 import { variants } from '../lib/hooks'
+import { hasCityPages } from '../lib/seo'
 
 /** Cities in even columns: name on the left, that city's starting on-road price on the right. */
 export default function CityLinks({ car, skip, cols = 'sm:grid-cols-2 lg:grid-cols-4' }: { car: CarModel; skip?: string; cols?: string }) {
@@ -15,6 +16,7 @@ export default function CityLinks({ car, skip, cols = 'sm:grid-cols-2 lg:grid-co
         <li key={c.slug}>
           <Link
             to={`/car/${car.slug}/price-in/${c.slug}`}
+            rel={hasCityPages(car) ? undefined : 'nofollow'}
             className="group flex min-h-12 items-center gap-2 rounded-control-md border border-line bg-surface px-3.5 transition-[border-color,background-color] duration-200 hover:border-accent-600 hover:bg-accent-50"
           >
             <span className="min-w-0 flex-1 truncate font-medium">{c.name}</span>

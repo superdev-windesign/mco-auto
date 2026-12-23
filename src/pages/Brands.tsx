@@ -10,6 +10,7 @@ import { BrandLogo, Breadcrumb, CarCard, Empty, Faq, TableCard } from '../compon
 import { lakh, priceRange } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
+import { brandAnswer } from '../lib/seo'
 import NotFound from './NotFound'
 
 const TIERS: [BrandTier, string][] = [
@@ -81,7 +82,7 @@ export function BrandPage() {
         <BrandLogo slug={b.slug} size={88} />
         <div className="min-w-0 flex-1">
           <h1 className="text-3xl font-semibold sm:text-4xl">{b.name} cars</h1>
-          <p className="mt-1 max-w-3xl text-fg-secondary">{b.about}</p>
+          <p className="mt-1 max-w-3xl text-fg-secondary">{b.about} {brandAnswer(b, all)}</p>
         </div>
       </div>
       <dl className="card mt-6 grid grid-cols-2 md:grid-cols-4 md:divide-x md:divide-line">

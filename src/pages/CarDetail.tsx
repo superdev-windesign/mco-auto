@@ -3,6 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { Accordion, AccordionItem, ArrowRightIcon, Button, CalculatorIcon, CheckIcon, Chip, IconButton, LinkIcon, MinusIcon, PlusIcon, ProgressBar } from '@agenticuix/react'
 import { brandBySlug } from '../data/brands'
 import { BODY_LABEL, FUEL_UNIT, type CarModel, type Fuel, NOT_OFFERED } from '../data/cars'
+import { pairSlug } from '../data/pairs'
 import { stateByCode } from '../data/states'
 import { ArticleRow, Reads } from '../components/Articles'
 import Gallery from '../components/Gallery'
@@ -14,9 +15,10 @@ import { BrandLogo, Breadcrumb, CarCard, Check, Faq, NcapChip, StateSelect, Stat
 import { EmiCalc, LeadModal, OnRoadTable, WA_NUMBER, waLink } from '../components/widgets'
 import { pick, useArticles } from '../lib/articles'
 import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant, seatLabel } from '../lib/calc'
-import { inr, lakh, priceRange } from '../lib/format'
+import { inr, lakh, monthLabel, priceRange } from '../lib/format'
 import { variants, useCar, useCars, useTitle } from '../lib/hooks'
 import { mcoScore, safetyScore, spaceScore, effScore } from '../lib/score'
+import { carAnswer, seoFor } from '../lib/seo'
 import { claimedFor, claimedSpan, featureList, specGroups } from '../lib/specs'
 import { addReport, toggleCompare, useDB, useUser, viewed, type LeadType } from '../lib/store'
 import NotFound from './NotFound'
@@ -245,8 +247,10 @@ export default function CarDetail() {
             <div className="flex items-start gap-3">
               <BrandLogo slug={b.slug} size={56} />
               <div className="min-w-0 flex-1">
-                <p className="text-fg-secondary">{b.name}</p>
-                <h1 className="text-[32px] font-semibold leading-tight sm:text-[40px]">{car.name}</h1>
+                <h1>
+                  <span className="block text-fg-secondary">{b.name} </span>
+                  <span className="block text-[32px] font-semibold leading-tight sm:text-[40px]">{car.name}</span>
+                </h1>
               </div>
               <div className="flex shrink-0 gap-2">
                 <WishButton slug={car.slug} className="!size-10" />
@@ -333,6 +337,12 @@ export default function CarDetail() {
 
       <div className="wrap grid gap-12 py-10 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="grid min-w-0 gap-14">
+          <section id="summary">
+            <h2 className="h-sec">{b.name} {car.name} at a glance</h2>
+            <p className="mt-3 text-lg leading-relaxed">{carAnswer(car)}</p>
+            {car.checked && <p className="mt-2 text-sm text-fg-secondary">Prices and specs checked in <time dateTime={car.checked}>{monthLabel(car.checked)}</time>. Ex-showroom, Delhi.</p>}
+          </section>
+
           {/* Price */}
           <section id="price" className="scroll-mt-36">
             <div className="flex flex-wrap items-end justify-between gap-4">
@@ -562,7 +572,7 @@ export default function CarDetail() {
               <ul className="mt-2 divide-y divide-line">
                 {rivals.map((r) => (
                   <li key={r.slug}>
-                    <Link to={`/compare/${car.slug}-vs-${r.slug}`} className="group flex items-center gap-3 py-2.5">
+                    <Link to={`/compare/${pairSlug(car.slug, r.slug)}`} rel={seoFor(`/compare/${pairSlug(car.slug, r.slug)}`)?.index ? undefined : 'nofollow'} className="group flex items-center gap-3 py-2.5">
                       <CarPic car={r} className="h-12 w-[76px] shrink-0" sizes="80px" />
                       <span className="min-w-0 flex-1">
                         <span className="block truncate font-medium transition-colors duration-200 group-hover:text-accent-700">{r.name}</span>

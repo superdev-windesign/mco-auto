@@ -21,7 +21,7 @@ import {
 import { brandBySlug } from '../data/brands'
 import { BODY_LABEL, FUEL_UNIT, type CarModel } from '../data/cars'
 import { STATES } from '../data/states'
-import { lakh } from '../lib/format'
+import { jsonForScript, lakh } from '../lib/format'
 import { setStateCode, toggleWish, useDB, useUser } from '../lib/store'
 import { NO_LOGO } from './BrandMark'
 import CarPic from './CarPic'
@@ -226,6 +226,10 @@ export function Empty({ title, children }: { title: string; children?: ReactNode
 export function Faq({ items }: { items: [string, string][] }) {
   return (
     <div className="card overflow-hidden px-5">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonForScript({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }) }}
+      />
       <Accordion className="-my-px">
         {items.map(([q, a]) => (
           <AccordionItem key={q} title={q}>

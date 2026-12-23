@@ -43,6 +43,7 @@ export default function Gallery({ car }: { car: CarModel }) {
       <img
         key={img.src}
         src={img.src}
+        fetchPriority={big ? undefined : 'high'}
         alt={img.colour ? `${car.name} in ${img.colour.name}` : img.alt}
         className={`rise ${cut ? 'absolute inset-x-[5%] bottom-[12%] h-[80%] w-[90%] object-contain object-bottom' : 'h-full w-full object-contain'}`}
       />

@@ -1,7 +1,9 @@
 import { useMemo } from 'react'
+import { useLocation } from 'react-router-dom'
 import { useDB } from './store'
 import { variantsOf, type Variant } from './calc'
 import type { CarModel } from '../data/cars'
+import { ABOUT, seoFor } from './seo'
 
 export const variants = variantsOf
 
@@ -21,12 +23,16 @@ export function findVariant(cars: CarModel[], id: string): { car: CarModel; vari
   return variant ? { car, variant } : null
 }
 
-const ABOUT = 'Motor Cosmo: answer 5 questions and find the car that fits you. New car prices, on-road price in your state, comparisons, EMI and car news.'
-
-/** The tab title, and the line search engines show under it. */
+/**
+ * The tab title, and the line search engines show under it. Pages listed in lib/seo.ts take both from there,
+ * so the title here is for the rest: filtered lists (/cars?status=new), articles and private pages.
+ */
 export function useTitle(t: string, description = ABOUT) {
+  const { pathname, search } = useLocation()
   useMemo(() => {
-    document.title = t ? `${t} | Motor Cosmo` : 'Motor Cosmo: find the right car'
-    document.querySelector('meta[name="description"]')?.setAttribute('content', description)
-  }, [t, description])
+    if (typeof document === 'undefined') return
+    const seo = search ? null : seoFor(pathname)
+    document.title = seo?.title ?? (t ? `${t} | Motor Cosmo` : 'Motor Cosmo: find the right car')
+    document.querySelector('meta[name="description"]')?.setAttribute('content', seo?.description ?? description)
+  }, [t, description, pathname, search])
 }

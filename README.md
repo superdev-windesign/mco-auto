@@ -67,3 +67,14 @@ src/
 ## Hosting
 
 Every page has a real address (`/car/tata-nexon`), so the web server must answer an unknown address with `index.html`. `server/nginx.conf` is the config of the live site. Old `/#/...` links are sent to the new address in the browser.
+
+## Search engines and AI assistants
+
+Most AI crawlers (ChatGPT, Claude, Perplexity) do not run scripts, so every public page is also written as ready HTML.
+
+- `npm run build` builds the app and then `src/prerender.tsx`, which writes `dist/pages/<path>.html`, the sitemaps and `llms.txt`. `npx vite build` alone is not enough.
+- `dist/index.html` stays the empty app. The article publisher and the private pages need it that way.
+- `src/lib/seo.ts` is the one place for titles, descriptions, canonical addresses, schema.org data, and which pages belong in search. A new route needs an entry there.
+- `server/nginx.conf` serves those pages, answers unknown addresses with a real 404, and keeps the test copy out of search.
+- After a deploy that changes many pages: `npm run indexnow`.
+- Never put sample figures, ratings or reviews in schema.org data.

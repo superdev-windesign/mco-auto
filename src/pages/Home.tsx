@@ -32,7 +32,7 @@ import { useCars, useTitle } from '../lib/hooks'
 import { useT } from '../lib/i18n'
 import { useDB } from '../lib/store'
 import { INSTAGRAM } from '../components/Layout'
-import { POPULAR_PAIRS } from './Compare'
+import { POPULAR_PAIRS } from '../data/pairs'
 
 /* ───────────────────────── Hero: headline, moving cars and the quiz as one piece ───────────────────────── */
 

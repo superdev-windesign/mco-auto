@@ -516,7 +516,7 @@ export function Results({ a, onChange, onRestart }: { a: Answers; onChange: (a: 
   const list = useMemo(() => matchCars(cars, a), [cars, a])
   const [showAll, setShowAll] = useState(false)
   // On phones the filters start folded, so the matching cars are visible straight away.
-  const [open, setOpen] = useState(() => window.matchMedia('(min-width: 768px)').matches)
+  const [open, setOpen] = useState(() => typeof window === 'undefined' || window.matchMedia('(min-width: 768px)').matches)
   const chosen = [
     ...a.bodies.map((b) => BODY_LABEL[b]),
     ...a.fuels.map((f) => (f === 'Electric' ? 'EV' : f)),

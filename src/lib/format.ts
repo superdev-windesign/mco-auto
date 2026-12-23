@@ -27,3 +27,6 @@ export const monthLabel = (ym: string) => {
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 
 export const num = (n: number) => n.toLocaleString('en-IN')
+
+/** JSON for a <script> tag: "<" is escaped so that no text can end the script. */
+export const jsonForScript = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c')

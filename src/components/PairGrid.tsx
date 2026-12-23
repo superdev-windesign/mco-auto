@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Button } from '@agenticuix/react'
+import { pairSlug } from '../data/pairs'
 import { lakh } from '../lib/format'
 import { useCars } from '../lib/hooks'
 import CarPic from './CarPic'
@@ -18,7 +19,7 @@ export default function PairGrid({ pairs, first = 6, more = false }: { pairs: [s
     <>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {(all ? list : list.slice(0, first)).map(([A, B]) => (
-          <Link key={A.slug + B.slug} to={`/compare/${A.slug}-vs-${B.slug}`} className="card-link group p-1.5">
+          <Link key={A.slug + B.slug} to={`/compare/${pairSlug(A.slug, B.slug)}`} className="card-link group p-1.5">
             <div className="well relative grid grid-cols-2 rounded-tile">
               <CarPic car={A} bare className="aspect-[5/4] w-full" />
               <CarPic car={B} bare className="aspect-[5/4] w-full" />

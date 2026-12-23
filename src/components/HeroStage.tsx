@@ -99,7 +99,7 @@ export default function HeroStage({ picked, chosen, onChoose }: { picked: { segm
   const canvas = useRef<HTMLCanvasElement>(null)
   const imgs = useRef<Record<string, HTMLImageElement | null>>({})
   const state = useRef({ at: 0, raf: 0, busy: false })
-  const reduce = useMemo(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches, [])
+  const reduce = useMemo(() => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches, [])
 
   useLayoutEffect(() => {
     const el = box.current

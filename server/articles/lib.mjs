@@ -103,11 +103,63 @@ const HTML = {
   faq: (b) => b.items.map((f) => `<div><h3 class="font-semibold">${esc(f.q)}</h3><p>${esc(f.a)}</p></div>`).join(''),
 }
 
-/** Fills the site's own index.html with one article, so the page reads right before (and without) any script. */
-export function renderPage(shell, a) {
+/**
+ * Puts one page into the site's own empty index.html, so it reads right before (and without) any script.
+ * `ld` is schema.org data, `body` is ready HTML, `extra` is more HTML for the head.
+ */
+export function fillShell(shell, { title, description, path, image = `${SITE}/brand/share.jpg`, type = 'website', index = true, ld = [], meta = [], extra = '', body }) {
+  const url = SITE + path
+  const tags = [
+    ['name', 'description', description],
+    ['name', 'robots', index ? 'index, follow, max-image-preview:large' : 'noindex, follow'],
+    ['property', 'og:type', type],
+    ['property', 'og:site_name', 'Motor Cosmo'],
+    ['property', 'og:locale', 'en_IN'],
+    ['property', 'og:title', title],
+    ['property', 'og:description', description],
+    ['property', 'og:url', url],
+    ['property', 'og:image', image],
+    ['name', 'twitter:card', 'summary_large_image'],
+    ...meta,
+  ].filter(([, , value]) => value)
+  const head = [
+    `<title>${esc(title)}</title>`,
+    ...tags.map(([kind, name, value]) => `<meta ${kind}="${name}" content="${esc(value)}" />`),
+    `<link rel="canonical" href="${esc(url)}" />`,
+    ...ld.map((x) => `<script type="application/ld+json">${scriptJson(x)}</script>`),
+    extra,
+  ].filter(Boolean).join('\n')
+  // Replacer functions, because "$&" inside a text must stay as it is written.
+  return shell
+    .replace(/<title>[\s\S]*?<\/title>\s*/, '')
+    .replace(/<meta name="description"[^>]*>\s*/, '')
+    .replace('</head>', () => `${head}\n</head>`)
+    .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
+}
+
+const ORG = { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Motor Cosmo', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/brand/icon-512.png` } }
+const crumbs = (items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [['Home', '/'], ...items].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + path })),
+})
+const HEADER = `<header class="sticky top-0 z-40 border-b border-line bg-surface"><div class="wrap flex h-16 items-center gap-6"><a href="/"><img src="/brand/motorcosmo-logo.svg" alt="Motor Cosmo" class="h-8 w-auto sm:h-9"></a><nav aria-label="Main" class="flex gap-4 overflow-x-auto text-[15px] font-medium text-fg-secondary">${[
+  ['New cars', '/cars'],
+  ['Compare', '/compare'],
+  ['On-road price', '/on-road-price'],
+  ['News', '/news'],
+  ['Blog', '/blog'],
+  ['Guides', '/guides'],
+]
+  .map(([name, path]) => `<a href="${path}">${name}</a>`)
+  .join('')}</nav></div></header>`
+
+/** One article as a page. `names` (car slug → full name, from the site's build) turns the cars of the story into links. */
+export function renderPage(shell, a, names = {}) {
   const section = a.section ?? 'news'
-  const url = SITE + pathOf(a)
+  const path = pathOf(a)
   const image = a.hero ? `${SITE}/${a.hero.src}` : undefined
+  const questions = a.body.filter((b) => b.type === 'faq').flatMap((b) => b.items)
   const ld = [
     {
       '@context': 'https://schema.org',
@@ -117,57 +169,82 @@ export function renderPage(shell, a) {
       image: image ? [image] : undefined,
       datePublished: a.date,
       dateModified: a.updated ?? a.date,
-      author: { '@type': 'Organization', name: a.author, url: SITE },
-      publisher: { '@type': 'Organization', name: 'Motor Cosmo', url: SITE },
-      mainEntityOfPage: url,
+      author: { '@type': 'Organization', name: a.author, url: `${SITE}/about` },
+      publisher: ORG,
+      mainEntityOfPage: SITE + path,
       articleSection: a.cat,
+      keywords: a.tags,
+      about: a.cars.filter((c) => names[c]).map((c) => ({ '@type': 'Car', name: names[c], url: `${SITE}/car/${c}` })),
+      citation: a.sources.map((s) => s.url),
     },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        ['Home', `${SITE}/`],
-        [SECTION_NAME[section], `${SITE}/${section}`],
-        [a.title, url],
-      ].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
-    },
+    crumbs([[SECTION_NAME[section], `/${section}`], [a.title, path]]),
+    ...(questions.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: questions.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   ]
-  const meta = [
-    ['name', 'description', a.summary],
-    ['property', 'og:type', 'article'],
-    ['property', 'og:site_name', 'Motor Cosmo'],
-    ['property', 'og:title', a.title],
-    ['property', 'og:description', a.summary],
-    ['property', 'og:url', url],
-    ['property', 'og:image', image],
-    ['property', 'article:published_time', a.date],
-    ['property', 'article:modified_time', a.updated ?? a.date],
-    ['name', 'twitter:card', 'summary_large_image'],
-  ].filter(([, , value]) => value)
-  const head = [
-    `<title>${esc(a.title)} | Motor Cosmo</title>`,
-    ...meta.map(([kind, name, value]) => `<meta ${kind}="${name}" content="${esc(value)}" />`),
-    `<link rel="canonical" href="${esc(url)}" />`,
-    ...ld.map((x) => `<script type="application/ld+json">${scriptJson(x)}</script>`),
-    `<script type="application/json" id="article-data">${scriptJson(a)}</script>`,
-  ].join('\n')
-  const body = `<header class="sticky top-0 z-40 border-b border-line bg-surface"><div class="wrap flex h-16 items-center"><a href="/"><img src="/brand/motorcosmo-logo.svg" alt="Motor Cosmo" class="h-8 w-auto sm:h-9"></a></div></header>
+  const cars = a.cars.filter((c) => names[c])
+  const body = `${HEADER}
 <main class="wrap py-8"><nav aria-label="Breadcrumb" class="text-sm text-fg-secondary"><a href="/">Home</a> / <a href="/${section}">${SECTION_NAME[section]}</a></nav>
 <article class="mx-auto max-w-3xl"><h1 class="mt-3 text-3xl font-semibold leading-tight sm:text-[42px]">${esc(a.title)}</h1>
-<p class="mt-3 text-sm text-fg-secondary">${esc(a.author)}, <time datetime="${a.date}">${a.date}</time></p>
-${a.hero ? `<img src="/${esc(a.hero.src)}" alt="${esc(a.hero.alt)}" class="mt-6 aspect-video w-full rounded-tile border border-line object-cover">` : ''}
+<p class="mt-3 text-sm text-fg-secondary">${esc(a.author)}, <time datetime="${a.date}">${a.date}</time>${a.updated ? `, updated <time datetime="${a.updated}">${a.updated}</time>` : ''}</p>
+${a.hero ? `<img src="/${esc(a.hero.src)}" alt="${esc(a.hero.alt)}" fetchpriority="high" class="mt-6 aspect-video w-full rounded-tile border border-line object-cover">` : ''}
 <p class="mt-6 text-lg font-semibold leading-relaxed text-fg">${esc(a.summary)}</p>
 <div class="mt-4 grid gap-4 text-[17px] leading-relaxed">${a.body.map((b) => HTML[b.type](b)).join('\n')}</div>
+${cars.length ? `<p class="mt-8">Cars in this story: ${cars.map((c) => `<a href="/car/${c}" class="underline">${esc(names[c])}</a>`).join(', ')}</p>` : ''}
 <p class="mt-8 border-t border-line pt-4 text-sm text-fg-secondary">Sources: ${a.sources.map((s) => `<a href="${esc(s.url)}" rel="noreferrer" class="underline">${esc(s.name)}</a>`).join(', ')}</p></article></main>`
-  // Replacer functions, because "$&" inside an article must stay as it is written.
-  return shell
-    .replace(/<title>[\s\S]*?<\/title>\s*/, '')
-    .replace(/<meta name="description"[^>]*>\s*/, '')
-    .replace('</head>', () => `${head}\n</head>`)
-    .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`)
+  return fillShell(shell, {
+    title: a.title.length <= 46 ? `${a.title} | Motor Cosmo` : a.title,
+    description: a.summary,
+    path,
+    image,
+    type: 'article',
+    ld,
+    meta: [
+      ['property', 'article:published_time', a.date],
+      ['property', 'article:modified_time', a.updated ?? a.date],
+    ],
+    extra: `<script type="application/json" id="article-data">${scriptJson(a)}</script>`,
+    body,
+  })
+}
+
+const LISTS = {
+  news: ['Car News India: Launches, Prices and Updates', 'Latest car news from India: new launches, price changes, facelifts, sales and EV updates, each with its sources.', 'Car news'],
+  blog: ['Car Blog: Buying, Owning and Running a Car in India', 'Plain answers on choosing, buying, insuring, running and looking after a car in India: comparisons, EVs, loans, safety and rules.', 'Car blog'],
+}
+/** The News or Blog page with a link to every article, so none of them depends on a script to be found. */
+export function renderList(shell, section, articles) {
+  const [title, description, h1] = LISTS[section]
+  const list = articles.filter((a) => (a.section ?? 'news') === section)
+  const body = `${HEADER}
+<main class="wrap py-8"><h1 class="text-3xl font-semibold sm:text-4xl">${h1}</h1><p class="mt-2 text-fg-secondary">${esc(description)}</p>
+<ul class="mt-8 grid gap-5">${list.map((a) => `<li><a href="${pathOf(a)}" class="text-lg font-semibold">${esc(a.title)}</a><p class="text-sm text-fg-secondary">${esc(a.cat)}, <time datetime="${a.date}">${a.date}</time></p><p>${esc(a.summary)}</p></li>`).join('\n')}</ul></main>`
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'CollectionPage', name: h1, url: `${SITE}/${section}`, publisher: ORG, mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 50).map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.title, url: SITE + pathOf(a) })) } },
+    crumbs([[SECTION_NAME[section], `/${section}`]]),
+  ]
+  return fillShell(shell, { title, description, path: `/${section}`, ld, body })
+}
+
+/** The newest articles as RSS, which Bing, news readers and some assistants follow. */
+export function feed(articles) {
+  const item = (a) => `<item><title>${esc(a.title)}</title><link>${SITE}${pathOf(a)}</link><guid>${SITE}${pathOf(a)}</guid><pubDate>${new Date(a.date).toUTCString()}</pubDate><category>${esc(a.cat)}</category><description>${esc(a.summary)}</description></item>`
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Motor Cosmo</title><link>${SITE}/</link><description>Car news and guides for India</description><language>en-in</language><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml" />\n${articles.slice(0, 50).map(item).join('\n')}\n</channel></rss>\n`
 }
 
 export function sitemap(entries) {
-  const row = ({ path, date }) => `<url><loc>${esc(SITE + path)}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}</url>`
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.map(row).join('\n')}\n</urlset>\n`
+  const row = ({ path, date, image }) => `<url><loc>${esc(SITE + path)}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}${image ? `<image:image><image:loc>${esc(image)}</image:loc></image:image>` : ''}</url>`
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${entries.map(row).join('\n')}\n</urlset>\n`
+}
+
+/** Tells Bing, Yandex and the other IndexNow engines that pages are new or changed. The key is public by design: it is a file on the site. */
+export const INDEXNOW_KEY = 'd96135709f591f06a4784c610c807139'
+export async function indexNow(paths, { api = 'https://api.indexnow.org/indexnow' } = {}) {
+  for (let i = 0; i < paths.length; i += 10_000) {
+    const res = await fetch(api, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host: new URL(SITE).host, key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: paths.slice(i, i + 10_000).map((p) => SITE + p) }),
+      signal: AbortSignal.timeout(30_000),
+    })
+    if (!res.ok) throw new Error(`IndexNow answered ${res.status}`)
+  }
 }
