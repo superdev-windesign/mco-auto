@@ -99,7 +99,7 @@ export default function Compare() {
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Compare', '/compare'], ...(items.length >= 2 ? [[names.join(' vs ')] as [string]] : [])]} />
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="min-w-0">
+        <div className="min-w-0 grow basis-full lg:basis-80">
           <h1 className="text-3xl font-semibold sm:text-4xl">{items.length >= 2 ? names.join(' vs ') : 'Compare cars'}</h1>
           <p className="mt-2 max-w-2xl text-fg-secondary">{items.length >= 2 ? compareAnswer(items.map((i) => i.car)) : 'See prices, specs, features and five-year cost of 2 to 4 cars side by side.'}</p>
         </div>
