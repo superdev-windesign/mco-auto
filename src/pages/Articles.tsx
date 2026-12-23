@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import { ArrowRightIcon, Button, CheckIcon, Chip, CopyIcon, Pagination, SearchField, Skeleton } from '@agenticuix/react'
-import { anchorOf } from '../../server/articles/lib.mjs'
+import { anchorOf, LISTS } from '../../server/articles/lib.mjs'
 import ArticleBody from '../components/ArticleBody'
 import ArticleImage from '../components/ArticleImage'
 import { ArticleLead, ArticlesFailed, ArticlesLoading, ArticleTile } from '../components/Articles'
@@ -45,7 +45,7 @@ export function ArticlesPage({ section }: { section: Section }) {
   const list = useMemo(() => mine.filter((a) => (!cat || a.cat === cat) && (!q || `${a.title} ${a.summary} ${a.cat} ${(a.tags ?? []).join(' ')}`.toLowerCase().includes(q))), [mine, cat, q])
   const count = (c: Cat) => mine.filter((a) => a.cat === c).length
   const whole = !cat && !q
-  useTitle(cat ? `${cat}: ${S.title.toLowerCase()}` : S.title, S.sub)
+  useTitle(cat ? `${cat}: ${S.title.toLowerCase()}` : LISTS[section][0], LISTS[section][1])
 
   // The first page of the whole list opens with one big story.
   const lead = whole ? list[0] : undefined

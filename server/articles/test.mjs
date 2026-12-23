@@ -77,6 +77,7 @@ test('publishes article, picture, page, list and sitemap', async () => {
   assert.equal(read('articles/one/hero.webp').slice(0, 4), 'RIFF')
   assert.match(read('blog.html'), /href="\/blog\/one"/)
   assert.doesNotMatch(read('blog.html'), /\/news\/two"/)
+  assert.deepEqual(JSON.parse(read('blog.html').match(/id="article-list">([^<]+)</)[1]).map((a) => a.slug), ['one'])
   assert.match(read('feed.xml'), /<link>https:\/\/motorcosmo\.in\/news\/two<\/link>/)
 })
 

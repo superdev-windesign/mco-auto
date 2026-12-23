@@ -7,6 +7,8 @@ export function toCard(article: Article): ArticleCard
 export function byNewest(a: { date: string; slug: string }, b: { date: string; slug: string }): number
 export function pathOf(article: { section?: Section; slug: string }): string
 export function anchorOf(text: string): string
+export function fullTitle(title: string): string
+export const LISTS: Record<Section, [title: string, description: string, heading: string]>
 export function sitemap(entries: { path: string; date?: string; image?: string }[]): string
 export function renderPage(shell: string, article: Article, names?: Record<string, string>): string
 export function renderList(shell: string, section: Section, articles: Article[]): string

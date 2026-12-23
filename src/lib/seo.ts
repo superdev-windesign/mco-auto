@@ -1,5 +1,6 @@
 // What search engines and AI assistants are told about each page: title, description, address and schema.org data.
 // Used twice: when the pages are built (src/prerender.tsx) and when a visitor moves between pages (lib/head.ts).
+import { fullTitle } from '../../server/articles/lib.mjs'
 import { brandBySlug, BRANDS, type Brand } from '../data/brands'
 import { BODY_LABEL, FUEL_UNIT, SEED_CARS, type CarModel } from '../data/cars'
 import { ARTICLE_GUIDES, BEST_LISTS, sortList } from '../data/guides'
@@ -131,7 +132,7 @@ function carSchema(c: CarModel) {
 // ---------- One entry per page ----------
 
 const page = (path: string, title: string, description: string, ld: object[] = [], more: Partial<Seo> = {}): Seo => ({
-  title: title.length <= 46 && !title.includes('Motor Cosmo') ? `${title} | Motor Cosmo` : title,
+  title: fullTitle(title),
   description: cut(description),
   canonical: path,
   index: true,

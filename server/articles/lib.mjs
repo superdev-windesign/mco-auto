@@ -191,7 +191,7 @@ ${a.hero ? `<img src="/${esc(a.hero.src)}" alt="${esc(a.hero.alt)}" fetchpriorit
 ${cars.length ? `<p class="mt-8">Cars in this story: ${cars.map((c) => `<a href="/car/${c}" class="underline">${esc(names[c])}</a>`).join(', ')}</p>` : ''}
 <p class="mt-8 border-t border-line pt-4 text-sm text-fg-secondary">Sources: ${a.sources.map((s) => `<a href="${esc(s.url)}" rel="noreferrer" class="underline">${esc(s.name)}</a>`).join(', ')}</p></article></main>`
   return fillShell(shell, {
-    title: a.title.length <= 46 ? `${a.title} | Motor Cosmo` : a.title,
+    title: fullTitle(a.title),
     description: a.summary,
     path,
     image,
@@ -206,7 +206,11 @@ ${cars.length ? `<p class="mt-8">Cars in this story: ${cars.map((c) => `<a href=
   })
 }
 
-const LISTS = {
+/** The site's name goes behind a title when search results have room for it. */
+export const fullTitle = (title) => (title.length <= 46 && !title.includes('Motor Cosmo') ? `${title} | Motor Cosmo` : title)
+
+/** Title, description and heading of the News and Blog pages. */
+export const LISTS = {
   news: ['Car News India: Launches, Prices and Updates', 'Latest car news from India: new launches, price changes, facelifts, sales and EV updates, each with its sources.', 'Car news'],
   blog: ['Car Blog: Buying, Owning and Running a Car in India', 'Plain answers on choosing, buying, insuring, running and looking after a car in India: comparisons, EVs, loans, safety and rules.', 'Car blog'],
 }
@@ -221,7 +225,9 @@ export function renderList(shell, section, articles) {
     { '@context': 'https://schema.org', '@type': 'CollectionPage', name: h1, url: `${SITE}/${section}`, publisher: ORG, mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 50).map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.title, url: SITE + pathOf(a) })) } },
     crumbs([[SECTION_NAME[section], `/${section}`]]),
   ]
-  return fillShell(shell, { title, description, path: `/${section}`, ld, body })
+  // The app starts with this list, so the page does not jump while it loads the rest.
+  const extra = `<script type="application/json" id="article-list">${scriptJson(list.slice(0, 200).map(toCard))}</script>`
+  return fillShell(shell, { title: fullTitle(title), description, path: `/${section}`, ld, extra, body })
 }
 
 /** The newest articles as RSS, which Bing, news readers and some assistants follow. */

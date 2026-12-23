@@ -18,7 +18,17 @@ export interface ArticleList {
   list: ArticleCard[]
 }
 
-let current: ArticleList = { state: 'loading', list: [] }
+/** What the server put into the page it prepared for this address. */
+function fromPage<T>(id: string): T | null {
+  try {
+    return JSON.parse(document.getElementById(id)?.textContent ?? 'null') as T | null
+  } catch {
+    return null
+  }
+}
+
+const given = fromPage<ArticleCard[]>('article-list')
+let current: ArticleList = given ? { state: 'ready', list: given } : { state: 'loading', list: [] }
 let started = false
 const listeners = new Set<() => void>()
 const set = (next: ArticleList) => {
@@ -32,9 +42,10 @@ export const setArticles = (list: ArticleCard[]) => set({ state: 'ready', list }
 export function loadArticles() {
   started = true
   if (current.state !== 'ready') set({ state: 'loading', list: [] })
+  const failed = () => current.state !== 'ready' && set({ state: 'failed', list: [] })
   load<{ articles: ArticleCard[] }>('/articles/index.json')
-    .then((d) => set(d ? { state: 'ready', list: d.articles } : { state: 'failed', list: [] }))
-    .catch(() => set({ state: 'failed', list: [] }))
+    .then((d) => (d ? set({ state: 'ready', list: d.articles }) : failed()))
+    .catch(failed)
 }
 
 /** Every article, newest first. */
@@ -54,12 +65,8 @@ export function useArticles(): ArticleList {
 
 /** The page the server prepared for this address already holds its article. */
 function embedded(slug: string): Article | null {
-  try {
-    const a = JSON.parse(document.getElementById('article-data')?.textContent ?? 'null') as Article | null
-    return a?.slug === slug ? a : null
-  } catch {
-    return null
-  }
+  const a = fromPage<Article>('article-data')
+  return a?.slug === slug ? a : null
 }
 
 const opened = new Map<string, Article>()

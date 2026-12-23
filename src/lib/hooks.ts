@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { useDB } from './store'
 import { variantsOf, type Variant } from './calc'
 import type { CarModel } from '../data/cars'
+import { fullTitle } from '../../server/articles/lib.mjs'
 import { ABOUT, seoFor } from './seo'
 
 export const variants = variantsOf
@@ -32,7 +33,7 @@ export function useTitle(t: string, description = ABOUT) {
   useMemo(() => {
     if (typeof document === 'undefined') return
     const seo = search ? null : seoFor(pathname)
-    document.title = seo?.title ?? (t ? `${t} | Motor Cosmo` : 'Motor Cosmo: find the right car')
+    document.title = seo?.title ?? (t ? fullTitle(t) : 'Motor Cosmo: find the right car')
     document.querySelector('meta[name="description"]')?.setAttribute('content', seo?.description ?? description)
   }, [t, description, pathname, search])
 }
