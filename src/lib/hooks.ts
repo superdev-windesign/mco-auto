@@ -21,8 +21,12 @@ export function findVariant(cars: CarModel[], id: string): { car: CarModel; vari
   return variant ? { car, variant } : null
 }
 
-export function useTitle(t: string) {
+const ABOUT = 'Motor Cosmo: answer 5 questions and find the car that fits you. New car prices, on-road price in your state, comparisons, EMI and car news.'
+
+/** The tab title, and the line search engines show under it. */
+export function useTitle(t: string, description = ABOUT) {
   useMemo(() => {
     document.title = t ? `${t} | Motor Cosmo` : 'Motor Cosmo: find the right car'
-  }, [t])
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description)
+  }, [t, description])
 }

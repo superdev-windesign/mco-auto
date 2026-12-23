@@ -4,6 +4,8 @@ import { BRANDS } from '../../data/brands'
 import type { CarModel } from '../../data/cars'
 import { stateByCode } from '../../data/states'
 import { Button, Chip, CloseButton, PlusIcon } from '@agenticuix/react'
+import { catLink } from '../../data/articles'
+import { Reads } from '../../components/Articles'
 import CarPic from '../../components/CarPic'
 import { Pill, RangeBox, SelectBox, TextBox } from '../../components/form'
 import IconTile from '../../components/IconTile'
@@ -196,6 +198,7 @@ export default function Ownership() {
       <p className="mt-6 text-sm">
         Read: <Link to="/guides/cng-vs-petrol-which-is-cheaper" className="link">CNG vs petrol</Link> and <Link to="/guides/ev-vs-petrol-5-year-cost" className="link">EV vs petrol 5-year cost</Link>
       </p>
+      <Reads title="Keep the cost down" want={{ cats: ['Ownership', 'Maintenance'] }} link={catLink('blog', 'Ownership')} />
     </div>
   )
 }

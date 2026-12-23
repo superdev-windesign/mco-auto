@@ -5,6 +5,7 @@ import { brandBySlug } from '../data/brands'
 import { ARTICLE_GUIDES, BEST_LISTS, PDI, sortList } from '../data/guides'
 import { BODY_LABEL } from '../data/cars'
 import { ArrowRightIcon, BatteryChargingIcon, BookOpenIcon, Button, CheckIcon, ChecklistIcon, Chip, CopyIcon, GaugeUpIcon, LeafIcon, MapPinIcon, ProgressBar, RupeeCircleIcon } from '@agenticuix/react'
+import { Reads } from '../components/Articles'
 import BestListGrid from '../components/BestListGrid'
 import CarPic from '../components/CarPic'
 import { Tick } from '../components/form'
@@ -54,6 +55,8 @@ export function GuidesList() {
           </div>
         </section>
       ))}
+
+      <Reads title="More from the blog" want={{ section: 'blog', cats: ['Buying guide', 'Comparison'] }} link="/blog" />
 
       <section className="card mt-12 p-6 sm:p-8">
         <h2 className="text-xl font-semibold">Want a guide on something else?</h2>

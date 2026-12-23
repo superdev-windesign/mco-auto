@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+
+Sitemap: https://motorcosmo.in/sitemap-site.xml
+Sitemap: https://motorcosmo.in/sitemap-articles.xml

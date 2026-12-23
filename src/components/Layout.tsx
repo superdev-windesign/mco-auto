@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
   BellIcon,
   BookOpenIcon,
+  BulbIcon,
   Button,
   CalculatorIcon,
   CarIcon,
@@ -37,6 +38,8 @@ import { setLang, useLang, useT } from '../lib/i18n'
 import { lakh } from '../lib/format'
 import { signOut, toggleCompare, update, useDB, useUser } from '../lib/store'
 import CarPic from './CarPic'
+import { linkTo, SECTIONS, type Section } from '../data/articles'
+import { useArticles } from '../lib/articles'
 import { Segments } from './form'
 import IconTile, { type Hue, type IconType } from './IconTile'
 import { BrandLogo, StateSelect } from './ui'
@@ -55,6 +58,7 @@ const MAIN: NavLinkDef[] = [
   { label: 'Compare', to: '/compare', icon: GitCompareIcon, hue: 'violet', note: 'Up to 4 variants side by side' },
   { label: 'On-road price', to: '/on-road-price', icon: MapPinIcon, hue: 'orange', note: 'Road tax and fees in your state' },
   { label: 'News', to: '/news', icon: NewspaperIcon, hue: 'lime', note: 'Launches, prices and policy' },
+  { label: 'Blog', to: '/blog', icon: BulbIcon, hue: 'yellow', note: 'Buying, owning and running a car' },
 ]
 
 const MORE: NavLinkDef[] = [
@@ -72,12 +76,13 @@ interface Hit {
   to: string
   brand?: string
   car?: string
+  section?: Section
 }
 
 function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const t = useT()
   const cars = useCars()
-  const news = useDB((d) => d.news)
+  const { list: articles } = useArticles()
   const nav = useNavigate()
   const [q, setQ] = useState('')
   const [hi, setHi] = useState(0)
@@ -91,9 +96,10 @@ function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void })
     if (s.length < 2) return ['hyundai-creta', 'tata-nexon', 'maruti-swift', 'mahindra-xuv-3xo', 'kia-seltos'].flatMap((x) => cars.filter((c) => c.slug === x).map(asHit))
     for (const b of BRANDS) if (b.name.toLowerCase().includes(s)) out.push({ label: `${b.name} cars`, sub: 'Brand', to: `/brand/${b.slug}`, brand: b.slug })
     for (const c of cars) if (asHit(c).label.toLowerCase().includes(s)) out.push(asHit(c))
-    for (const n of news) if (n.title.toLowerCase().includes(s)) out.push({ label: n.title, sub: 'News', to: `/news/${n.slug}` })
-    return out.slice(0, 7)
-  }, [q, cars, news])
+    const reads = articles.filter((a) => `${a.title} ${(a.tags ?? []).join(' ')}`.toLowerCase().includes(s)).map((a): Hit => ({ label: a.title, sub: `${SECTIONS[a.section].name}, ${a.cat}`, to: linkTo(a), section: a.section }))
+    // Cars come first, but an article that fits always gets a place.
+    return [...out.slice(0, reads.length ? 5 : 7), ...reads].slice(0, 7)
+  }, [q, cars, articles])
   const go = (to: string) => {
     nav(to)
     setQ('')
@@ -113,7 +119,7 @@ function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void })
         >
           <SearchField
             autoFocus
-            aria-label="Search cars, brands and news"
+            aria-label="Search cars, brands and articles"
             placeholder={t('Search cars, brands…')}
             value={q}
             onChange={(v) => (setQ(v), setHi(0))}
@@ -134,7 +140,7 @@ function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void })
                     onMouseEnter={() => setHi(i)}
                     className={`flex items-center gap-3 rounded-control-md px-2 py-2 transition-colors duration-200 ${i === hi ? 'bg-sunken' : ''}`}
                   >
-                    {car ? <CarPic car={car} bare className="h-10 w-16 shrink-0" sizes="64px" /> : r.brand ? <span className="grid w-16 place-items-center"><BrandLogo slug={r.brand} size={36} /></span> : <span className="grid w-16 place-items-center"><IconTile icon={NewspaperIcon} hue="lime" size="sm" /></span>}
+                    {car ? <CarPic car={car} bare className="h-10 w-16 shrink-0" sizes="64px" /> : r.brand ? <span className="grid w-16 shrink-0 place-items-center"><BrandLogo slug={r.brand} size={36} /></span> : <span className="grid w-16 shrink-0 place-items-center"><IconTile icon={r.section === 'blog' ? BulbIcon : NewspaperIcon} hue={r.section === 'blog' ? 'yellow' : 'lime'} size="sm" /></span>}
                     <span className="min-w-0">
                       <span className="block truncate font-medium text-fg">{r.label}</span>
                       <span className="block truncate text-sm text-fg-secondary">{r.sub}</span>
@@ -321,8 +327,8 @@ function Footer() {
   const t = useT()
   const cols: [string, [string, string][]][] = [
     ['Explore', [['New cars', '/cars'], ['Just launched', '/cars?status=new'], ['Upcoming cars', '/cars?status=upcoming'], ['Brands', '/brands'], ['Compare cars', '/compare'], ['Price changes', '/price-changes']]],
-    ['Tools and guides', [['Car Match', '/tools/car-match'], ['On-road price', '/on-road-price'], ['EMI calculator', '/tools/emi'], ['Ownership cost', '/tools/ownership-cost'], ['Buying guides', '/guides'], ['PDI checklist', '/guides/car-pdi-checklist']]],
-    ['Motor Cosmo', [['About us', '/about'], ['Contact us', '/contact'], ['News', '/news'], ['My Garage', '/account'], ['Privacy policy', '/privacy']]],
+    ['Tools and guides', [['Car Match', '/tools/car-match'], ['On-road price', '/on-road-price'], ['EMI calculator', '/tools/emi'], ['Ownership cost', '/tools/ownership-cost'], ['Best car lists', '/guides'], ['PDI checklist', '/guides/car-pdi-checklist']]],
+    ['Motor Cosmo', [['About us', '/about'], ['Contact us', '/contact'], ['News', '/news'], ['Blog', '/blog'], ['My Garage', '/account'], ['Privacy policy', '/privacy']]],
   ]
   return (
     <footer className="mt-16 border-t border-line bg-surface text-fg-secondary">
@@ -371,6 +377,14 @@ export default function Layout({ children }: { children: ReactNode }) {
     if (loc.hash) document.getElementById(loc.hash.slice(1))?.scrollIntoView()
     else if (!first.current) window.scrollTo(0, 0)
     first.current = false
+    // One address per page for search engines, whatever filters the address carries.
+    let link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+    if (!link) {
+      link = document.createElement('link')
+      link.rel = 'canonical'
+      document.head.append(link)
+    }
+    link.href = `https://motorcosmo.in${loc.pathname}`
   }, [loc.pathname, loc.hash])
   return (
     <div className="flex min-h-screen flex-col">

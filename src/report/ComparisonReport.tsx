@@ -294,7 +294,7 @@ async function picture(slug: string) {
   if (!img) return undefined
   try {
     const el = new window.Image()
-    el.src = `.${img.src}`
+    el.src = img.src
     await el.decode()
     const k = Math.min(1, 1000 / el.naturalWidth)
     const canvas = Object.assign(document.createElement('canvas'), { width: Math.round(el.naturalWidth * k), height: Math.round(el.naturalHeight * k) })

@@ -1,6 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { HashRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './index.css'
 import { ThemeProvider } from '@agenticuix/react'
 import Layout from './components/Layout'
@@ -11,7 +11,8 @@ import CarDetail from './pages/CarDetail'
 import CityPrice from './pages/CityPrice'
 import Compare from './pages/Compare'
 import OnRoadPrice from './pages/OnRoadPrice'
-import { NewsArticle, NewsList, PriceChanges } from './pages/News'
+import { ArticlePage, ArticlesPage } from './pages/Articles'
+import PriceChanges from './pages/PriceChanges'
 import SalesReport from './pages/SalesReport'
 import { GuidePage, GuidesList } from './pages/Guides'
 import CarMatch from './pages/tools/CarMatch'
@@ -26,11 +27,20 @@ import { loadAccount } from './lib/store'
 
 void loadAccount()
 
-// HashRouter keeps every page working on any static host (and inside the preview).
+// Addresses used to look like /#/car/tata-nexon. Links that people saved or shared still open the right page.
+const fromOldLink = () => {
+  if (!window.location.hash.startsWith('#/')) return
+  window.history.replaceState(null, '', window.location.hash.slice(1))
+  window.dispatchEvent(new PopStateEvent('popstate'))
+}
+fromOldLink()
+window.addEventListener('hashchange', fromOldLink)
+
+// Every address is a real one, so the web server must answer unknown addresses with index.html (server/nginx.conf).
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ThemeProvider defaultTheme="light" storageKey={null} accentStorageKey={null} defaultAccent="#0a6fab">
-    <HashRouter>
+    <BrowserRouter>
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -42,8 +52,10 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/compare" element={<Compare />} />
           <Route path="/compare/:pair" element={<Compare />} />
           <Route path="/on-road-price" element={<OnRoadPrice />} />
-          <Route path="/news" element={<NewsList />} />
-          <Route path="/news/:slug" element={<NewsArticle />} />
+          <Route path="/news" element={<ArticlesPage key="news" section="news" />} />
+          <Route path="/news/:slug" element={<ArticlePage section="news" />} />
+          <Route path="/blog" element={<ArticlesPage key="blog" section="blog" />} />
+          <Route path="/blog/:slug" element={<ArticlePage section="blog" />} />
           <Route path="/price-changes" element={<PriceChanges />} />
           <Route path="/sales-report" element={<SalesReport />} />
           <Route path="/guides" element={<GuidesList />} />
@@ -61,7 +73,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Layout>
-    </HashRouter>
+    </BrowserRouter>
     </ThemeProvider>
   </StrictMode>,
 )

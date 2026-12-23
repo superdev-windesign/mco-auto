@@ -13,6 +13,7 @@ import {
 } from '@agenticuix/react'
 import { BRANDS, brandBySlug } from '../data/brands'
 import type { CarModel } from '../data/cars'
+import { Reads } from '../components/Articles'
 import CarPic from '../components/CarPic'
 import { SelectBox, Tick } from '../components/form'
 import PairGrid from '../components/PairGrid'
@@ -120,7 +121,7 @@ export default function Compare() {
               leadingIcon={copied ? CheckIcon : CopyIcon}
               onPress={async () => {
                 try {
-                  const url = window.location.href.split('#')[0] + `#/compare?v=${items.map((i) => i.variant.id).join(',')}`
+                  const url = `${window.location.origin}/compare?v=${items.map((i) => i.variant.id).join(',')}`
                   await navigator.clipboard.writeText(url)
                   setCopied(true)
                   setTimeout(() => setCopied(false), 1800)
@@ -288,6 +289,8 @@ export default function Compare() {
         <h2 className="h-sec mb-5">Popular comparisons</h2>
         <PairGrid pairs={POPULAR_PAIRS} first={12} more />
       </section>
+
+      <Reads title="Read before you choose" want={{ cars: items.map((i) => i.car.slug), cats: ['Comparison', 'Buying guide'] }} />
     </div>
   )
 }

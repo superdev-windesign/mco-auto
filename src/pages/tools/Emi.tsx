@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { BRANDS } from '../../data/brands'
 import { Button } from '@agenticuix/react'
+import { catLink } from '../../data/articles'
+import { Reads } from '../../components/Articles'
 import CarPic from '../../components/CarPic'
 import { Pill, RangeBox, Segments, SelectBox, TextBox } from '../../components/form'
 import { Breadcrumb, StateSelect, TableCard } from '../../components/ui'
@@ -156,6 +158,7 @@ export default function EmiTool() {
           </TableCard>
         <p className="mt-3 text-sm text-fg-secondary">Reducing-balance method. Bank processing fees and insurance add-ons are not included. Read our <Link to="/guides/car-loan-tips" className="link">car loan tips</Link>.</p>
       </section>
+      <Reads title="Before you sign the loan" want={{ cats: ['Finance & insurance'] }} link={catLink('blog', 'Finance & insurance')} />
       {lead && <LeadModal open onClose={() => setLead(false)} type="loan" car={mode === 'car' ? car : undefined} variant={mode === 'car' ? v?.name : undefined} />}
     </div>
   )

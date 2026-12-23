@@ -3,6 +3,8 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../data/brands'
 import { CITIES, STATES, stateByCode } from '../data/states'
 import { ChevronRightIcon } from '@agenticuix/react'
+import { catLink } from '../data/articles'
+import { Reads } from '../components/Articles'
 import CarPic from '../components/CarPic'
 import { SelectBox } from '../components/form'
 import { Breadcrumb, StateSelect, TableCard } from '../components/ui'
@@ -130,6 +132,7 @@ export default function OnRoadPrice() {
           ))}
         </div>
       </section>
+      <Reads title="Tax, insurance and papers" want={{ cats: ['Rules & documents', 'Finance & insurance'] }} link={catLink('blog', 'Rules & documents')} />
     </div>
   )
 }

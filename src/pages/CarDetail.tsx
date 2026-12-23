@@ -4,6 +4,7 @@ import { Accordion, AccordionItem, ArrowRightIcon, Button, CalculatorIcon, Check
 import { brandBySlug } from '../data/brands'
 import { BODY_LABEL, FUEL_UNIT, type CarModel, type Fuel, NOT_OFFERED } from '../data/cars'
 import { stateByCode } from '../data/states'
+import { ArticleRow, Reads } from '../components/Articles'
 import Gallery from '../components/Gallery'
 import { colourImages, imagesFor, smallSrc } from '../components/CarPic'
 import CarPic from '../components/CarPic'
@@ -11,8 +12,9 @@ import CityLinks from '../components/CityLinks'
 import { Pill, SelectBox, TextBox, Tick } from '../components/form'
 import { BrandLogo, Breadcrumb, CarCard, Check, Faq, NcapChip, StateSelect, StatusBadge, TableCard, WishButton } from '../components/ui'
 import { EmiCalc, LeadModal, OnRoadTable, WA_NUMBER, waLink } from '../components/widgets'
+import { pick, useArticles } from '../lib/articles'
 import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant, seatLabel } from '../lib/calc'
-import { fmtDate, inr, lakh, priceRange } from '../lib/format'
+import { inr, lakh, priceRange } from '../lib/format'
 import { variants, useCar, useCars, useTitle } from '../lib/hooks'
 import { mcoScore, safetyScore, spaceScore, effScore } from '../lib/score'
 import { claimedFor, claimedSpan, featureList, specGroups } from '../lib/specs'
@@ -187,7 +189,7 @@ export default function CarDetail() {
   const cars = useCars()
   const code = useDB((d) => d.stateCode)
   const compareIds = useDB((d) => d.compare)
-  const news = useDB((d) => d.news)
+  const { list: articles } = useArticles()
   const [sp, setSp] = useSearchParams()
   const [lead, setLead] = useState<LeadType | null>(null)
   const [copied, setCopied] = useState(false)
@@ -209,7 +211,7 @@ export default function CarDetail() {
   const groupNames = Object.keys(groups)
   const openGroup = group in groups ? group : v ? groupKey(v) : groupNames[0]
   const rivals = car.rivals.map((s) => cars.find((c) => c.slug === s)).filter(Boolean) as CarModel[]
-  const related = news.filter((n) => n.cars.includes(car.slug))
+  const related = pick(articles, cars, { cars: [car.slug] }, 4)
   const inCompare = compareIds.filter((id) => id.startsWith(car.slug + '--'))
   const own = v ? ownership({ onRoad: or.total, fuel: v.fuel, mileage: realMileage(car, v.fuel, v), kmPerYear: 12000, years: 5, fuelPrice: v.fuel === 'Electric' ? defaultFuelPrice('Electric') : defaultFuelPrice(v.fuel) }) : null
   const score = mcoScore(car)
@@ -356,7 +358,7 @@ export default function CarDetail() {
                 <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Fuel and gearbox">
                   {groupNames.map((g) => (
                     <Pill key={g} on={g === openGroup} onClick={() => setGroup(g)}>
-                      {g} <span className="tabular-nums opacity-70">{groups[g].length}</span>
+                      {g} <span className="tabular-nums">{groups[g].length}</span>
                     </Pill>
                   ))}
                 </div>
@@ -575,13 +577,10 @@ export default function CarDetail() {
           )}
           {related.length > 0 && (
             <div className="card p-5">
-              <p className="text-lg font-semibold">{car.name} news</p>
+              <p className="text-lg font-semibold">Read about the {car.name}</p>
               <ul className="mt-2 divide-y divide-line">
-                {related.slice(0, 5).map((n) => (
-                  <li key={n.slug} className="py-3">
-                    <Link to={`/news/${n.slug}`} className="font-medium leading-snug transition-colors duration-200 hover:text-accent-700">{n.title}</Link>
-                    <p className="mt-1 text-sm text-fg-secondary">{n.cat}, {fmtDate(n.date)}</p>
-                  </li>
+                {related.map((a) => (
+                  <li key={a.slug}><ArticleRow a={a} className="py-3" /></li>
                 ))}
               </ul>
             </div>
@@ -606,6 +605,13 @@ export default function CarDetail() {
           </div>
         </section>
       )}
+
+      <Reads
+        className="wrap pb-6 pt-8"
+        title="Good to know before you buy"
+        want={{ section: 'blog', cats: car.fuels.every((f) => f === 'Electric') ? ['EV guide', 'Finance & insurance'] : ['Buying guide', 'Finance & insurance', 'Ownership'] }}
+        link="/blog"
+      />
 
       {lead && <LeadModal open onClose={() => setLead(null)} type={lead} car={car} variant={v?.name} />}
     </div>

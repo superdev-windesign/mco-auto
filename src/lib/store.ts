@@ -4,7 +4,6 @@ import { api } from './api'
 import { seatsOf, variantsOf } from './calc'
 import { useSyncExternalStore } from 'react'
 import { SEED_CARS, type CarModel, type Fuel } from '../data/cars'
-import { ARTICLES, type Article } from '../data/news'
 
 export type Role = 'user' | 'admin'
 export interface User {
@@ -91,7 +90,6 @@ export interface PriceChange {
 export interface DB {
   v: number
   cars: CarModel[]
-  news: Article[]
   /** The signed-in visitor, as last sent by the server. */
   user: User | null
   /** This visitor's own enquiries and comparison reports. */
@@ -121,7 +119,6 @@ function seed(): DB {
   return {
     v: VERSION,
     cars: SEED_CARS,
-    news: ARTICLES,
     user: null,
     leads: [],
     comparisons: [],
@@ -136,13 +133,13 @@ function seed(): DB {
   }
 }
 
-// Cars and articles ship with the build, so only admin changes to them are stored.
-// Returning visitors then always see the latest prices and articles.
+// Cars ship with the build, so only admin changes to them are stored.
+// Returning visitors then always see the latest prices.
 interface Edits<T> {
   changed: T[]
   removed: string[]
 }
-type Stored = Omit<DB, 'cars' | 'news'> & { cars: Edits<CarModel>; news: Edits<Article> }
+type Stored = Omit<DB, 'cars'> & { cars: Edits<CarModel> }
 
 function editsOf<T extends { slug: string }>(list: T[], base: T[]): Edits<T> {
   const original = new Map(base.map((x) => [x.slug, JSON.stringify(x)]))
@@ -167,7 +164,7 @@ function load(): DB {
     const raw = localStorage.getItem(KEY)
     if (raw) {
       const d = JSON.parse(raw) as Stored
-      if (d.v === VERSION) return { ...d, cars: applyEdits(SEED_CARS, d.cars), news: applyEdits(ARTICLES, d.news) }
+      if (d.v === VERSION) return { ...d, cars: applyEdits(SEED_CARS, d.cars) }
       // Older builds kept demo accounts and enquiries in the browser. Keep only the visitor's preferences.
       return { ...seed(), recent: d.recent ?? [], compare: d.compare ?? [], stateCode: d.stateCode ?? 'DL', lang: d.lang ?? 'en' }
     }
@@ -182,7 +179,7 @@ const listeners = new Set<() => void>()
 
 function persist() {
   try {
-    const stored: Stored = { ...db, cars: editsOf(db.cars, SEED_CARS), news: editsOf(db.news, ARTICLES) }
+    const stored: Stored = { ...db, cars: editsOf(db.cars, SEED_CARS) }
     localStorage.setItem(KEY, JSON.stringify(stored))
   } catch {
     /* ignore quota / privacy mode */
@@ -211,11 +208,10 @@ export function useDB<T>(sel: (d: DB) => T): T {
   )
 }
 
-/** Drops the admin's own edits to cars and articles in this browser. */
+/** Drops the admin's own edits to cars in this browser. */
 export function resetEdits() {
   update((d) => {
     d.cars = SEED_CARS
-    d.news = ARTICLES
     d.priceLog = []
   })
 }

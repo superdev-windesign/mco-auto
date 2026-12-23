@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { BRANDS, brandBySlug, type BrandTier } from '../data/brands'
 import { BODY_LABEL, type Fuel } from '../data/cars'
+import { Reads } from '../components/Articles'
 import CarPic from '../components/CarPic'
 import { claimedSpan } from '../lib/specs'
 import { Pill, SelectBox } from '../components/form'
@@ -173,6 +174,7 @@ export function BrandPage() {
           />
         </section>
       )}
+      <Reads title={`${b.name} news and guides`} want={{ brand: b.slug }} />
     </div>
   )
 }

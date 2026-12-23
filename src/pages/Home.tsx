@@ -11,12 +11,14 @@ import {
   MapPinIcon,
   PiggyBankIcon,
   PlayIcon,
+  Skeleton,
 } from '@agenticuix/react'
+import { BLOG_CATS, catLink } from '../data/articles'
 import { BRANDS } from '../data/brands'
 import { BODY_LABEL, type Body } from '../data/cars'
 import { BEST_LISTS } from '../data/guides'
 import { REELS, reelCover, reelUrl, type Reel } from '../data/reels'
-import ArticleImage from '../components/ArticleImage'
+import { ArticleRow, ArticleTile } from '../components/Articles'
 import BestListGrid from '../components/BestListGrid'
 import CarPic, { heroImage } from '../components/CarPic'
 import Finder, { EMPTY_ANSWERS, type Answers } from '../components/Finder'
@@ -24,7 +26,8 @@ import HeroStage, { type Segment } from '../components/HeroStage'
 import PairGrid from '../components/PairGrid'
 import IconTile, { type Hue, type IconType } from '../components/IconTile'
 import { BrandMark, CarCard, SectionHead } from '../components/ui'
-import { fmtDate, lakh } from '../lib/format'
+import { useArticles } from '../lib/articles'
+import { lakh } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { useT } from '../lib/i18n'
 import { useDB } from '../lib/store'
@@ -212,24 +215,42 @@ function Rail({ title, sub, link, status }: { title: string; sub: string; link: 
 
 function News() {
   const t = useT()
-  const news = useDB((d) => d.news)
+  const { state, list } = useArticles()
+  const news = list.filter((a) => a.section === 'news').slice(0, 10)
+  if (state === 'ready' && !news.length) return null
+  if (state === 'failed') return null
   return (
     <Shelf title={t('Latest news')} link="/news" linkText="All news">
-      {news.slice(0, 10).map((n) => (
-        <Link key={n.slug} to={`/news/${n.slug}`} className="card-link group flex w-[290px] max-w-[460px] !grow flex-col overflow-hidden sm:w-[320px]">
-          <div className="relative aspect-video overflow-hidden">
-            <ArticleImage article={n} className="absolute inset-0 h-full w-full" />
-          </div>
-          <div className="p-4">
-            <p className="text-[13px] text-fg-secondary">
-              <span className="font-semibold text-accent-700">{n.cat}</span>, {fmtDate(n.date)}
-            </p>
-            <h3 className="mt-1 line-clamp-2 min-h-[2.75em] font-semibold leading-snug transition-colors duration-200 group-hover:text-accent-700">{n.title}</h3>
-            <p className="mt-2 line-clamp-2 text-sm text-fg-secondary">{n.summary}</p>
-          </div>
-        </Link>
-      ))}
+      {state === 'loading' && [1, 2, 3].map((i) => <Skeleton key={i} className="h-80 w-[290px] max-w-[460px] !grow rounded-surface sm:w-[320px]" />)}
+      {news.map((a) => <ArticleTile key={a.slug} a={a} className="w-[290px] max-w-[460px] !grow sm:w-[320px]" />)}
     </Shelf>
+  )
+}
+
+/** One big guide, the next few as rows, and the topics below. */
+function Blog() {
+  const t = useT()
+  const { list } = useArticles()
+  const blog = list.filter((a) => a.section === 'blog')
+  if (!blog.length) return null
+  // One guide per topic first, so the block shows the range of the blog.
+  const seen = new Set<string>()
+  const [lead, ...rest] = [...blog.filter((a) => !seen.has(a.cat) && seen.add(a.cat)), ...blog].filter((a, i, all) => all.indexOf(a) === i).slice(0, 5)
+  return (
+    <section className="wrap band">
+      <SectionHead title={t('From the blog')} sub="Plain answers on choosing, buying and running a car." link="/blog" linkText="All articles" />
+      <div className="grid gap-4 lg:grid-cols-2">
+        <ArticleTile a={lead} />
+        {rest.length > 0 && (
+          <ul className="card grid content-between divide-y divide-line px-4 sm:px-5">
+            {rest.map((a) => <li key={a.slug}><ArticleRow a={a} className="py-4" /></li>)}
+          </ul>
+        )}
+      </div>
+      <div className="mt-4 flex flex-wrap gap-2">
+        {BLOG_CATS.filter((c) => blog.some((a) => a.cat === c.cat)).map((c) => <Link key={c.cat} to={catLink('blog', c.cat)} className="chip">{c.cat}</Link>)}
+      </div>
+    </section>
   )
 }
 
@@ -362,11 +383,12 @@ export default function Home() {
       <PopularCompare />
       <Reels />
       <Rail title={t('Just launched')} sub="Launched in the last six months, with full variant prices." link="/cars?status=new" status="new" />
+      <News />
       <BodyTypes />
       <Rail title={t('Upcoming')} sub="Expected launches with estimated prices. Shortlist one to get an alert at launch." link="/cars?status=upcoming" status="upcoming" />
       <BrandsGrid />
       <BestLists />
-      <News />
+      <Blog />
       <Ctas />
       <Recent />
     </>

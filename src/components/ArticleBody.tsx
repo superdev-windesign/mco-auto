@@ -1,10 +1,11 @@
-import type { Article, Block } from '../data/news'
+import { anchorOf } from '../../server/articles/lib.mjs'
+import { imageUrl, type Article, type Block } from '../data/articles'
 import { Faq, TableCard } from './ui'
 
 function BlockView({ b }: { b: Block }) {
   switch (b.type) {
     case 'h2':
-      return <h2 className="mt-4 text-2xl font-semibold">{b.text}</h2>
+      return <h2 id={anchorOf(b.text)} className="mt-4 text-2xl font-semibold">{b.text}</h2>
     case 'list':
       return <ul className="grid list-disc gap-2 pl-6">{b.items.map((t) => <li key={t}>{t}</li>)}</ul>
     case 'table':
@@ -17,7 +18,7 @@ function BlockView({ b }: { b: Block }) {
     case 'image':
       return (
         <figure>
-          <img src={b.src} alt={b.alt} loading="lazy" className="w-full rounded-tile" />
+          <img src={imageUrl(b.src)} alt={b.alt} loading="lazy" className="w-full rounded-tile" />
           {b.caption && <figcaption className="mt-2 text-sm text-fg-secondary">{b.caption}</figcaption>}
         </figure>
       )

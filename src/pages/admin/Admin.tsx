@@ -2,15 +2,16 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../../data/brands'
 import { BODY_LABEL, type Body, type CarModel, type Fuel, type Status, type Trans } from '../../data/cars'
-import { bodyToText, textToBody, type Article, type NewsCat } from '../../data/news'
+import { linkTo, type Section } from '../../data/articles'
 import { Button, Chip, PlusIcon, ProgressBar, Skeleton, Tab, TabList, Tabs, type ChipColor } from '@agenticuix/react'
 import CarPic from '../../components/CarPic'
-import { SelectBox, TextArea, TextBox, Tick } from '../../components/form'
+import { Segments, SelectBox, TextArea, TextBox, Tick } from '../../components/form'
 import { Empty, Modal, TableCard } from '../../components/ui'
 import { fmtDate, lakh, slugify } from '../../lib/format'
 import { findVariant, useCars, useTitle } from '../../lib/hooks'
 import { api } from '../../lib/api'
-import { deleteCar, resetEdits, update, upsertCar, useDB, useUser, type ComparisonReport, type Lead, type LeadStatus, type MileageReport, type User } from '../../lib/store'
+import { useArticles } from '../../lib/articles'
+import { deleteCar, resetEdits, upsertCar, useUser, type ComparisonReport, type Lead, type LeadStatus, type MileageReport, type User } from '../../lib/store'
 
 const TABS: [string, string][] = [
   ['dashboard', 'Dashboard'],
@@ -18,14 +19,13 @@ const TABS: [string, string][] = [
   ['leads', 'Leads'],
   ['comparisons', 'Comparison reports'],
   ['reports', 'Mileage reports'],
-  ['news', 'News'],
+  ['news', 'Blog & news'],
   ['users', 'Users'],
   ['settings', 'Settings'],
 ]
 const FUELS: Fuel[] = ['Petrol', 'Diesel', 'CNG', 'Electric', 'Hybrid']
 const TRANS: Trans[] = ['Manual', 'AMT', 'CVT', 'DCT', 'Automatic']
 const LEAD_STATUS: LeadStatus[] = ['new', 'contacted', 'scheduled', 'closed']
-const CATS: NewsCat[] = ['Launch', 'Price update', 'Facelift', 'Sales', 'EV', 'Spy shots', 'Upcoming', 'Tips']
 
 const TONE: Record<string, ChipColor> = { live: 'gray', new: 'blue', upcoming: 'purple', pending: 'yellow', approved: 'lime', rejected: 'rose' }
 
@@ -375,72 +375,59 @@ function ReportsTab() {
   )
 }
 
-function NewsEditor({ a, onClose }: { a: Article | null; onClose: () => void }) {
-  const cars = useCars()
-  const [f, setF] = useState<Article>(() => structuredClone(a ?? { slug: '', title: '', date: new Date().toISOString().slice(0, 10), cat: 'Launch', summary: '', body: [], cars: [], author: 'Motor Cosmo desk' }))
-  const [text, setText] = useState(() => bodyToText(f.body))
-  const [err, setErr] = useState('')
-  const save = () => {
-    if (f.title.trim().length < 8) return setErr('Write a headline of at least 8 characters.')
-    if (!f.summary.trim()) return setErr('Add a short summary.')
-    const slug = f.slug || slugify(f.title).slice(0, 80)
-    update((d) => {
-      const i = d.news.findIndex((x) => x.slug === (a?.slug ?? slug))
-      const item = { ...f, slug, body: textToBody(text) }
-      if (i >= 0) d.news[i] = item
-      else d.news.unshift(item)
-    })
-    onClose()
-  }
-  return (
-    <Modal open size="lg" onClose={onClose} title={a ? 'Edit article' : 'New article'}>
-      <div className="grid gap-3">
-        <TextBox label="Headline" value={f.title} onChange={(e) => setF({ ...f, title: e.target.value })} />
-        <div className="grid gap-3 sm:grid-cols-3">
-          <SelectBox label="Category" value={f.cat} onChange={(e) => setF({ ...f, cat: e.target.value as NewsCat })}>{CATS.map((c) => <option key={c}>{c}</option>)}</SelectBox>
-          <TextBox label="Date" type="date" value={f.date} onChange={(e) => setF({ ...f, date: e.target.value })} />
-          <TextBox label="Author" value={f.author} onChange={(e) => setF({ ...f, author: e.target.value })} />
-        </div>
-        <TextArea label="Summary" value={f.summary} onChange={(e) => setF({ ...f, summary: e.target.value })} />
-        <TextArea label="Body (blank line between paragraphs)" value={text} onChange={(e) => setText(e.target.value)} />
-        <div role="group" aria-label="Related cars">
-          <p className="label">Related cars</p>
-          <div className="grid max-h-44 gap-2 overflow-y-auto rounded-control-md border border-line-field p-3 sm:grid-cols-2">
-            {cars.map((c) => (
-              <Tick key={c.slug} checked={f.cars.includes(c.slug)} onChange={(on) => setF({ ...f, cars: on ? [...f.cars, c.slug] : f.cars.filter((x) => x !== c.slug) })}>
-                {brandBySlug(c.brand)?.name} {c.name}
-              </Tick>
-            ))}
-          </div>
-        </div>
-        {err && <p className="text-sm font-medium text-status-danger-text" role="alert">{err}</p>}
-        <div className="flex justify-end gap-2">
-          <Button variant="secondary" onPress={onClose}>Cancel</Button>
-          <Button variant="primary" onPress={save}>{a ? 'Save' : 'Publish'}</Button>
-        </div>
-      </div>
-    </Modal>
-  )
+interface PublishStatus {
+  checked: string
+  published?: string
+  count?: number
+  error?: string
+  skipped?: { file: string; problem: string; stays: boolean }[]
 }
 
-function NewsTab() {
-  const news = useDB((d) => d.news)
-  const [edit, setEdit] = useState<Article | null | 'new'>(null)
+/** What the server's publisher last did (server/articles). Articles are written as files on GitHub, not here. */
+function ArticlesTab() {
+  const { state, list } = useArticles()
+  const [status, setStatus] = useState<PublishStatus | null | undefined>()
+  useEffect(() => {
+    fetch('/articles/status.json', { cache: 'no-store' })
+      .then((r) => (r.ok && r.headers.get('content-type')?.includes('json') ? r.json() : null))
+      .then(setStatus, () => setStatus(null))
+  }, [])
+  const [section, setSection] = useState<Section>('blog')
+  const shown = list.filter((x) => x.section === section)
+  const when = (iso: string) => new Date(iso).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })
   return (
-    <div>
-      <div className="flex justify-end"><Button variant="primary" leadingIcon={PlusIcon} onPress={() => setEdit('new')}>New article</Button></div>
-      <ul className="mt-4 grid gap-2">
-        {[...news].sort((a, b) => b.date.localeCompare(a.date)).map((n) => (
-          <li key={n.slug} className="card flex flex-wrap items-center gap-3 p-3">
-            <Chip variant="compact" color="blue">{n.cat}</Chip>
-            <Link to={`/news/${n.slug}`} className="min-w-0 flex-1 font-semibold hover:text-accent-700">{n.title}</Link>
-            <span className="text-sm text-fg-secondary">{fmtDate(n.date)}</span>
-            <Button variant="ghost" size="sm" onPress={() => setEdit(n)}>Edit</Button>
-            <Button variant="ghost" size="sm" onPress={() => update((d) => void (d.news = d.news.filter((x) => x.slug !== n.slug)))}>Delete</Button>
+    <div className="grid gap-4">
+      <div className="card p-5">
+        <h3 className="text-lg font-semibold">Automatic publishing</h3>
+        {status === undefined && <Skeleton className="mt-2 h-5 w-64" />}
+        {status === null && <p className="mt-1 text-fg-secondary">Not running on this address. The articles below came with the last site update.</p>}
+        {status && (
+          <>
+            <p className="mt-1 text-fg-secondary">
+              {status.count ?? list.length} articles live. Last looked for new ones {when(status.checked)}{status.published && `, last change ${when(status.published)}`}.
+            </p>
+            {status.error && <p className="mt-2 text-sm font-medium text-status-danger-text" role="alert">The last check failed: {status.error}</p>}
+            {!!status.skipped?.length && (
+              <ul className="mt-3 grid gap-1 text-sm">
+                {status.skipped.map((x) => (
+                  <li key={x.file} className="break-words"><span className="font-semibold">{x.file}</span>: {x.problem}. {x.stays ? 'The older version stays live.' : 'Not published.'}</li>
+                ))}
+              </ul>
+            )}
+          </>
+        )}
+      </div>
+      <Segments label="Section" value={section} onChange={setSection} options={[['blog', `Blog (${list.filter((x) => x.section === 'blog').length})`], ['news', `News (${list.filter((x) => x.section === 'news').length})`]]} />
+      {state === 'ready' && !shown.length && <Empty title="No articles here yet" />}
+      <ul className="grid gap-2">
+        {shown.map((x) => (
+          <li key={x.slug} className="card flex flex-wrap items-center gap-3 p-3">
+            <Chip variant="compact" color="blue">{x.cat}</Chip>
+            <Link to={linkTo(x)} className="min-w-0 flex-1 basis-60 font-semibold transition-colors duration-200 hover:text-accent-700">{x.title}</Link>
+            <span className="text-sm text-fg-secondary">{fmtDate(x.date)}</span>
           </li>
         ))}
       </ul>
-      {edit && <NewsEditor a={edit === 'new' ? null : edit} onClose={() => setEdit(null)} />}
     </div>
   )
 }
@@ -480,7 +467,7 @@ function SettingsTab() {
       </div>
       <div className="card p-5">
         <h3 className="text-lg font-semibold">Undo my edits</h3>
-        <p className="mt-1 text-sm text-fg-secondary">Puts the cars, prices and articles in this browser back to what visitors see.</p>
+        <p className="mt-1 text-sm text-fg-secondary">Puts the cars and prices in this browser back to what visitors see.</p>
         {confirm ? (
           <div className="mt-3 flex gap-2">
             <Button variant="primary" onPress={() => { resetEdits(); setConfirm(false) }}>Yes, undo them</Button>
@@ -523,7 +510,7 @@ export default function Admin() {
     return (
       <div className="wrap py-16">
         <Empty title="Admin access only">
-          <p>Sign in with an admin account to manage cars, prices, news and leads.</p>
+          <p>Sign in with an admin account to manage cars, prices and leads.</p>
           <Link to="/login?next=/admin" className="btn-primary mt-4">Sign in as admin</Link>
         </Empty>
       </div>
@@ -533,7 +520,7 @@ export default function Admin() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-3xl font-semibold sm:text-4xl">Admin panel</h1>
-          <p className="text-fg-secondary">Manage the catalogue, prices, news, leads and owner reports.</p>
+          <p className="text-fg-secondary">Manage the catalogue, prices, leads and owner reports.</p>
         </div>
         <Link to="/" className="btn-ghost">View site</Link>
       </div>
@@ -553,7 +540,7 @@ export default function Admin() {
           {tab === 'leads' && <LeadsTab />}
           {tab === 'comparisons' && <ComparisonsTab />}
           {tab === 'reports' && <ReportsTab />}
-          {tab === 'news' && <><LocalNote /><NewsTab /></>}
+          {tab === 'news' && <ArticlesTab />}
           {tab === 'users' && <UsersTab />}
           {tab === 'settings' && <SettingsTab />}
         </div></AdminContext>}
