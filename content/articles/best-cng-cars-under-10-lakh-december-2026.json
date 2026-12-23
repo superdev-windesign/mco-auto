@@ -1,0 +1,177 @@
+{
+  "slug": "best-cng-cars-under-10-lakh-december-2026",
+  "section": "blog",
+  "title": "Best CNG cars under ₹10 lakh: the right pick for mileage, boot space and safety",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "CNG cars start at ₹4.69 lakh, but the cheapest is not always the best buy. We compare price, claimed mileage and crash ratings.",
+  "cars": [
+    "maruti-dzire",
+    "tata-punch",
+    "maruti-baleno"
+  ],
+  "tags": [
+    "CNG",
+    "under 10 lakh"
+  ],
+  "hero": {
+    "src": "articles/best-cng-cars-under-10-lakh-december-2026/hero.webp",
+    "alt": "Bar chart of the highest claimed CNG mileage among cars under ₹10 lakh",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "CNG suits people who drive a lot. In Delhi a kilogram costs ₹86.98 against ₹102.12 for a litre of petrol, and a CNG car goes further on each kilogram. The saving is real, but you give up boot space and some power. A factory-fitted kit also keeps the car's warranty simple."
+    },
+    {
+      "type": "h2",
+      "text": "Price and claimed mileage"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "CNG price from",
+        "Claimed mileage",
+        "Crash rating"
+      ],
+      "rows": [
+        [
+          "Maruti Alto K10",
+          "₹4.84 lakh",
+          "33.40 km/kg",
+          "2 stars"
+        ],
+        [
+          "Tata Tiago",
+          "₹5.9 lakh",
+          "Not confirmed",
+          "Not confirmed"
+        ],
+        [
+          "Maruti Celerio",
+          "₹5.98 lakh",
+          "34.43 km/kg",
+          "3 stars"
+        ],
+        [
+          "Maruti Wagon R",
+          "₹5.99 lakh",
+          "33.47 km/kg",
+          "1 star"
+        ],
+        [
+          "Tata Punch",
+          "₹6.9 lakh",
+          "Not confirmed",
+          "5 stars"
+        ],
+        [
+          "Maruti Swift",
+          "₹7.57 lakh",
+          "35.34 km/kg",
+          "Not confirmed"
+        ],
+        [
+          "Maruti Baleno",
+          "₹7.92 lakh",
+          "34.47 km/kg",
+          "4 stars"
+        ],
+        [
+          "Maruti Dzire",
+          "₹8.21 lakh",
+          "36.47 km/kg",
+          "5 stars"
+        ],
+        [
+          "Tata Nexon",
+          "₹8.4 lakh",
+          "Not confirmed",
+          "5 stars"
+        ],
+        [
+          "Maruti Brezza",
+          "₹9.45 lakh",
+          "26.90 km/kg",
+          "5 stars"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Our picks"
+    },
+    {
+      "type": "p",
+      "text": "Best overall: Maruti Dzire CNG. It has the highest claimed mileage here and a five-star rating from Bharat NCAP. The boot is partly taken by the gas tank, so try it with your own luggage."
+    },
+    {
+      "type": "p",
+      "text": "Best small SUV: Tata Punch CNG. It costs less than the Dzire, also has five stars, and can be had with an automatic gearbox from ₹8.84 lakh."
+    },
+    {
+      "type": "p",
+      "text": "Best on a tight budget: Maruti Celerio CNG. It is light and very efficient, with six airbags as standard. If safety ratings come first, stretch to the Punch."
+    },
+    {
+      "type": "h2",
+      "text": "Before you buy"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check that there is a CNG pump on your daily route, and look at the queue in the evening.",
+        "Ask to see the boot of the CNG variant, not the petrol one.",
+        "CNG cars have less power. Take the test drive with the full family and the AC on.",
+        "Drive less than about 800 km a month? Work out the payback first with our cost tools."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Dzire CNG is the best all-round choice under ₹10 lakh. Choose the Punch if you want an SUV or an automatic CNG at a lower price."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Can I fit CNG later instead?",
+          "a": "You can use an approved kit, but it may affect the warranty and must be recorded on the RC. A factory CNG car is simpler."
+        },
+        {
+          "q": "Does CNG reduce engine life?",
+          "a": "A factory CNG engine is designed for it. Follow the service schedule and get the cylinder tested when it is due."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: CNG price",
+      "url": "https://www.cardekho.com/cng-price"
+    },
+    {
+      "name": "CarDekho: Maruti Dzire",
+      "url": "https://www.cardekho.com/maruti/dzire"
+    },
+    {
+      "name": "CarDekho: Tata Punch",
+      "url": "https://www.cardekho.com/tata/punch"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    },
+    {
+      "name": "V3Cars: fuel prices",
+      "url": "https://www.v3cars.com/fuel-price-in-india"
+    }
+  ]
+}

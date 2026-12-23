@@ -1,19 +1,30 @@
-# Weekly articles playbook
+# Blog and News playbook
 
-Each week: see what MotorOctane, CarDekho and Autocar India published, pick topics, write Motor Cosmo's own articles and publish them.
+Two engines, one set of rules. **News** covers launches, prices, sales and upcoming cars. **Blog** holds guides that stay useful for months. Motor Cosmo writes every article itself.
 
-## Weekly run
+## News run (Tuesday to Saturday morning)
 
-1. **Scan.** Read the last 7 days of news. Direct requests to these sites may be blocked, so use web fetch and web search.
-   - https://www.autocarindia.com/car-news
-   - https://www.cardekho.com/india-car-news.htm
-   - https://motoroctane.com/ (the stored copy can be old: check every date, and use a site search for recent posts)
-2. **Plan.** Write `_plans/<date>.md`: what each site covered, topics suggested with a reason, and the ones picked. Prefer topics that two or more sites covered, and topics that help someone choose a car. Check existing articles first. Update an old article instead of writing a second one on the same news.
-3. **Write 3 articles**, or fewer if there is not enough solid news. Save each as `<slug>.json`.
-4. **Images.** Add a hero for each article (see below).
-5. **Check.** Run `node content/articles/_tools/validate.mjs`, then read each article once more against its sources.
-6. **Publish.** Open a pull request with only `content/articles/**` and `public/articles/**`. Merge it when the build check passes. Merging to `main` deploys the site.
-7. **Report** to Jitu in simple Hinglish: the articles published with links, and next week's topic ideas.
+1. **Scan** the last two days on the news sites below. Check every date.
+2. **Pick 1 or 2 stories**, or none if there is no solid news. Prefer stories that help someone choose, buy or wait. Update an existing article (set `updated`) instead of writing a second one on the same news.
+3. **Write, draw, check and publish** as described below.
+
+## Blog run (Monday morning)
+
+1. **Scan** what the sites covered in the last 7 days, and what people are asking about cars.
+2. **Plan.** Write `_plans/<date>.md`: topics suggested with a reason, and the ones picked. Pick from the categories with the fewest articles first. Skip topics already covered here or in `src/data/guides.ts`.
+3. **Write 3 articles.**
+4. **Refresh.** Correct old articles whose prices, offers or dates have changed. Offers expire at month end, and most brands raise prices in January.
+5. **Report** to Jitu in simple Hinglish: links to the new articles, corrections and topic ideas.
+
+## Where facts come from
+
+- News: Autocar India, CarDekho, MotorOctane, CarToq, RushLane, V3Cars, Auto Punditz, Business Today.
+- Guides: Team-BHP, Spinny, Cars24, ACKO Drive, Times Drive, Smartprix.
+- Money and rules: PIB, state transport pages, ClearTax, Outlook Money, Digit, Zurich Kotak, Bajaj General, Policybazaar.
+- Car makers: Hyundai, Kia, Tata.ev, Mahindra and the other brand sites.
+- Prices and specifications: `src/data/catalogue.json`. If a source disagrees with it, show the newer figure and tell the website thread.
+
+Direct requests to many of these sites are blocked, so use web search and web fetch. MotorOctane's stored copy can be old.
 
 ## Writing rules
 
@@ -24,20 +35,42 @@ Each week: see what MotorOctane, CarDekho and Autocar India published, pick topi
 - Never invent test results, owner reports, quotes or sales numbers. Motor Cosmo has not driven a car unless Jitu says so.
 - The site name is Motor Cosmo, never "MCO Auto". Use author "Motor Cosmo Desk" and hero credit "Graphic: Motor Cosmo".
 - Prices are ex-showroom unless stated otherwise.
-- If a published article turns out wrong, fix it in the next run at the latest and tell Jitu.
+- If a published article turns out wrong, fix it at once, set `updated`, and tell Jitu.
 
 ## Image rules
 
-- Allowed: our own graphics (`_tools/hero.py`), Motor Cosmo's cleaned car images, and licensed stock such as Freepik. Record the credit in `hero.credit`, and the licence in the week's plan.
-- Not allowed: photos from the three sites, brand press photos, and AI-generated images of real cars.
+- Allowed: our own graphics (`_tools/hero.py`), Motor Cosmo's cleaned car images, and licensed stock such as Freepik for general subjects (tyres, roads, charging). Record the credit in `hero.credit`, and the licence in the plan file.
+- Not allowed: photos from the news sites, brand press photos, and AI-generated images of real cars.
 - API keys never go into this repo. It is public.
+
+## Publishing
+
+The server reads the branch `articles` every 10 minutes and publishes by itself. **A push there is public**, so push only finished articles.
+
+1. `git fetch origin articles && git checkout articles && git merge --ff-only origin/articles`
+2. Add the article and its images. Run `node content/articles/_tools/validate.mjs`. Read each article once more against its sources.
+3. Commit only `content/articles/**` and `public/articles/**`, then push to `articles`. Never force-push.
+4. After about 10 minutes, open https://motorcosmo.in/articles/status.json. It lists the count and any skipped file with the reason. Then open one new article. Report it as live only after that.
+
+Never change a slug after publishing. The rules the server applies are in `server/articles/lib.mjs`.
 
 ## Format
 
-`content/articles/<slug>.json`, with images in `public/articles/<slug>/`. `hero.webp` is 1600x900 and under 250 KB. Keep the top and bottom 100 px free of text, because list cards crop the image.
+`content/articles/<slug>.json`, with images in `public/articles/<slug>/`. The hero is `hero.webp`, 1600x900 and under 250 KB. Other images are under 400 KB. Keep the top and bottom 100 px of a hero free of text, because list cards crop it.
 
-Fields: `slug`, `title`, `date`, `cat`, `author`, `summary`, `cars` (slugs from `src/data/cars.ts`), `hero` {src, alt, credit}, `sources` [{name, url}], `body`, and optional `tags` and `video` {url, title}.
+| Field | Meaning |
+| --- | --- |
+| `slug`, `title`, `author` | The slug is unique across both sections |
+| `section` | `news` or `blog` |
+| `cat` | News: Launch, Price update, Facelift, Sales, EV, Spy shots, Upcoming, Tips. Blog: Buying guide, Comparison, EV guide, Ownership, Finance & insurance, Safety, Maintenance, Rules & documents, Technology |
+| `date`, `updated` | ISO dates. `updated` is optional |
+| `summary` | Up to 160 characters. It is also the Google description |
+| `cars` | Slugs from the catalogue. In a Comparison, the two main cars come first |
+| `hero` | {src, alt, credit, kind}. `kind` is `photo` or `graphic` |
+| `sources` | [{name, url}], https only |
+| `body` | The blocks below |
+| `tags`, `video` | Optional. `video` is {url, title} |
 
-Body blocks: `p`, `h2` and `verdict` {text}, `list` {items}, `table` {head, rows}, `image` {src, alt, caption}, `faq` {items: [{q, a}]}.
+Body blocks: `p`, `h2` and `verdict` {text}, `list` {items}, `table` {head, rows, no empty cells}, `image` {src, alt, caption}, `faq` {items: [{q, a}]}.
 
-For a graphic hero, add an entry to `_tools/heroes.json` and run `python3 content/articles/_tools/hero.py <slug>`.
+For a graphic hero, add an entry to `_tools/heroes.json` and run `python3 content/articles/_tools/hero.py <slug>`. Kinds: `bars` for comparing up to 7 numbers, `timeline` for 3 dates, and `poster` (an icon and a few large words) for articles without cars. Icons are in `_tools/icons`, from Lucide.

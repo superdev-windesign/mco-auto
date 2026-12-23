@@ -1,0 +1,144 @@
+{
+  "slug": "car-loan-rates-december-2026-repo-hike",
+  "section": "news",
+  "title": "Car loan rates rise after RBI hike: what a ₹8 lakh loan costs in December 2026",
+  "date": "2026-12-23",
+  "cat": "Price update",
+  "author": "Motor Cosmo Desk",
+  "summary": "The repo rate is now 6%. Car loans start around 8% and SBI, HDFC and ICICI are near 8.4%. We work out the effect on your EMI.",
+  "cars": [],
+  "tags": [
+    "car loan",
+    "EMI",
+    "RBI"
+  ],
+  "hero": {
+    "src": "articles/car-loan-rates-december-2026-repo-hike/hero.webp",
+    "alt": "Car loan rates start from about 8% after the RBI rate increase",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The Reserve Bank raised its repo rate by half a percentage point to 6% on 4 December, after a smaller increase in October. Banks have started passing it on, so a car loan costs more now than it did two months ago."
+    },
+    {
+      "type": "h2",
+      "text": "Rates reported in the second week of December"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Bank",
+        "New car loan rate"
+      ],
+      "rows": [
+        [
+          "IDBI Bank",
+          "8.00% to 9.15%"
+        ],
+        [
+          "Bank of Maharashtra",
+          "8.20% to 12.50%"
+        ],
+        [
+          "UCO Bank",
+          "8.20% to 10.75%"
+        ],
+        [
+          "Indian Bank",
+          "From 8.25%"
+        ],
+        [
+          "Bank of Baroda",
+          "From 8.35%"
+        ],
+        [
+          "HDFC Bank",
+          "From 8.40%"
+        ],
+        [
+          "ICICI Bank",
+          "From 8.40%"
+        ],
+        [
+          "SBI",
+          "8.45% to 9.50%"
+        ],
+        [
+          "Axis Bank",
+          "8.85% to 11.70%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The lowest rate goes to people with a high credit score. Your own offer may be higher."
+    },
+    {
+      "type": "h2",
+      "text": "What it does to your EMI"
+    },
+    {
+      "type": "p",
+      "text": "We calculated a loan of ₹8 lakh for five years at three rates. In October the cheapest bank was at 7.35%."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Rate",
+        "EMI",
+        "Total interest"
+      ],
+      "rows": [
+        [
+          "7.35%",
+          "₹15,973",
+          "₹1,58,404"
+        ],
+        [
+          "8.20%",
+          "₹16,298",
+          "₹1,77,868"
+        ],
+        [
+          "9.50%",
+          "₹16,801",
+          "₹2,08,089"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Moving from 7.35% to 8.20% adds about ₹324 a month. The gap between a good and an average credit score, 8.20% against 9.50%, is larger at ₹504 a month."
+    },
+    {
+      "type": "h2",
+      "text": "How to pay less"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Get one quote from your own bank before you visit the showroom. Then ask the dealer to beat it.",
+        "Ask if the rate is fixed or floating. A floating rate can rise again.",
+        "Compare the processing fee as well as the rate.",
+        "Pay more upfront if you can. Every ₹1 lakh less in the loan saves about ₹2,000 a month over five years."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The rate rise is real but small per month. Your credit score and the loan length matter more. Do not stretch to seven years only to make a costlier car look affordable."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Goodreturns",
+      "url": "https://www.goodreturns.in/personal-finance/car-loan-interest-rates-dec-2026-get-rs-5-lac-car-loan-at-8-interest-check-latest-emi-processi-1553917.html"
+    },
+    {
+      "name": "Upstox",
+      "url": "https://upstox.com/news/personal-finance/loans-and-credit/lowest-car-loan-rates-in-december-2026-what-major-banks-are-offering-after-50-bps-rate-hike/article-204497/"
+    }
+  ]
+}
