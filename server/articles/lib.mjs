@@ -84,6 +84,16 @@ export const byNewest = (a, b) => b.date.localeCompare(a.date) || a.slug.localeC
 export const pathOf = (a) => `/${a.section ?? 'news'}/${a.slug}`
 export const anchorOf = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
+/** The id of a YouTube video that can play inside the page. Shorts are upright, so those stay a link. */
+export function youtubeId(url) {
+  if (!/^https:\/\/[\w.-]+\//.test(url)) return null
+  const { hostname, pathname, searchParams } = new URL(url)
+  const id = hostname === 'youtu.be' ? pathname.slice(1) : /^(www\.|m\.)?youtube\.com$/.test(hostname) && pathname === '/watch' ? searchParams.get('v') : ''
+  return /^[\w-]{11}$/.test(id ?? '') ? id : null
+}
+/** YouTube's own preview picture. This size exists for every video. */
+export const posterOf = (id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+
 // ---------- The page Google and WhatsApp read ----------
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
@@ -154,6 +164,12 @@ const HEADER = `<header class="sticky top-0 z-40 border-b border-line bg-surface
   .map(([name, path]) => `<a href="${path}">${name}</a>`)
   .join('')}</nav></div></header>`
 
+function video({ url, title }) {
+  const id = youtubeId(url)
+  const picture = id ? `<img src="${posterOf(id)}" alt="" class="mt-6 aspect-video w-full rounded-tile border border-line object-cover">` : ''
+  return `<a href="${esc(url)}" rel="noreferrer">${picture}<span class="mt-2 block text-sm underline">Watch: ${esc(title)}</span></a>`
+}
+
 /** One article as a page. `names` (car slug → full name, from the site's build) turns the cars of the story into links. */
 export function renderPage(shell, a, names = {}) {
   const section = a.section ?? 'news'
@@ -187,6 +203,7 @@ export function renderPage(shell, a, names = {}) {
 <p class="mt-3 text-sm text-fg-secondary">${esc(a.author)}, <time datetime="${a.date}">${a.date}</time>${a.updated ? `, updated <time datetime="${a.updated}">${a.updated}</time>` : ''}</p>
 ${a.hero ? `<img src="/${esc(a.hero.src)}" alt="${esc(a.hero.alt)}" fetchpriority="high" class="mt-6 aspect-video w-full rounded-tile border border-line object-cover">` : ''}
 <p class="mt-6 text-lg font-semibold leading-relaxed text-fg">${esc(a.summary)}</p>
+${a.video ? video(a.video) : ''}
 <div class="mt-4 grid gap-4 text-[17px] leading-relaxed">${a.body.map((b) => HTML[b.type](b)).join('\n')}</div>
 ${cars.length ? `<p class="mt-8">Cars in this story: ${cars.map((c) => `<a href="/car/${c}" class="underline">${esc(names[c])}</a>`).join(', ')}</p>` : ''}
 <p class="mt-8 border-t border-line pt-4 text-sm text-fg-secondary">Sources: ${a.sources.map((s) => `<a href="${esc(s.url)}" rel="noreferrer" class="underline">${esc(s.name)}</a>`).join(', ')}</p></article></main>`

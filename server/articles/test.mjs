@@ -5,7 +5,7 @@ import { createServer } from 'node:http'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { after, before, beforeEach, test } from 'node:test'
-import { problems, renderPage, toCard } from './lib.mjs'
+import { problems, renderPage, toCard, youtubeId } from './lib.mjs'
 import { blobSha, Publisher } from './sync.mjs'
 
 const WEBP = Buffer.from('RIFF\0\0\0\0WEBPVP8 ', 'latin1')
@@ -97,6 +97,14 @@ test('search engines hear about new and changed articles only, and a failure the
   push(article('two'))
   assert.equal((await p.round()).error, undefined)
   assert.deepEqual(slugs(), ['one', 'two'])
+})
+
+test('a YouTube video shows in the page, and only real YouTube links count', () => {
+  const page = (url) => renderPage(SHELL, { ...article('one'), video: { url, title: 'Teaser' } })
+  assert.match(page('https://www.youtube.com/watch?v=FHlPpsaXXvo'), /i\.ytimg\.com\/vi\/FHlPpsaXXvo\/hqdefault\.jpg/)
+  assert.match(page('https://example.com/v'), /href="https:\/\/example\.com\/v"[^>]*><span[^>]*>Watch: Teaser/)
+  assert.equal(youtubeId('https://youtu.be/FHlPpsaXXvo?t=5'), 'FHlPpsaXXvo')
+  for (const url of ['https://youtube.com.evil.com/watch?v=FHlPpsaXXvo', 'https://www.youtube.com/watch?v="><script>', 'https://www.youtube.com/watch', 'https://', 'https://www.youtube.com/shorts/FHlPpsaXXvo']) assert.equal(youtubeId(url), null)
 })
 
 test('cars of a story become links when the build says their names', () => {

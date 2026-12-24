@@ -116,7 +116,7 @@ export function Privacy() {
     ['What we keep', 'Your name, email and photo link, plus what you add yourself: mobile number, city, shortlisted cars, saved searches, comparison reports, enquiries and mileage reports. If you send an enquiry without signing in, we keep only what is in the form.'],
     ['How we use it', 'To show your garage, to make your comparison reports, to answer your enquiries and to see which cars people compare. We do not sell your data and we do not show third-party ads based on it.'],
     ['When we share it', 'If you ask for a quote or a test drive, we may give your name, number and city to a dealer for that car so they can arrange it. A mileage report you send shows the name you type in it, once we approve it.'],
-    ['Cookies and storage', 'One cookie keeps you signed in for up to 30 days. Your state, language, compare list and recently viewed cars stay in your browser. Google loads its own sign-in script only on pages that show the Google button.'],
+    ['Cookies and storage', 'One cookie keeps you signed in for up to 30 days. Your state, language, compare list and recently viewed cars stay in your browser. Google loads its own sign-in script only on pages that show the Google button. Some articles have a YouTube video: its preview picture comes from YouTube, and the player loads only when you press play.'],
     ['Your choices', 'You can edit your profile, delete saved searches or delete your whole account in My Garage, under Profile. Deleting removes your profile, shortlist, saved searches and comparison reports from our server, and from backups within 14 days. Enquiries and mileage reports you already sent stay, without a link to your account; message us on Instagram to have those removed too.'],
   ]
   return (
@@ -124,7 +124,7 @@ export function Privacy() {
       <Breadcrumb items={[['Home', '/'], ['Privacy']]} />
       <div className="mx-auto max-w-3xl">
         <h1 className="text-3xl font-semibold sm:text-4xl">Privacy policy</h1>
-        <p className="mt-2 text-sm text-fg-secondary">Last updated 22 December 2026.</p>
+        <p className="mt-2 text-sm text-fg-secondary">Last updated 24 December 2026.</p>
         {s.map(([h, p]) => (
           <section key={h} className="mt-6">
             <h2 className="text-xl font-semibold">{h}</h2>

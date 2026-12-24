@@ -6,6 +6,8 @@ export function problems(article: unknown, options: { file: string; hasImage: (p
 export function toCard(article: Article): ArticleCard
 export function byNewest(a: { date: string; slug: string }, b: { date: string; slug: string }): number
 export function pathOf(article: { section?: Section; slug: string }): string
+export function youtubeId(url: string): string | null
+export function posterOf(id: string): string
 export function anchorOf(text: string): string
 export function fullTitle(title: string): string
 export const LISTS: Record<Section, [title: string, description: string, heading: string]>

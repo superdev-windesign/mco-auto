@@ -4,6 +4,7 @@ import { ArrowRightIcon, Button, CheckIcon, Chip, CopyIcon, Pagination, SearchFi
 import { anchorOf, LISTS } from '../../server/articles/lib.mjs'
 import ArticleBody from '../components/ArticleBody'
 import ArticleImage from '../components/ArticleImage'
+import ArticleVideo from '../components/ArticleVideo'
 import { ArticleLead, ArticlesFailed, ArticlesLoading, ArticleTile } from '../components/Articles'
 import { Pill } from '../components/form'
 import IconTile from '../components/IconTile'
@@ -204,6 +205,7 @@ export function ArticlePage({ section }: { section: Section }) {
         </div>
         <ArticleImage article={a} eager showCredit className="mt-6 aspect-[16/9] w-full" rounded />
         <p className="mt-6 text-lg font-semibold leading-relaxed text-fg">{a.summary}</p>
+        {a.video && <ArticleVideo key={a.slug} video={a.video} />}
         {heads.length > 3 && (
           <nav className="card mt-6 p-5" aria-label="In this article">
             <p className="font-semibold">In this article</p>
