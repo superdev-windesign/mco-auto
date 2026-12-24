@@ -1,0 +1,135 @@
+{
+  "slug": "mahindra-beacon-teaser-what-we-know",
+  "section": "news",
+  "title": "Mahindra Beacon teased again before 11 January: what is confirmed and what is still a guess",
+  "date": "2026-12-24",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "New teasers show camera mirrors, C-shaped lamps and a glass roof. Most price estimates say ₹25 to 35 lakh. Here is what we know so far.",
+  "cars": [
+    "mahindra-xev-9s",
+    "mahindra-be-6",
+    "mahindra-xev-9e"
+  ],
+  "tags": [
+    "Mahindra Beacon",
+    "BE.07",
+    "electric SUV"
+  ],
+  "hero": {
+    "src": "articles/mahindra-beacon-teaser-what-we-know/hero.webp",
+    "alt": "Mahindra Beacon: 11 January. A new electric flagship. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Mahindra has released a second set of teasers for the Beacon, its next electric SUV. It is based on the BE.07 concept from 2022 and will be shown in full on 11 January 2027. It will sit above the XEV 9S as the brand's electric flagship."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "Status",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Debut",
+          "Confirmed",
+          "11 January 2027"
+        ],
+        [
+          "Length",
+          "Confirmed",
+          "Over 4.7 metres"
+        ],
+        [
+          "Lamps and roof",
+          "Seen in teasers",
+          "C-shaped lamps, large glass roof, spoiler"
+        ],
+        [
+          "Camera mirrors",
+          "Unclear",
+          "One teaser shows cameras, another shows normal mirrors"
+        ],
+        [
+          "Seats",
+          "Reported",
+          "Three rows, up to seven people"
+        ],
+        [
+          "Battery",
+          "Expected",
+          "59, 70 or 79 kWh, reports differ"
+        ],
+        [
+          "All-wheel drive",
+          "Not known",
+          "Rear-wheel drive is expected as standard"
+        ],
+        [
+          "Price",
+          "Not announced",
+          "Most estimates run from ₹25 to 35 lakh, some start lower"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/mahindra-beacon-teaser-what-we-know/chart.webp",
+      "alt": "Starting prices of Mahindra electric SUVs, with the Beacon estimated from ₹25 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "How it differs from the XEV 9S"
+    },
+    {
+      "type": "p",
+      "text": "Both are large electric SUVs from the same family, and the XEV 9S already offers seven seats from ₹20.65 lakh. The Beacon has a boxier, more upright shape. Expect to pay more for the design and equipment. Whether it also gives more space or range is the thing to check on the day."
+    },
+    {
+      "type": "h2",
+      "text": "About those camera mirrors"
+    },
+    {
+      "type": "p",
+      "text": "Cameras cut wind noise and can help at night, but the picture appears on a screen inside, and that takes time to get used to. They also cost more to repair after a scrape. If a normal-mirror version is offered, try both."
+    },
+    {
+      "type": "h2",
+      "text": "Questions to ask on 11 January"
+    },
+    {
+      "type": "list",
+      "items": [
+        "What is the claimed range of each battery?",
+        "Is the price with the home charger or without it?",
+        "When do deliveries begin? A debut is not a delivery date.",
+        "Is the third row fit for adults?",
+        "Does the lifetime battery warranty apply, as on other Mahindra EVs?"
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "If you want a seven-seat EV above ₹25 lakh, wait the three weeks. It costs you nothing. If your limit is near ₹23 lakh, the XEV 9S is on sale now and the Beacon is unlikely to fit your budget."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/new-mahindra-beacon-teaser-reveals-fresh-design-details-441657"
+    },
+    {
+      "name": "CarWale",
+      "url": "https://www.carwale.com/news/mahindra-beacon-new-teaser-reveals-interesting-details/"
+    },
+    {
+      "name": "RushLane",
+      "url": "https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html"
+    }
+  ]
+}
