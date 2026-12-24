@@ -1,0 +1,2237 @@
+[
+ {
+  "slug": "mg-hector",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Hector",
+  "status": "live",
+  "launched": "2025-12",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "CVT",
+   "Manual"
+  ],
+  "price": [
+   12.14,
+   20.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 13.79
+  },
+  "engine": "1451 cc 4 cyl",
+  "power": "141 bhp",
+  "torque": "250 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.0,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 587,
+  "dims": [
+   4655,
+   1835,
+   1760,
+   2750
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Select Pro"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Select Pro"
+   },
+   "adas": {
+    "has": true,
+    "from": "Savvy Pro CVT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Savvy Pro CVT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Select Pro"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Sharp Pro"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Sharp Pro"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Select Pro"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Select Pro"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Sharp Pro"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Smart Pro"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Select Pro"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Smart Pro"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Smart Pro"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Select Pro"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Style",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.14,
+    "seats": 5,
+    "mileage": 13.79
+   },
+   {
+    "name": "Select Pro",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.95,
+    "seats": 5,
+    "mileage": 13.79
+   },
+   {
+    "name": "Smart Pro",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.95,
+    "seats": 5,
+    "mileage": 13.79
+   },
+   {
+    "name": "Smart Pro CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 17.15,
+    "seats": 5,
+    "mileage": 13.79
+   },
+   {
+    "name": "Sharp Pro",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.65,
+    "seats": 5,
+    "mileage": 13.79
+   },
+   {
+    "name": "Sharp Pro CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 18.75,
+    "seats": 5,
+    "mileage": 12.34
+   },
+   {
+    "name": "Savvy Pro CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 19.65,
+    "seats": 5,
+    "mileage": 12.34
+   },
+   {
+    "name": "BLACKSTORM",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 20.0,
+    "seats": 5,
+    "mileage": 12.34
+   },
+   {
+    "name": "SNOWSTORM",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 20.0,
+    "seats": 5,
+    "mileage": 12.34
+   }
+  ],
+  "colours": [
+   "Pearl White",
+   "Starry Black",
+   "Aurora Silver",
+   "Glaze Red",
+   "Celadon Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-harrier",
+   "mahindra-xuv700",
+   "hyundai-creta",
+   "kia-seltos"
+  ],
+  "pros": [
+   "Huge 14-inch touchscreen",
+   "Panoramic sunroof from second trim",
+   "ADAS and 360 camera on top trim"
+  ],
+  "cons": [
+   "Petrol only now (no diesel)",
+   "Low ARAI mileage of 13.79 kmpl"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/hector"
+  ]
+ },
+ {
+  "slug": "mg-hector-plus",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Hector Plus",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "CVT",
+   "Manual"
+  ],
+  "price": [
+   18.0,
+   20.15
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Petrol": 13.79
+  },
+  "engine": "1451 cc 4 cyl",
+  "power": "141 bhp",
+  "torque": "250 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 14.0,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": null,
+  "dims": [
+   4699,
+   1835,
+   1760,
+   2750
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "Savvy Pro CVT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Savvy Pro CVT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Sharp Pro",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 18.0,
+    "seats": 7,
+    "mileage": 13.79
+   },
+   {
+    "name": "Savvy Pro CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 20.15,
+    "seats": 7,
+    "mileage": 12.34
+   },
+   {
+    "name": "Sharp Pro CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 20.15,
+    "seats": 7,
+    "mileage": 12.34
+   }
+  ],
+  "colours": [
+   "Brown",
+   "Havana Grey",
+   "Starry Black",
+   "Aurora Silver",
+   "CANDY White With Black Roof",
+   "Glaze Red",
+   "Candy White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-safari",
+   "mahindra-xuv700",
+   "hyundai-alcazar",
+   "kia-carens"
+  ],
+  "pros": [
+   "Three rows with the Hector cabin",
+   "Well equipped from base"
+  ],
+  "cons": [
+   "Only three variants on sale",
+   "Petrol only"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/hector-plus"
+  ]
+ },
+ {
+  "slug": "mg-hector-tomahawk-ev",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Hector Tomahawk EV",
+  "status": "live",
+  "launched": "2026-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   20.25,
+   24.25
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5,
+   7
+  ],
+  "mileage": {
+   "Electric": 517
+  },
+  "engine": "69.2 kWh battery",
+  "power": "201 bhp",
+  "torque": "310 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 15.6,
+  "ncap": null,
+  "boot": 192,
+  "dims": [
+   4745,
+   1850,
+   1770,
+   2810
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Exclusive 7-Seater"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Exclusive 7-Seater"
+   },
+   "adas": {
+    "has": true,
+    "from": "Essence 5-Seater"
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Exclusive 7-Seater"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Exclusive 7-Seater"
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Excite 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.25,
+    "seats": 7
+   },
+   {
+    "name": "Exclusive 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.75,
+    "seats": 7
+   },
+   {
+    "name": "Essence 5-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.75,
+    "seats": 5
+   },
+   {
+    "name": "Essence 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.25,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Khaki Green With Starry Black Roof",
+   "Pearl White",
+   "Starry Black",
+   "Shadow Gold",
+   "Shadow Gold With Starry Black Roof",
+   "Aurora Silver",
+   "Khaki Green",
+   "Celadon Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mahindra-xev-9s",
+   "tata-harrier-ev",
+   "mg-zs-ev",
+   "byd-atto-3"
+  ],
+  "pros": [
+   "517 km claimed range from a 69.2 kWh pack",
+   "5 or 7 seats",
+   "Vehicle-to-home (V2H) power"
+  ],
+  "cons": [
+   "No 360 camera listed",
+   "Small 192 L boot with all rows up"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/hector-tomahawk-ev",
+   "https://www.autocarpro.in/news/mg-hector-tomahawk-launched-in-ev-and-phev-variants-in-india-134275"
+  ],
+  "note": "Launched 26 Aug 2026. A BaaS battery-rental price is also offered; prices here are with battery."
+ },
+ {
+  "slug": "mg-hector-tomahawk-phev",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Hector Tomahawk PHEV",
+  "status": "live",
+  "launched": "2026-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   25.7,
+   27.8
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {},
+  "engine": "1498 cc 4 cyl / 20.5 kWh battery",
+  "power": "198 bhp",
+  "torque": "237 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 15.6,
+  "ncap": null,
+  "boot": 192,
+  "dims": [
+   4745,
+   1850,
+   1770,
+   2810
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "Essence 7-Seater"
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Exclusive 7-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 25.7,
+    "seats": 7
+   },
+   {
+    "name": "Essence 7-Seater",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 27.8,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Pearl White",
+   "Turquoise Green With Pearl White",
+   "Starry Black",
+   "Turquoise Green",
+   "Shadow Gold",
+   "Aurora Silver",
+   "Celadon Blue",
+   "Celadon Blue With White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "jsw-combat",
+   "toyota-innova-hycross",
+   "mahindra-xuv700"
+  ],
+  "pros": [
+   "Plug-in hybrid with a 20.5 kWh battery",
+   "7 seats, loaded with ventilated seats"
+  ],
+  "cons": [
+   "Pricier than the EV",
+   "No claimed electric range on CarDekho"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/hector-tomahawk-phev",
+   "https://www.autocarpro.in/news/mg-hector-tomahawk-launched-in-ev-and-phev-variants-in-india-134275"
+  ],
+  "note": "Plug-in hybrid (PHEV), listed under \"Hybrid\" as asked. 1.5 L petrol plus 20.5 kWh battery. Launched 26 Aug 2026; deliveries from Nov 2026."
+ },
+ {
+  "slug": "mg-windsor-ev",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Windsor EV",
+  "status": "live",
+  "launched": "2024-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   14.85,
+   19.15
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 449
+  },
+  "engine": "38 kWh battery / 52.9 kWh battery",
+  "power": "134 bhp",
+  "torque": "200 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 15.6,
+  "ncap": null,
+  "boot": 604,
+  "dims": [
+   4295,
+   2126,
+   1677,
+   2700
+  ],
+  "gc": 186,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Essence"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Essence"
+   },
+   "adas": {
+    "has": true,
+    "from": "Essence Pro"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Exclusive"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Exclusive"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Essence"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Exclusive"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Exclusive"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Exclusive"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Excite",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 14.85,
+    "seats": 5,
+    "battery": 38.0,
+    "range": 332
+   },
+   {
+    "name": "Exclusive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 16.15,
+    "seats": 5,
+    "battery": 38.0,
+    "range": 332
+   },
+   {
+    "name": "Essence",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.15,
+    "seats": 5,
+    "battery": 38.0,
+    "range": 332
+   },
+   {
+    "name": "Indulge",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.89,
+    "seats": 5,
+    "battery": 38.0,
+    "range": 332
+   },
+   {
+    "name": "Exclusive Pro",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 18.05,
+    "seats": 5,
+    "battery": 52.9,
+    "range": 449
+   },
+   {
+    "name": "Essence Pro",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.15,
+    "seats": 5,
+    "battery": 52.9,
+    "range": 449
+   }
+  ],
+  "colours": [
+   "Pearl White",
+   "Starry Black",
+   "Turquoise Green",
+   "Shadow Gold",
+   "Aurora Silver",
+   "Glaze Red",
+   "Celadon Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-nexon-ev",
+   "tata-curvv-ev",
+   "mahindra-be-6",
+   "mg-zs-ev"
+  ],
+  "pros": [
+   "Roomy rear seat with recline",
+   "15.6-inch touchscreen",
+   "Pro trims get a bigger 52.9 kWh battery"
+  ],
+  "cons": [
+   "ADAS only on top Essence Pro",
+   "Base 38 kWh range is modest"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/windsor-ev"
+  ],
+  "note": "Body is a crossover (CUV); marked suv."
+ },
+ {
+  "slug": "mg-comet-ev",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Comet EV",
+  "status": "live",
+  "launched": "2023-04",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   7.9,
+   10.17
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": {
+   "Electric": 230
+  },
+  "engine": "17.3 kWh battery / 17.4 kWh battery",
+  "power": "41.4 bhp",
+  "torque": "110 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   2974,
+   1505,
+   1640,
+   2010
+  ],
+  "gc": 165,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Excite"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Excite"
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "Exclusive"
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Excite"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "Exclusive"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Excite"
+   },
+   "alloy_wheels": {
+    "has": false,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Executive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 7.9,
+    "seats": 4,
+    "battery": 17.3,
+    "range": 230
+   },
+   {
+    "name": "Excite",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 9.0,
+    "seats": 4,
+    "battery": 17.3,
+    "range": 230
+   },
+   {
+    "name": "Excite FC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 9.27,
+    "seats": 4,
+    "battery": 17.4,
+    "range": 230
+   },
+   {
+    "name": "Exclusive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 9.9,
+    "seats": 4,
+    "battery": 17.3,
+    "range": 230
+   },
+   {
+    "name": "Exclusive FC",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 10.17,
+    "seats": 4,
+    "battery": 17.4,
+    "range": 230
+   },
+   {
+    "name": "Blackstorm Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": null,
+    "seats": 4,
+    "battery": 17.4,
+    "range": 230
+   }
+  ],
+  "colours": [
+   "Green With Black Roof",
+   "Starry Black",
+   "Aurora Silver",
+   "CANDY White With Black Roof",
+   "Candy White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-tiago-ev",
+   "citroen-ec3"
+  ],
+  "pros": [
+   "Tiny footprint, easy to park",
+   "Cheapest MG"
+  ],
+  "cons": [
+   "Only 4 seats and 2 airbags",
+   "230 km claimed range"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/comet-ev"
+  ],
+  "note": "Blackstorm Edition is listed on CarDekho below the base price; its price is left null."
+ },
+ {
+  "slug": "mg-zs-ev",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "ZS EV",
+  "status": "live",
+  "launched": "2022-03",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   17.99,
+   20.75
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 461
+  },
+  "engine": "50.3 kWh battery",
+  "power": "174.3 bhp",
+  "torque": "280 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.11,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 488,
+  "dims": [
+   4323,
+   1809,
+   1649,
+   2585
+  ],
+  "gc": 177,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Excite Pro"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Excite Pro"
+   },
+   "adas": {
+    "has": true,
+    "from": "Essence"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Exclusive Plus"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Exclusive Plus"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Excite Pro"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Exclusive Plus"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "100 Year Limited Edition"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Executive",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.99,
+    "seats": 5
+   },
+   {
+    "name": "Excite Pro",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 18.75,
+    "seats": 5
+   },
+   {
+    "name": "Exclusive Plus",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5
+   },
+   {
+    "name": "Exclusive Plus DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.0,
+    "seats": 5
+   },
+   {
+    "name": "Essence",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.75,
+    "seats": 5
+   },
+   {
+    "name": "Essence DT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.75,
+    "seats": 5
+   },
+   {
+    "name": "100 Year Limited Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": null,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Starry Black",
+   "Aurora Silver",
+   "Candy White",
+   "Colored Glaze Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-curvv-ev",
+   "hyundai-creta-electric",
+   "mahindra-be-6",
+   "byd-atto-3"
+  ],
+  "pros": [
+   "5-star Global NCAP",
+   "461 km claimed range",
+   "ADAS on top trim"
+  ],
+  "cons": [
+   "Older design",
+   "Sales have dropped sharply"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/zs-ev"
+  ],
+  "note": "100 Year Limited Edition listed below the base price on CarDekho; its price is null."
+ },
+ {
+  "slug": "mg-astor",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Astor",
+  "status": "live",
+  "launched": "2021-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "CVT",
+   "Manual"
+  ],
+  "price": [
+   9.79,
+   15.3
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 15.43
+  },
+  "engine": "1498 cc 4 cyl",
+  "power": "108.5 bhp",
+  "torque": "144 Nm",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.1,
+  "ncap": null,
+  "boot": 488,
+  "dims": [
+   4323,
+   1809,
+   1650,
+   2585
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Shine"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Shine"
+   },
+   "adas": {
+    "has": true,
+    "from": "Savvy Pro CVT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Sharp Pro"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Shine"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Sharp Pro"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Sharp Pro"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Select"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Select CVT"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Shine"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Shine"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Select"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Select"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Shine"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Sprint",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.79,
+    "seats": 5,
+    "mileage": 15.43
+   },
+   {
+    "name": "Shine",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.34,
+    "seats": 5,
+    "mileage": 15.43
+   },
+   {
+    "name": "Select",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.4,
+    "seats": 5,
+    "mileage": 15.43
+   },
+   {
+    "name": "Sharp Pro",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.37,
+    "seats": 5,
+    "mileage": 15.43
+   },
+   {
+    "name": "Select CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 13.56,
+    "seats": 5,
+    "mileage": 14.82
+   },
+   {
+    "name": "Sharp Pro CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 14.52,
+    "seats": 5,
+    "mileage": 14.82
+   },
+   {
+    "name": "Savvy Pro CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 15.3,
+    "seats": 5,
+    "mileage": 14.82
+   },
+   {
+    "name": "Savvy Pro Sangria CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 15.3,
+    "seats": 5,
+    "mileage": 14.82
+   }
+  ],
+  "colours": [
+   "Havana Grey",
+   "Starry Black",
+   "Aurora Silver",
+   "CANDY White With Black Roof",
+   "Glaze Red",
+   "Candy White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-creta",
+   "kia-seltos",
+   "skoda-kushaq",
+   "volkswagen-taigun"
+  ],
+  "pros": [
+   "ADAS and 360 camera at a low price",
+   "Panoramic sunroof from Shine"
+  ],
+  "cons": [
+   "Only 2 airbags on base",
+   "1.5 NA petrol feels slow"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/astor"
+  ]
+ },
+ {
+  "slug": "mg-majestor",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Majestor",
+  "status": "live",
+  "launched": "2026-05",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   43.49,
+   45.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": {},
+  "engine": "1996 cc 4 cyl",
+  "power": "211.9 bhp",
+  "torque": "478 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": 343,
+  "dims": [
+   5046,
+   2016,
+   1870,
+   2950
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Savvy 4x4"
+   }
+  },
+  "variants": [
+   {
+    "name": "Savvy 4x2",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 43.49,
+    "seats": [
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Savvy 4x2 6STR",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 43.49,
+    "seats": [
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Savvy 4x4",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 45.99,
+    "seats": [
+     6,
+     7
+    ]
+   }
+  ],
+  "colours": [
+   "Black Metal",
+   "Pearl White",
+   "Concrete Grey",
+   "Metal Ash"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-fortuner",
+   "jeep-meridian",
+   "skoda-kodiaq"
+  ],
+  "pros": [
+   "Big ladder-frame SUV with 4x4",
+   "ADAS, 360 camera, ventilated seats as standard"
+  ],
+  "cons": [
+   "Diesel automatic only",
+   "Costs more than launch price after Rs 1 lakh hike"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/majestor",
+   "https://www.autocarindia.com/car-news/mg-majestor-launched-at-rs-4099-lakh-439622"
+  ],
+  "note": "Replaces the Gloster (Gloster no longer listed on CarDekho). Launched 27 May 2026."
+ },
+ {
+  "slug": "mg-m9",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "M9",
+  "status": "live",
+  "launched": "2025-07",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   79.95,
+   84.94
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Electric": 548
+  },
+  "engine": "90 kWh battery",
+  "power": "242 bhp",
+  "torque": "350 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5200,
+   2000,
+   1800,
+   3200
+  ],
+  "gc": 150,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Presidential Limo",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 79.95,
+    "seats": 7
+   },
+   {
+    "name": "Couture Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 84.94,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Pearl White With Black Roof",
+   "Concrete Grey With Black Roof",
+   "Metal Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-vellfire",
+   "kia-carnival",
+   "denza-d9"
+  ],
+  "pros": [
+   "Electric luxury MPV with 548 km range",
+   "Lounge-style middle seats"
+  ],
+  "cons": [
+   "Sold only via MG Select outlets",
+   "Very long at 5.2 m"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/m9"
+  ]
+ },
+ {
+  "slug": "mg-cyberster",
+  "brand": "mg",
+  "brand_name": "MG",
+  "name": "Cyberster",
+  "status": "live",
+  "launched": "2025-07",
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   82.5,
+   87.49
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   2
+  ],
+  "mileage": {
+   "Electric": 580
+  },
+  "engine": "77 kWh battery",
+  "power": "503 bhp",
+  "torque": "725 Nm",
+  "airbags_std": 4,
+  "airbags_max": 4,
+  "touchscreen_inch": 7.0,
+  "ncap": null,
+  "boot": 250,
+  "dims": [
+   4535,
+   1913,
+   1329,
+   2691
+  ],
+  "gc": 116,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "GT",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 82.5,
+    "seats": 2
+   },
+   {
+    "name": "Couture Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 87.49,
+    "seats": 2
+   }
+  ],
+  "colours": [
+   "Andes Grey",
+   "Nuclear Yellow",
+   "Flare Red",
+   "Modern Beige",
+   "Irises-Cyan"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-z4"
+  ],
+  "pros": [
+   "503 bhp dual-motor AWD roadster",
+   "Electric soft top"
+  ],
+  "cons": [
+   "Two seats, 250 L boot",
+   "Low 116 mm ground clearance"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mg/cyberster"
+  ]
+ }
+]

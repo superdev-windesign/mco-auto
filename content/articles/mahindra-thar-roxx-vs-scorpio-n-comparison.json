@@ -1,0 +1,144 @@
+{
+  "slug": "mahindra-thar-roxx-vs-scorpio-n-comparison",
+  "section": "blog",
+  "title": "Mahindra Thar Roxx vs Scorpio N: lifestyle SUV or family workhorse?",
+  "date": "2026-12-23",
+  "cat": "Comparison",
+  "author": "Motor Cosmo Desk",
+  "summary": "They share engines and a showroom. One has style and five seats, the other three rows and more road comfort.",
+  "cars": [
+    "mahindra-thar-roxx",
+    "mahindra-scorpio-n"
+  ],
+  "tags": [
+    "Thar Roxx",
+    "Scorpio N",
+    "Mahindra"
+  ],
+  "hero": {
+    "src": "articles/mahindra-thar-roxx-vs-scorpio-n-comparison/hero.webp",
+    "alt": "Thar Roxx or Scorpio N? Two tough SUVs, two different jobs",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Walk into a Mahindra showroom with ₹15 to 20 lakh and you will be shown both. They use related 2.0-litre petrol and 2.2-litre diesel engines, and both can have four-wheel drive. The way you use them is different."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Thar Roxx",
+        "Scorpio N"
+      ],
+      "rows": [
+        [
+          "Starting price",
+          "₹12.52 lakh",
+          "₹13.69 lakh"
+        ],
+        [
+          "Length",
+          "4,428 mm",
+          "4,662 mm"
+        ],
+        [
+          "Wheelbase",
+          "2,850 mm",
+          "2,750 mm"
+        ],
+        [
+          "Seats",
+          "5",
+          "6 or 7"
+        ],
+        [
+          "Airbags as standard",
+          "6",
+          "2 on the base variant"
+        ],
+        [
+          "Automatic from",
+          "₹15.28 lakh",
+          "₹17.16 lakh"
+        ],
+        [
+          "Four-wheel drive from",
+          "₹19.42 lakh",
+          "₹18.02 lakh"
+        ],
+        [
+          "Crash rating",
+          "5 stars",
+          "5 stars"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/mahindra-thar-roxx-vs-scorpio-n-comparison/chart.webp",
+      "alt": "Length: Scorpio N 4,662 mm, Thar Roxx 4,428 mm",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "City and highway"
+    },
+    {
+      "type": "p",
+      "text": "The Scorpio N has a longer body and a wide stance, so it is the calmer car on a fast road. The Thar Roxx is shorter and taller, and has a longer wheelbase. It is more fun and draws more attention, but wind and road noise are part of its character."
+    },
+    {
+      "type": "h2",
+      "text": "Family use"
+    },
+    {
+      "type": "p",
+      "text": "With parents and children, the Scorpio N makes more sense. It has three rows, although the last one is best for children, and there is little boot space when it is in use. The Roxx has a proper 447-litre boot and five usable seats."
+    },
+    {
+      "type": "h2",
+      "text": "Safety on the cheaper variants"
+    },
+    {
+      "type": "p",
+      "text": "Pay attention here. The Roxx has six airbags on every variant. The Scorpio N lists two as standard, so check the count on the exact variant you choose."
+    },
+    {
+      "type": "h2",
+      "text": "Off-road"
+    },
+    {
+      "type": "p",
+      "text": "Both can handle rough tracks. The Scorpio N gives you four-wheel drive for less money. The Roxx has better angles for steep obstacles thanks to its shape."
+    },
+    {
+      "type": "verdict",
+      "text": "Buy the Scorpio N as your only family car. Buy the Thar Roxx if you are usually four or fewer and want a car with character. In both, the diesel suits long-distance owners."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Thar Roxx",
+      "url": "https://www.cardekho.com/mahindra/thar-roxx/price-in-new-delhi"
+    },
+    {
+      "name": "CarDekho: Scorpio N",
+      "url": "https://www.cardekho.com/mahindra/scorpio-n/price-in-new-delhi"
+    },
+    {
+      "name": "Autocar India: Scorpio N facelift",
+      "url": "https://www.autocarindia.com/car-news/mahindra-scorpio-n-facelift-launched-at-rs-1369-lakh-440405"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    }
+  ]
+}

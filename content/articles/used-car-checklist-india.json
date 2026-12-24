@@ -1,0 +1,119 @@
+{
+  "slug": "used-car-checklist-india",
+  "section": "blog",
+  "title": "Buying a used car: a 20-minute checklist before you pay any token money",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "Papers first, then the body, then the drive. A simple order of checks that can save you from an accident car or a loan problem.",
+  "cars": [],
+  "tags": [
+    "used car",
+    "checklist"
+  ],
+  "hero": {
+    "src": "articles/used-car-checklist-india/hero.webp",
+    "alt": "Checking under the bonnet of a car",
+    "credit": "Photo: standret / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Most people start with the engine. Start with the papers instead. A mechanical fault can be repaired and its cost taken off the price. A bad document can leave you with a car you cannot register."
+    },
+    {
+      "type": "h2",
+      "text": "Step 1: papers"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Match the chassis and engine numbers on the car with the registration certificate.",
+        "Look up the car on Parivahan. Check the owner's name, number of owners, fitness date and any loan entry.",
+        "If there was a loan, ask for the bank's no-objection letter and Form 35.",
+        "Check pending challans and unpaid highway toll. They can block the transfer.",
+        "See the insurance policy. A sudden drop in the no-claim bonus means there was a claim."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/used-car-checklist-india/photo.webp",
+      "alt": "Man noting damage at the front of a used car",
+      "caption": "Photo: korrawinj / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "Step 2: body and cabin"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Look along the doors and bonnet in daylight. Different shades or uneven gaps suggest repair.",
+        "Lift the boot carpet and look for welding marks, rust or water.",
+        "Compare tyre dates. Four tyres from different years need a reason.",
+        "Worn pedals and a shiny steering wheel on a car showing 25,000 km do not match. Compare the reading with service records."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step 3: cold start and drive"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ask the seller not to warm up the engine. Touch the bonnet when you arrive.",
+        "Watch the exhaust when it starts. Blue or heavy white smoke needs a mechanic's opinion.",
+        "Drive for at least 20 minutes, including a rough patch and a faster road.",
+        "Brake firmly on an empty road. The car should stop straight."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step 4: price"
+    },
+    {
+      "type": "p",
+      "text": "Compare at least five similar cars online. A car that is two to three years old often gives the best value, because the first owner has taken the biggest loss. Subtract the cost of tyres, battery or a service that is due."
+    },
+    {
+      "type": "h2",
+      "text": "Then pay, in this order"
+    },
+    {
+      "type": "p",
+      "text": "Sign Forms 29 and 30, pay by bank transfer, take the original papers and get a written delivery note with date and time. The buyer must apply for transfer within 14 days in the same state."
+    },
+    {
+      "type": "verdict",
+      "text": "Spend ₹1,000 to 3,000 on an independent inspection for any car above ₹3 lakh. If a seller refuses an inspection, walk away."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "How many owners are too many?",
+          "a": "There is no fixed limit, but each extra owner lowers resale value. For a car under five years old, more than two owners needs an explanation."
+        },
+        {
+          "q": "Is a car over 10 years old a good idea?",
+          "a": "It can be for learning. Check the rules in your city first, because Delhi-NCR limits older diesel and petrol cars."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Spinny",
+      "url": "https://www.spinny.com/blog/10-precautions-when-buying-used-cars/"
+    },
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/auto-features/buying-a-used-car-8-things-to-know-406095-406095"
+    },
+    {
+      "name": "Autocar India: ownership transfer",
+      "url": "https://www.autocarindia.com/auto-features/how-to-transfer-vehicle-ownership-in-india-process-documents-fees-explained-441160"
+    }
+  ]
+}

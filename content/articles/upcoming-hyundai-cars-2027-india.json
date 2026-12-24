@@ -1,0 +1,123 @@
+{
+  "slug": "upcoming-hyundai-cars-2027-india",
+  "section": "news",
+  "title": "Hyundai cars coming in 2027: Ioniq P, new Creta, Bayon CNG and next i10",
+  "date": "2026-12-23",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "Four Hyundai launches are expected next year. We separate what the company has confirmed from what is still an estimate.",
+  "cars": [
+    "hyundai-ioniq-p",
+    "hyundai-creta",
+    "hyundai-bayon",
+    "hyundai-grand-i10-nios"
+  ],
+  "tags": [
+    "Hyundai",
+    "upcoming",
+    "2027"
+  ],
+  "hero": {
+    "src": "articles/upcoming-hyundai-cars-2027-india/hero.webp",
+    "alt": "Hyundai's plan for 2027. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Hyundai has had a slow end to 2026, with no car in November's top 10. Next year's plan looks busy: a small electric SUV, a CNG version of the Bayon, a new Creta and a new small hatchback."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "When",
+        "Expected price",
+        "How sure is it?"
+      ],
+      "rows": [
+        [
+          "Bayon CNG",
+          "January 2027",
+          "₹11 to 15 lakh",
+          "CNG option announced by Hyundai"
+        ],
+        [
+          "Ioniq P electric SUV",
+          "January to March 2027",
+          "₹9.8 to 13 lakh",
+          "Product confirmed, name and price are not"
+        ],
+        [
+          "Third-generation Creta",
+          "Around mid-2027",
+          "₹11 to 21 lakh",
+          "Seen testing, not confirmed"
+        ],
+        [
+          "Next i10",
+          "October to December 2027",
+          "₹5.8 to 8.5 lakh",
+          "Development confirmed, timing may slip"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/upcoming-hyundai-cars-2027-india/chart.webp",
+      "alt": "Timeline of Hyundai launches expected in 2027",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Ioniq P"
+    },
+    {
+      "type": "p",
+      "text": "This will be the electric Hyundai for people who find the Creta Electric too expensive. Battery sizes of 42 and 49 kWh are reported, with production near Chennai. Hyundai has confirmed Level 2 driver assistance. It will meet the Tata Nexon EV, Mahindra XUV 3XO EV and Kia Syros EV."
+    },
+    {
+      "type": "h2",
+      "text": "New Creta"
+    },
+    {
+      "type": "p",
+      "text": "The next Creta is expected to move to the platform of the current Kia Seltos and grow in size. The present petrol and diesel engines should continue, and a strong hybrid is likely. Reports differ on the month, so treat anything more exact than mid-2027 as a guess."
+    },
+    {
+      "type": "h2",
+      "text": "Bayon CNG and i10"
+    },
+    {
+      "type": "p",
+      "text": "The Bayon CNG should use the 1.5-litre engine. The gas tank may sit under the floor, which would protect boot space. The i10 replaces the Grand i10 Nios, and is likely to keep the 1.2-litre petrol and CNG engines."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Wait for the Bayon CNG if you drive a lot and want a midsize CNG SUV. It is only weeks away.",
+        "Wait for the Ioniq P if you want a city EV around ₹10 to 13 lakh.",
+        "Do not wait for the new Creta if you need a car in the next few months. A launch in mid-2027 can mean deliveries later in the year."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Only the first two are close enough to plan around. For the new Creta and i10, buy what suits you today unless you can comfortably wait most of a year."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/upcoming-hyundai-launches-and-debuts-in-2027-441632"
+    },
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/news/general/hyundais-2027-game-plan-new-creta-ioniq-p-genesis-and-more-37166.htm"
+    }
+  ]
+}

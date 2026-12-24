@@ -1,29 +1,32 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import {
+  Button,
+  CarIcon,
+  CheckIcon,
+  ClipboardCheckIcon,
+  Chip,
+  CloseButton,
+  CopyIcon,
+  DownloadIcon,
+  PlusIcon,
+} from '@agenticuix/react'
 import { BRANDS, brandBySlug } from '../data/brands'
-import { FUEL_UNIT, type CarModel } from '../data/cars'
-import { salesFor, SALES_MONTHS } from '../data/sales'
-import { stateByCode } from '../data/states'
-import CarArt from '../components/CarArt'
+import type { CarModel } from '../data/cars'
+import { POPULAR_PAIRS } from '../data/pairs'
+import { Reads } from '../components/Articles'
+import CarPic from '../components/CarPic'
+import { SelectBox, Tick } from '../components/form'
+import PairGrid from '../components/PairGrid'
+import ReportModal from '../components/ReportModal'
+import IconTile from '../components/IconTile'
 import { Breadcrumb, Check, StateSelect } from '../components/ui'
-import { emi, onRoad, ownership, realMileage, defaultFuelPrice, type Variant } from '../lib/calc'
-import { inr, lakh, num } from '../lib/format'
+import type { Variant } from '../lib/calc'
+import { cellText, compareCars, isBest, same, winnerText } from '../lib/compare'
+import { lakh } from '../lib/format'
+import { compareAnswer } from '../lib/seo'
 import { findVariant, variants, useCars, useTitle } from '../lib/hooks'
-import { mcoScore } from '../lib/score'
-import { specGroups, type SpecValue } from '../lib/specs'
 import { update, useDB } from '../lib/store'
-
-export const POPULAR_PAIRS: [string, string][] = [
-  ['hyundai-creta', 'kia-seltos'], ['tata-punch', 'hyundai-exter'], ['tata-nexon', 'maruti-brezza'], ['maruti-swift', 'maruti-baleno'],
-  ['maruti-baleno', 'hyundai-i20'], ['hyundai-venue', 'kia-sonet'], ['maruti-fronx', 'maruti-brezza'], ['maruti-dzire', 'hyundai-aura'],
-  ['mahindra-scorpio-n', 'mahindra-xuv700'], ['mahindra-thar', 'maruti-jimny'], ['maruti-grand-vitara', 'toyota-hyryder'], ['maruti-ertiga', 'kia-carens'],
-  ['tata-sierra', 'hyundai-creta'], ['tata-nexon', 'hyundai-venue'], ['tata-punch', 'hyundai-venue'], ['mahindra-xuv-3xo', 'hyundai-creta'],
-  ['tata-curvv', 'hyundai-creta'], ['tata-nexon', 'skoda-kylaq'], ['tata-punch', 'renault-kiger'], ['tata-punch', 'maruti-fronx'],
-  ['mahindra-xuv-3xo', 'kia-sonet'], ['tata-curvv', 'kia-seltos'], ['skoda-kushaq', 'volkswagen-taigun'], ['hyundai-verna', 'volkswagen-virtus'],
-  ['skoda-slavia', 'volkswagen-virtus'], ['honda-city', 'hyundai-verna'], ['tata-nexon-ev', 'mg-windsor-ev'], ['tata-curvv-ev', 'mahindra-be-6'],
-  ['mahindra-be-6', 'hyundai-creta-electric'], ['tata-harrier', 'mahindra-xuv700'], ['tata-safari', 'mahindra-xuv700'], ['toyota-innova-hycross', 'kia-carens'],
-  ['mahindra-thar-roxx', 'mahindra-scorpio-n'], ['bmw-x1', 'mercedes-benz-gla'], ['bmw-3-series', 'mercedes-benz-c-class'], ['honda-elevate', 'hyundai-creta'],
-]
 
 /** Pick a representative mid-range variant of a model. */
 function midVariant(c: CarModel): Variant | undefined {
@@ -38,36 +41,35 @@ function Picker({ onPick, onCancel }: { onPick: (id: string) => void; onCancel?:
   const models = cars.filter((c) => c.brand === brand && c.status !== 'upcoming')
   const car = cars.find((c) => c.slug === model)
   return (
-    <div className="grid gap-2">
-      <select className="input" value={brand} onChange={(e) => { setBrand(e.target.value); setModel('') }} aria-label="Select brand">
+    <div className="grid gap-2.5">
+      <SelectBox value={brand} onChange={(e) => { setBrand(e.target.value); setModel('') }} aria-label="Select brand">
         <option value="">Select brand</option>
         {BRANDS.filter((b) => cars.some((c) => c.brand === b.slug && c.status !== 'upcoming')).map((b) => <option key={b.slug} value={b.slug}>{b.name}</option>)}
-      </select>
-      <select className="input" value={model} disabled={!brand} onChange={(e) => setModel(e.target.value)} aria-label="Select model">
+      </SelectBox>
+      <SelectBox value={model} disabled={!brand} onChange={(e) => setModel(e.target.value)} aria-label="Select model">
         <option value="">Select model</option>
         {models.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
-      </select>
-      <select className="input" disabled={!car} value="" onChange={(e) => e.target.value && onPick(e.target.value)} aria-label="Select variant">
+      </SelectBox>
+      <SelectBox disabled={!car} value="" onChange={(e) => e.target.value && onPick(e.target.value)} aria-label="Select variant">
         <option value="">Select variant</option>
-        {car && variants(car).map((v) => <option key={v.id} value={v.id}>{v.name} · {lakh(v.price)}</option>)}
-      </select>
-      {onCancel && <button className="text-sm font-semibold text-muted hover:text-ink" onClick={onCancel}>← Back</button>}
+        {car && variants(car).map((v) => <option key={v.id} value={v.id}>{`${v.name}, ${lakh(v.price)}`}</option>)}
+      </SelectBox>
+      {onCancel && <Button variant="ghost" size="sm" onPress={onCancel}>Cancel</Button>}
     </div>
   )
 }
-
-type Row = { label: string; values: (SpecValue | number)[]; best?: 'min' | 'max'; fmt?: (v: number) => string }
 
 export default function Compare() {
   const cars = useCars()
   const code = useDB((d) => d.stateCode)
   const { pair } = useParams()
-  const [sp, setSp] = useSearchParams()
+  const [sp] = useSearchParams()
   const nav = useNavigate()
   const [hideCommon, setHideCommon] = useState(false)
   const [highlight, setHighlight] = useState(true)
   const [adding, setAdding] = useState(false)
   const [copied, setCopied] = useState(false)
+  const [report, setReport] = useState(false)
 
   // Resolve initial ids from /compare/a-vs-b or ?v=
   const ids = useMemo(() => {
@@ -91,113 +93,25 @@ export default function Compare() {
     nav(`/compare?v=${next.join(',')}`, { replace: !!sp.get('v') })
   }
 
-  const month = SALES_MONTHS[0]
-  const sales = useMemo(() => salesFor(cars, month), [cars, month])
-
-  const st = stateByCode(code)
-  const data = items.map(({ car, variant }) => {
-    const o = onRoad(variant.price, variant.fuel, code)
-    const own = ownership({ onRoad: o.total, fuel: variant.fuel, mileage: realMileage(car, variant.fuel), kmPerYear: 12000, years: 5, fuelPrice: defaultFuelPrice(variant.fuel) })
-    return { car, variant, o, own, specs: specGroups(car, variant), units: sales.find((s) => s.slug === car.slug)?.units ?? 0 }
-  })
-
-  const sections: { title: string; rows: Row[] }[] = []
-  if (data.length) {
-    sections.push({
-      title: 'Price & basics',
-      rows: [
-        { label: 'Ex-showroom', values: data.map((d) => d.variant.price * 100000), best: 'min', fmt: inr },
-        { label: `On-road (${st.name})`, values: data.map((d) => d.o.total), best: 'min', fmt: inr },
-        { label: 'EMI (20% down, 9%, 5 yr)', values: data.map((d) => Math.round(emi(d.o.total * 0.8, 9, 60))), best: 'min', fmt: (v) => inr(v) + '/mo' },
-        { label: 'MCO score', values: data.map((d) => mcoScore(d.car)), best: 'max', fmt: (v) => `${v}/10` },
-        { label: `Sales, last month`, values: data.map((d) => d.units), best: 'max', fmt: (v) => (v ? num(v) + ' units' : '—') },
-      ],
-    })
-    sections.push({
-      title: 'Mileage',
-      rows: [
-        { label: 'Claimed', values: data.map((d) => `${d.car.mileage[d.variant.fuel]} ${FUEL_UNIT[d.variant.fuel]}`) },
-        { label: 'Owners: city', values: data.map((d) => (d.car.owner && d.car.fuels[0] === d.variant.fuel ? `${d.car.owner.city} ${FUEL_UNIT[d.variant.fuel]}` : '—')) },
-        { label: 'Owners: highway', values: data.map((d) => (d.car.owner && d.car.fuels[0] === d.variant.fuel ? `${d.car.owner.highway} ${FUEL_UNIT[d.variant.fuel]}` : '—')) },
-      ],
-    })
-    sections.push({
-      title: '5-year ownership cost (12,000 km/yr)',
-      rows: [
-        { label: 'Fuel / charging', values: data.map((d) => d.own.fuelCost), best: 'min', fmt: inr },
-        { label: 'Service', values: data.map((d) => d.own.service), best: 'min', fmt: inr },
-        { label: 'Insurance', values: data.map((d) => d.own.insurance), best: 'min', fmt: inr },
-        { label: 'Depreciation', values: data.map((d) => d.own.depreciation), best: 'min', fmt: inr },
-        { label: 'Total cost to own', values: data.map((d) => d.own.total), best: 'min', fmt: inr },
-        { label: 'Cost per km', values: data.map((d) => Math.round(d.own.perKm * 10) / 10), best: 'min', fmt: (v) => `₹${v.toFixed(1)}` },
-      ],
-    })
-    const titles = data[0].specs.map((g) => g.title).filter((t) => t !== 'Price & basics')
-    for (const t of titles) {
-      const groupRows = data[0].specs.find((g) => g.title === t)!.rows
-      sections.push({
-        title: t,
-        rows: groupRows.map(([label], i) => ({ label, values: data.map((d) => d.specs.find((g) => g.title === t)?.rows[i]?.[1] ?? '—') })),
-      })
-    }
-    sections.splice(1, 0, {
-      title: 'Body & safety rating',
-      rows: [
-        { label: 'Body type', values: data.map((d) => d.specs[1].rows[0][1]) },
-        { label: 'Seating', values: data.map((d) => d.car.seats), best: 'max', fmt: (v) => `${v} seats` },
-        { label: 'NCAP rating', values: data.map((d) => d.car.ncap), best: 'max', fmt: (v) => (v ? `${v} star` : 'Not tested') },
-      ],
-    })
-  }
-
-  const same = (r: Row) => r.values.every((v) => String(v) === String(r.values[0]))
-  const bestIdx = (r: Row) => {
-    if (!r.best || data.length < 2) return -1
-    const nums = r.values.map(Number)
-    if (nums.some(isNaN) || same(r)) return -1
-    const target = r.best === 'min' ? Math.min(...nums.filter((n) => n > 0)) : Math.max(...nums)
-    return nums.indexOf(target)
-  }
-  const cellBest = (r: Row, i: number) => {
-    if (!highlight || data.length < 2) return false
-    if (typeof r.values[i] === 'boolean') return r.values[i] === true && !same(r)
-    return bestIdx(r) === i
-  }
-
-  const pick = (fn: (d: (typeof data)[number]) => number, mode: 'min' | 'max') => {
-    if (data.length < 2) return null
-    const sorted = [...data].sort((a, b) => (mode === 'min' ? fn(a) - fn(b) : fn(b) - fn(a)))
-    return sorted[0]
-  }
-  const quick = data.length >= 2
-    ? [
-        ['Lowest on-road price', pick((d) => d.o.total, 'min')],
-        ['Cheapest to run (5 yr)', pick((d) => d.own.running, 'min')],
-        ['Best safety rating', pick((d) => d.car.ncap * 10 + d.car.airbags, 'max')],
-        ['Most space', pick((d) => d.car.dims[3] + d.car.boot, 'max')],
-        ['Highest MCO score', pick((d) => mcoScore(d.car), 'max')],
-      ] as [string, (typeof data)[number] | null][]
-    : []
+  const { state: st, data, sections, quick } = useMemo(() => compareCars(items, code), [ids.join(','), code, cars]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Compare', '/compare'], ...(items.length >= 2 ? [[names.join(' vs ')] as [string]] : [])]} />
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h1 className="text-3xl font-black sm:text-4xl">{items.length >= 2 ? names.join(' vs ') : 'Compare cars'}</h1>
-          <p className="mt-1 text-muted">Put 2 to 4 cars or variants side by side: exact prices, on-road estimates, specs, features, real mileage and 5-year ownership cost.</p>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="min-w-0 grow basis-full lg:basis-80">
+          <h1 className="text-3xl font-semibold sm:text-4xl">{items.length >= 2 ? names.join(' vs ') : 'Compare cars'}</h1>
+          <p className="mt-2 max-w-2xl text-fg-secondary">{items.length >= 2 ? compareAnswer(items.map((i) => i.car)) : 'See prices, specs, features and five-year cost of 2 to 4 cars side by side.'}</p>
         </div>
-        <div className="flex flex-wrap items-end gap-2">
-          <label className="w-64">
-            <span className="label">State for on-road price</span>
-            <StateSelect id="state-compare" />
-          </label>
+        <div className="flex w-full flex-wrap items-end gap-2 sm:w-auto">
+          <StateSelect id="state-compare" label="State for on-road price" className="!w-full sm:!w-60" />
           {items.length >= 2 && (
-            <button
-              className="btn-ghost"
-              onClick={async () => {
+            <Button
+              variant="secondary"
+              leadingIcon={copied ? CheckIcon : CopyIcon}
+              onPress={async () => {
                 try {
-                  const url = window.location.href.split('#')[0] + `#/compare?v=${items.map((i) => i.variant.id).join(',')}`
+                  const url = `${window.location.origin}/compare?v=${items.map((i) => i.variant.id).join(',')}`
                   await navigator.clipboard.writeText(url)
                   setCopied(true)
                   setTimeout(() => setCopied(false), 1800)
@@ -207,78 +121,109 @@ export default function Compare() {
               }}
             >
               {copied ? 'Link copied' : 'Copy link'}
-            </button>
+            </Button>
           )}
+          {items.length >= 2 && <Button variant="primary" className="max-sm:flex-1" leadingIcon={DownloadIcon} onPress={() => setReport(true)}>Get comparison report</Button>}
         </div>
       </div>
 
       {/* Slots */}
-      <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className={`mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 ${items.length < 2 ? '' : items.length === 2 ? 'lg:grid-cols-[1fr_1fr_280px]' : 'lg:grid-cols-4'}`}>
         {items.map(({ car, variant }, i) => (
-          <div key={variant.id} className="card relative p-3">
-            <button className="absolute right-2 top-2 grid h-8 w-8 place-items-center rounded-full bg-paper text-sm hover:bg-line" aria-label={`Remove ${car.name}`} onClick={() => setIds(items.filter((_, j) => j !== i).map((x) => x.variant.id))}>✕</button>
-            <CarArt body={car.body} color={car.colours[0][1]} className="mx-auto h-20" />
-            <p className="text-xs font-semibold uppercase text-muted">{brandBySlug(car.brand)?.name}</p>
-            <Link to={`/car/${car.slug}`} className="font-bold hover:text-brand">{car.name}</Link>
-            <select
-              className="input mt-2 !min-h-10 text-sm"
-              value={variant.id}
-              onChange={(e) => setIds(items.map((x, j) => (j === i ? e.target.value : x.variant.id)))}
-              aria-label={`Variant of ${car.name}`}
-            >
-              {variants(car).map((v) => <option key={v.id} value={v.id}>{v.name}</option>)}
-            </select>
-            <p className="mt-2 font-display text-lg font-extrabold tabular-nums">{lakh(variant.price)}</p>
+          <div key={variant.id} className="card relative p-1.5">
+            <div className="absolute right-3.5 top-3.5 z-10">
+              <CloseButton size="sm" className="!bg-surface" aria-label={`Remove ${car.name}`} onClick={() => setIds(items.filter((_, j) => j !== i).map((x) => x.variant.id))} />
+            </div>
+            <CarPic car={car} sizes="(min-width: 1024px) 480px, 92vw" className="aspect-[16/9] w-full" />
+            <div className="p-3">
+              <div className="flex items-end justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="truncate text-[13px] text-fg-secondary">{brandBySlug(car.brand)?.name}</p>
+                  <Link to={`/car/${car.slug}`} className="block truncate text-lg font-semibold transition-colors duration-200 hover:text-accent-700">{car.name}</Link>
+                </div>
+                <p className="shrink-0 text-lg font-semibold tabular-nums">{lakh(variant.price)}</p>
+              </div>
+              <SelectBox
+                className="mt-3"
+                value={variant.id}
+                onChange={(e) => setIds(items.map((x, j) => (j === i ? e.target.value : x.variant.id)))}
+                aria-label={`Variant of ${car.name}`}
+              >
+                {variants(car).map((v) => <option key={v.id} value={v.id}>{v.name}</option>)}
+              </SelectBox>
+            </div>
           </div>
         ))}
-        {items.length < 4 && (
-          <div className="card grid place-items-center border-dashed p-3">
-            {adding || items.length < 2 ? (
-              <div className="w-full">
-                <p className="mb-2 text-sm font-semibold">{items.length < 2 ? `Add car ${items.length + 1}` : 'Add another car'}</p>
-                <Picker onPick={(id) => { setIds([...items.map((x) => x.variant.id), id]); setAdding(false) }} onCancel={items.length >= 2 ? () => setAdding(false) : undefined} />
+        {items.length < 2
+          ? Array.from({ length: 2 - items.length }, (_, i) => items.length + i + 1).map((n) => (
+              <div key={`slot-${n}`} className="card p-1.5">
+                <div className="well grid aspect-[16/9] w-full place-items-center rounded-tile">
+                  <span className="grid justify-items-center gap-3">
+                    <IconTile icon={CarIcon} hue={n === 1 ? 'cyan' : 'lime'} size="lg" />
+                    <span className="font-semibold">{n === 1 ? 'First car' : 'Second car'}</span>
+                  </span>
+                </div>
+                <div className="p-3">
+                  <Picker onPick={(id) => setIds([...items.map((x) => x.variant.id), id])} />
+                </div>
               </div>
-            ) : (
-              <button className="btn-ghost" onClick={() => setAdding(true)}>+ Add car</button>
+            ))
+          : items.length < 4 && (
+              <div className="card grid content-center p-5">
+                {adding ? (
+                  <div className="w-full">
+                    <p className="mb-3 font-semibold">Add another car</p>
+                    <Picker onPick={(id) => { setIds([...items.map((x) => x.variant.id), id]); setAdding(false) }} onCancel={() => setAdding(false)} />
+                  </div>
+                ) : (
+                  <div className="grid justify-items-center gap-3 text-center">
+                    <IconTile icon={PlusIcon} hue="cyan" />
+                    <p className="text-sm text-fg-secondary">Compare up to 4 cars</p>
+                    <Button variant="secondary" onPress={() => setAdding(true)}>Add a car</Button>
+                  </div>
+                )}
+              </div>
             )}
-          </div>
-        )}
       </div>
-      {items.length < 2 && <p className="mt-3 text-sm text-muted">Select at least two cars or variants to see the comparison.</p>}
 
       {data.length >= 2 && (
         <>
-          <div className="mt-8 rounded-3xl bg-ink p-5 text-white sm:p-6">
-            <h2 className="text-xl font-extrabold">Quick take</h2>
-            <dl className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-              {quick.map(([k, d]) => (
-                <div key={k} className="rounded-2xl bg-white/10 p-3">
-                  <dt className="text-xs text-white/65">{k}</dt>
-                  <dd className="mt-0.5 font-bold">{d?.car.name}</dd>
-                </div>
+          <section className="mt-10">
+            <h2 className="text-2xl font-semibold">Quick take</h2>
+            <ul className="card mt-4 grid divide-y divide-line sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-5 lg:divide-x">
+              {quick.map(([k, icon, hue, d]) => (
+                <li key={k} className="flex items-center gap-3 p-4 lg:flex-col lg:items-start lg:p-5">
+                  <IconTile icon={icon} hue={hue} size="sm" />
+                  <div className="min-w-0">
+                    <p className="text-sm text-fg-secondary">{k}</p>
+                    <p className="mt-0.5 font-semibold">{winnerText(d)}</p>
+                  </div>
+                </li>
               ))}
-            </dl>
-            <p className="mt-3 text-sm text-white/70">Higher sales show what buyers prefer, not which car is better. Test-drive your top two before deciding.</p>
+            </ul>
+            <p className="mt-3 text-sm text-fg-secondary">Based on the variants picked above. Test-drive your top two before deciding.</p>
+          </section>
+
+          <div className="mt-10 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+            <h2 className="text-2xl font-semibold">Full comparison</h2>
+            <div className="flex flex-wrap gap-x-6 gap-y-2">
+              <Tick checked={hideCommon} onChange={setHideCommon}>Hide common rows</Tick>
+              <Tick checked={highlight} onChange={setHighlight}>Mark the best value</Tick>
+            </div>
           </div>
 
-          <div className="mt-6 flex flex-wrap gap-4">
-            <label className="flex items-center gap-2 font-semibold">
-              <input type="checkbox" checked={hideCommon} onChange={(e) => setHideCommon(e.target.checked)} /> Hide common rows
-            </label>
-            <label className="flex items-center gap-2 font-semibold">
-              <input type="checkbox" checked={highlight} onChange={(e) => setHighlight(e.target.checked)} /> Highlight differences
-            </label>
-          </div>
-
-          <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
-            <table className="tbl min-w-[640px]">
-              <thead className="sticky top-0">
+          <div className="card mt-4 max-lg:overflow-x-auto lg:overflow-clip">
+            <table className={`bui-table compare-table table-fixed ${data.length > 2 ? 'min-w-[760px]' : ''}`}>
+              <thead className="lg:sticky lg:top-16 lg:z-10">
                 <tr>
-                  <th className="w-[26%]">Spec</th>
+                  <th className={data.length > 2 ? 'w-[22%]' : 'w-[31%] sm:w-[26%]'}>
+                    <span className="max-sm:sr-only">Specification</span>
+                  </th>
                   {data.map((d) => (
                     <th key={d.variant.id}>
-                      {d.car.name}
-                      <span className="block text-xs font-normal text-muted">{d.variant.name}</span>
+                      <CarPic car={d.car} bare sizes="320px" className={`mb-2 w-full ${data.length > 2 ? 'h-24' : 'h-20 sm:h-36'}`} />
+                      <span className="block text-base font-semibold">{d.car.name}</span>
+                      <span className="mt-0.5 block text-[13px] font-normal text-fg-secondary">{d.variant.name}</span>
                     </th>
                   ))}
                 </tr>
@@ -288,17 +233,27 @@ export default function Compare() {
                 if (!rows.length) return null
                 return (
                   <tbody key={s.title}>
-                    <tr>
-                      <td colSpan={data.length + 1} className="bg-ink font-display font-bold text-white">{s.title}</td>
+                    <tr className="is-group">
+                      <th colSpan={data.length + 1} scope="colgroup">{s.title}</th>
                     </tr>
                     {rows.map((r) => (
-                      <tr key={s.title + r.label} className={highlight && !same(r) ? 'bg-brand-soft/30' : ''}>
-                        <td className="text-muted">{r.label}</td>
-                        {r.values.map((v, i) => (
-                          <td key={i} className={`${cellBest(r, i) ? 'font-bold text-good' : ''} tabular-nums`}>
-                            {typeof v === 'boolean' ? <Check on={v} /> : typeof v === 'number' && r.fmt ? r.fmt(v) : String(v)}
-                          </td>
-                        ))}
+                      <tr key={s.title + r.label}>
+                        <td className="is-label">{r.label}</td>
+                        {r.values.map((v, i) => {
+                          const best = highlight && isBest(r, i)
+                          return (
+                            <td key={i} className={`break-words tabular-nums ${best ? 'is-best' : ''}`}>
+                              {typeof v === 'boolean' ? (
+                                <Check on={v} />
+                              ) : (
+                                <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1">
+                                  {cellText(r, v)}
+                                  {best && <Chip variant="compact" color="lime">Best</Chip>}
+                                </span>
+                              )}
+                            </td>
+                          )
+                        })}
                       </tr>
                     ))}
                   </tbody>
@@ -306,26 +261,26 @@ export default function Compare() {
               })}
             </table>
           </div>
-          <p className="mt-2 text-xs text-muted">Green marks the best value in a row. Prices are indicative ex-showroom; on-road figures are estimates for {st.name}.</p>
+          <p className="mt-3 text-sm text-fg-secondary">Prices are indicative ex-showroom figures; on-road figures are estimates for {st.name}. A dash means we could not confirm it. “Some variants” means the car offers it, so ask the dealer from which variant.</p>
+
+          <section className="card mt-10 grid items-center gap-5 p-5 sm:grid-cols-[auto_1fr_auto] sm:p-6">
+            <IconTile icon={ClipboardCheckIcon} hue="lime" size="lg" />
+            <div>
+              <h2 className="text-xl font-semibold">Take this comparison with you</h2>
+              <p className="mt-1 text-balance text-fg-secondary">A free PDF with prices, EMI, 5-year cost, specs, pros and cons, and a checklist for the showroom.</p>
+            </div>
+            <Button variant="primary" leadingIcon={DownloadIcon} onPress={() => setReport(true)}>Get comparison report</Button>
+          </section>
+          <ReportModal open={report} onClose={() => setReport(false)} items={items} stateCode={code} />
         </>
       )}
 
-      <section className="mt-12">
+      <section className="mt-14">
         <h2 className="h-sec mb-5">Popular comparisons</h2>
-        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-          {POPULAR_PAIRS.map(([a, b]) => {
-            const A = cars.find((c) => c.slug === a)
-            const B = cars.find((c) => c.slug === b)
-            if (!A || !B) return null
-            return (
-              <Link key={a + b} to={`/compare/${a}-vs-${b}`} className="card flex items-center justify-between gap-2 p-3 hover:border-ink">
-                <span className="font-semibold">{A.name} <span className="text-brand">vs</span> {B.name}</span>
-                <span className="text-xs text-muted tabular-nums">{lakh(A.price[0])} / {lakh(B.price[0])}</span>
-              </Link>
-            )
-          })}
-        </div>
+        <PairGrid pairs={POPULAR_PAIRS} first={12} more />
       </section>
+
+      <Reads title="Read before you choose" want={{ cars: items.map((i) => i.car.slug), cats: ['Comparison', 'Buying guide'] }} />
     </div>
   )
 }

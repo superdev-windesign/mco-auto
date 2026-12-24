@@ -1,0 +1,1519 @@
+[
+  {
+    "slug": "honda-amaze",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "Amaze",
+    "status": "live",
+    "launched": "2024-12",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "CVT",
+      "Manual"
+    ],
+    "price": [
+      7.65,
+      10.0
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 19.46
+    },
+    "engine": "1199 cc, 4-cyl",
+    "power": "89 bhp",
+    "torque": "110 Nm",
+    "touchscreen_inch": 8,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": {
+      "agency": "Bharat NCAP",
+      "adult": 5,
+      "child": 4
+    },
+    "boot": 416,
+    "dims": [
+      3995,
+      1733,
+      1500,
+      2470
+    ],
+    "gc": 172,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "ZX"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "VX"
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "VX"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "VX"
+      },
+      "push_start": {
+        "has": true,
+        "from": "VX"
+      },
+      "cruise": {
+        "has": true,
+        "from": "ZX"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "VX"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "V",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 7.65,
+        "seats": 5
+      },
+      {
+        "name": "VX",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 8.65,
+        "seats": 5
+      },
+      {
+        "name": "V CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 8.7,
+        "seats": 5
+      },
+      {
+        "name": "ZX",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 9.39,
+        "seats": 5
+      },
+      {
+        "name": "VX CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 9.4,
+        "seats": 5
+      },
+      {
+        "name": "ZX CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 10.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Lunar Silver Metallic",
+      "Golden Brown Metallic",
+      "Obsidian Blue Pearl",
+      "Meteoroid Grey Metallic",
+      "Crystal Black Pearl",
+      "Radiant Red Metallic"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-dzire",
+      "hyundai-aura",
+      "tata-tigor"
+    ],
+    "pros": [
+      "Cheapest car in India with Level-2 ADAS",
+      "Smooth 4-cyl engine with a CVT",
+      "Big 416-litre boot"
+    ],
+    "cons": [
+      "No sunroof or 360 camera",
+      "No CNG option from the factory",
+      "Only 6 variants"
+    ],
+    "sources": [
+      "https://www.cardekho.com/honda/amaze",
+      "https://www.cardekho.com/honda/amaze/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "honda-amaze-2nd-gen",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "Amaze (2nd Gen)",
+    "status": "live",
+    "launched": "2021-08",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "CVT",
+      "Manual"
+    ],
+    "price": [
+      5.99,
+      7.8
+    ],
+    "price_source": "cardekho, 2026-12-22 (page shows conflicting prices)",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 18.6
+    },
+    "engine": "1199 cc, 4-cyl",
+    "power": "88.5 bhp",
+    "torque": "110 Nm",
+    "touchscreen_inch": null,
+    "airbags_std": 2,
+    "airbags_max": 2,
+    "ncap": {
+      "agency": "Global NCAP",
+      "adult": 2,
+      "child": 0
+    },
+    "boot": 420,
+    "dims": [
+      3995,
+      1695,
+      1501,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": false,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": false,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": false,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": false,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": false,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 5.99,
+        "seats": 5
+      },
+      {
+        "name": "S CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 7.8,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Lunar Silver Metallic",
+      "Golden Brown Metallic",
+      "Meteoroid Grey Metallic",
+      "Radiant Red Metallic"
+    ],
+    "warranty": null,
+    "rivals": [
+      "maruti-dzire",
+      "hyundai-aura",
+      "honda-amaze"
+    ],
+    "pros": [
+      "Low price for a Honda sedan with CVT",
+      "Large boot"
+    ],
+    "cons": [
+      "Only two airbags",
+      "Very basic: no screen mirroring or rear camera"
+    ],
+    "sources": [
+      "https://www.cardekho.com/honda/amaze-2nd-gen",
+      "https://www.cardekho.com/honda/amaze-2nd-gen/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "honda-city",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "City",
+    "status": "live",
+    "launched": "2026-05",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Hybrid",
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic",
+      "CVT",
+      "Manual"
+    ],
+    "price": [
+      12.0,
+      21.36
+    ],
+    "price_source": "cardekho, 2026-12-22 (City e:HEV hybrid is sold as the ZX Plus Hybrid variant of the City)",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 17.97,
+      "Hybrid": 27.26
+    },
+    "engine": "1498 cc, 4-cyl petrol / 1498 cc strong hybrid (e:HEV)",
+    "power": "119 bhp; hybrid 125 bhp combined",
+    "torque": "145 Nm; hybrid 253 Nm",
+    "touchscreen_inch": 10.1,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 506,
+    "dims": [
+      4594,
+      1748,
+      1489,
+      2600
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "ZX"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "ZX"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "ZX Plus"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "V"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "ZX"
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "V"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "V"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "ZX"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "V"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "V"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "SV",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 12.0,
+        "seats": 5
+      },
+      {
+        "name": "V",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.51,
+        "seats": 5
+      },
+      {
+        "name": "V CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 14.51,
+        "seats": 5
+      },
+      {
+        "name": "ZX",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.47,
+        "seats": 5
+      },
+      {
+        "name": "ZX Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 16.36,
+        "seats": 5
+      },
+      {
+        "name": "ZX CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 16.47,
+        "seats": 5
+      },
+      {
+        "name": "ZX Plus CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 17.36,
+        "seats": 5
+      },
+      {
+        "name": "ZX Plus Hybrid",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 21.36,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Crystal Black Pearl",
+      "Obsidian Blue Pearl",
+      "Radiant Red Metallic",
+      "Platinum White Pearl",
+      "Meteoroid Grey Metallic",
+      "Lunar Silver Metallic"
+    ],
+    "warranty": null,
+    "rivals": [
+      "hyundai-verna",
+      "skoda-slavia",
+      "volkswagen-virtus",
+      "maruti-ciaz"
+    ],
+    "pros": [
+      "Spacious, comfortable rear seat",
+      "e:HEV hybrid claims over 27 kmpl",
+      "ADAS and 360 camera after the 2026 facelift"
+    ],
+    "cons": [
+      "No turbo-petrol",
+      "Hybrid costs about 4 lakh more",
+      "Low ground clearance"
+    ],
+    "sources": [
+      "https://www.cardekho.com/honda/city",
+      "https://www.cardekho.com/honda/city/price-in-new-delhi",
+      "https://www.businesstoday.in/auto/story/honda-city-facelift-2026-price-starts-at-rs11-99-lakh-carmaker-debuts-zr-v-hybrid-suv-in-india-532841-2026-05-22"
+    ]
+  },
+  {
+    "slug": "honda-elevate",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "Elevate",
+    "status": "new",
+    "launched": "2026-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "CVT",
+      "Manual"
+    ],
+    "price": [
+      11.8,
+      18.4
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 16.61
+    },
+    "engine": "1498 cc, 4-cyl",
+    "power": "119 bhp",
+    "torque": "145 Nm",
+    "touchscreen_inch": 10.25,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 458,
+    "dims": [
+      4312,
+      1790,
+      1650,
+      2650
+    ],
+    "gc": 220,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "ZX"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "ZX Plus"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "V"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "ZX"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "ZX Plus"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "V"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "VX"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "ZX"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "V"
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "VX"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "SV",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 11.8,
+        "seats": 5
+      },
+      {
+        "name": "V",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 12.29,
+        "seats": 5
+      },
+      {
+        "name": "V CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 13.79,
+        "seats": 5
+      },
+      {
+        "name": "VX",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 13.93,
+        "seats": 5
+      },
+      {
+        "name": "VX CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 15.39,
+        "seats": 5
+      },
+      {
+        "name": "ZX",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 15.39,
+        "seats": 5
+      },
+      {
+        "name": "ZX Plus",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 16.8,
+        "seats": 5
+      },
+      {
+        "name": "ZX CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 16.89,
+        "seats": 5
+      },
+      {
+        "name": "ZX Plus Black",
+        "fuel": "Petrol",
+        "trans": "Manual",
+        "price": 16.9,
+        "seats": 5
+      },
+      {
+        "name": "ZX Plus CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 18.3,
+        "seats": 5
+      },
+      {
+        "name": "ZX Plus Black CVT",
+        "fuel": "Petrol",
+        "trans": "CVT",
+        "price": 18.4,
+        "seats": 5
+      }
+    ],
+    "colours": null,
+    "warranty": null,
+    "rivals": [
+      "hyundai-creta",
+      "kia-seltos",
+      "maruti-grand-vitara",
+      "skoda-kushaq"
+    ],
+    "pros": [
+      "Oct 2026 facelift adds 360 camera, ventilated and powered seats",
+      "High 220 mm ground clearance",
+      "Roomy cabin and 458-litre boot"
+    ],
+    "cons": [
+      "No turbo, hybrid or diesel",
+      "Single-pane sunroof only",
+      "Mileage below hybrid rivals"
+    ],
+    "sources": [
+      "https://www.cardekho.com/honda/elevate",
+      "https://www.cardekho.com/honda/elevate/price-in-new-delhi"
+    ]
+  },
+  {
+    "slug": "honda-zr-v",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "ZR-V",
+    "status": "live",
+    "launched": "2026-07",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      50.0,
+      50.0
+    ],
+    "price_source": "cardekho, 2026-12-22 (after 2 lakh hike on 2026-12-01; CBU import)",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Hybrid": 22.8
+    },
+    "engine": "1993 cc strong hybrid",
+    "power": "181 bhp (combined)",
+    "torque": "315 Nm",
+    "touchscreen_inch": 9,
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 380,
+    "dims": [
+      4567,
+      1840,
+      1621,
+      null
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "e:HEV",
+        "fuel": "Hybrid",
+        "trans": "Automatic",
+        "price": 50.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Platinum White Pearl",
+      "Twilight Mist Black Pearl",
+      "Meteoroid Grey Metallic",
+      "Crystal Black Pearl"
+    ],
+    "warranty": null,
+    "rivals": [
+      "toyota-camry",
+      "skoda-kodiaq",
+      "jeep-meridian"
+    ],
+    "pros": [
+      "Smooth, efficient strong hybrid",
+      "8 airbags, Level-2 ADAS, 12-speaker Bose",
+      "Well-built Japanese import"
+    ],
+    "cons": [
+      "About 50 lakh for a mid-size SUV",
+      "No sunroof or ventilated seats",
+      "Wireless Android Auto missing"
+    ],
+    "sources": [
+      "https://www.cardekho.com/honda/zr-v",
+      "https://www.cardekho.com/honda/zr-v/price-in-new-delhi",
+      "https://www.autocarpro.in/news/honda-cars-india-announces-price-begins-deliveries-of-zr-v-ehev-133739",
+      "https://www.cars24.com/news/auto/honda-zr-v-gets-its-first-price-hike-since-india-launch-details-inside/"
+    ]
+  },
+  {
+    "slug": "honda-alpha",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "Alpha",
+    "status": "new",
+    "launched": "2026-12",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      18.99,
+      20.99
+    ],
+    "price_source": "autocarindia / drivespark launch reports (introductory), 2026-12-02",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 502
+    },
+    "engine": "51.3 kWh battery",
+    "power": "162 bhp",
+    "torque": "196 Nm",
+    "touchscreen_inch": 12.9,
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 548,
+    "dims": [
+      4359,
+      1810,
+      1585,
+      2660
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "Pro"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "Ultra"
+      },
+      "powered_driver_seat": {
+        "has": false,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "Ultra"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": false,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": false,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Core",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 18.99,
+        "seats": 5,
+        "battery": 51.3,
+        "range": 502
+      },
+      {
+        "name": "Pro",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 19.99,
+        "seats": 5,
+        "battery": 51.3,
+        "range": 502
+      },
+      {
+        "name": "Ultra",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 20.99,
+        "seats": 5,
+        "battery": 51.3,
+        "range": 502
+      }
+    ],
+    "colours": [
+      "Lunar Silver Metallic",
+      "Moonlit White Pearl",
+      "Obsidian Blue Pearl",
+      "Meteoroid Grey Metallic",
+      "Crystal Black Pearl",
+      "Radiant Red Metallic",
+      "Nordic Forest Pearl",
+      "Moonlit White Pearl with Crystal Black Roof"
+    ],
+    "warranty": "Battery 10 yr / 2,00,000 km, transferable",
+    "rivals": [
+      "maruti-e-vitara",
+      "hyundai-creta-electric",
+      "tata-curvv-ev",
+      "mahindra-be-6"
+    ],
+    "pros": [
+      "Level-2 ADAS on every variant",
+      "502 km claimed range and a big 548-litre boot",
+      "Long, transferable battery warranty"
+    ],
+    "cons": [
+      "No sunroof",
+      "No TPMS",
+      "Deliveries only from January 2027"
+    ],
+    "sources": [
+      "https://www.cardekho.com/honda/alpha",
+      "https://www.cardekho.com/honda/alpha/price-in-new-delhi",
+      "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472",
+      "https://www.drivespark.com/four-wheelers/2026/honda-alpha-launched-at-rs-18-99-lakh-specs-range-features-images-088617.html"
+    ]
+  },
+  {
+    "slug": "honda-prelude",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "Prelude",
+    "status": "upcoming",
+    "launched": null,
+    "expected": "2027-03",
+    "body": "coupe",
+    "fuels": [
+      "Hybrid"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": null,
+    "price_source": null,
+    "seats": null,
+    "mileage": null,
+    "engine": null,
+    "power": null,
+    "torque": null,
+    "touchscreen_inch": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": null,
+    "colours": null,
+    "warranty": null,
+    "rivals": [
+      "toyota-camry",
+      "honda-zr-v"
+    ],
+    "pros": [
+      "Sporty hybrid coupe, confirmed by Honda as a CBU import"
+    ],
+    "cons": [
+      "No India price or date announced yet"
+    ],
+    "sources": [
+      "https://www.cardekho.com/honda/prelude",
+      "https://www.autocarindia.com/car-news/honda-india-to-import-prelude-zr-v-and-0-suv-as-brand-builders-438448",
+      "https://www.autocarindia.com/cars/honda/prelude"
+    ]
+  },
+  {
+    "slug": "honda-0-suv",
+    "brand": "honda",
+    "brand_name": "Honda",
+    "name": "0 SUV",
+    "status": "upcoming",
+    "launched": null,
+    "expected": "2027-07",
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": null,
+    "price_source": null,
+    "seats": null,
+    "mileage": null,
+    "engine": null,
+    "power": null,
+    "torque": null,
+    "touchscreen_inch": null,
+    "airbags_std": null,
+    "airbags_max": null,
+    "ncap": null,
+    "boot": null,
+    "dims": null,
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": null,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": null,
+    "colours": null,
+    "warranty": null,
+    "rivals": [
+      "honda-alpha",
+      "hyundai-ioniq-5",
+      "kia-ev6"
+    ],
+    "pros": [
+      "Flagship Honda 0 Series EV, named by Honda for import"
+    ],
+    "cons": [
+      "No India price or date announced yet"
+    ],
+    "sources": [
+      "https://www.cardekho.com/cars/Honda",
+      "https://www.autocarindia.com/car-news/honda-india-to-import-prelude-zr-v-and-0-suv-as-brand-builders-438448"
+    ]
+  }
+]

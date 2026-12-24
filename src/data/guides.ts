@@ -1,5 +1,8 @@
-import type { CarModel } from './cars'
+import type { CarModel, FeatureKey } from './cars'
+import { variantsOf } from '../lib/calc'
+import { lakh } from '../lib/format'
 import { mcoScore } from '../lib/score'
+import { featureOn } from '../lib/specs'
 
 export interface BestList {
   slug: string
@@ -15,17 +18,32 @@ const live = (c: CarModel) => c.status !== 'upcoming'
 const byScore = (a: CarModel, b: CarModel) => mcoScore(b) - mcoScore(a)
 const autoAvailable = (c: CarModel) => c.trans.some((t) => t !== 'Manual')
 
+/** Price of the cheapest variant that is confirmed to have a feature. */
+const priceWith = (c: CarModel, key: FeatureKey) => variantsOf(c).find((v) => featureOn(c, v, key) === true)?.price ?? Infinity
+const autoPrice = (c: CarModel) => variantsOf(c).find((v) => v.trans !== 'Manual')?.price ?? Infinity
+/** Some makers publish no figure for a car. */
+const claim = (n: number | undefined, unit: string) => (n ? `${n} ${unit}` : 'No claimed figure yet')
+const isSuv = (c: CarModel) => c.body === 'suv' || c.body === 'compact-suv'
+
 export const BEST_LISTS: BestList[] = [
-  { slug: 'best-cars-under-10-lakh', title: 'Best cars under ₹10 lakh', blurb: 'Hatchbacks, sedans and compact SUVs that start below ₹10 lakh.', intro: 'Every car here starts below ₹10 lakh ex-showroom. We rank them by the MCO score, which weighs safety, real-world efficiency, space and value.', filter: (c) => live(c) && c.price[0] <= 10 },
-  { slug: 'best-suv-under-15-lakh', title: 'Best SUVs under ₹15 lakh', blurb: 'Compact and mid-size SUVs with the best balance of safety, space and price.', intro: 'SUVs and compact SUVs whose base variant is below ₹15 lakh, ranked by MCO score.', filter: (c) => live(c) && (c.body === 'suv' || c.body === 'compact-suv') && c.price[0] <= 15 },
-  { slug: 'best-cng-cars', title: 'Best CNG cars', blurb: 'Factory-fitted CNG cars ranked by efficiency and practicality.', intro: 'Factory CNG keeps your warranty intact. These are ranked by claimed CNG efficiency, with MCO score as the tie-breaker.', filter: (c) => live(c) && c.fuels.includes('CNG'), sort: (a, b) => (b.mileage.CNG ?? 0) - (a.mileage.CNG ?? 0), metric: (c) => `${c.mileage.CNG} km/kg claimed` },
-  { slug: 'best-7-seater-cars', title: 'Best 7-seater cars', blurb: 'MPVs and SUVs with a usable third row.', intro: 'Seven or more seats, ranked by MCO score. Check third-row space in person if adults will sit there often.', filter: (c) => live(c) && c.seats >= 7 },
-  { slug: 'best-mileage-petrol-cars', title: 'Highest-mileage petrol cars', blurb: 'Petrol and hybrid cars that go furthest on a litre.', intro: 'Ranked by claimed efficiency for petrol and strong-hybrid powertrains. Owner-reported city figures are shown where we have enough reports.', filter: (c) => live(c) && (c.fuels.includes('Petrol') || c.fuels.includes('Hybrid')) && c.price[0] < 40, sort: (a, b) => Math.max(b.mileage.Hybrid ?? 0, b.mileage.Petrol ?? 0) - Math.max(a.mileage.Hybrid ?? 0, a.mileage.Petrol ?? 0), metric: (c) => `${Math.max(c.mileage.Hybrid ?? 0, c.mileage.Petrol ?? 0)} kmpl claimed${c.owner && c.fuels[0] !== 'Electric' ? ` · ${c.owner.city} owners` : ''}` },
+  { slug: 'best-cars-under-10-lakh', title: 'Best cars under ₹10 lakh', blurb: 'Hatchbacks, sedans and compact SUVs that start below ₹10 lakh.', intro: 'Every car here starts below ₹10 lakh ex-showroom. We rank them by the Cosmo score, which weighs safety, real-world efficiency, space and value.', filter: (c) => live(c) && c.price[0] <= 10 },
+  { slug: 'best-suv-under-15-lakh', title: 'Best SUVs under ₹15 lakh', blurb: 'Compact and mid-size SUVs with the best balance of safety, space and price.', intro: 'SUVs and compact SUVs whose base variant is below ₹15 lakh, ranked by Cosmo score.', filter: (c) => live(c) && (c.body === 'suv' || c.body === 'compact-suv') && c.price[0] <= 15 },
+  { slug: 'best-cng-cars', title: 'Best CNG cars', blurb: 'Factory-fitted CNG cars ranked by efficiency and practicality.', intro: 'Factory CNG keeps your warranty intact. These are ranked by claimed CNG efficiency, with Cosmo score as the tie-breaker.', filter: (c) => live(c) && c.fuels.includes('CNG'), sort: (a, b) => (b.mileage.CNG ?? 0) - (a.mileage.CNG ?? 0), metric: (c) => claim(c.mileage.CNG, 'km/kg claimed') },
+  { slug: 'best-7-seater-cars', title: 'Best 7-seater cars', blurb: 'MPVs and SUVs with a usable third row.', intro: 'Seven or more seats, ranked by Cosmo score. Check third-row space in person if adults will sit there often.', filter: (c) => live(c) && c.seats >= 7 },
+  { slug: 'best-mileage-petrol-cars', title: 'Highest-mileage petrol cars', blurb: 'Petrol and hybrid cars that go furthest on a litre.', intro: 'Ranked by claimed efficiency for petrol and strong-hybrid powertrains.', filter: (c) => live(c) && (c.fuels.includes('Petrol') || c.fuels.includes('Hybrid')) && c.price[0] < 40, sort: (a, b) => Math.max(b.mileage.Hybrid ?? 0, b.mileage.Petrol ?? 0) - Math.max(a.mileage.Hybrid ?? 0, a.mileage.Petrol ?? 0), metric: (c) => `${Math.max(c.mileage.Hybrid ?? 0, c.mileage.Petrol ?? 0)} kmpl claimed` },
   { slug: 'best-family-cars-under-12-lakh', title: 'Best family cars under ₹12 lakh', blurb: 'Safe, roomy cars with big boots for a family of four or five.', intro: 'Five seats or more, at least 300 litres of boot space and six airbags or a 4-star rating, starting below ₹12 lakh.', filter: (c) => live(c) && c.price[0] <= 12 && c.seats >= 5 && c.boot >= 300 && (c.airbags >= 6 || c.ncap >= 4) },
-  { slug: 'best-electric-cars', title: 'Best electric cars', blurb: 'EVs ranked by range for the money.', intro: 'Ranked by claimed range per lakh of starting price, so long-range affordable EVs rise to the top.', filter: (c) => live(c) && c.fuels.includes('Electric'), sort: (a, b) => (b.mileage.Electric ?? 0) / b.price[0] - (a.mileage.Electric ?? 0) / a.price[0], metric: (c) => `${c.mileage.Electric} km claimed range` },
+  { slug: 'best-electric-cars', title: 'Best electric cars', blurb: 'EVs ranked by range for the money.', intro: 'Ranked by claimed range per lakh of starting price, so long-range affordable EVs rise to the top.', filter: (c) => live(c) && c.fuels.includes('Electric'), sort: (a, b) => (b.mileage.Electric ?? 0) / b.price[0] - (a.mileage.Electric ?? 0) / a.price[0], metric: (c) => claim(c.mileage.Electric, 'km claimed range') },
   { slug: 'safest-cars-under-15-lakh', title: 'Safest cars under ₹15 lakh', blurb: '5-star crash-tested cars that start below ₹15 lakh.', intro: 'Every car here has a 5-star Global NCAP or Bharat NCAP rating and starts below ₹15 lakh.', filter: (c) => live(c) && c.ncap === 5 && c.price[0] <= 15 },
   { slug: 'best-automatic-cars-under-10-lakh', title: 'Best automatic cars under ₹10 lakh', blurb: 'AMT, CVT, DCT and torque-converter cars for traffic-heavy cities.', intro: 'Cars that offer a two-pedal gearbox and start below ₹10 lakh. The automatic variant will cost more than the base price shown.', filter: (c) => live(c) && autoAvailable(c) && c.price[0] <= 10 },
-  { slug: 'best-hybrid-cars', title: 'Best hybrid cars', blurb: 'Strong hybrids that cut fuel bills without range anxiety.', intro: 'Strong-hybrid cars, ranked by claimed efficiency.', filter: (c) => live(c) && c.fuels.includes('Hybrid'), sort: (a, b) => (b.mileage.Hybrid ?? 0) - (a.mileage.Hybrid ?? 0), metric: (c) => `${c.mileage.Hybrid} kmpl claimed` },
+  { slug: 'best-hybrid-cars', title: 'Best hybrid cars', blurb: 'Strong hybrids that cut fuel bills without range anxiety.', intro: 'Strong-hybrid cars, ranked by claimed efficiency.', filter: (c) => live(c) && Boolean(c.mileage.Hybrid), sort: (a, b) => (b.mileage.Hybrid ?? 0) - (a.mileage.Hybrid ?? 0), metric: (c) => claim(c.mileage.Hybrid, 'kmpl claimed') },
+  { slug: 'best-cars-under-8-lakh', title: 'Best cars under ₹8 lakh', blurb: 'First cars and city cars that start below ₹8 lakh.', intro: 'Cars whose base variant is below ₹8 lakh ex-showroom, ranked by Cosmo score. On-road, add roughly 10 to 20% depending on your state.', filter: (c) => live(c) && c.price[0] <= 8 },
+  { slug: 'best-cars-under-15-lakh', title: 'Best cars under ₹15 lakh', blurb: 'Hatchbacks, sedans, SUVs and EVs that start below ₹15 lakh.', intro: 'Every body type whose base variant is below ₹15 lakh ex-showroom, ranked by Cosmo score.', filter: (c) => live(c) && c.price[0] <= 15 },
+  { slug: 'best-suv-under-10-lakh', title: 'Best SUVs under ₹10 lakh', blurb: 'Compact SUVs you can buy without crossing ₹10 lakh.', intro: 'SUVs and compact SUVs whose base variant is below ₹10 lakh ex-showroom, ranked by Cosmo score.', filter: (c) => live(c) && isSuv(c) && c.price[0] <= 10 },
+  { slug: 'best-suv-under-20-lakh', title: 'Best SUVs under ₹20 lakh', blurb: 'Mid-size and seven-seat SUVs that start between ₹10 and ₹20 lakh.', intro: 'SUVs that start between ₹10 lakh and ₹20 lakh ex-showroom, ranked by Cosmo score. For cheaper ones, see the list under ₹10 lakh.', filter: (c) => live(c) && isSuv(c) && c.price[0] > 10 && c.price[0] <= 20 },
+  { slug: 'best-diesel-cars', title: 'Best diesel cars', blurb: 'Diesel cars for long highway runs, starting below ₹40 lakh.', intro: 'Diesel makes sense if you drive a lot of highway kilometres. Ranked by claimed diesel mileage.', filter: (c) => live(c) && c.fuels.includes('Diesel') && Boolean(c.mileage.Diesel) && c.price[0] < 40, sort: (a, b) => (b.mileage.Diesel ?? 0) - (a.mileage.Diesel ?? 0), metric: (c) => `${c.mileage.Diesel} kmpl claimed` },
+  { slug: 'best-automatic-suv-under-15-lakh', title: 'Best automatic SUVs under ₹15 lakh', blurb: 'SUVs whose automatic variant itself costs less than ₹15 lakh.', intro: 'Here the automatic variant, not just the base car, is below ₹15 lakh ex-showroom. Ranked by Cosmo score.', filter: (c) => live(c) && isSuv(c) && autoPrice(c) <= 15, metric: (c) => `Automatic from ${lakh(autoPrice(c))}` },
+  { slug: 'cars-with-sunroof-under-10-lakh', title: 'Cars with a sunroof under ₹10 lakh', blurb: 'The cheapest variants that really come with a sunroof.', intro: 'The variant with the sunroof, not just the base car, is below ₹10 lakh ex-showroom. Cheapest first.', filter: (c) => live(c) && priceWith(c, 'sunroof') <= 10, sort: (a, b) => priceWith(a, 'sunroof') - priceWith(b, 'sunroof'), metric: (c) => `Sunroof from ${lakh(priceWith(c, 'sunroof'))}` },
+  { slug: 'cars-with-adas-under-20-lakh', title: 'Cars with ADAS under ₹20 lakh', blurb: 'The cheapest variants with driver-assistance features.', intro: 'The variant with ADAS, not just the base car, is below ₹20 lakh ex-showroom. Cheapest first. Features differ, so check which ones a variant has.', filter: (c) => live(c) && priceWith(c, 'adas') <= 20, sort: (a, b) => priceWith(a, 'adas') - priceWith(b, 'adas'), metric: (c) => `ADAS from ${lakh(priceWith(c, 'adas'))}` },
 ]
 
 export const sortList = (l: BestList) => l.sort ?? byScore
@@ -42,7 +60,7 @@ export interface ArticleGuide {
 
 export const ARTICLE_GUIDES: ArticleGuide[] = [
   {
-    slug: 'car-pdi-checklist', title: 'New car PDI checklist: step-by-step delivery inspection', blurb: 'An interactive 40-point list for delivery day. Your ticks are saved on this device.', group: 'Delivery & buying', date: '2026-11-04',
+    slug: 'car-pdi-checklist', title: 'New car PDI checklist: what to check on delivery day', blurb: 'An interactive 40-point list for delivery day. Your ticks are saved on this device.', group: 'Delivery & buying', date: '2026-11-04',
     sections: [{ h: 'Why do a PDI', p: ['A pre-delivery inspection is your last chance to catch transit damage, an old stock car or missing accessories before the car is registered in your name. Ask the dealer for 30 minutes with the car in daylight, before you make the final payment.'] }],
   },
   {
@@ -58,7 +76,7 @@ export const ARTICLE_GUIDES: ArticleGuide[] = [
     ],
   },
   {
-    slug: 'car-loan-tips', title: 'Car loan tips: get a lower EMI without traps', blurb: 'Down payment, tenure, flat vs reducing rate, and pre-closure charges.', group: 'Delivery & buying', date: '2026-10-20',
+    slug: 'car-loan-tips', title: 'Car loan tips: get a lower EMI without traps', blurb: 'How to lower your car loan EMI: down payment, tenure, flat vs reducing interest rate, and pre-closure charges explained.', group: 'Delivery & buying', date: '2026-10-20',
     tool: ['Open EMI calculator', '/tools/emi'],
     sections: [
       { h: 'Pay at least 20% down', p: ['A bigger down payment lowers both the EMI and the total interest. It also protects you from owing more than the car is worth in the first two years.'] },
@@ -68,7 +86,7 @@ export const ARTICLE_GUIDES: ArticleGuide[] = [
     ],
   },
   {
-    slug: 'cng-vs-petrol-which-is-cheaper', title: 'CNG vs petrol: which is cheaper over 5 years?', blurb: 'Break-even distance for the CNG premium, with a calculator.', group: 'Running costs', date: '2026-11-12',
+    slug: 'cng-vs-petrol-which-is-cheaper', title: 'CNG vs petrol: which is cheaper over 5 years?', blurb: 'How many km a month you must drive before a CNG car saves money over petrol, with a calculator for your own numbers.', group: 'Running costs', date: '2026-11-12',
     tool: ['Compare in Ownership cost tool', '/tools/ownership-cost'],
     sections: [
       { h: 'The upfront premium', p: ['Factory CNG adds roughly ₹80,000 to ₹1 lakh over the equivalent petrol variant. You also lose some boot space unless the car uses twin cylinders.'] },
@@ -77,7 +95,7 @@ export const ARTICLE_GUIDES: ArticleGuide[] = [
     ],
   },
   {
-    slug: 'ev-vs-petrol-5-year-cost', title: 'EV vs petrol SUV: the 5-year cost', blurb: 'When an electric car pays back its higher price.', group: 'Running costs', date: '2026-10-15',
+    slug: 'ev-vs-petrol-5-year-cost', title: 'EV vs petrol SUV: the 5-year cost', blurb: 'When an electric SUV pays back its higher price over petrol: purchase gap, running cost per km and who should buy one.', group: 'Running costs', date: '2026-10-15',
     tool: ['Run your own numbers', '/tools/ownership-cost'],
     sections: [
       { h: 'The gap at purchase', p: ['A compact electric SUV typically costs ₹3–5 lakh more than a comparable petrol automatic. Lower road tax in many states narrows that gap on the on-road price.'] },
@@ -86,11 +104,11 @@ export const ARTICLE_GUIDES: ArticleGuide[] = [
     ],
   },
   {
-    slug: 'claimed-vs-real-mileage', title: 'Claimed vs real mileage: why the numbers differ', blurb: 'What ARAI and MIDC figures mean, and how to read owner reports.', group: 'Real mileage', date: '2026-10-08',
+    slug: 'claimed-vs-real-mileage', title: 'Claimed vs real mileage: why the numbers differ', blurb: 'What ARAI and MIDC mileage figures mean, why real roads give less, and how to read owner reports.', group: 'Real mileage', date: '2026-10-08',
     sections: [
       { h: 'Certified figures', p: ['ARAI (for fuel cars) and MIDC (for EVs) test cars in a lab on a fixed cycle. The numbers are useful for comparing cars, but they rarely match real roads.'] },
       { h: 'What changes the real number', p: ['Traffic, AC use, tyre pressure, load, driving style and terrain all matter. City mileage is typically 25–35% below the claim, and highway mileage is closer to it.'] },
-      { h: 'How MCO owner reports work', p: ['Owners submit city and highway figures from their own cars. We approve reports after a basic check and show the average once a car has enough of them.'] },
+      { h: 'How owner reports work', p: ['Owners submit city and highway figures from their own cars. We approve reports after a basic check and show the average once a car has enough of them.'] },
     ],
   },
 ]

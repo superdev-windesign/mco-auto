@@ -1,0 +1,151 @@
+{
+  "slug": "car-sales-november-2026-india",
+  "section": "news",
+  "title": "November 2026 car sales: Maruti pulls ahead, Kia passes Toyota in retail",
+  "date": "2026-12-23",
+  "cat": "Sales",
+  "author": "Motor Cosmo Desk",
+  "summary": "Dispatches crossed 4.6 lakh units, up 10.5% in a year. See how each brand did, and what the numbers mean if you are buying now.",
+  "cars": [
+    "maruti-brezza",
+    "tata-nexon",
+    "kia-seltos"
+  ],
+  "tags": [
+    "sales",
+    "November 2026"
+  ],
+  "hero": {
+    "src": "articles/car-sales-november-2026-india/hero.webp",
+    "alt": "November 2026 car sales. Who sold the most?",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "India's car market slowed after the festive rush in November, but it is still clearly bigger than a year ago. Carmakers sent more than 4.6 lakh vehicles to dealers, a rise of 10.5% over November 2025."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Brand",
+        "Nov 2026",
+        "Change vs Oct 2026",
+        "Change vs Nov 2025"
+      ],
+      "rows": [
+        [
+          "Maruti Suzuki",
+          "1,92,021",
+          "-9.6%",
+          "+12.3%"
+        ],
+        [
+          "Tata Motors",
+          "60,358",
+          "-18.3%",
+          "+5.1%"
+        ],
+        [
+          "Mahindra",
+          "56,424",
+          "-23.1%",
+          "+0.2%"
+        ],
+        [
+          "Hyundai",
+          "51,850",
+          "-17.4%",
+          "+3.0%"
+        ],
+        [
+          "Kia",
+          "27,402",
+          "-18.1%",
+          "+7.5%"
+        ],
+        [
+          "Toyota",
+          "25,283",
+          "-14.4%",
+          "-16.0%"
+        ],
+        [
+          "MG",
+          "8,708",
+          "+24.2%",
+          "+51.3%"
+        ],
+        [
+          "Renault",
+          "4,073",
+          "-11.0%",
+          "+11.2%"
+        ],
+        [
+          "Nissan",
+          "2,726",
+          "-24.3%",
+          "+42.9%"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/car-sales-november-2026-india/chart.webp",
+      "alt": "Bar chart of November 2026 dispatches led by Maruti Suzuki with 1,92,021 units",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "What customers actually bought"
+    },
+    {
+      "type": "p",
+      "text": "Dispatches show what factories sent out. Retail figures from the dealers' body FADA show what was registered. Retail reached 4,73,673 units in November, up 10.7%. Maruti held 40.2% of the market, followed by Tata at 14.2%, Mahindra at 13.5% and Hyundai at 12.0%."
+    },
+    {
+      "type": "p",
+      "text": "Kia moved past Toyota to fifth place, with 31,600 registrations against 25,099."
+    },
+    {
+      "type": "h2",
+      "text": "Three trends worth noting"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Electric cars are growing fast at Tata: 15,892 EVs in the month, about double the 7,911 of a year earlier.",
+        "The compact SUV race is very close. The Maruti Brezza sold 18,368 units and the Tata Nexon 18,320.",
+        "No Hyundai was in the top 10. The Creta sold 13,875 units, about 20% fewer than a year ago."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it means for buyers"
+    },
+    {
+      "type": "p",
+      "text": "Lower dispatches after a festive peak are normal. For you, the useful part is timing: December is when dealers clear stock before the model year changes. Ask for the manufacturing month, and compare the discount with the January price increase the brand has announced."
+    },
+    {
+      "type": "verdict",
+      "text": "Demand is healthy, so do not expect giveaway prices on bestsellers like the Brezza and Nexon. Look for stronger deals on models whose sales have slowed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India: wholesales",
+      "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469"
+    },
+    {
+      "name": "Autocar India: retail",
+      "url": "https://www.autocarindia.com/car-news-amp/november-2026-car-retail-sales-kia-overtakes-toyota-for-fifth-spot-441521"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/hyundai-top-10-selling-cars-november/"
+    }
+  ]
+}

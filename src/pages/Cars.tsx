@@ -1,8 +1,11 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../data/brands'
 import { BODY_LABEL, type Body, type Fuel } from '../data/cars'
-import { Breadcrumb, CarCard, Empty } from '../components/ui'
+import { BellIcon, Button, CloseButton, SlidersIcon } from '@agenticuix/react'
+import { heroImage } from '../components/CarPic'
+import { Pill, Segments, SelectBox, TextBox, Tick } from '../components/form'
+import { BrandLogo, Breadcrumb, CarCard, Empty } from '../components/ui'
 import { lakh } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
@@ -11,8 +14,8 @@ import { matchesQuery, saveSearch, useUser } from '../lib/store'
 const FUELS: Fuel[] = ['Petrol', 'Diesel', 'CNG', 'Electric', 'Hybrid']
 const BODIES = Object.keys(BODY_LABEL).filter((b) => b !== 'pickup') as Body[]
 const SORTS: [string, string][] = [
-  ['popular', 'Most popular'],
-  ['score', 'MCO score'],
+  ['popular', 'Recommended'],
+  ['score', 'Cosmo score'],
   ['price-asc', 'Price: low to high'],
   ['price-desc', 'Price: high to low'],
   ['mileage', 'Best mileage'],
@@ -37,10 +40,24 @@ function describe(p: URLSearchParams) {
   return parts.join(' ')
 }
 
+function Group({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <div role="group" aria-label={label}>
+      <p className="label">{label}</p>
+      <div className="flex flex-wrap gap-1.5">{children}</div>
+    </div>
+  )
+}
+
+const PAGE = 24
+
 export default function Cars() {
   const cars = useCars()
   const user = useUser()
   const [p, setP] = useSearchParams()
+  const [shown, setShown] = useState(PAGE)
+  const query = p.toString()
+  useEffect(() => setShown(PAGE), [query])
   const [panel, setPanel] = useState(false)
   const [saved, setSaved] = useState(false)
   const status = p.get('status') || ''
@@ -71,7 +88,7 @@ export default function Cars() {
       const f = c.fuels[0]
       return f === 'Electric' ? (c.mileage.Electric ?? 0) / 20 : Math.max(...Object.entries(c.mileage).filter(([k]) => k !== 'Electric').map(([, v]) => v ?? 0))
     }
-    const pop = (c: (typeof cars)[number]) => (c.owner?.reports ?? 0) + (c.status === 'new' ? 200 : 0)
+    const pop = (c: (typeof cars)[number]) => (c.owner?.reports ?? 0) + (c.status === 'new' ? 200 : 0) + (heroImage(c.slug) ? 1 : 0)
     const sorters: Record<string, (a: (typeof cars)[number], b: (typeof cars)[number]) => number> = {
       popular: (a, b) => pop(b) - pop(a),
       score: (a, b) => mcoScore(b) - mcoScore(a),
@@ -88,124 +105,119 @@ export default function Cars() {
   const Filters = (
     <div className="grid gap-6">
       <div>
-        <p className="label">Budget (₹ lakh)</p>
+        <p className="label">Budget in lakh</p>
         <div className="grid grid-cols-2 gap-2">
-          <input className="input" type="number" min={0} placeholder="Min" value={p.get('min') || ''} onChange={(e) => set('min', e.target.value)} aria-label="Minimum budget in lakh" />
-          <input className="input" type="number" min={0} placeholder="Max" value={p.get('max') || ''} onChange={(e) => set('max', e.target.value)} aria-label="Maximum budget in lakh" />
+          <TextBox type="number" min={0} placeholder="Min" value={p.get('min') || ''} onChange={(e) => set('min', e.target.value)} aria-label="Minimum budget in lakh" />
+          <TextBox type="number" min={0} placeholder="Max" value={p.get('max') || ''} onChange={(e) => set('max', e.target.value)} aria-label="Maximum budget in lakh" />
         </div>
-        <div className="mt-2 flex flex-wrap gap-1.5">
-          {[5, 8, 10, 15, 20, 30, 50].map((m) => (
-            <button key={m} type="button" className={`chip !min-h-8 text-xs ${p.get('max') === String(m) && !p.get('min') ? 'chip-on' : ''}`} onClick={() => { const n = new URLSearchParams(p); n.delete('min'); n.set('max', String(m)); setP(n, { replace: true }) }}>
-              Under {m}L
-            </button>
+        <div className="mt-2.5 flex flex-wrap gap-1.5">
+          {[8, 10, 15, 20, 30, 50].map((m) => (
+            <Pill key={m} on={p.get('max') === String(m) && !p.get('min')} onClick={() => { const n = new URLSearchParams(p); n.delete('min'); n.set('max', String(m)); setP(n, { replace: true }) }}>
+              Under ₹{m} L
+            </Pill>
           ))}
         </div>
       </div>
-      <fieldset>
-        <legend className="label">Fuel</legend>
-        <div className="flex flex-wrap gap-2">
-          {FUELS.map((f) => (
-            <button key={f} type="button" className={`chip ${has('fuel', f) ? 'chip-on' : ''}`} aria-pressed={has('fuel', f)} onClick={() => toggleIn('fuel', f)}>{f}</button>
-          ))}
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend className="label">Body type</legend>
-        <div className="flex flex-wrap gap-2">
-          {BODIES.map((b) => (
-            <button key={b} type="button" className={`chip ${has('body', b) ? 'chip-on' : ''}`} aria-pressed={has('body', b)} onClick={() => toggleIn('body', b)}>{BODY_LABEL[b]}</button>
-          ))}
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend className="label">Transmission</legend>
-        <div className="flex flex-wrap gap-2">
-          {[['auto', 'Automatic'], ['manual', 'Manual']].map(([v, l]) => (
-            <button key={v} type="button" className={`chip ${p.get('trans') === v ? 'chip-on' : ''}`} onClick={() => set('trans', p.get('trans') === v ? null : v)}>{l}</button>
-          ))}
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend className="label">Seats & safety</legend>
-        <div className="flex flex-wrap gap-2">
-          {[['5', '5+ seats'], ['7', '7+ seats']].map(([v, l]) => (
-            <button key={v} type="button" className={`chip ${p.get('seats') === v ? 'chip-on' : ''}`} onClick={() => set('seats', p.get('seats') === v ? null : v)}>{l}</button>
-          ))}
-          <button type="button" className={`chip ${p.get('safety') === '5' ? 'chip-on' : ''}`} onClick={() => set('safety', p.get('safety') === '5' ? null : '5')}>5-star NCAP</button>
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend className="label">Brand</legend>
-        <div className="grid max-h-64 gap-1 overflow-y-auto pr-1">
+      <Group label="Fuel">
+        {FUELS.map((f) => (
+          <Pill key={f} on={has('fuel', f)} onClick={() => toggleIn('fuel', f)}>{f}</Pill>
+        ))}
+      </Group>
+      <Group label="Body type">
+        {BODIES.map((b) => (
+          <Pill key={b} on={has('body', b)} onClick={() => toggleIn('body', b)}>{BODY_LABEL[b]}</Pill>
+        ))}
+      </Group>
+      <Group label="Gearbox">
+        {[['auto', 'Automatic'], ['manual', 'Manual']].map(([v, l]) => (
+          <Pill key={v} on={p.get('trans') === v} onClick={() => set('trans', p.get('trans') === v ? null : v)}>{l}</Pill>
+        ))}
+      </Group>
+      <Group label="Seats and safety">
+        {[['5', '5+ seats'], ['7', '7+ seats']].map(([v, l]) => (
+          <Pill key={v} on={p.get('seats') === v} onClick={() => set('seats', p.get('seats') === v ? null : v)}>{l}</Pill>
+        ))}
+        <Pill on={p.get('safety') === '5'} onClick={() => set('safety', p.get('safety') === '5' ? null : '5')}>5-star NCAP</Pill>
+      </Group>
+      <div role="group" aria-label="Brand">
+        <p className="label">Brand</p>
+        <div className="-mx-2 grid max-h-80 overflow-y-auto">
           {BRANDS.map((b) => (
-            <label key={b.slug} className="flex min-h-9 cursor-pointer items-center gap-2 rounded-lg px-1 hover:bg-paper">
-              <input type="checkbox" checked={has('brand', b.slug)} onChange={() => toggleIn('brand', b.slug)} />
-              <span className="text-sm">{b.name}</span>
-              <span className="ml-auto text-xs text-muted">{cars.filter((c) => c.brand === b.slug).length}</span>
-            </label>
+            <div key={b.slug} className="flex min-h-11 items-center gap-2 rounded-control-md px-2 transition-colors duration-200 hover:bg-sunken">
+              <Tick checked={has('brand', b.slug)} onChange={() => toggleIn('brand', b.slug)} className="min-w-0 flex-1">
+                <span className="flex items-center gap-2.5">
+                  <BrandLogo slug={b.slug} size={28} className="!border-transparent !bg-transparent" />
+                  <span className="truncate">{b.name}</span>
+                </span>
+              </Tick>
+              <span className="text-sm text-fg-secondary tabular-nums">{cars.filter((c) => c.brand === b.slug).length}</span>
+            </div>
           ))}
         </div>
-      </fieldset>
+      </div>
     </div>
   )
 
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], [title]]} />
-      <div className="flex flex-wrap items-end justify-between gap-3">
+      <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-black sm:text-4xl">{title}</h1>
-          <p className="mt-1 text-muted">
-            {list.length} {list.length === 1 ? 'model' : 'models'} · {describe(p)}
+          <h1 className="text-3xl font-semibold sm:text-4xl">{title}</h1>
+          <p className="mt-2 text-fg-secondary">
+            {list.length} {list.length === 1 ? 'car' : 'cars'}{describe(p) === 'cars' ? (status === 'upcoming' ? ' with expected prices and launch dates' : ' with prices, mileage and safety ratings') : ` for: ${describe(p)}`}
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="flex gap-1 rounded-xl bg-paper p-1" role="group" aria-label="Launch status">
-            {[['', 'All'], ['new', 'Just launched'], ['upcoming', 'Upcoming']].map(([v, l]) => (
-              <button key={v} className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${status === v ? 'bg-white shadow' : 'text-muted'}`} onClick={() => set('status', v || null)}>{l}</button>
-            ))}
-          </div>
-          <select className="input !w-auto" value={sort} onChange={(e) => set('sort', e.target.value)} aria-label="Sort">
+        <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
+          <Segments label="Launch status" value={status} onChange={(v) => set('status', v || null)} options={[['', 'All'], ['new', 'Just launched'], ['upcoming', 'Upcoming']]} />
+          <SelectBox className="!w-full sm:!w-52" value={sort} onChange={(e) => set('sort', e.target.value)} aria-label="Sort">
             {SORTS.map(([v, l]) => (
               <option key={v} value={v}>{l}</option>
             ))}
-          </select>
-        </div>
-      </div>
-
-      <div className="mt-4 flex flex-wrap items-center gap-2">
-        <button className="btn-ghost !min-h-10 text-sm lg:hidden" onClick={() => setPanel(!panel)} aria-expanded={panel}>
-          Filters{activeCount ? ` (${activeCount})` : ''}
-        </button>
-        {p.get('q') && <span className="tag !py-1.5">Search: {p.get('q')} <button className="ml-1" onClick={() => set('q', null)} aria-label="Clear search">✕</button></span>}
-        {activeCount > 0 && <button className="text-sm font-semibold text-brand hover:underline" onClick={() => setP(new URLSearchParams(status ? { status } : {}), { replace: true })}>Clear all</button>}
-        <div className="ml-auto">
+          </SelectBox>
           {user ? (
-            <button
-              className="btn-ghost !min-h-10 text-sm"
-              disabled={saved}
-              onClick={() => {
+            <Button
+              variant="secondary"
+              leadingIcon={BellIcon}
+              isDisabled={saved}
+              onPress={() => {
                 const max = Number(p.get('max') || 0) || undefined
                 saveSearch(describe(p).replace(/^./, (c) => c.toUpperCase()), p.toString(), max)
                 setSaved(true)
               }}
             >
-              {saved ? 'Saved · alerts on' : 'Save search & get alerts'}
-            </button>
+              {saved ? 'Saved, alerts on' : 'Save search and get alerts'}
+            </Button>
           ) : (
-            <Link to="/login" className="btn-ghost !min-h-10 text-sm">Sign in to save this search</Link>
+            <Link to="/login" className="btn-ghost hidden text-sm lg:inline-flex">Sign in to save search</Link>
           )}
         </div>
       </div>
 
-      <div className="mt-6 grid gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
-        <aside className={`${panel ? 'block' : 'hidden'} card h-fit p-4 lg:sticky lg:top-28 lg:block`} aria-label="Filters">
+      <div className={`mt-5 flex flex-wrap items-center gap-2 ${activeCount || p.get('q') ? '' : 'lg:hidden'}`}>
+        <span className="lg:hidden">
+          <Button variant="secondary" leadingIcon={SlidersIcon} onPress={() => setPanel(!panel)} aria-expanded={panel}>
+            {`Filters${activeCount ? ` (${activeCount})` : ''}`}
+          </Button>
+        </span>
+        {!user && <Link to="/login" className="btn-ghost text-sm lg:hidden">Sign in to save search</Link>}
+        {p.get('q') && (
+          <span className="inline-flex items-center gap-1 rounded-control-sm border border-line-field bg-surface py-1 pl-3 pr-1 text-sm font-medium">
+            Search: {p.get('q')}
+            <CloseButton size="xs" onClick={() => set('q', null)} aria-label="Clear search" />
+          </span>
+        )}
+        {activeCount > 0 && <Button variant="ghost" onPress={() => setP(new URLSearchParams(status ? { status } : {}), { replace: true })}>Clear all filters</Button>}
+      </div>
+
+      <div className="mt-6 grid gap-6 lg:grid-cols-[288px_minmax(0,1fr)]">
+        <aside className={`${panel ? 'block' : 'hidden'} card h-fit p-5 lg:block`} aria-label="Filters">
           {Filters}
         </aside>
         <div>
           {list.length ? (
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-              {list.map((c) => (
+              {list.slice(0, shown).map((c) => (
                 <CarCard key={c.slug} car={c} />
               ))}
             </div>
@@ -213,6 +225,12 @@ export default function Cars() {
             <Empty title="No cars match these filters">
               Try a wider budget or fewer filters. Cheapest car in our catalogue starts at {lakh(Math.min(...cars.map((c) => c.price[0])))}.
             </Empty>
+          )}
+          {list.length > shown && (
+            <div className="mt-6 flex flex-col items-center gap-2">
+              <Button variant="secondary" onPress={() => setShown((n) => n + PAGE)}>{`Show ${Math.min(PAGE, list.length - shown)} more cars`}</Button>
+              <p className="text-sm text-fg-secondary tabular-nums">{shown} of {list.length} shown</p>
+            </div>
           )}
         </div>
       </div>

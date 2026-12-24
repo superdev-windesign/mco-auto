@@ -1,0 +1,164 @@
+{
+  "slug": "best-7-seater-cars-under-15-lakh-guide",
+  "section": "blog",
+  "title": "7-seater cars under ₹15 lakh: which third row can adults really use?",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "Prices begin at ₹5.73 lakh. We sort budget three-row cars by need: small families, regular seven-up travel and rough roads.",
+  "cars": [
+    "maruti-ertiga",
+    "kia-carens-clavis",
+    "renault-triber"
+  ],
+  "tags": [
+    "7-seater",
+    "family"
+  ],
+  "hero": {
+    "src": "articles/best-7-seater-cars-under-15-lakh-guide/hero.webp",
+    "alt": "7-seaters under ₹15 lakh. Which third row can adults use?",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Seven seats on a brochure do not always mean seven comfortable people. Cars under four metres can carry children in the last row for short trips. For adults, you need a longer car. Start with who will sit there, then look at the price."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Starts at",
+        "Length",
+        "Fuel choices"
+      ],
+      "rows": [
+        [
+          "Nissan Gravite",
+          "₹5.73 lakh",
+          "3,987 mm",
+          "Petrol, CNG"
+        ],
+        [
+          "Renault Triber",
+          "₹5.81 lakh",
+          "3,985 mm",
+          "Petrol"
+        ],
+        [
+          "Mahindra Bolero",
+          "₹8.57 lakh",
+          "3,995 mm",
+          "Diesel"
+        ],
+        [
+          "Maruti Ertiga",
+          "₹8.95 lakh",
+          "4,435 mm",
+          "Petrol, CNG"
+        ],
+        [
+          "Toyota Rumion",
+          "₹9.79 lakh",
+          "4,460 mm",
+          "Petrol, CNG"
+        ],
+        [
+          "Kia Carens Clavis",
+          "₹11.39 lakh",
+          "4,550 mm",
+          "Petrol, Diesel, CNG"
+        ],
+        [
+          "Tata Safari",
+          "₹13.4 lakh",
+          "4,668 mm",
+          "Petrol, Diesel"
+        ],
+        [
+          "Mahindra Scorpio N",
+          "₹13.69 lakh",
+          "4,662 mm",
+          "Petrol, Diesel"
+        ],
+        [
+          "Mahindra XUV 7XO",
+          "₹13.99 lakh",
+          "4,695 mm",
+          "Petrol, Diesel"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/best-7-seater-cars-under-15-lakh-guide/chart.webp",
+      "alt": "Bar chart of 7-seater starting prices from Triber to XUV 7XO",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "If the third row is only for children"
+    },
+    {
+      "type": "p",
+      "text": "The Renault Triber and Nissan Gravite cost less than many hatchbacks. The third row can be removed or folded when you need luggage space. With all seats in use, there is very little room for bags: the Triber lists 84 litres."
+    },
+    {
+      "type": "h2",
+      "text": "If adults will sit there often"
+    },
+    {
+      "type": "p",
+      "text": "The Maruti Ertiga and Kia Carens Clavis are MPVs, so the floor is low and getting in is easy. The Ertiga is cheaper to run, with a claimed 20.51 kmpl on petrol and a CNG option. The Clavis costs more but adds features such as a panoramic sunroof on higher variants, plus diesel and turbo engines."
+    },
+    {
+      "type": "h2",
+      "text": "If you want an SUV"
+    },
+    {
+      "type": "p",
+      "text": "The Safari, Scorpio N and XUV 7XO all start under ₹14 lakh in their basic versions, and all three have five-star ratings. The variants most people like cost several lakh more. Note that the basic Scorpio N has two airbags as standard, while the Safari has six."
+    },
+    {
+      "type": "h2",
+      "text": "Take this test"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sit in the third row yourself for ten minutes.",
+        "Fill all seats and see how many bags fit.",
+        "Check that the last row has AC vents and a charging point.",
+        "See if an older parent can climb in without help."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Ertiga is the best buy for most families under ₹15 lakh. Pay more for the Carens Clavis if comfort and features matter, and pick the Safari if you want an SUV with a strong safety rating."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Maruti Ertiga",
+      "url": "https://www.cardekho.com/maruti/ertiga"
+    },
+    {
+      "name": "CarDekho: Kia Carens Clavis",
+      "url": "https://www.cardekho.com/kia/carens-clavis"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    },
+    {
+      "name": "Autocar India: Scorpio N facelift",
+      "url": "https://www.autocarindia.com/car-news/mahindra-scorpio-n-facelift-launched-at-rs-1369-lakh-440405"
+    }
+  ]
+}

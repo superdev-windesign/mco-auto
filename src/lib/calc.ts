@@ -5,58 +5,51 @@ export interface Variant {
   id: string
   model: string
   name: string
-  trim: string
-  tier: number // 0..1
+  trim: number // index in the model's `trims`, low to high
   fuel: Fuel
   trans: Trans
   price: number // lakh
+  seats?: number
+  claimed?: number
+  battery?: number
+  awd?: boolean
 }
 
-const kebab = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+const kebab = (s: string) => s.toLowerCase().replace(/\+/g, ' plus ').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 
-const AUTO_ADD: Record<Trans, number> = { Manual: 0, AMT: 0.55, CVT: 1.3, DCT: 1.45, Automatic: 1.4 }
+const cache = new WeakMap<CarModel, Variant[]>()
 
+/** The real variants of a model, cheapest first. A car added without a variant list gets its first and last price only. */
 export function variantsOf(m: CarModel): Variant[] {
-  const n = m.trims.length
-  const hasManual = m.trans.includes('Manual')
-  const out: (Omit<Variant, 'price'> & { raw: number })[] = []
-  for (const fuel of m.fuels) {
-    let trans: Trans[]
-    let from = 0
-    let to = n - 1
-    if (fuel === 'Electric') trans = ['Automatic']
-    else if (fuel === 'Hybrid') {
-      trans = [m.trans.find((t) => t === 'CVT' || t === 'Automatic') ?? 'Automatic']
-      from = Math.max(0, n - 2)
-    } else if (fuel === 'CNG') {
-      trans = m.trans.includes('AMT') ? ['Manual', 'AMT'] : ['Manual']
-      to = Math.min(n - 1, 2)
-    } else {
-      trans = m.trans.filter((t) => !(fuel === 'Diesel' && t === 'CVT') && !(m.fuels.includes('Hybrid') && t === 'CVT'))
-      if (fuel === 'Diesel' && n > 2) from = 1
-      if (!trans.length) trans = ['Automatic']
-    }
-    for (let i = from; i <= to; i++) {
-      for (const t of trans) {
-        if (t !== 'Manual' && hasManual && i === 0 && n > 2 && fuel !== 'Electric') continue
-        if (t === 'Manual' && i === n - 1 && n > 3 && fuel === 'Petrol' && m.trans.some((x) => x !== 'Manual' && x !== 'AMT')) continue
-        const fuelAdd = fuel === 'Diesel' ? 1.3 : fuel === 'CNG' ? 0.95 : fuel === 'Hybrid' ? (m.price[1] - m.price[0]) * 0.3 : 0
-        const tier = n === 1 ? 1 : i / (n - 1)
-        const r = i * ((m.price[1] - m.price[0]) / Math.max(1, n)) + fuelAdd + (hasManual ? AUTO_ADD[t] : 0)
-        const name = `${m.trims[i]} ${fuel === 'Petrol' && m.fuels.length === 1 ? '' : fuel + ' '}${t === 'Manual' && fuel !== 'Electric' ? 'MT' : t === 'Automatic' ? 'AT' : t}`.replace(/\s+/g, ' ').trim()
-        out.push({ id: `${m.slug}--${kebab(m.trims[i] + '-' + fuel + '-' + t)}`, model: m.slug, name, trim: m.trims[i], tier, fuel, trans: t, raw: r })
-      }
-    }
-  }
-  if (!out.length) return []
-  const lo = Math.min(...out.map((v) => v.raw))
-  const hi = Math.max(...out.map((v) => v.raw))
-  return out
-    .map(({ raw: r, ...v }) => ({
-      ...v,
-      price: Math.round((m.price[0] + (hi === lo ? 0 : ((r - lo) / (hi - lo)) * (m.price[1] - m.price[0]))) * 100) / 100,
-    }))
+  const known = cache.get(m)
+  if (known) return known
+  const rows = m.variants?.length
+    ? m.variants
+    : [
+        { name: m.price[0] === m.price[1] ? m.trims[0] : 'Base variant', fuel: m.fuels[0], trans: m.trans[0], price: m.price[0], trim: 0 },
+        ...(m.price[0] === m.price[1] ? [] : [{ name: 'Top variant', fuel: m.fuels[m.fuels.length - 1], trans: m.trans[m.trans.length - 1], price: m.price[1], trim: m.trims.length - 1 }]),
+      ]
+  const used = new Set<string>()
+  const out = [...rows]
     .sort((a, b) => a.price - b.price)
+    .map((r) => {
+      let id = `${m.slug}--${kebab(r.name)}`
+      if (used.has(id)) id += `-${kebab(`${r.fuel} ${r.trans}`)}`
+      while (used.has(id)) id += '-2'
+      used.add(id)
+      return { ...r, id, model: m.slug }
+    })
+  cache.set(m, out)
+  return out
+}
+
+/** Every seat layout a model is sold with. */
+export const seatsOf = (m: CarModel) => (m.seatOptions?.length ? m.seatOptions : [m.seats])
+
+/** "5 seats", "6 or 7 seats", "10 to 17 seats". */
+export const seatLabel = (m: CarModel) => {
+  const s = seatsOf(m)
+  return s.length > 2 ? `${s[0]} to ${s[s.length - 1]} seats` : `${s.join(' or ')} seats`
 }
 
 // ---------- On-road price ----------
@@ -137,16 +130,27 @@ export function ownership(i: OwnershipInput) {
   }
 }
 
-/** Real-world efficiency used by calculators: owner average when known, else 78% of claimed. */
-export function realMileage(m: CarModel, fuel: Fuel) {
+/**
+ * Real-world efficiency for the running-cost sums: our own road estimate when we have one, else 78% of the claimed figure.
+ * Without a claimed figure it is a cautious number for that kind of car, and the pages say which number they used.
+ */
+export function realMileage(m: CarModel, fuel: Fuel, v?: Variant | null) {
   if (fuel === 'Electric') {
-    const range = m.owner && m.fuels[0] === 'Electric' ? (m.owner.city + m.owner.highway) / 2 : (m.mileage.Electric ?? 300) * 0.75
-    const battery = parseFloat(m.engine) || 40
-    return Math.round((range / battery) * 10) / 10 // km per kWh
+    const range = v?.claimed ? v.claimed * 0.75 : m.owner && m.fuels[0] === 'Electric' ? (m.owner.city + m.owner.highway) / 2 : (m.mileage.Electric ?? 0) * 0.75
+    const battery = (v?.claimed && v.battery) || m.battery || Math.max(0, ...(m.engine.match(/[\d.]+/g) ?? []).map(Number).filter((n) => n >= 8 && n < 250))
+    return range && battery ? Math.round((range / battery) * 10) / 10 : 6 // km per kWh
   }
-  const claimed = m.mileage[fuel] ?? 15
+  if (!v?.claimed && m.owner && m.fuels[0] === fuel) return m.owner.city
+  const claimed = v?.claimed ?? m.mileage[fuel]
+  if (claimed) return Math.round(claimed * 0.78 * 10) / 10
+  return m.price[0] >= 100 ? 7 : m.price[0] >= 40 ? 9 : 11
+}
+
+/** What we expect on Indian city roads: km per litre or kg, or km on a full charge for an EV. */
+export function roadFigure(m: CarModel, fuel: Fuel) {
   if (m.owner && m.fuels[0] === fuel) return m.owner.city
-  return Math.round(claimed * 0.78 * 10) / 10
+  if (!m.mileage[fuel]) return null
+  return fuel === 'Electric' ? Math.round((m.mileage.Electric! * 0.75) / 5) * 5 : realMileage(m, fuel)
 }
 
 export const defaultFuelPrice = (f: Fuel) => FUEL_PRICE[f]

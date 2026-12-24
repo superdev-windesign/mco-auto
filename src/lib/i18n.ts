@@ -7,6 +7,8 @@ const HI: Record<string, string> = {
   Compare: 'तुलना',
   'On-road price': 'ऑन-रोड कीमत',
   News: 'खबरें',
+  Blog: 'ब्लॉग',
+  'From the blog': 'ब्लॉग से',
   'Sales report': 'सेल्स रिपोर्ट',
   Guides: 'गाइड',
   Tools: 'टूल्स',

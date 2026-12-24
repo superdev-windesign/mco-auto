@@ -1,0 +1,153 @@
+{
+  "slug": "maruti-ertiga-vs-kia-carens-clavis-comparison",
+  "section": "blog",
+  "title": "Maruti Ertiga vs Kia Carens Clavis: is the Kia worth ₹2.4 lakh more?",
+  "date": "2026-12-23",
+  "cat": "Comparison",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Ertiga is India's sensible 7-seater. The Clavis is wider, better equipped and offers a diesel. Here is how to choose.",
+  "cars": [
+    "maruti-ertiga",
+    "kia-carens-clavis"
+  ],
+  "tags": [
+    "Ertiga",
+    "Carens Clavis",
+    "7-seater"
+  ],
+  "hero": {
+    "src": "articles/maruti-ertiga-vs-kia-carens-clavis-comparison/hero.webp",
+    "alt": "Ertiga or Carens Clavis? Which 7-seater is worth it?",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Both are MPVs with three rows and a car-like height, so getting in is easy for older people and children. The gap at the bottom of the range is ₹2.44 lakh. We look at what that buys."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Maruti Ertiga",
+        "Kia Carens Clavis"
+      ],
+      "rows": [
+        [
+          "Starting price",
+          "₹8.95 lakh",
+          "₹11.39 lakh"
+        ],
+        [
+          "Length",
+          "4,435 mm",
+          "4,550 mm"
+        ],
+        [
+          "Wheelbase",
+          "2,740 mm",
+          "2,780 mm"
+        ],
+        [
+          "Boot",
+          "209 litres",
+          "216 litres"
+        ],
+        [
+          "Width",
+          "1,735 mm",
+          "1,800 mm"
+        ],
+        [
+          "Fuels",
+          "Petrol, CNG",
+          "Petrol, turbo-petrol, diesel, CNG"
+        ],
+        [
+          "Claimed petrol mileage",
+          "20.51 kmpl",
+          "15.34 kmpl (1.5 petrol manual)"
+        ],
+        [
+          "CNG from",
+          "₹10.97 lakh",
+          "₹12.39 lakh"
+        ],
+        [
+          "Main screen",
+          "7 inch",
+          "12.25 inch"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/maruti-ertiga-vs-kia-carens-clavis-comparison/chart.webp",
+      "alt": "Starting price: Ertiga ₹8.95 lakh, Carens Clavis ₹11.39 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Why the Ertiga sells"
+    },
+    {
+      "type": "p",
+      "text": "It is cheap to buy, uses little fuel and can be serviced almost anywhere. The CNG version is a favourite with people who drive long distances every day. It is in the top five of the sales chart nearly every month."
+    },
+    {
+      "type": "h2",
+      "text": "What the Clavis adds"
+    },
+    {
+      "type": "list",
+      "items": [
+        "More shoulder room, because it is 65 mm wider.",
+        "A diesel that claims 19.54 kmpl, and a quick turbo-petrol.",
+        "A panoramic sunroof, ventilated front seats and Level 2 driver assistance on higher variants.",
+        "A choice of six or seven seats, with separate middle seats in the six-seat version."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Timing"
+    },
+    {
+      "type": "p",
+      "text": "An Ertiga facelift is reported for February 2027, with a larger screen and ventilated seats. If you are buying the current car, ask for a discount or wait eight weeks."
+    },
+    {
+      "type": "h2",
+      "text": "Which variant"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ertiga: VXi at ₹9.99 lakh for value, or VXi CNG if you drive over 1,200 km a month.",
+        "Clavis: HTK Plus Turbo at ₹15.2 lakh if you like the performance, or the HTE (O) Diesel at ₹14.37 lakh for highways."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Choose the Ertiga if running cost comes first. Choose the Clavis if seven people travel together often and you want comfort. For five people with a rare guest, the Ertiga is enough."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Maruti Ertiga",
+      "url": "https://www.cardekho.com/maruti/ertiga"
+    },
+    {
+      "name": "CarDekho: Kia Carens Clavis",
+      "url": "https://www.cardekho.com/kia/carens-clavis"
+    },
+    {
+      "name": "CarToq: Ertiga facelift",
+      "url": "https://www.cartoq.com/car-news/upcoming-7-seater-cars-india-2027/"
+    }
+  ]
+}

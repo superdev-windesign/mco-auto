@@ -1,0 +1,1187 @@
+[
+ {
+  "slug": "volvo-xc90",
+  "brand": "volvo",
+  "brand_name": "Volvo",
+  "name": "XC90",
+  "status": "live",
+  "launched": "2025-03",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   98.8,
+   98.8
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": null,
+  "engine": "1969 cc, 4-cyl",
+  "power": "247 bhp",
+  "torque": "360 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 11.2,
+  "ncap": null,
+  "boot": 680,
+  "dims": [
+   4953,
+   2140,
+   1771,
+   2984
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "B5 AWD",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 98.8,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Mulberry Red",
+   "Onyx Black",
+   "Crystal White",
+   "Vapour Grey",
+   "Denim Blue",
+   "Bright Dusk"
+  ],
+  "warranty": null,
+  "rivals": [
+   "audi-q7",
+   "volvo-xc60",
+   "bmw-x5",
+   "land-rover-range-rover-velar",
+   "toyota-vellfire"
+  ],
+  "pros": [
+   "Seven seats for big families",
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volvo/xc90",
+   "https://www.cardekho.com/overview/Volvo_XC90/Volvo_XC90_B5_AWD.htm"
+  ]
+ },
+ {
+  "slug": "volvo-xc60",
+  "brand": "volvo",
+  "brand_name": "Volvo",
+  "name": "XC60",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   70.9,
+   70.9
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1969 cc, 4-cyl",
+  "power": "247 bhp",
+  "torque": "360 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 483,
+  "dims": [
+   4708,
+   1902,
+   1655,
+   2865
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "B5",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 70.9,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Mulberry Red",
+   "Forest Lake",
+   "Onyx Black",
+   "Crystal White",
+   "Vapour Grey",
+   "Denim Blue",
+   "Bright Dusk"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x3",
+   "mercedes-benz-glc",
+   "jaguar-f-pace",
+   "mg-motor-mg-cyberster",
+   "mercedes-benz-e-class"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volvo/xc60",
+   "https://www.cardekho.com/overview/Volvo_XC60/Volvo_XC60_B5.htm"
+  ]
+ },
+ {
+  "slug": "volvo-ex90",
+  "brand": "volvo",
+  "brand_name": "Volvo",
+  "name": "EX90",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   126.0,
+   126.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6
+  ],
+  "mileage": {
+   "Electric": 625
+  },
+  "engine": "106 kWh battery",
+  "power": "449 bhp",
+  "torque": "670 Nm",
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 14.5,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 324,
+  "dims": [
+   5037,
+   1964,
+   1744,
+   2985
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Ultra",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 126.0,
+    "seats": 6,
+    "battery": 106.0,
+    "range": 625
+   }
+  ],
+  "colours": [
+   "Mulberry Red",
+   "Sand Dune",
+   "Onyx Black",
+   "Crystal White",
+   "Vapour Grey",
+   "Denim Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "audi-q8",
+   "bmw-x5",
+   "volvo-xc90",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Claimed range of up to 625 km",
+   "Serious performance, up to 449 bhp",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volvo/ex90",
+   "https://www.cardekho.com/overview/Volvo_EX90/Volvo_EX90_Ultra.htm"
+  ]
+ },
+ {
+  "slug": "volvo-ec40",
+  "brand": "volvo",
+  "brand_name": "Volvo",
+  "name": "EC40",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   59.0,
+   59.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 551
+  },
+  "engine": "82 kWh battery",
+  "power": "402.3 bhp",
+  "torque": "670 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 9.0,
+  "ncap": null,
+  "boot": 480,
+  "dims": [
+   4440,
+   1873,
+   1591,
+   2702
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": false,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "E80",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 59.0,
+    "seats": 5,
+    "battery": 82.0,
+    "range": 551
+   }
+  ],
+  "colours": [
+   "Sand Dune",
+   "Onyx Black",
+   "Fjord Blue",
+   "Silver Dawn",
+   "Crystal White",
+   "Vapour Grey",
+   "Sage Green",
+   "Cloud Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mini-cooper-se",
+   "tesla-roadster",
+   "byd-sealion-7",
+   "hyundai-ioniq-5",
+   "mercedes-benz-cla-electric"
+  ],
+  "pros": [
+   "Claimed range of up to 551 km",
+   "Serious performance, up to 402.3 bhp",
+   "ADAS driver aids and a 360-degree camera"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volvo/ec40",
+   "https://www.cardekho.com/overview/Volvo_EC40/Volvo_EC40_E80.htm"
+  ]
+ },
+ {
+  "slug": "volvo-ex30",
+  "brand": "volvo",
+  "brand_name": "Volvo",
+  "name": "EX30",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   41.0,
+   41.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 475
+  },
+  "engine": "69 kWh battery",
+  "power": "272 bhp",
+  "torque": "343 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4233,
+   1838,
+   1550,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "RWD Ultra",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 41.0,
+    "seats": 5,
+    "battery": 69.0,
+    "range": 475
+   }
+  ],
+  "colours": [
+   "Sand Dune",
+   "Onyx Black",
+   "Crystal White",
+   "Vapour Grey",
+   "Cloud Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "volvo-ex40",
+   "byd-sealion-7",
+   "jsw-combat",
+   "toyota-camry",
+   "toyota-hilux"
+  ],
+  "pros": [
+   "ADAS driver aids and a 360-degree camera",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volvo/ex30",
+   "https://www.cardekho.com/overview/Volvo_EX30/Volvo_EX30_RWD_Ultra.htm"
+  ]
+ },
+ {
+  "slug": "volvo-ex40",
+  "brand": "volvo",
+  "brand_name": "Volvo",
+  "name": "EX40",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   49.0,
+   49.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 592
+  },
+  "engine": "69 kWh battery",
+  "power": "238 bhp",
+  "torque": "660 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 9.0,
+  "ncap": null,
+  "boot": 414,
+  "dims": [
+   4425,
+   1873,
+   1651,
+   2923
+  ],
+  "gc": 175,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "E60 Plus",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 49.0,
+    "seats": 5,
+    "battery": 69.0,
+    "range": 592
+   }
+  ],
+  "colours": [
+   "Sand Dune",
+   "Onyx Black",
+   "Fjord Blue",
+   "Crystal White",
+   "Sage Green",
+   "Cloud Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "volvo-ex30",
+   "mini-cooper-se",
+   "tesla-roadster",
+   "byd-sealion-7",
+   "hyundai-ioniq-5"
+  ],
+  "pros": [
+   "Claimed range of up to 592 km",
+   "ADAS driver aids and a 360-degree camera",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/volvo/ex40",
+   "https://www.cardekho.com/overview/Volvo_EX40/Volvo_EX40_E60_Plus.htm"
+  ]
+ },
+ {
+  "slug": "volvo-es90",
+  "brand": "volvo",
+  "brand_name": "Volvo",
+  "name": "ES90",
+  "status": "upcoming",
+  "expected": "2027-01",
+  "expected_note": "CarDekho estimate (Jan 30, 2027), expected price about Rs 1.10 Cr; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/volvo/es90"
+  ]
+ }
+]

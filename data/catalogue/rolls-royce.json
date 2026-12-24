@@ -1,0 +1,751 @@
+[
+  {
+    "slug": "rolls-royce-phantom",
+    "brand": "rolls-royce",
+    "brand_name": "Rolls-Royce",
+    "name": "Phantom",
+    "status": "live",
+    "launched": "2020-07",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      1287.0,
+      1507.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 9.8
+    },
+    "engine": "6749 cc 12-cyl",
+    "power": "563 bhp",
+    "torque": "900 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 548,
+    "dims": [
+      5770,
+      2018,
+      1648,
+      3552
+    ],
+    "gc": 136,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "SWB",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 1287.0,
+        "seats": 5
+      },
+      {
+        "name": "EWB",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 1507.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Lyrical Copper",
+      "Belladonna Purple",
+      "Dark Emerald",
+      "English White",
+      "Midnight Sapphire",
+      "Anthracite",
+      "Red",
+      "Diamond Black",
+      "Jubilee Silver",
+      "Silver",
+      "Darkest Tungsten",
+      "Iguazu-Blue",
+      "Tempest Grey",
+      "Bohemian Red"
+    ],
+    "warranty": "4 Year / Unlimited",
+    "rivals": [
+      "rolls-royce-ghost",
+      "mercedes-maybach-s-class"
+    ],
+    "pros": [
+      "Flagship V12 limousine",
+      "Standard and extended wheelbase"
+    ],
+    "cons": [
+      "Prices differ widely between sources",
+      "Very large for city use"
+    ],
+    "sources": [
+      "https://www.cardekho.com/carmodels/Rolls-Royce/Rolls-Royce_Phantom",
+      "https://www.carwale.com/rolls-royce-cars/phantom/",
+      "https://www.autocarindia.com/cars/rolls-royce/phantom"
+    ]
+  },
+  {
+    "slug": "rolls-royce-cullinan",
+    "brand": "rolls-royce",
+    "brand_name": "Rolls-Royce",
+    "name": "Cullinan",
+    "status": "live",
+    "launched": "2020-07",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      1033.0,
+      1192.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 6.6
+    },
+    "engine": "6749 cc 12-cyl",
+    "power": "563 bhp",
+    "torque": "850 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 560,
+    "dims": [
+      5341,
+      2000,
+      1835,
+      3295
+    ],
+    "gc": 173,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Series II",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 1033.0,
+        "seats": 5
+      },
+      {
+        "name": "Black Badge Series II",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 1192.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Lyrical Copper",
+      "Belladonna Purple",
+      "Dark Emerald",
+      "English White",
+      "Scala Red",
+      "Midnight Sapphire",
+      "Anthracite",
+      "Jubilee Silver",
+      "Silver",
+      "Black Diamond",
+      "Darkest Tungsten",
+      "Iguazu-Blue",
+      "Tempest Grey",
+      "Bohemian Red"
+    ],
+    "warranty": "4 Year / Unlimited",
+    "rivals": [
+      "bentley-bentayga",
+      "lamborghini-urus",
+      "land-rover-range-rover"
+    ],
+    "pros": [
+      "Series II update with V12",
+      "Black Badge version for more power"
+    ],
+    "cons": [
+      "Most expensive SUV in India",
+      "Heavy fuel use"
+    ],
+    "sources": [
+      "https://www.cardekho.com/rolls-royce/cullinan",
+      "https://www.carwale.com/rolls-royce-cars/cullinan/",
+      "https://www.autocarindia.com/cars/rolls-royce/cullinan"
+    ]
+  },
+  {
+    "slug": "rolls-royce-ghost",
+    "brand": "rolls-royce",
+    "brand_name": "Rolls-Royce",
+    "name": "Ghost",
+    "status": "live",
+    "launched": null,
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      895.0,
+      1052.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 6.33
+    },
+    "engine": "6750 cc 12-cyl",
+    "power": "563 bhp",
+    "torque": "820 Nm",
+    "airbags_std": null,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 490,
+    "dims": [
+      5545,
+      1998,
+      1573,
+      3295
+    ],
+    "gc": 118,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": null,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": null,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": true,
+        "from": null
+      },
+      "isofix": {
+        "has": true,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Series II",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 895.0,
+        "seats": 5
+      },
+      {
+        "name": "Extended Series II",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 1019.0,
+        "seats": 5
+      },
+      {
+        "name": "Black Badge Series II",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 1052.0,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Lyrical Copper",
+      "Belladonna Purple",
+      "Dark Emerald",
+      "English White",
+      "Scala Red",
+      "Midnight Sapphire",
+      "Anthracite",
+      "Jubilee Silver",
+      "Silver",
+      "Black Diamond",
+      "Darkest Tungsten",
+      "Iguazu-Blue",
+      "Tempest Grey",
+      "Bohemian Red"
+    ],
+    "warranty": null,
+    "rivals": [
+      "rolls-royce-phantom",
+      "bentley-flying-spur",
+      "mercedes-maybach-s-class"
+    ],
+    "pros": [
+      "Series II update launched in India",
+      "Standard, Extended and Black Badge versions"
+    ],
+    "cons": [
+      "CarWale lists it as discontinued, Autocar and CarDekho show it on sale"
+    ],
+    "sources": [
+      "https://www.cardekho.com/rolls-royce/ghost-series-ii",
+      "https://www.autocarindia.com/cars/rolls-royce/ghost"
+    ]
+  },
+  {
+    "slug": "rolls-royce-spectre",
+    "brand": "rolls-royce",
+    "brand_name": "Rolls-Royce",
+    "name": "Spectre",
+    "status": "live",
+    "launched": "2024-01",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      762.0,
+      950.0
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": {
+      "Electric": 530.0
+    },
+    "engine": "102 kWh battery",
+    "power": "577 bhp",
+    "torque": "900-1075 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 490,
+    "dims": [
+      5475,
+      2017,
+      1573,
+      3210
+    ],
+    "gc": 146,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "EV",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 762.0,
+        "seats": 4
+      },
+      {
+        "name": "Black Badge",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 950.0,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Jubilee Silver",
+      "Belladonna Purple",
+      "Dark Emerald",
+      "English White",
+      "Black Diamond",
+      "Scala Red",
+      "Darkest Tungsten",
+      "Iguazu-Blue",
+      "Midnight Sapphire",
+      "Tempest Grey",
+      "Bohemian Red",
+      "Anthracite"
+    ],
+    "warranty": "4 Year / Unlimited",
+    "rivals": [
+      "bentley-continental",
+      "ferrari-12cilindri"
+    ],
+    "pros": [
+      "First electric Rolls-Royce",
+      "Black Badge version"
+    ],
+    "cons": [
+      "Two doors only",
+      "Spectre Series II due soon"
+    ],
+    "sources": [
+      "https://www.cardekho.com/rolls-royce/spectre",
+      "https://www.carwale.com/rolls-royce-cars/spectre/",
+      "https://www.autocarindia.com/cars/rolls-royce/spectre"
+    ]
+  }
+]

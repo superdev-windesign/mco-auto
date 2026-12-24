@@ -1,0 +1,3971 @@
+[
+ {
+  "slug": "mahindra-thar",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Thar OG",
+  "status": "new",
+  "launched": "2026-09",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Diesel",
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   10.32,
+   18.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": null,
+  "engine": "1.5L diesel (1497 cc), 2.0L turbo-petrol (1997 cc), 2.2L mHawk diesel (2184 cc, 4-cyl)",
+  "power": "117 bhp (1.5 diesel), 150 bhp (2.2 diesel), 159 bhp (2.0 petrol)",
+  "torque": "300 Nm (1.5 diesel), 330 Nm (2.2 diesel), 330 Nm (2.0 petrol)",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   3995,
+   1870,
+   1855,
+   2450
+  ],
+  "gc": 232,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "ZXT"
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "LXT"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "ZXT"
+   },
+   "auto_climate": {
+    "has": false,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "LXT"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": false,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "ZXT"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "ZXT"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "LXT"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "LXT"
+   }
+  },
+  "variants": [
+   {
+    "name": "AXT 1.5L Diesel RWD",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.32,
+    "seats": 4
+   },
+   {
+    "name": "LXT 1.5L Diesel RWD",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.99,
+    "seats": 4
+   },
+   {
+    "name": "ZXT 1.5L Diesel RWD",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.99,
+    "seats": 4
+   },
+   {
+    "name": "LXT 2.0L Petrol RWD AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.765,
+    "seats": 4
+   },
+   {
+    "name": "LXT 2.0L Petrol 4WD",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.595,
+    "seats": 4
+   },
+   {
+    "name": "ZXT 2.0L Petrol RWD AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 16.09,
+    "seats": 4
+   },
+   {
+    "name": "ZXT 2.0L Petrol 4WD",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.6,
+    "seats": 4
+   },
+   {
+    "name": "LXT 2.2L Diesel 4WD",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.425,
+    "seats": 4
+   },
+   {
+    "name": "LXT 2.2L Diesel RWD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 16.49,
+    "seats": 4
+   },
+   {
+    "name": "LXT 2.0L Petrol 4WD AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.225,
+    "seats": 4
+   },
+   {
+    "name": "ZXT 2.0L Petrol 4WD AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.75,
+    "seats": 4
+   },
+   {
+    "name": "ZXT 2.2L Diesel 4WD",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.49,
+    "seats": 4
+   },
+   {
+    "name": "ZXT 2.2L Diesel RWD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.49,
+    "seats": 4
+   },
+   {
+    "name": "LXT 2.2L Diesel 4WD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.995,
+    "seats": 4
+   },
+   {
+    "name": "ZXT 2.2L Diesel 4WD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.99,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Everest White",
+   "Stealth Black",
+   "Tango Red",
+   "Battleship Grey",
+   "Deep Forest",
+   "Galaxy Grey",
+   "Artemis Silver",
+   "Jeans Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "force-gurkha",
+   "maruti-jimny",
+   "mahindra-thar-roxx"
+  ],
+  "pros": [
+   "Lowest price of any Mahindra 4x4",
+   "Three engines, with 4WD on petrol and diesel",
+   "2026 update adds 6 airbags and a 10.25-inch screen on upper trims"
+  ],
+  "cons": [
+   "Only 4 seats and 3 doors",
+   "Base and mid trims keep only 2 airbags",
+   "No auto climate or sunroof on any trim"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/thar/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/thar/specs",
+   "https://www.carwale.com/mahindra-cars/thar/",
+   "https://www.cars24.com/news/auto/3-door-mahindra-thar-facelift-variants-explained-axt-lxt-and-zxt-compared/",
+   "https://www.autocarindia.com/car-news/mahindra-thar-og-launched-at-rs-1032-lakh-440834"
+  ]
+ },
+ {
+  "slug": "mahindra-thar-roxx",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Thar ROXX",
+  "status": "live",
+  "launched": "2024-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel",
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   12.52,
+   23.525
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 12.4,
+   "Diesel": 15.2
+  },
+  "engine": "2.0L turbo-petrol (1997 cc), 2.2L mHawk diesel (2184 cc, 4-cyl)",
+  "power": "Petrol 150-174 bhp, Diesel 150-172 bhp",
+  "torque": "Petrol 330-380 Nm, Diesel 330-400 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 447,
+  "dims": [
+   4428,
+   1870,
+   1923,
+   2850
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "MX5"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "AX3L"
+   },
+   "camera_360": {
+    "has": true,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "MX5"
+   }
+  },
+  "variants": [
+   {
+    "name": "MX1 RWD",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.52,
+    "seats": 5
+   },
+   {
+    "name": "MX1 RWD Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.23,
+    "seats": 5
+   },
+   {
+    "name": "MX3 RWD AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.28,
+    "seats": 5
+   },
+   {
+    "name": "MX5 RWD",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.64,
+    "seats": 5
+   },
+   {
+    "name": "MX3 RWD Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.28,
+    "seats": 5
+   },
+   {
+    "name": "MX5 RWD Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.07,
+    "seats": 5
+   },
+   {
+    "name": "AX3L RWD Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.28,
+    "seats": 5
+   },
+   {
+    "name": "MX5 RWD AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.15,
+    "seats": 5
+   },
+   {
+    "name": "MX3 RWD Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.82,
+    "seats": 5
+   },
+   {
+    "name": "Star Edition Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.97,
+    "seats": 5
+   },
+   {
+    "name": "Star Edition AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.98,
+    "seats": 5
+   },
+   {
+    "name": "MX5 RWD Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.65,
+    "seats": 5
+   },
+   {
+    "name": "AX7L RWD AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.995,
+    "seats": 5
+   },
+   {
+    "name": "AX5L RWD Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.41,
+    "seats": 5
+   },
+   {
+    "name": "MX5 4WD Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.42,
+    "seats": 5
+   },
+   {
+    "name": "Star Edition Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.48,
+    "seats": 5
+   },
+   {
+    "name": "AX7L RWD Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.57,
+    "seats": 5
+   },
+   {
+    "name": "AX7L RWD Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 20.83,
+    "seats": 5
+   },
+   {
+    "name": "AX5L 4WD Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.67,
+    "seats": 5
+   },
+   {
+    "name": "AX7L 4WD Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 22.12,
+    "seats": 5
+   },
+   {
+    "name": "AX7L 4WD Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 23.525,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Everest White",
+   "Stealth Black",
+   "Tango Red",
+   "Battleship Grey",
+   "Deep Forest",
+   "Nebula Blue",
+   "Burnt Sienna",
+   "Citrine Yellow (Star Edition)"
+  ],
+  "warranty": null,
+  "rivals": [
+   "force-gurkha-5-door",
+   "mahindra-scorpio-n",
+   "maruti-jimny",
+   "tata-harrier"
+  ],
+  "pros": [
+   "5 doors and 5 seats make it usable as a family car",
+   "6 airbags standard and 5-star Bharat NCAP",
+   "Level 2 ADAS and panoramic sunroof on upper trims"
+  ],
+  "cons": [
+   "Petrol is thirsty (12.4 kmpl claimed)",
+   "Top 4WD automatic crosses Rs 23 lakh",
+   "Many trims, which makes the line-up confusing"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/thar-roxx/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/thar-roxx/specs",
+   "https://www.carwale.com/mahindra-cars/thar-roxx/",
+   "https://www.carwale.com/mahindra-cars/thar-roxx/colours/"
+  ]
+ },
+ {
+  "slug": "mahindra-scorpio-n",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Scorpio N",
+  "status": "live",
+  "launched": "2026-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel",
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   13.69,
+   25.49
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": null,
+  "engine": "2.0L turbo-petrol (1997 cc), 2.2L mHawk diesel (2198 cc)",
+  "power": "Petrol 200 bhp (203 PS), Diesel up to 172 bhp (175 PS)",
+  "torque": "Petrol up to 380 Nm, Diesel up to 400 Nm",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 3
+  },
+  "boot": null,
+  "dims": [
+   4662,
+   1917,
+   1857,
+   2750
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Z6"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Z8L"
+   },
+   "adas": {
+    "has": true,
+    "from": "Z8L"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Z8L"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Z6"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Z8T"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Z8T"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Z8S"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Z8"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Z8"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "Z8"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Z4"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Z8S"
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Z8T"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Z4"
+   }
+  },
+  "variants": [
+   {
+    "name": "Z2 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.69,
+    "seats": 7
+   },
+   {
+    "name": "Z2 Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.19,
+    "seats": 7
+   },
+   {
+    "name": "Z4 Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.57,
+    "seats": 7
+   },
+   {
+    "name": "Z4 Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.12,
+    "seats": 7
+   },
+   {
+    "name": "Z4 Petrol AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.16,
+    "seats": 7
+   },
+   {
+    "name": "Z6 Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.17,
+    "seats": 7
+   },
+   {
+    "name": "Z8S Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.79,
+    "seats": 7
+   },
+   {
+    "name": "Z4 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 17.68,
+    "seats": 7
+   },
+   {
+    "name": "Z4 Diesel 4WD MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.02,
+    "seats": 7
+   },
+   {
+    "name": "Z8S Petrol AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.26,
+    "seats": 7
+   },
+   {
+    "name": "Z6 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.82,
+    "seats": 7
+   },
+   {
+    "name": "Z8S Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.89,
+    "seats": 7
+   },
+   {
+    "name": "Z8T Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 20.38,
+    "seats": 7
+   },
+   {
+    "name": "Z8 Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.86,
+    "seats": 7
+   },
+   {
+    "name": "Z8S Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.99,
+    "seats": 7
+   },
+   {
+    "name": "Z8T Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 20.65,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 7-Seater Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 21.31,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 6-Seater Petrol MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 21.69,
+    "seats": 6
+   },
+   {
+    "name": "Z8T Petrol AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 21.85,
+    "seats": 7
+   },
+   {
+    "name": "Z8 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.41,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 7-Seater Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 22.0,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 7-Seater Petrol AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 22.87,
+    "seats": 7
+   },
+   {
+    "name": "Z8T Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 22.35,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 6-Seater Petrol AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 23.05,
+    "seats": 6
+   },
+   {
+    "name": "Z8L 6-Seater Diesel MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 22.47,
+    "seats": 6
+   },
+   {
+    "name": "Z8T Diesel 4WD MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 22.86,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 7-Seater Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 23.59,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 6-Seater Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 24.0,
+    "seats": 6
+   },
+   {
+    "name": "Z8L 7-Seater Diesel 4WD MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.25,
+    "seats": 7
+   },
+   {
+    "name": "Z8T Diesel 4WD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 24.39,
+    "seats": 7
+   },
+   {
+    "name": "Z8L 7-Seater Diesel 4WD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 25.49,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Oceanic",
+   "Deep Forest",
+   "Everest White",
+   "Stealth Black",
+   "Galaxy Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-safari",
+   "tata-harrier",
+   "mahindra-xuv700",
+   "hyundai-alcazar",
+   "mahindra-scorpio-classic"
+  ],
+  "pros": [
+   "Strong petrol and diesel engines with real 4WD",
+   "2026 facelift adds Level 2 ADAS, panoramic sunroof and 540-degree camera on Z8L",
+   "6- and 7-seat layouts"
+  ],
+  "cons": [
+   "ADAS and panoramic roof only on the top Z8L",
+   "Lower trims keep 2 airbags",
+   "Third row is tight for adults"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/scorpio-n/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/scorpio-n/specs",
+   "https://www.cars24.com/news/auto/mahindra-scorpio-n-facelift-launched-in-india-full-price-list-features-here/",
+   "https://www.autocarindia.com/car-news/mahindra-scorpio-n-facelift-launched-at-rs-1369-lakh-440405",
+   "https://www.autocarindia.com/auto-images/2026-mahindra-scorpio-n-colours-gallery-440418"
+  ]
+ },
+ {
+  "slug": "mahindra-scorpio-classic",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Scorpio Classic",
+  "status": "live",
+  "launched": "2022-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   13.43,
+   17.48
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7,
+   9
+  ],
+  "mileage": {
+   "Diesel": 14.44
+  },
+  "engine": "2.2L mHawk diesel (2184 cc, 4-cyl)",
+  "power": "130 bhp",
+  "torque": "300 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 9,
+  "ncap": null,
+  "boot": 460,
+  "dims": [
+   4456,
+   1820,
+   1995,
+   2680
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": false,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "S 7-Seater",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.43,
+    "seats": 7
+   },
+   {
+    "name": "S 9-Seater",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.91,
+    "seats": 9
+   },
+   {
+    "name": "S11 7-Seater",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.48,
+    "seats": 7
+   },
+   {
+    "name": "S11 7-Seater Captain Seats",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 17.48,
+    "seats": 7
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mahindra-scorpio-n",
+   "mahindra-bolero-neo-plus",
+   "maruti-ertiga"
+  ],
+  "pros": [
+   "9-seat option at a lower price than the Scorpio N",
+   "Tough ladder-frame body and simple diesel",
+   "Big 460-litre boot"
+  ],
+  "cons": [
+   "Only 2 airbags",
+   "Manual only, no 4x4",
+   "Older cabin and few modern features"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/scorpio/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/scorpio/specs",
+   "https://www.carwale.com/mahindra-cars/scorpio/"
+  ]
+ },
+ {
+  "slug": "mahindra-xuv-3xo",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "XUV 3XO",
+  "status": "live",
+  "launched": "2024-04",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "Diesel",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT",
+   "Automatic"
+  ],
+  "price": [
+   7.79,
+   15.035
+  ],
+  "price_source": "cardekho price-in-new-delhi, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 20.1,
+   "Diesel": 21.2,
+   "CNG": 24.7
+  },
+  "engine": "1.2L 3-cyl turbo petrol (1197 cc, also CNG) / 1.2L 3-cyl TGDi turbo petrol / 1.5L 4-cyl diesel (1497 cc)",
+  "power": "111 hp / 131 hp (petrol), 117 hp (diesel)",
+  "torque": "200 / 230 Nm (petrol), 300 Nm (diesel)",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 364,
+  "dims": [
+   3990,
+   1821,
+   1647,
+   2600
+  ],
+  "gc": 201,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "AX7"
+   },
+   "adas": {
+    "has": true,
+    "from": "AX5 L"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "AX5 L"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "AX5"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "AX5"
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "AX7"
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "MX1",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.79,
+    "seats": 5
+   },
+   {
+    "name": "REVX M",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.594,
+    "seats": 5
+   },
+   {
+    "name": "REVX M (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.09,
+    "seats": 5
+   },
+   {
+    "name": "REVX EDGE",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.39,
+    "seats": 5
+   },
+   {
+    "name": "MX2 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.36,
+    "seats": 5
+   },
+   {
+    "name": "REVX EDGE (O)",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.89,
+    "seats": 5
+   },
+   {
+    "name": "REVX M (O) AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 9.99,
+    "seats": 5
+   },
+   {
+    "name": "ZNG MX Edge CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 5
+   },
+   {
+    "name": "AX5",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.999,
+    "seats": 5
+   },
+   {
+    "name": "REVX EDGE AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 10.59,
+    "seats": 5
+   },
+   {
+    "name": "ZNG REVX Edge (O) CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 10.79,
+    "seats": 5
+   },
+   {
+    "name": "REVX EDGE Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.59,
+    "seats": 5
+   },
+   {
+    "name": "REVX EDGE (O) AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 11.09,
+    "seats": 5
+   },
+   {
+    "name": "ZNG AX5 CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 11.19,
+    "seats": 5
+   },
+   {
+    "name": "REVX A Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.275,
+    "seats": 5
+   },
+   {
+    "name": "REVX EDGE (O) Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.09,
+    "seats": 5
+   },
+   {
+    "name": "AX5 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.395,
+    "seats": 5
+   },
+   {
+    "name": "AX5 AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 11.88,
+    "seats": 5
+   },
+   {
+    "name": "AX5 L Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.025,
+    "seats": 5
+   },
+   {
+    "name": "AX7 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.195,
+    "seats": 5
+   },
+   {
+    "name": "ZNG REVX A CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 12.27,
+    "seats": 5
+   },
+   {
+    "name": "REVX EDGE (O) Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 11.91,
+    "seats": 5
+   },
+   {
+    "name": "REVX A Turbo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 12.395,
+    "seats": 5
+   },
+   {
+    "name": "AX5 Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 12.195,
+    "seats": 5
+   },
+   {
+    "name": "AX5 L Turbo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 13.275,
+    "seats": 5
+   },
+   {
+    "name": "AX7 L Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.325,
+    "seats": 5
+   },
+   {
+    "name": "AX7 Turbo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 13.34,
+    "seats": 5
+   },
+   {
+    "name": "AX7 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 13.035,
+    "seats": 5
+   },
+   {
+    "name": "AX7 Diesel AMT",
+    "fuel": "Diesel",
+    "trans": "AMT",
+    "price": 13.795,
+    "seats": 5
+   },
+   {
+    "name": "AX7 L Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 14.075,
+    "seats": 5
+   },
+   {
+    "name": "AX7 L Turbo AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 15.035,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Citrine Yellow",
+   "Deep Forest",
+   "Dune Beige",
+   "Everest White",
+   "Galaxy Grey",
+   "Jeans Blue",
+   "Nebula Blue",
+   "Stealth Black",
+   "Tango Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-nexon",
+   "hyundai-venue",
+   "kia-sonet",
+   "maruti-brezza",
+   "kia-syros",
+   "skoda-kylaq"
+  ],
+  "pros": [
+   "Petrol, diesel, CNG, manual, AMT and torque-converter choices",
+   "5-star Bharat NCAP and Global NCAP",
+   "Level 2 ADAS and panoramic roof available in a sub-4m SUV"
+  ],
+  "cons": [
+   "No ventilated seats or powered driver seat",
+   "Boot is average for the class",
+   "Very long, confusing variant list"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/xuv-3xo/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/xuv-3xo",
+   "https://www.cardekho.com/mahindra/xuv-3xo/specs",
+   "https://www.autocarindia.com/cars/mahindra/xuv-3xo/specifications"
+  ]
+ },
+ {
+  "slug": "mahindra-xuv-3xo-ev",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "XUV 3XO EV",
+  "status": "live",
+  "launched": "2026-01",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   13.89,
+   14.96
+  ],
+  "price_source": "cardekho price-in-new-delhi, 2026-12-22 (launch 2026-01-06: 13.89 / 14.96)",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 351
+  },
+  "engine": "39.4 kWh battery, front motor",
+  "power": "150 hp",
+  "torque": "310 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": null,
+  "boot": 364,
+  "dims": [
+   null,
+   1821,
+   1617,
+   2600
+  ],
+  "gc": 190,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "AX5"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "AX7L"
+   },
+   "adas": {
+    "has": true,
+    "from": "AX7L"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "AX7L"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "AX5"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "AX5"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "AX5"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "AX5"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "AX7L"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "AX5",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 13.89,
+    "seats": 5,
+    "battery": 39.4,
+    "range": 351
+   },
+   {
+    "name": "AX7L",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 14.96,
+    "seats": 5,
+    "battery": 39.4,
+    "range": 351
+   }
+  ],
+  "colours": [
+   "Everest White",
+   "Galaxy Grey",
+   "Stealth Black",
+   "Nebula Blue",
+   "Deep Forest",
+   "Tango Red"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-nexon-ev",
+   "tata-punch-ev",
+   "mg-windsor-ev",
+   "mahindra-xuv400"
+  ],
+  "pros": [
+   "Quick 150 hp motor in a compact body",
+   "Level 2 ADAS, 360 camera and Harman Kardon on the top trim",
+   "Only two variants, easy to choose"
+  ],
+  "cons": [
+   "Single 39.4 kWh battery; 351 km certified range is modest",
+   "No ventilated or powered seats"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/xuv-3xo-ev/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/xuv-3xo-ev",
+   "https://www.carwale.com/news/mahindra-xuv-3xo-ev-variant-wise-features-listed/",
+   "https://www.autocarindia.com/cars/mahindra/xuv-3xo-ev/specifications",
+   "https://www.mahindra.com/news-room/press-release/en/mahindra-introduces-electric-powertrain-to-xuv-3xo-starting-at-13-89-lakh"
+  ]
+ },
+ {
+  "slug": "mahindra-xuv700",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "XUV 7XO",
+  "status": "live",
+  "launched": "2026-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   13.99,
+   25.79
+  ],
+  "price_source": "cardekho price-in-new-delhi, 2026-12-22",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": null,
+  "engine": "2.0L turbo petrol (1997 cc) / 2.2L 4-cyl turbo diesel (2184 cc)",
+  "power": "182-200 bhp",
+  "torque": "450 Nm (diesel)",
+  "airbags_std": null,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 240,
+  "dims": [
+   4695,
+   1890,
+   1755,
+   2750
+  ],
+  "gc": 200,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "AX5"
+   },
+   "adas": {
+    "has": true,
+    "from": "AX7T"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "AX7"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "AX7T"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "AX7T"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "AX7T Diesel AWD AT"
+   }
+  },
+  "variants": [
+   {
+    "name": "AX",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.99,
+    "seats": 7
+   },
+   {
+    "name": "AX Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 15.365,
+    "seats": 7
+   },
+   {
+    "name": "AX3",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.37,
+    "seats": 7
+   },
+   {
+    "name": "AX3 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 16.875,
+    "seats": 7
+   },
+   {
+    "name": "AX3 AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.88,
+    "seats": 7
+   },
+   {
+    "name": "AX5",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.88,
+    "seats": 7
+   },
+   {
+    "name": "AX3 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 18.38,
+    "seats": 7
+   },
+   {
+    "name": "AX5 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.38,
+    "seats": 7
+   },
+   {
+    "name": "AX7",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 19.26,
+    "seats": 7
+   },
+   {
+    "name": "AX5 AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 19.385,
+    "seats": 7
+   },
+   {
+    "name": "AX7 Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 19.8,
+    "seats": 7
+   },
+   {
+    "name": "AX5 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 19.89,
+    "seats": 7
+   },
+   {
+    "name": "AX7 AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 20.685,
+    "seats": 7
+   },
+   {
+    "name": "AX7 Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.155,
+    "seats": 7
+   },
+   {
+    "name": "AX7T Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 21.79,
+    "seats": 7
+   },
+   {
+    "name": "AX7T 6Str Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 21.99,
+    "seats": 6
+   },
+   {
+    "name": "AX7T AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 22.76,
+    "seats": 7
+   },
+   {
+    "name": "AX7T 6Str AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 22.96,
+    "seats": 6
+   },
+   {
+    "name": "AX7T Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 23.25,
+    "seats": 7
+   },
+   {
+    "name": "AX7L Diesel",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 23.405,
+    "seats": 7
+   },
+   {
+    "name": "AX7T 6Str Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 23.45,
+    "seats": 6
+   },
+   {
+    "name": "AX7T Diesel AWD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 23.99,
+    "seats": 7
+   },
+   {
+    "name": "AX7L AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.29,
+    "seats": 7
+   },
+   {
+    "name": "AX7L 6Str AT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 24.64,
+    "seats": 6
+   },
+   {
+    "name": "AX7L Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 24.96,
+    "seats": 7
+   },
+   {
+    "name": "AX7L 6Str Diesel AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 25.16,
+    "seats": 6
+   },
+   {
+    "name": "AX7L Diesel AWD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 25.79,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Everest White",
+   "Galaxy Grey",
+   "Ruby Velvet",
+   "Desert Myst",
+   "Stealth Black",
+   "Nebula Blue",
+   "Midnight Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-safari",
+   "tata-harrier",
+   "hyundai-alcazar",
+   "mg-hector",
+   "jeep-meridian"
+  ],
+  "pros": [
+   "Strong petrol and diesel engines, AWD on top diesel automatics",
+   "Triple-screen cabin, Level 2 ADAS and 540-degree camera",
+   "5-star Bharat NCAP"
+  ],
+  "cons": [
+   "Little boot space with all three rows up",
+   "Fuel economy of the petrol is low (no certified figure listed)"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/xuv-7xo/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/xuv-7xo",
+   "https://www.cardekho.com/mahindra/xuv-7xo/specs",
+   "https://www.autocarindia.com/cars/mahindra/xuv-7xo/specifications",
+   "https://www.autocarpro.in/news/mahindra-mahindra-launches-xuv-7xo-at-%e2%82%b91366-lakh-to-%e2%82%b92247-lakh-130431"
+  ]
+ },
+ {
+  "slug": "mahindra-xuv400",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "XUV400",
+  "status": "live",
+  "launched": "2024-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   15.49,
+   17.69
+  ],
+  "price_source": "cardekho price-in-new-delhi, 2026-12-22 (auto.mahindra.com lists Rs 17.49 L)",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 456
+  },
+  "engine": "34.5 / 39.4 kWh battery",
+  "power": "150 PS (147.5 bhp)",
+  "torque": "310 Nm",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.25,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 378,
+  "dims": [
+   4200,
+   1821,
+   1634,
+   2600
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": false,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "EC Pro 34.5 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 15.49,
+    "seats": 5,
+    "battery": 34.5,
+    "range": null
+   },
+   {
+    "name": "EL Pro 34.5 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 16.74,
+    "seats": 5,
+    "battery": 34.5,
+    "range": null
+   },
+   {
+    "name": "EL Pro DT 34.5 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 16.94,
+    "seats": 5,
+    "battery": 34.5,
+    "range": null
+   },
+   {
+    "name": "EL Pro 39.4 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.49,
+    "seats": 5,
+    "battery": 39.4,
+    "range": 456
+   },
+   {
+    "name": "EL Pro DT 39.4 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 17.69,
+    "seats": 5,
+    "battery": 39.4,
+    "range": 456
+   }
+  ],
+  "colours": [
+   "Everest White",
+   "Stealth Black",
+   "Nebula Blue",
+   "Galaxy Grey",
+   "Arctic Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-nexon-ev",
+   "mahindra-xuv-3xo-ev",
+   "mg-windsor-ev",
+   "tata-curvv-ev"
+  ],
+  "pros": [
+   "Punchy 150 PS motor",
+   "Two battery sizes, up to 456 km claimed",
+   "5-star Bharat NCAP"
+  ],
+  "cons": [
+   "No ADAS or 360 camera",
+   "Base EC Pro has only 2 airbags",
+   "Overshadowed by the newer XUV 3XO EV"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/xuv400-ev/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/xuv400-ev",
+   "https://www.autocarindia.com/cars/mahindra/xuv400/specifications"
+  ]
+ },
+ {
+  "slug": "mahindra-bolero",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Bolero",
+  "status": "live",
+  "launched": "2025-10",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   8.57,
+   9.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Diesel": 16
+  },
+  "engine": "1.5L mHawk75 diesel (1493 cc)",
+  "power": "75 bhp",
+  "torque": "210 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 7,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   3995,
+   1745,
+   1880,
+   2680
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": false,
+    "from": null
+   },
+   "auto_climate": {
+    "has": false,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": false,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "B4"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "B8"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "B4",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 8.57,
+    "seats": 7
+   },
+   {
+    "name": "B6",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.37,
+    "seats": 7
+   },
+   {
+    "name": "B6 Opt",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.69,
+    "seats": 7
+   },
+   {
+    "name": "B8",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 7
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mahindra-bolero-neo",
+   "renault-triber",
+   "maruti-ertiga"
+  ],
+  "pros": [
+   "Very low price for a 7-seat body-on-frame SUV",
+   "Simple, rugged diesel",
+   "Easy to repair across rural India"
+  ],
+  "cons": [
+   "Only 75 bhp",
+   "Only 2 airbags and basic safety",
+   "Very few comfort features"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/bolero/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/bolero/specs",
+   "https://www.carwale.com/mahindra-cars/bolero/"
+  ]
+ },
+ {
+  "slug": "mahindra-bolero-neo",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Bolero Neo",
+  "status": "live",
+  "launched": "2025-10",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   9.06,
+   10.85
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Diesel": 17.29
+  },
+  "engine": "1.5L mHawk100 diesel (1493 cc)",
+  "power": "100 bhp",
+  "torque": "260 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 9,
+  "ncap": null,
+  "boot": 384,
+  "dims": [
+   3995,
+   1795,
+   1817,
+   2680
+  ],
+  "gc": 180,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "N10 R"
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": false,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": false,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "N10 R"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "N10 R"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "N4",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.06,
+    "seats": 7
+   },
+   {
+    "name": "N8",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.69,
+    "seats": 7
+   },
+   {
+    "name": "N10 R",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 9.99,
+    "seats": 7
+   },
+   {
+    "name": "N11",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.39,
+    "seats": 7
+   },
+   {
+    "name": "N10 Opt",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 10.85,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Stealth Black",
+   "Diamond White",
+   "Pearl White",
+   "Rocky Ridge",
+   "Jeans Blue",
+   "Concrete Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mahindra-bolero",
+   "renault-triber",
+   "maruti-ertiga"
+  ],
+  "pros": [
+   "7 seats under 4 m at about Rs 9-11 lakh",
+   "Torquey 100 bhp diesel",
+   "2025 update added a 9-inch screen and rear camera"
+  ],
+  "cons": [
+   "Only 2 airbags",
+   "Manual only",
+   "Rear jump seats suit children only"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/bolero-neo/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/bolero-neo/specs",
+   "https://www.carwale.com/mahindra-cars/bolero-neo/"
+  ]
+ },
+ {
+  "slug": "mahindra-bolero-neo-plus",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Bolero Neo+",
+  "status": "live",
+  "launched": "2024-04",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual"
+  ],
+  "price": [
+   11.46,
+   12.56
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   9
+  ],
+  "mileage": null,
+  "engine": "2.2L mHawk diesel (2184 cc)",
+  "power": "118 bhp",
+  "torque": "280 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 8.9,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4400,
+   1795,
+   1812,
+   2680
+  ],
+  "gc": 180,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "P10"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "P10"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "P4",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 11.46,
+    "seats": 9
+   },
+   {
+    "name": "P10",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 12.56,
+    "seats": 9
+   }
+  ],
+  "colours": [
+   "Napoli Black",
+   "Majestic Silver",
+   "Diamond White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mahindra-scorpio-classic",
+   "mahindra-bolero-neo",
+   "maruti-ertiga"
+  ],
+  "pros": [
+   "9 seats for about Rs 11-13 lakh",
+   "Stronger 2.2-litre diesel than the Bolero Neo",
+   "Simple two-trim line-up"
+  ],
+  "cons": [
+   "Only 2 airbags",
+   "Side-facing rear seats are not for long trips",
+   "Manual only, no 4x4"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/bolero-neo-plus/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/bolero-neo-plus/specs",
+   "https://www.carwale.com/mahindra-cars/bolero-neo-plus/",
+   "https://www.carwale.com/mahindra-cars/bolero-neo-plus/colours/"
+  ]
+ },
+ {
+  "slug": "mahindra-be-6",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "BE 6 SPORTEQ",
+  "status": "live",
+  "launched": "2026-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   19.45,
+   26.95
+  ],
+  "price_source": "cardekho price-in-new-delhi, 2026-12-22 (launch prices 2026-08-15; revised from 2027-01-01)",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 708
+  },
+  "engine": "59 / 70 / 79 kWh battery, rear motor",
+  "power": "230-286 PS",
+  "torque": "360-380 Nm",
+  "airbags_std": 6,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 455,
+  "dims": [
+   4371,
+   1907,
+   1627,
+   2775
+  ],
+  "gc": 207,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Three"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Three"
+   },
+   "adas": {
+    "has": true,
+    "from": "Three+"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Two"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Three"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Three"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Two"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": true,
+    "from": "Four"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Two"
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "One 59 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.45,
+    "seats": 5,
+    "battery": 59,
+    "range": null
+   },
+   {
+    "name": "Two 59 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.95,
+    "seats": 5,
+    "battery": 59,
+    "range": null
+   },
+   {
+    "name": "Three 59 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 21.95,
+    "seats": 5,
+    "battery": 59,
+    "range": null
+   },
+   {
+    "name": "Three 70 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.95,
+    "seats": 5,
+    "battery": 70,
+    "range": null
+   },
+   {
+    "name": "Three+ 70 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.95,
+    "seats": 5,
+    "battery": 70,
+    "range": null
+   },
+   {
+    "name": "FE 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.45,
+    "seats": 5,
+    "battery": 79,
+    "range": 683
+   },
+   {
+    "name": "Three+ 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 24.95,
+    "seats": 5,
+    "battery": 79,
+    "range": 683
+   },
+   {
+    "name": "FE Four 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.95,
+    "seats": 5,
+    "battery": 79,
+    "range": 683
+   },
+   {
+    "name": "Four 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.95,
+    "seats": 5,
+    "battery": 79,
+    "range": 683
+   },
+   {
+    "name": "Launch Edition 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.95,
+    "seats": 5,
+    "battery": 79,
+    "range": 683
+   }
+  ],
+  "colours": [
+   "Ruby Velvet",
+   "Tango Red",
+   "Firestorm Orange",
+   "Deep Forest",
+   "Stealth Black",
+   "Everest White",
+   "Desert Myst",
+   "Graphite Storm (Launch Edition)",
+   "Rosso Impulso (FE)"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-curvv-ev",
+   "hyundai-creta-electric",
+   "maruti-e-vitara",
+   "tata-harrier-ev",
+   "mahindra-xev-9e"
+  ],
+  "pros": [
+   "Up to 708 km claimed range with the 79 kWh pack",
+   "Three battery sizes and a wide price spread",
+   "Big 455 L boot plus frunk"
+  ],
+  "cons": [
+   "Five seats only, rear seat is tighter than the XEV 9e",
+   "Best kit (AR HUD, full ADAS) only on top trims"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/be-6/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/be-6",
+   "https://www.autocarindia.com/cars/mahindra/be-6-sporteq/specifications",
+   "https://www.autocarpro.in/news/mahindra-updates-pricing-adds-battery-options-for-be-6-sporteq-and-xev-9s-136432",
+   "https://www.mahindra.com/news-room/press-release/en/mahindra-introduces-the-be-6-sporteq-a-bold-new-expression-of-sport-technology-and-electric-performance",
+   "https://www.mahindra.com/news-room/press-release/en/mahindra-democratises-premium-ev-technology-announces-top-variant-prices-of-be-6-and-xev-9e"
+  ]
+ },
+ {
+  "slug": "mahindra-xev-9e",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "XEV 9e STILUXE",
+  "status": "new",
+  "launched": "2026-12",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   22.75,
+   30.45
+  ],
+  "price_source": "autocarindia launch report, 2026-12-08 (cardekho shows same range)",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 676
+  },
+  "engine": "70 / 79 kWh battery, rear motor",
+  "power": "245-286 hp",
+  "torque": "360-380 Nm",
+  "airbags_std": null,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 663,
+  "dims": [
+   4789,
+   1907,
+   1694,
+   2775
+  ],
+  "gc": 207,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": true,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "One 70 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.75,
+    "seats": 5,
+    "battery": 70,
+    "range": null
+   },
+   {
+    "name": "One 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 23.85,
+    "seats": 5,
+    "battery": 79,
+    "range": null
+   },
+   {
+    "name": "Two 70 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.5,
+    "seats": 5,
+    "battery": 70,
+    "range": null
+   },
+   {
+    "name": "Two 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.6,
+    "seats": 5,
+    "battery": 79,
+    "range": null
+   },
+   {
+    "name": "Three 70 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 27.45,
+    "seats": 5,
+    "battery": 70,
+    "range": null
+   },
+   {
+    "name": "Three 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 28.55,
+    "seats": 5,
+    "battery": 79,
+    "range": null
+   },
+   {
+    "name": "Four 70 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 29.35,
+    "seats": 5,
+    "battery": 70,
+    "range": null
+   },
+   {
+    "name": "Four 79 kWh",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 30.45,
+    "seats": 5,
+    "battery": 79,
+    "range": null
+   }
+  ],
+  "colours": null,
+  "warranty": "Battery: lifetime for the first registered owner",
+  "rivals": [
+   "tata-harrier-ev",
+   "mahindra-xev-9s",
+   "byd-atto-3",
+   "skoda-elroq",
+   "mahindra-be-6"
+  ],
+  "pros": [
+   "Up to 676 km certified range",
+   "Triple 12.3-inch screens, AR HUD and 16-speaker Harman Kardon",
+   "Huge 663 L boot plus 150 L frunk"
+  ],
+  "cons": [
+   "59 kWh entry pack dropped, so the starting price went up",
+   "Coupe roofline eats into rear headroom"
+  ],
+  "sources": [
+   "https://www.autocarindia.com/car-news-amp/mahindra-xev-9e-stiluxe-launched-at-rs-2275-lakh-441526",
+   "https://www.autocarindia.com/cars/mahindra/xev-9e/specifications",
+   "https://www.cardekho.com/mahindra/xev-9e",
+   "https://www.cardekho.com/mahindra/xev-9e/price-in-new-delhi",
+   "https://www.mahindra.com/news-room/press-release/en/mahindra-democratises-premium-ev-technology-announces-top-variant-prices-of-be-6-and-xev-9e"
+  ]
+ },
+ {
+  "slug": "mahindra-xev-9s",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "XEV 9S",
+  "status": "live",
+  "launched": "2025-11",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   20.65,
+   30.15
+  ],
+  "price_source": "cardekho price-in-new-delhi, 2026-12-22 (revised from 2027-01-01)",
+  "seats": [
+   6,
+   7
+  ],
+  "mileage": {
+   "Electric": 679
+  },
+  "engine": "59 / 70 / 79 kWh battery, rear motor",
+  "power": "231-286 hp",
+  "torque": "380 Nm",
+  "airbags_std": null,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.3,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 500,
+  "dims": [
+   4737,
+   1900,
+   1747,
+   2762
+  ],
+  "gc": 205,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Pack One Above"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Pack One Above"
+   },
+   "adas": {
+    "has": true,
+    "from": "Pack Two Above"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Pack Two Above"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Pack Two Above"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Pack Two Above"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Pack Two Above"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": null
+   },
+   "hud": {
+    "has": true,
+    "from": "Pack Three Above"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Pack Two Above"
+   },
+   "esc": {
+    "has": true,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Pack One Above 59 kWh 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.65,
+    "seats": 7,
+    "battery": 59,
+    "range": 521
+   },
+   {
+    "name": "Pack One Above 79 kWh 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.65,
+    "seats": 7,
+    "battery": 79,
+    "range": 679
+   },
+   {
+    "name": "Pack Two Above 70 kWh 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.05,
+    "seats": 7,
+    "battery": 70,
+    "range": 600
+   },
+   {
+    "name": "Pack Two Above 70 kWh 6-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.25,
+    "seats": 6,
+    "battery": 70,
+    "range": 600
+   },
+   {
+    "name": "Pack Two Above 79 kWh 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.95,
+    "seats": 7,
+    "battery": 79,
+    "range": 679
+   },
+   {
+    "name": "Pack Two Above 79 kWh 6-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.15,
+    "seats": 6,
+    "battery": 79,
+    "range": 679
+   },
+   {
+    "name": "Pack Three 79 kWh 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 27.85,
+    "seats": 7,
+    "battery": 79,
+    "range": 679
+   },
+   {
+    "name": "Pack Three 79 kWh 6-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 28.05,
+    "seats": 6,
+    "battery": 79,
+    "range": 679
+   },
+   {
+    "name": "Pack Three Above 79 kWh 7-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 29.95,
+    "seats": 7,
+    "battery": 79,
+    "range": 679
+   },
+   {
+    "name": "Pack Three Above 79 kWh 6-Seater",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 30.15,
+    "seats": 6,
+    "battery": 79,
+    "range": 679
+   }
+  ],
+  "colours": [
+   "Everest White",
+   "Ruby Velvet",
+   "Stealth Black",
+   "Desert Myst",
+   "Nebula Blue",
+   "Midnight Black"
+  ],
+  "warranty": "Battery: lifetime for the first private owner; 10 yr / 2,00,000 km for later owners",
+  "rivals": [
+   "tata-harrier-ev",
+   "tata-safari-ev",
+   "mahindra-xev-9e",
+   "mahindra-xuv700"
+  ],
+  "pros": [
+   "Three-row electric SUV with 6 or 7 seats",
+   "Up to 679 km claimed range",
+   "Panoramic roof from the base variant; 5-star Bharat NCAP"
+  ],
+  "cons": [
+   "Most features (ADAS, 360 camera, ventilated seats) start only from Pack Two Above",
+   "Prices rise from 1 Jan 2027"
+  ],
+  "sources": [
+   "https://www.cardekho.com/mahindra/xev-9s/price-in-new-delhi",
+   "https://www.cardekho.com/mahindra/xev-9s",
+   "https://www.autocarindia.com/cars/mahindra/xev-9s/specifications",
+   "https://www.autocarpro.in/news/mahindra-updates-pricing-adds-battery-options-for-be-6-sporteq-and-xev-9s-136432",
+   "https://www.autocarindia.com/cars/mahindra/xev-9s/specifications"
+  ]
+ },
+ {
+  "slug": "mahindra-beacon",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Beacon",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027-01 (debut 11 Jan 2027, Udaipur; launch date not announced)",
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": null,
+  "price": null,
+  "price_source": null,
+  "seats": [
+   7
+  ],
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mahindra-xev-9s",
+   "tata-safari-ev"
+  ],
+  "pros": [
+   "Mahindra's flagship three-row electric SUV on the INGLO platform"
+  ],
+  "cons": [
+   "Battery, range and price not announced yet"
+  ],
+  "sources": [
+   "https://www.autocarindia.com/car-news/mahindra-beacon-name-revealed-for-production-spec-be-07-suv-441625",
+   "https://www.timesdrive.in/news/mahindra-beacon-electric-suv-india-debut-on-january-11-what-to-expect-from-this-7-seater-ev-article-156699059"
+  ]
+ },
+ {
+  "slug": "mahindra-vision-s",
+  "brand": "mahindra",
+  "brand_name": "Mahindra",
+  "name": "Vision S",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027 (production starts 2027 per Mahindra; press expects H1 2027)",
+  "body": "compact-suv",
+  "fuels": null,
+  "trans": null,
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mahindra-xuv-3xo",
+   "tata-nexon",
+   "maruti-brezza"
+  ],
+  "pros": [
+   "First SUV on Mahindra's new multi-energy NU_IQ (Freedom NU) platform"
+  ],
+  "cons": [
+   "Engines, price and specs not announced"
+  ],
+  "sources": [
+   "https://mahindra.com/news-room/press-release/en/mahindra-unveils-global-vision-2027-showcases-four-world-beating-suv-design-concepts-based-on-modular-multi-energy-nu-iq-platform",
+   "https://www.carwale.com/news/mahindra-vision-s-x-t-production-to-start-in-2027/",
+   "https://www.autocarindia.com/car-news-amp/upcoming-mahindra-launches-and-debuts-in-2027-441614"
+  ]
+ }
+]

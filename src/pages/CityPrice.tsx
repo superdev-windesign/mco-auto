@@ -1,7 +1,10 @@
 import { Link, useParams } from 'react-router-dom'
 import { brandBySlug } from '../data/brands'
 import { CITIES, stateByCode } from '../data/states'
-import { Breadcrumb, Faq } from '../components/ui'
+import { ArrowRightIcon } from '@agenticuix/react'
+import CarPic from '../components/CarPic'
+import CityLinks from '../components/CityLinks'
+import { Breadcrumb, Faq, TableCard } from '../components/ui'
 import { onRoad } from '../lib/calc'
 import { inr, lakh } from '../lib/format'
 import { variants, useCar, useTitle } from '../lib/hooks'
@@ -21,56 +24,61 @@ export default function CityPrice() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], [b.name, `/brand/${b.slug}`], [car.name, `/car/${car.slug}`], [`Price in ${c.name}`]]} />
-      <h1 className="text-3xl font-black sm:text-4xl">{b.name} {car.name} price in {c.name}</h1>
-      {rows.length > 0 && (
-        <p className="mt-2 max-w-3xl text-muted">
-          The {car.name} costs between <b className="text-ink">{inr(lo.o.total)}</b> and <b className="text-ink">{inr(hi.o.total)}</b> on-road in {c.name} across {rows.length} variants, including {st.name} road tax, registration, insurance and other charges.
-        </p>
-      )}
-      <Link to={`/car/${car.slug}`} className="link mt-2 inline-block">See full {car.name} details: variants, features and mileage →</Link>
-
-      <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
-        <table className="tbl">
-          <thead>
-            <tr>
-              <th>Variant</th>
-              <th className="num">Ex-showroom</th>
-              <th className="num">RTO</th>
-              <th className="num">Insurance</th>
-              <th className="num">Other</th>
-              <th className="num">On-road {c.name}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map(({ v, o }) => (
-              <tr key={v.id}>
-                <td className="font-semibold">{v.name}</td>
-                <td className="num">{inr(o.ex)}</td>
-                <td className="num">{inr(o.roadTax)}</td>
-                <td className="num">{inr(o.insurance)}</td>
-                <td className="num">{inr(o.reg + o.tcs + o.fastag + o.local)}</td>
-                <td className="num font-bold text-brand">{inr(o.total)}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <div className="grid items-center gap-6 md:grid-cols-[1fr_340px]">
+        <div>
+          <h1 className="text-3xl font-semibold sm:text-4xl">{b.name} {car.name} price in {c.name}</h1>
+          {rows.length > 0 && (
+            <p className="mt-3 max-w-2xl text-lg text-fg-secondary">
+              On-road from <b className="font-semibold text-fg tabular-nums">{inr(lo.o.total)}</b> to <b className="font-semibold text-fg tabular-nums">{inr(hi.o.total)}</b> across {rows.length} variants, with {st.name} road tax, registration, insurance and other charges.
+            </p>
+          )}
+          <Link to={`/car/${car.slug}`} className="btn-ghost mt-5 text-sm">
+            See variants, features and mileage
+            <ArrowRightIcon className="size-4" aria-hidden />
+          </Link>
+        </div>
+        <CarPic car={car} bare className="aspect-[16/9] w-full" sizes="340px" />
       </div>
-      <p className="mt-3 max-w-3xl text-sm text-muted">
+
+      <TableCard className="mt-6">
+        <thead>
+          <tr>
+            <th>Variant</th>
+            <th className="num max-md:hidden">Ex-showroom</th>
+            <th className="num max-md:hidden">Road tax</th>
+            <th className="num max-md:hidden">Insurance</th>
+            <th className="num max-md:hidden">Other charges</th>
+            <th className="num">On-road in {c.name}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(({ v, o }) => (
+            <tr key={v.id}>
+              <td className="font-semibold">{v.name}</td>
+              <td className="num max-md:hidden">{inr(o.ex)}</td>
+              <td className="num max-md:hidden">{inr(o.roadTax)}</td>
+              <td className="num max-md:hidden">{inr(o.insurance)}</td>
+              <td className="num max-md:hidden">{inr(o.reg + o.tcs + o.fastag + o.local)}</td>
+              <td className="num font-semibold">
+                {inr(o.total)}
+                <span className="block text-xs font-normal text-fg-secondary md:hidden">{inr(o.ex)} ex-showroom</span>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </TableCard>
+      <p className="mt-3 max-w-3xl text-sm text-fg-secondary">
         How we calculate: ex-showroom price plus {st.name} road tax ({st.slabs.join('% / ')}% by price slab{st.dieselAdd ? `, +${st.dieselAdd}% for diesel` : ''}{st.evRate === 0 ? ', EVs exempt' : ''}), registration and HSRP, a first-year insurance estimate, TCS above ₹10 lakh and FASTag. These are estimates: confirm with your dealer.
       </p>
 
-      <section className="mt-10">
-        <h2 className="mb-3 text-2xl font-extrabold">{car.name} price in other cities</h2>
-        <div className="flex flex-wrap gap-2">
-          {CITIES.filter((x) => x.slug !== c.slug).map((x) => (
-            <Link key={x.slug} to={`/car/${car.slug}/price-in/${x.slug}`} className="chip">{x.name}</Link>
-          ))}
-        </div>
+      <section className="mt-12">
+        <h2 className="mb-4 text-2xl font-semibold">{car.name} price in other cities</h2>
+        <CityLinks car={car} skip={c.slug} />
       </section>
 
       {rows.length > 0 && (
-        <section className="mt-10">
-          <h2 className="mb-3 text-2xl font-extrabold">FAQs</h2>
+        <section className="mt-12">
+          <h2 className="mb-4 text-2xl font-semibold">FAQs</h2>
           <Faq
             items={[
               [`What is the on-road price of the ${car.name} in ${c.name}?`, `From ${inr(lo.o.total)} for the ${lo.v.name} to ${inr(hi.o.total)} for the ${hi.v.name}.`],

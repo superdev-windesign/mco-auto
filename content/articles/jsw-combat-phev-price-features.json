@@ -1,0 +1,114 @@
+{
+  "slug": "jsw-combat-phev-price-features",
+  "section": "news",
+  "title": "JSW Combat plug-in hybrid SUV: price, range and who should consider it",
+  "date": "2026-12-23",
+  "cat": "Launch",
+  "author": "Motor Cosmo Desk",
+  "summary": "JSW Motors' first car costs ₹40.99 lakh, drives 89 km on electricity alone and takes on the Toyota Fortuner. Deliveries start in January.",
+  "cars": [
+    "jsw-combat",
+    "toyota-fortuner",
+    "mg-hector-tomahawk-phev"
+  ],
+  "tags": [
+    "JSW",
+    "plug-in hybrid"
+  ],
+  "hero": {
+    "src": "articles/jsw-combat-phev-price-features/hero.webp",
+    "alt": "JSW Combat plug-in hybrid. From ₹40.99 lakh, 89 km on electricity",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "JSW Motors, a separate company from JSW MG, has entered the car market with a large, boxy SUV called the Combat. It is a plug-in hybrid: it has a petrol engine, but you can also charge it and drive on electricity for daily trips. It was launched in early December, and test drives began on 21 December."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "JSW Combat"
+      ],
+      "rows": [
+        [
+          "Price (introductory)",
+          "JX5 ₹40.99 lakh, JX7 ₹42.99 lakh"
+        ],
+        [
+          "Engine",
+          "1.5-litre turbo-petrol with two motors"
+        ],
+        [
+          "Battery",
+          "18.4 kWh"
+        ],
+        [
+          "Electric-only range",
+          "89 km (certified)"
+        ],
+        [
+          "Combined range",
+          "Over 1,100 km (claimed)"
+        ],
+        [
+          "Drive",
+          "Front-wheel drive only"
+        ],
+        [
+          "Seats and boot",
+          "5 seats, 580 litres"
+        ],
+        [
+          "Warranty",
+          "5 years or 1.5 lakh km"
+        ],
+        [
+          "Deliveries",
+          "From mid-January 2027"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is good"
+    },
+    {
+      "type": "list",
+      "items": [
+        "89 km of electric driving covers most daily commutes, so weekday petrol use can be close to zero if you charge at home.",
+        "A full charge on a 7.2 kW wall box takes about three hours. That charger costs extra.",
+        "The equipment is strong, with a 15.6-inch screen, six airbags and Level 2 driver assistance."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to check first"
+    },
+    {
+      "type": "list",
+      "items": [
+        "It looks like an off-roader but has no all-wheel-drive option.",
+        "It has five seats, while the Fortuner has seven.",
+        "It has not been crash-tested by Bharat NCAP.",
+        "JSW is a new car brand. Ask where the nearest service centre will be. The company plans about 100 outlets in 50 cities by mid-January."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "A clever choice if you can charge at home, need five seats and live near a JSW outlet. If you need seven seats, real off-road ability or a proven service network, the Fortuner remains the safer buy."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/jsw-combat-launched-at-rs-4099-lakh-441491"
+    },
+    {
+      "name": "V3Cars",
+      "url": "https://www.v3cars.com/news/jsw-combat-phev-suv-launched-in-india-price"
+    }
+  ]
+}

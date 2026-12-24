@@ -1,18 +1,18 @@
-// A tiny reactive store persisted to localStorage. It stands in for a backend in
-// this build: every read/write goes through the functions below, so swapping it
-// for real API calls later only touches this file.
+// A tiny reactive store. Preferences live in this browser (localStorage). The account, the shortlist,
+// enquiries, mileage reports and comparison reports live on our server; see lib/api.ts and server/.
+import { api } from './api'
+import { seatsOf, variantsOf } from './calc'
 import { useSyncExternalStore } from 'react'
 import { SEED_CARS, type CarModel, type Fuel } from '../data/cars'
-import { SEED_NEWS, type Article } from '../data/news'
 
 export type Role = 'user' | 'admin'
 export interface User {
   id: string
   name: string
   email: string
+  picture: string
   phone: string
   city: string
-  pass: string // SHA-256 hex (demo only)
   role: Role
   created: string
   wishlist: string[]
@@ -70,6 +70,14 @@ export interface MileageReport {
   created: string
 }
 
+/** A comparison report the visitor downloaded. */
+export interface ComparisonReport {
+  id: string
+  variants: string[]
+  state: string
+  created: string
+}
+
 export interface PriceChange {
   id: string
   car: string
@@ -82,13 +90,17 @@ export interface PriceChange {
 export interface DB {
   v: number
   cars: CarModel[]
-  news: Article[]
-  users: User[]
-  session: string | null
+  /** The signed-in visitor, as last sent by the server. */
+  user: User | null
+  /** This visitor's own enquiries and comparison reports. */
   leads: Lead[]
+  comparisons: ComparisonReport[]
+  /** Approved mileage reports from owners, plus the ones sent from this browser. */
   reports: MileageReport[]
   priceLog: PriceChange[]
   notices: Notice[]
+  /** Starting price of each shortlisted car when it was last seen, for price-drop alerts. */
+  seenPrice: Record<string, number>
   recent: string[]
   compare: string[] // variant ids
   stateCode: string
@@ -96,7 +108,7 @@ export interface DB {
 }
 
 const KEY = 'mco-auto-db'
-const VERSION = 3
+const VERSION = 5
 
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4)
 export { uid }
@@ -107,31 +119,13 @@ function seed(): DB {
   return {
     v: VERSION,
     cars: SEED_CARS,
-    news: SEED_NEWS,
-    users: [
-      // Demo admin. Password: admin123 (hashed below on first load).
-      { id: 'admin', name: 'MCO Admin', email: 'admin@mcoauto.in', phone: '9000000000', city: 'Delhi', pass: '240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9', role: 'admin', created: '2026-11-01T00:00:00.000Z', wishlist: [], saved: [] },
-    ],
-    session: null,
-    leads: [
-      { id: 'l1', type: 'test-drive', name: 'Rohit Verma', phone: '98xxxxxx21', city: 'Jaipur', car: 'tata-nexon', date: '2026-11-29', slot: 'Morning', status: 'new', created: '2026-11-26T10:12:00.000Z' },
-      { id: 'l2', type: 'quote', name: 'Sana Sheikh', phone: '97xxxxxx08', city: 'Pune', car: 'hyundai-creta', status: 'contacted', created: '2026-11-25T15:40:00.000Z' },
-      { id: 'l3', type: 'loan', name: 'Prakash N.', phone: '99xxxxxx77', city: 'Bengaluru', car: 'mahindra-xuv-3xo', message: 'Loan for ₹8 lakh, 5 years', status: 'new', created: '2026-11-24T09:05:00.000Z' },
-    ],
-    reports: [
-      { id: 'r1', car: 'maruti-swift', fuel: 'Petrol', city: 16.2, highway: 22.8, kms: 8400, note: 'Mostly Delhi traffic with AC on.', name: 'Ankit', status: 'approved', created: '2026-11-20T00:00:00.000Z' },
-      { id: 'r2', car: 'tata-nexon-ev', fuel: 'Electric', city: 320, highway: 285, kms: 15200, note: 'Long Range, Eco mode in city.', name: 'Meera', status: 'approved', created: '2026-11-18T00:00:00.000Z' },
-      { id: 'r3', car: 'hyundai-creta', fuel: 'Petrol', city: 11.4, highway: 16.9, kms: 5100, note: 'IVT, Bengaluru traffic.', name: 'Karthik', status: 'pending', created: '2026-11-26T00:00:00.000Z' },
-    ],
-    priceLog: [
-      { id: 'p1', car: 'maruti-e-vitara', from: [0, 0], to: [17.5, 26], date: '2026-11-26', kind: 'LAUNCH' },
-      { id: 'p2', car: 'tata-sierra', from: [0, 0], to: [11.49, 21.29], date: '2026-11-25', kind: 'LAUNCH' },
-      { id: 'p3', car: 'hyundai-venue', from: [7.94, 13.62], to: [7.94, 15.69], date: '2026-11-24', kind: 'FACELIFT' },
-      { id: 'p4', car: 'toyota-innova-hycross', from: [19.77, 30.98], to: [19.94, 31.34], date: '2026-11-22', kind: 'PRICE' },
-      { id: 'p5', car: 'tata-nexon', from: [7.99, 15.99], to: [7.99, 15.8], date: '2026-11-08', kind: 'PRICE' },
-      { id: 'p6', car: 'skoda-octavia-rs', from: [0, 0], to: [44, 46], date: '2026-11-10', kind: 'LAUNCH' },
-    ],
+    user: null,
+    leads: [],
+    comparisons: [],
+    reports: [],
+    priceLog: [],
     notices: [],
+    seenPrice: {},
     recent: [],
     compare: [],
     stateCode: 'DL',
@@ -139,12 +133,40 @@ function seed(): DB {
   }
 }
 
+// Cars ship with the build, so only admin changes to them are stored.
+// Returning visitors then always see the latest prices.
+interface Edits<T> {
+  changed: T[]
+  removed: string[]
+}
+type Stored = Omit<DB, 'cars'> & { cars: Edits<CarModel> }
+
+function editsOf<T extends { slug: string }>(list: T[], base: T[]): Edits<T> {
+  const original = new Map(base.map((x) => [x.slug, JSON.stringify(x)]))
+  const kept = new Set(list.map((x) => x.slug))
+  return {
+    changed: list.filter((x) => original.get(x.slug) !== JSON.stringify(x)),
+    removed: base.filter((x) => !kept.has(x.slug)).map((x) => x.slug),
+  }
+}
+
+function applyEdits<T extends { slug: string }>(base: T[], { changed, removed }: Edits<T>): T[] {
+  const bySlug = new Map(changed.map((x) => [x.slug, x]))
+  const known = new Set(base.map((x) => x.slug))
+  return [
+    ...changed.filter((x) => !known.has(x.slug)),
+    ...base.filter((x) => !removed.includes(x.slug)).map((x) => bySlug.get(x.slug) ?? x),
+  ]
+}
+
 function load(): DB {
   try {
     const raw = localStorage.getItem(KEY)
     if (raw) {
-      const d = JSON.parse(raw) as DB
-      if (d.v === VERSION) return d
+      const d = JSON.parse(raw) as Stored
+      if (d.v === VERSION) return { ...d, cars: applyEdits(SEED_CARS, d.cars) }
+      // Older builds kept demo accounts and enquiries in the browser. Keep only the visitor's preferences.
+      return { ...seed(), recent: d.recent ?? [], compare: d.compare ?? [], stateCode: d.stateCode ?? 'DL', lang: d.lang ?? 'en' }
     }
   } catch {
     /* storage unavailable */
@@ -157,7 +179,8 @@ const listeners = new Set<() => void>()
 
 function persist() {
   try {
-    localStorage.setItem(KEY, JSON.stringify(db))
+    const stored: Stored = { ...db, cars: editsOf(db.cars, SEED_CARS) }
+    localStorage.setItem(KEY, JSON.stringify(stored))
   } catch {
     /* ignore quota / privacy mode */
   }
@@ -182,71 +205,118 @@ export function useDB<T>(sel: (d: DB) => T): T {
       return () => listeners.delete(cb)
     },
     () => sel(db),
+    () => sel(db),
   )
 }
 
-export function resetDemo() {
-  db = seed()
-  persist()
-  listeners.forEach((l) => l())
+/** Drops the admin's own edits to cars in this browser. */
+export function resetEdits() {
+  update((d) => {
+    d.cars = SEED_CARS
+    d.priceLog = []
+  })
 }
 
-// ---------- Auth ----------
-export async function sha256(s: string) {
+// ---------- Account ----------
+interface Garage {
+  user: User | null
+  leads?: Lead[]
+  comparisons?: ComparisonReport[]
+}
+
+function setGarage(g: Garage) {
+  update((d) => {
+    d.user = g.user
+    d.leads = g.leads ?? []
+    d.comparisons = g.comparisons ?? []
+    if (g.user) priceDrops(d, g.user)
+  })
+}
+
+/** Tells the visitor when a shortlisted car starts lower than when they last looked. */
+function priceDrops(d: DB, u: User) {
+  const seen: Record<string, number> = {}
+  for (const slug of u.wishlist) {
+    const car = d.cars.find((c) => c.slug === slug)
+    if (!car) continue
+    const before = d.seenPrice[slug]
+    if (before && car.price[0] < before)
+      d.notices.push({ id: uid(), userId: u.id, date: now(), read: false, link: `/car/${slug}`, text: `Price drop: ${car.name} now starts at ₹${car.price[0]} Lakh (was ₹${before} Lakh).` })
+    seen[slug] = car.price[0]
+  }
+  d.seenPrice = seen
+}
+
+/** Asks the server who is signed in. Runs once when the site opens. */
+export async function loadAccount() {
   try {
-    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s))
-    return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('')
+    setGarage(await api<Garage>('GET', '/me'))
   } catch {
-    // Fallback for contexts without SubtleCrypto (not secure; demo only)
-    let h = 0
-    for (const c of s) h = (Math.imul(31, h) + c.charCodeAt(0)) | 0
-    return 'x' + (h >>> 0).toString(16)
+    /* offline or a preview without the API: keep what we have */
+  }
+  try {
+    const { reports } = await api<{ reports: MileageReport[] }>('GET', '/mileage')
+    update((d) => {
+      const known = new Set(reports.map((r) => r.id))
+      d.reports = [...d.reports.filter((r) => r.status === 'pending' && !known.has(r.id)), ...reports]
+    })
+  } catch {
+    /* same */
   }
 }
 
-export async function signUp(u: { name: string; email: string; phone: string; city: string; password: string }) {
-  const email = u.email.trim().toLowerCase()
-  if (db.users.some((x) => x.email === email)) throw new Error('An account with this email already exists.')
-  const pass = await sha256(u.password)
-  const id = uid()
-  update((d) => {
-    d.users.push({ id, name: u.name.trim(), email, phone: u.phone.trim(), city: u.city.trim(), pass, role: 'user', created: now(), wishlist: [], saved: [] })
-    d.session = id
-    d.notices.push({ id: uid(), userId: id, text: `Welcome to MCO Auto, ${u.name.trim().split(' ')[0]}! Save cars and searches to get price alerts.`, link: '/account', date: now(), read: false })
-  })
+export async function signInWithGoogle(credential: string) {
+  const g = await api<Garage & { user: User; isNew: boolean }>('POST', '/auth/google', { credential })
+  setGarage(g)
+  if (g.isNew)
+    update((d) => void d.notices.push({ id: uid(), userId: g.user.id, text: `Welcome to Motor Cosmo, ${g.user.name.split(' ')[0]}! Shortlist cars to get price-drop alerts here.`, link: '/account', date: now(), read: false }))
+  return g.user
 }
 
-export async function signIn(email: string, password: string) {
-  const u = db.users.find((x) => x.email === email.trim().toLowerCase())
-  const pass = await sha256(password)
-  if (!u || u.pass !== pass) throw new Error('Email or password is incorrect.')
-  update((d) => {
-    d.session = u.id
-  })
-  return u
+export async function signOut() {
+  setGarage({ user: null })
+  try {
+    await api('POST', '/auth/logout', {})
+  } catch {
+    /* the cookie runs out on its own */
+  }
 }
 
-export const signOut = () => update((d) => void (d.session = null))
+export async function saveProfile(p: { name: string; phone: string; city: string }) {
+  const { user } = await api<{ user: User }>('PATCH', '/me', p)
+  update((d) => void (d.user = user))
+}
+
+export async function deleteAccount() {
+  await api('DELETE', '/me')
+  setGarage({ user: null })
+}
 
 export function useUser() {
-  return useDB((d) => d.users.find((u) => u.id === d.session) ?? null)
+  return useDB((d) => d.user)
+}
+
+let syncTimer: ReturnType<typeof setTimeout> | undefined
+/** Changes the shortlist or the saved searches here at once, then on the server. */
+export function changeGarage(fn: (u: User) => void) {
+  update((d) => {
+    if (!d.user) return
+    fn(d.user)
+    priceDrops(d, d.user)
+  })
+  clearTimeout(syncTimer)
+  syncTimer = setTimeout(() => {
+    if (db.user) api('PATCH', '/me', { wishlist: db.user.wishlist, saved: db.user.saved }).catch(() => {})
+  }, 500)
 }
 
 // ---------- Wishlist / saved searches ----------
 export function toggleWish(slug: string) {
-  update((d) => {
-    const u = d.users.find((x) => x.id === d.session)
-    if (!u) return
-    u.wishlist = u.wishlist.includes(slug) ? u.wishlist.filter((s) => s !== slug) : [slug, ...u.wishlist]
-  })
+  changeGarage((u) => void (u.wishlist = u.wishlist.includes(slug) ? u.wishlist.filter((s) => s !== slug) : [slug, ...u.wishlist]))
 }
 
 export function saveSearch(label: string, query: string, maxPrice?: number) {
-  update((d) => {
-    const u = d.users.find((x) => x.id === d.session)
-    if (!u) return
-    u.saved.unshift({ id: uid(), label, query, maxPrice, alerts: true, created: now() })
-  })
+  changeGarage((u) => void u.saved.unshift({ id: uid(), label, query, maxPrice, alerts: true, created: now() }))
 }
 
 // ---------- Cars (admin) ----------
@@ -259,19 +329,6 @@ export function upsertCar(car: CarModel, kind: PriceChange['kind'] = 'PRICE') {
     const changed = !prev || prev.price[0] !== car.price[0] || prev.price[1] !== car.price[1]
     if (changed) {
       d.priceLog.unshift({ id: uid(), car: car.slug, from: prev ? prev.price : [0, 0], to: car.price, date: now().slice(0, 10), kind: prev ? kind : 'LAUNCH' })
-      // Price-drop alerts for wishlists and saved searches
-      if (prev && car.price[0] < prev.price[0]) {
-        for (const u of d.users) {
-          const inWish = u.wishlist.includes(car.slug)
-          const matching = u.saved.filter((s) => s.alerts && matchesQuery(car, s.query))
-          if (inWish || matching.length) {
-            d.notices.push({
-              id: uid(), userId: u.id, date: now(), read: false, link: `/car/${car.slug}`,
-              text: `Price drop: ${car.name} now starts at ₹${car.price[0]} Lakh (was ₹${prev.price[0]} Lakh)${matching.length ? ` and matches your saved search "${matching[0].label}"` : ''}.`,
-            })
-          }
-        }
-      }
     }
   })
 }
@@ -294,32 +351,42 @@ export function matchesQuery(c: CarModel, query: string) {
   const seats = Number(p.get('seats') || 0)
   const trans = p.get('trans')
   const q = (p.get('q') || '').toLowerCase()
-  if (fuel && !fuel.split(',').some((f) => c.fuels.includes(f as Fuel))) return false
   if (body && !body.split(',').includes(c.body)) return false
   if (brand && !brand.split(',').includes(c.brand)) return false
-  if (trans === 'auto' && !c.trans.some((t) => t !== 'Manual')) return false
-  if (trans === 'manual' && !c.trans.includes('Manual')) return false
-  if (min && c.price[1] < min) return false
-  if (max && c.price[0] > max) return false
-  if (seats && c.seats < seats) return false
+  // One real variant has to meet the fuel, gearbox, price and seats together.
+  const fuels = fuel ? fuel.split(',') : null
+  const fits = variantsOf(c).some(
+    (v) =>
+      (!fuels || fuels.includes(v.fuel)) &&
+      (!trans || (trans === 'auto') === (v.trans !== 'Manual')) &&
+      (!min || v.price >= min) &&
+      (!max || v.price <= max) &&
+      (!seats || Math.max(...(v.seats ? [v.seats] : seatsOf(c))) >= seats),
+  )
+  if (!fits) return false
   if (q && !`${c.name} ${c.brand} ${c.body}`.toLowerCase().includes(q)) return false
   return true
 }
 
 // ---------- Leads ----------
-export function addLead(l: Omit<Lead, 'id' | 'status' | 'created'>) {
+export async function addLead(l: Omit<Lead, 'id' | 'status' | 'created'>) {
+  const { lead } = await api<{ lead: Lead }>('POST', '/leads', l)
   update((d) => {
-    d.leads.unshift({ ...l, id: uid(), status: 'new', created: now(), userId: d.session ?? undefined })
-    if (d.session) {
-      d.notices.push({ id: uid(), userId: d.session, date: now(), read: false, link: '/account', text: `We received your ${l.type.replace('-', ' ')} request${l.car ? ' for ' + (d.cars.find((c) => c.slug === l.car)?.name ?? '') : ''}. A dealer partner will call you.` })
-    }
+    if (!d.user) return
+    d.leads.unshift(lead)
+    d.notices.push({ id: uid(), userId: d.user.id, date: now(), read: false, link: '/account?tab=enquiries', text: `We received your ${l.type.replace('-', ' ')} request${l.car ? ' for ' + (d.cars.find((c) => c.slug === l.car)?.name ?? '') : ''}.` })
   })
 }
 
-export function addReport(r: Omit<MileageReport, 'id' | 'status' | 'created'>) {
-  update((d) => {
-    d.reports.unshift({ ...r, id: uid(), status: 'pending', created: now(), userId: d.session ?? undefined })
-  })
+export async function addReport(r: Omit<MileageReport, 'id' | 'status' | 'created'>) {
+  const { report } = await api<{ report: MileageReport }>('POST', '/mileage', r)
+  update((d) => void d.reports.unshift(report))
+}
+
+/** Notes that this visitor took a comparison report, and keeps it in My Garage. */
+export async function addComparison(variants: string[], state: string) {
+  const { comparison } = await api<{ comparison: ComparisonReport }>('POST', '/comparisons', { variants, state })
+  update((d) => void (d.comparisons = [comparison, ...d.comparisons].slice(0, 20)))
 }
 
 export function viewed(slug: string) {

@@ -10,7 +10,10 @@ export function rupeesShort(n: number) {
 }
 
 export function priceRange(p: [number, number]) {
-  return p[0] === p[1] ? lakh(p[0]) : `${lakh(p[0])} – ${lakh(p[1]).replace('₹', '')}`
+  if (p[0] === p[1]) return lakh(p[0])
+  const [a, b] = [lakh(p[0]), lakh(p[1]).replace('₹', '')]
+  // Say the unit once when both ends share it: ₹7.45 – 14.57 Lakh
+  return `${a.split(' ')[1] === b.split(' ')[1] ? a.split(' ')[0] : a} – ${b}`
 }
 
 export const fmtDate = (iso: string) =>
@@ -24,3 +27,6 @@ export const monthLabel = (ym: string) => {
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 
 export const num = (n: number) => n.toLocaleString('en-IN')
+
+/** JSON for a <script> tag: "<" is escaped so that no text can end the script. */
+export const jsonForScript = (v: unknown) => JSON.stringify(v).replace(/</g, '\\u003c')

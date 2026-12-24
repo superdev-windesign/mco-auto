@@ -1,17 +1,12 @@
 import { useMemo } from 'react'
+import { useLocation } from 'react-router-dom'
 import { useDB } from './store'
 import { variantsOf, type Variant } from './calc'
 import type { CarModel } from '../data/cars'
+import { fullTitle } from '../../server/articles/lib.mjs'
+import { ABOUT, seoFor } from './seo'
 
-const vCache = new WeakMap<CarModel, Variant[]>()
-export function variants(m: CarModel) {
-  let v = vCache.get(m)
-  if (!v) {
-    v = variantsOf(m)
-    vCache.set(m, v)
-  }
-  return v
-}
+export const variants = variantsOf
 
 export const useCars = () => useDB((d) => d.cars)
 export const useStateCode = () => useDB((d) => d.stateCode)
@@ -29,8 +24,16 @@ export function findVariant(cars: CarModel[], id: string): { car: CarModel; vari
   return variant ? { car, variant } : null
 }
 
-export function useTitle(t: string) {
+/**
+ * The tab title, and the line search engines show under it. Pages listed in lib/seo.ts take both from there,
+ * so the title here is for the rest: filtered lists (/cars?status=new), articles and private pages.
+ */
+export function useTitle(t: string, description = ABOUT) {
+  const { pathname, search } = useLocation()
   useMemo(() => {
-    document.title = t ? `${t} | MCO Auto` : 'MCO Auto'
-  }, [t])
+    if (typeof document === 'undefined') return
+    const seo = search ? null : seoFor(pathname)
+    document.title = seo?.title ?? (t ? fullTitle(t) : 'Motor Cosmo: find the right car')
+    document.querySelector('meta[name="description"]')?.setAttribute('content', seo?.description ?? description)
+  }, [t, description, pathname, search])
 }

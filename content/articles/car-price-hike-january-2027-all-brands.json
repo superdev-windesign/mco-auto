@@ -1,0 +1,188 @@
+{
+  "slug": "car-price-hike-january-2027-all-brands",
+  "title": "Car prices go up in January 2027: 14 brands, and what it means for your budget",
+  "date": "2026-12-21",
+  "cat": "Price update",
+  "author": "Motor Cosmo Desk",
+  "summary": "Tata, Maruti, Hyundai, Mahindra, Kia and nine others have announced increases. Here is each brand's figure, what it does to your EMI, and who should hurry.",
+  "cars": [
+    "maruti-swift",
+    "tata-nexon",
+    "hyundai-creta",
+    "mahindra-xuv-3xo"
+  ],
+  "tags": [
+    "price hike",
+    "January 2027",
+    "buying advice"
+  ],
+  "hero": {
+    "src": "articles/car-price-hike-january-2027-all-brands/hero.webp",
+    "alt": "Prices go up in January. Every brand's hike, in one list",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "If you plan to buy a new car in the next few weeks, the calendar matters. Fourteen carmaker announcements for January 2027 are in, and most take effect on 1 January."
+    },
+    {
+      "type": "p",
+      "text": "The numbers below are upper limits. Your variant may go up by much less, and most brands have not yet published variant-wise prices."
+    },
+    {
+      "type": "image",
+      "src": "articles/car-price-hike-january-2027-all-brands/chart.webp",
+      "alt": "Bar chart of the maximum January 2027 price hike announced by brands that gave a percentage",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Brand-wise price hike"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Brand",
+        "Maximum hike",
+        "What it covers"
+      ],
+      "rows": [
+        [
+          "Tata",
+          "₹35,000",
+          "Petrol, diesel, CNG and electric models"
+        ],
+        [
+          "Maruti Suzuki",
+          "₹30,000",
+          "Select models, not named yet"
+        ],
+        [
+          "Hyundai",
+          "₹30,000",
+          "Whole range"
+        ],
+        [
+          "Skoda",
+          "₹30,000, or 3% on select models",
+          "Average is about 1%"
+        ],
+        [
+          "Mahindra",
+          "3.5%",
+          "Average is 1.5%, electric models included"
+        ],
+        [
+          "Renault",
+          "3.5%",
+          "Average is 1.5%"
+        ],
+        [
+          "MG",
+          "5%",
+          "Whole range"
+        ],
+        [
+          "Kia",
+          "2%",
+          "Whole range"
+        ],
+        [
+          "Citroen",
+          "3%",
+          "All models"
+        ],
+        [
+          "Jeep",
+          "2%",
+          "Whole range"
+        ],
+        [
+          "BYD",
+          "5%",
+          "Sealion 7 Dynamic only"
+        ],
+        [
+          "BMW and Mini",
+          "3%",
+          "Indian-built and imported models"
+        ],
+        [
+          "Mercedes-Benz",
+          "2.5%",
+          "Locally built models"
+        ],
+        [
+          "Audi",
+          "2%",
+          "Effective 1 January"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the hike costs you"
+    },
+    {
+      "type": "p",
+      "text": "On a car priced at ₹10 lakh, a 2% hike adds ₹20,000, 3.5% adds ₹35,000 and 5% adds ₹50,000. Road tax and insurance are linked to the car's price, so the on-road difference is a little higher."
+    },
+    {
+      "type": "p",
+      "text": "Spread over a loan, it looks smaller. An extra ₹30,000 borrowed for five years at 9% interest adds about ₹620 to the monthly EMI."
+    },
+    {
+      "type": "h2",
+      "text": "Why it is happening"
+    },
+    {
+      "type": "p",
+      "text": "The reason is much the same everywhere: costlier raw materials and parts, and in some cases higher transport costs. Several brands say they are absorbing part of the increase themselves."
+    },
+    {
+      "type": "h2",
+      "text": "Buy now or wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Buy now if you have already chosen the car, the dealer has your variant in stock, and it can be invoiced before 31 December.",
+        "Take your time if you are still comparing two cars. A hike of ₹20,000 to ₹30,000 costs less than living with the wrong car for seven years.",
+        "Wait if a new model you want arrives in early 2027, or if you want a 2027-registered car for resale."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Do not let the hike rush you into a car you have not driven. If you have decided, ask the dealer to confirm in writing which price applies if delivery slips into January."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "I have booked but not taken delivery. Which price will I pay?",
+          "a": "It depends on the brand and the dealer. Many bill at the price on the invoice date, not the booking date, so get the answer in writing."
+        },
+        {
+          "q": "Will every variant go up by the maximum?",
+          "a": "No. These are upper limits. Mahindra and Renault, for example, quote a maximum of 3.5% but an average of 1.5%."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626"
+    },
+    {
+      "name": "Smartprix",
+      "url": "https://www.smartprix.com/bytes/hyundai-maruti-mahindra-kia-and-more-announce-january-2027-price-hikes/"
+    },
+    {
+      "name": "News24",
+      "url": "https://news24online.com/auto/car-prices-increase-january-2027-fourteen-automakers/964774"
+    }
+  ]
+}

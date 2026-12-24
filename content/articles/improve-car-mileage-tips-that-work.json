@@ -1,0 +1,108 @@
+{
+  "slug": "improve-car-mileage-tips-that-work",
+  "section": "blog",
+  "title": "Get better mileage from your car: 8 habits that work and how to measure it",
+  "date": "2026-12-23",
+  "cat": "Maintenance",
+  "author": "Motor Cosmo Desk",
+  "summary": "No magic additives. Tyre pressure, smooth driving and the right gear do most of the work. Measure your real mileage first.",
+  "cars": [],
+  "tags": [
+    "mileage",
+    "fuel"
+  ],
+  "hero": {
+    "src": "articles/improve-car-mileage-tips-that-work/hero.webp",
+    "alt": "Checking tyre pressure with a gauge",
+    "credit": "Photo: pixel-shot.com / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "With petrol at ₹102 a litre in Delhi, small changes add up. If you drive 1,000 km a month at 14 kmpl, going to 16 kmpl saves about ₹912 every month. You do not need a gadget for that."
+    },
+    {
+      "type": "h2",
+      "text": "First, measure it properly"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fill the tank until the pump clicks off, and reset the trip meter.",
+        "Drive normally for at least 300 km.",
+        "Fill up again at the same pump, in the same way.",
+        "Divide the distance by the litres added. That is your real mileage."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The number on the dashboard is an estimate and is often a little optimistic."
+    },
+    {
+      "type": "image",
+      "src": "articles/improve-car-mileage-tips-that-work/photo.webp",
+      "alt": "Fuel gauge and speedometer of a car",
+      "caption": "Photo: deksaplan / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "Eight habits that help"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Keep tyres at the pressure on the door sticker, and check it when they are cold.",
+        "Press the accelerator gently from a signal. Hard starts burn the most fuel.",
+        "Look ahead and lift off early, so you brake less.",
+        "Use a higher gear. Stay near 2,000 rpm in the city if the engine is comfortable.",
+        "Take out what you do not need. Remove an empty roof carrier.",
+        "Set the AC to about 23 or 24 degrees. On the highway, keep the windows closed.",
+        "Switch off the engine at stops longer than a minute.",
+        "Service on time. A dragging brake or a blocked air filter wastes fuel."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Speed is expensive"
+    },
+    {
+      "type": "p",
+      "text": "Air resistance grows quickly with speed. Most cars are at their best at a steady 70 to 90 km/h. At 110 km/h, consumption is clearly higher. On a 300 km trip you may save 30 minutes, but you pay for it in fuel."
+    },
+    {
+      "type": "h2",
+      "text": "Skip these"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fuel additives and magnets that promise large savings.",
+        "Tyres pumped well above the recommended pressure. They grip less and wear unevenly.",
+        "Coasting downhill in neutral. You lose engine braking, and modern engines use almost no fuel in gear when you lift off."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If mileage falls suddenly by 15% or more, do not blame your driving. Ask a workshop to check brakes, sensors and tyres."
+    },
+    {
+      "type": "verdict",
+      "text": "Tyre pressure and a gentle right foot give the biggest gain for free. Measure for a month, change your habits, and measure again."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/india-car-news/10-tips-to-improve-your-cars-mileage-22197.htm"
+    },
+    {
+      "name": "Kia India",
+      "url": "https://www.kia.com/in/discover-kia/news/how-to-improve-car-mileage.html"
+    },
+    {
+      "name": "V3Cars: fuel prices",
+      "url": "https://www.v3cars.com/fuel-price-in-india"
+    }
+  ]
+}

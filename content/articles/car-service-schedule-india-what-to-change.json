@@ -1,0 +1,129 @@
+{
+  "slug": "car-service-schedule-india-what-to-change",
+  "section": "blog",
+  "title": "Car service schedule: what must be changed at 10,000, 20,000 and 40,000 km",
+  "date": "2026-12-23",
+  "cat": "Maintenance",
+  "author": "Motor Cosmo Desk",
+  "summary": "Oil every year, coolant much later, and no engine flush. Use this table to check your service estimate line by line.",
+  "cars": [],
+  "tags": [
+    "car service",
+    "maintenance"
+  ],
+  "hero": {
+    "src": "articles/car-service-schedule-india-what-to-change/hero.webp",
+    "alt": "Mechanic pouring engine oil during a service",
+    "credit": "Photo: uflypro / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "A service estimate often lists items your car does not need yet. The owner's manual tells you what is due. The table below uses Hyundai's published schedule for petrol cars as an example. Your car may differ, so always check your own manual."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Item",
+        "Typical interval, petrol",
+        "Diesel difference"
+      ],
+      "rows": [
+        [
+          "Engine oil and oil filter",
+          "10,000 km or 1 year",
+          "Same"
+        ],
+        [
+          "AC filter",
+          "10,000 km or 1 year",
+          "Same"
+        ],
+        [
+          "Engine air filter",
+          "30,000 km or 3 years",
+          "20,000 km or 2 years"
+        ],
+        [
+          "Brake fluid",
+          "40,000 km or 3 years",
+          "Same"
+        ],
+        [
+          "Fuel filter",
+          "60,000 km or 6 years on many models",
+          "20,000 km or 2 years"
+        ],
+        [
+          "Spark plugs",
+          "60,000 km or more, depends on engine",
+          "Not used"
+        ],
+        [
+          "Coolant",
+          "First at 1 lakh km or 5 years",
+          "Same"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Whichever comes first applies. If you drive only 4,000 km a year, you still need an oil change every year, because oil ages."
+    },
+    {
+      "type": "h2",
+      "text": "Electric cars"
+    },
+    {
+      "type": "p",
+      "text": "There is no engine oil, but service is not zero. An EV needs an AC filter, brake fluid, tyre rotation and, much later, battery coolant. Hyundai lists brake fluid for the Creta Electric at 20,000 km or two years."
+    },
+    {
+      "type": "image",
+      "src": "articles/car-service-schedule-india-what-to-change/photo.webp",
+      "alt": "Mechanic checking under the bonnet",
+      "caption": "Photo: zinkevych / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "Items to question on the bill"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Engine flush or oil additives, unless there is a specific problem.",
+        "Throttle body cleaning at every service.",
+        "AC disinfectant and interior cleaning you did not ask for.",
+        "Wheel alignment every time. It is needed if the car pulls to one side or after a big pothole."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to save without cutting corners"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ask for the estimate by item, before work starts.",
+        "Compare it with the schedule in your manual.",
+        "Ask for old parts to be shown to you.",
+        "Keep every bill. A full record helps your warranty and your resale price."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Follow the manual, on time and in full, and say no to the extras. That gives you a healthier car and a smaller bill."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hyundai India: maintenance schedule",
+      "url": "https://www.hyundai.com/in/en/connect-to-service/hyundai-service/periodic-maintenance-frequency"
+    },
+    {
+      "name": "Cars24: service guide",
+      "url": "https://www.cars24.com/article/car-service-guide"
+    }
+  ]
+}

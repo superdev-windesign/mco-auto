@@ -1,0 +1,94 @@
+{
+  "slug": "driving-in-fog-safety-tips-india",
+  "section": "blog",
+  "title": "Driving in fog this winter: 9 rules that keep you out of a pile-up",
+  "date": "2026-12-23",
+  "cat": "Safety",
+  "author": "Motor Cosmo Desk",
+  "summary": "High beam makes fog worse, and hazard lights confuse the driver behind. What to do before and during a foggy drive.",
+  "cars": [],
+  "tags": [
+    "winter",
+    "fog",
+    "road safety"
+  ],
+  "hero": {
+    "src": "articles/driving-in-fog-safety-tips-india/hero.webp",
+    "alt": "Car with headlamps on along a foggy road",
+    "credit": "Photo: Miva Magic / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "From late December to January, fog covers much of north India in the early morning. The most dangerous thing on a foggy road is speed you cannot see. These rules are simple, and they work."
+    },
+    {
+      "type": "h2",
+      "text": "Before you leave"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ask if the trip can wait until 10 am. Leaving late is the safest choice.",
+        "Clean the windscreen inside and outside, and all lamps.",
+        "Check that both fog lamps, tail lamps and brake lamps work.",
+        "Fill the washer tank and carry a torch and a warning triangle."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/driving-in-fog-safety-tips-india/photo.webp",
+      "alt": "Headlamps of cars in dense fog",
+      "caption": "Photo: user4266146 / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "On the road"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Use low beam and fog lamps. High beam reflects off the fog and blinds you.",
+        "Slow down until you can stop within the distance you can see. If you see only 50 metres, about 25 to 30 km/h is enough.",
+        "Keep at least twice your normal gap.",
+        "Follow the left edge line of the road, not the centre line.",
+        "Keep the defogger or AC on, and open a window slightly so you can hear traffic.",
+        "Brake early and gently, so the driver behind sees your lamps in time.",
+        "Do not overtake.",
+        "Do not drive with hazard lights on. Drivers behind may think you have stopped, and your indicators will not work.",
+        "If you cannot see the road, get off it. Stop at a fuel station or dhaba, never on the highway shoulder if you can avoid it."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "If you must stop on the road"
+    },
+    {
+      "type": "p",
+      "text": "Pull as far left as possible, switch on the hazard lights now, and move everyone away from traffic. Place the triangle well behind the car. Do not stand between vehicles."
+    },
+    {
+      "type": "h2",
+      "text": "If there is a crash ahead"
+    },
+    {
+      "type": "p",
+      "text": "Pile-ups grow because more cars arrive. If you can leave the car safely and get behind a barrier, do it. If not, stay belted with the hazard lights on, and call 112."
+    },
+    {
+      "type": "verdict",
+      "text": "Low beam, low speed, a big gap. If you cannot see three lane markings ahead, the right speed is zero, in a safe place."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Team-BHP",
+      "url": "https://www.team-bhp.com/safety/safe-driving-fog-guidelines-tips"
+    },
+    {
+      "name": "Business Today",
+      "url": "https://www.businesstoday.in/opinion/columns/story/the-fog-season-safety-checklist-every-driver-should-follow-509162-2026-01-02"
+    }
+  ]
+}

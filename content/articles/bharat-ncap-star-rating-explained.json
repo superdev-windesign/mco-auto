@@ -1,0 +1,139 @@
+{
+  "slug": "bharat-ncap-star-rating-explained",
+  "section": "blog",
+  "title": "Bharat NCAP explained: how a car earns 5 stars, and what changes in 2027",
+  "date": "2026-12-23",
+  "cat": "Safety",
+  "author": "Motor Cosmo Desk",
+  "summary": "A 5-star car needs 27 of 32 points for adults and 41 of 49 for children. Learn to read the score, and what a tougher test will add.",
+  "cars": [
+    "tata-harrier-ev",
+    "kia-seltos",
+    "maruti-dzire"
+  ],
+  "tags": [
+    "Bharat NCAP",
+    "crash test",
+    "safety"
+  ],
+  "hero": {
+    "src": "articles/bharat-ncap-star-rating-explained/hero.webp",
+    "alt": "How a car earns 5 stars. Bharat NCAP, explained",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Stars on a car advertisement are easy to like and easy to misread. Bharat NCAP is India's own crash test programme. It gives one rating for adults and another for children, and two five-star cars can have quite different scores."
+    },
+    {
+      "type": "image",
+      "src": "articles/bharat-ncap-star-rating-explained/chart.webp",
+      "alt": "Bar chart of Bharat NCAP adult safety scores",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "The three crash tests"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Front: the car hits a barrier at 64 km/h, with part of its nose taking the impact.",
+        "Side: a moving barrier hits the car at 50 km/h.",
+        "Pole: the car slides sideways into a pole at 29 km/h. This is needed for five stars."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Points needed"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Rating",
+        "Adult points (of 32)",
+        "Child points (of 49)"
+      ],
+      "rows": [
+        [
+          "5 stars",
+          "27",
+          "41"
+        ],
+        [
+          "4 stars",
+          "22",
+          "35"
+        ],
+        [
+          "3 stars",
+          "16",
+          "24"
+        ],
+        [
+          "2 stars",
+          "10",
+          "18"
+        ],
+        [
+          "1 star",
+          "4",
+          "9"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Points alone are not enough. A five-star car must also have stability control and curtain airbags. This is why a car with a strong body can still lose stars."
+    },
+    {
+      "type": "h2",
+      "text": "How to read a result"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check both ratings. The Honda Amaze has five stars for adults and four for children.",
+        "Compare points, not only stars. Within five stars, adult scores run from about 27 to a full 32.",
+        "Check that the rating is for the current model. A facelift or an export version may differ.",
+        "Heavier cars have an advantage when they hit lighter ones. A star rating does not cancel physics."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is coming"
+    },
+    {
+      "type": "p",
+      "text": "A tougher version, called Bharat NCAP 2.0, is planned from October 2027. The proposal adds a full-width front crash, a rear crash, pedestrian protection and credit for features that avoid accidents. The final rules had not been published when we checked, so details may change."
+    },
+    {
+      "type": "h2",
+      "text": "No rating? Do this"
+    },
+    {
+      "type": "p",
+      "text": "Not being tested does not prove that a car is unsafe, but you have less to go on. Look for six airbags, stability control and three-point belts on all seats, on the variant you will buy."
+    },
+    {
+      "type": "verdict",
+      "text": "Treat five stars for both adults and children as your starting point for a family car. Then choose on points and on standard safety equipment."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Spinny: how the test works",
+      "url": "https://www.spinny.com/blog/bharat-ncap-india-car-crash-safety-test/"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    },
+    {
+      "name": "Spinny: Bharat NCAP 2.0",
+      "url": "https://www.spinny.com/blog/bharat-ncap-2-0-from-october-2027-what-changes-in-indias-car-crash-test-ratings/"
+    }
+  ]
+}

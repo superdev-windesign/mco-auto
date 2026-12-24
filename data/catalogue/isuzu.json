@@ -1,0 +1,575 @@
+[
+ {
+  "slug": "isuzu-v-cross",
+  "brand": "isuzu",
+  "brand_name": "Isuzu",
+  "name": "D-Max V-Cross",
+  "status": "live",
+  "launched": "2026-02",
+  "expected": null,
+  "body": "pickup",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   25.5,
+   30.28
+  ],
+  "price_source": "autocarindia launch price list, 2026-02-23 (CarDekho Delhi shows older 26.01-30.50 list)",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1898 cc 4-cyl turbo diesel",
+  "power": "161 bhp",
+  "torque": "360 Nm",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.3,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5295,
+   1860,
+   1855,
+   3095
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Z Prestige Standard MT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Z Prestige Standard AT"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Z Prestige Standard MT"
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Z Prestige Standard AT"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "Z Prestige Standard MT"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Z Prestige Standard MT"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Z Standard 4x4 MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.5,
+    "seats": 5
+   },
+   {
+    "name": "Z Premium 4x4 MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 25.79,
+    "seats": 5
+   },
+   {
+    "name": "Z Prestige Standard 4x4 MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 27.0,
+    "seats": 5
+   },
+   {
+    "name": "Z Prestige Premium 4x4 MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 27.28,
+    "seats": 5
+   },
+   {
+    "name": "Z Prestige Standard 4x4 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 30.0,
+    "seats": 5
+   },
+   {
+    "name": "Z Prestige Premium 4x4 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 30.28,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Black Mica",
+   "Galena Grey",
+   "Nautilus Blue",
+   "Red Spinel Mica",
+   "Silky White Pearl",
+   "Silver Metallic",
+   "Splash White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "isuzu-hi-lander",
+   "mahindra-scorpio-n",
+   "toyota-fortuner"
+  ],
+  "pros": [
+   "4x4 with auto-locking differential standard on every variant",
+   "Big 10.3-inch screen and 360 camera on Z Prestige",
+   "Choice of 6-speed manual or automatic"
+  ],
+  "cons": [
+   "Base Z trim gets only two airbags and steel wheels",
+   "Cruise and powered seat only on automatic",
+   "Long pickup body is hard to park"
+  ],
+  "sources": [
+   "https://www.autocarindia.com/car-news/isuzu-launches-2026-d-max-v-cross-at-rs-255-lakh-439073",
+   "https://www.autocarindia.com/auto-features/which-variant-of-the-2026-isuzu-d-max-v-cross-should-you-buy-440271",
+   "https://www.cardekho.com/isuzu/v-cross/specs",
+   "https://www.cardekho.com/isuzu/v-cross/price-in-new-delhi"
+  ]
+ },
+ {
+  "slug": "isuzu-hi-lander",
+  "brand": "isuzu",
+  "brand_name": "Isuzu",
+  "name": "Hi-Lander",
+  "status": "live",
+  "launched": "2026-02",
+  "expected": null,
+  "body": "pickup",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   21.5,
+   23.6
+  ],
+  "price_source": "cardekho New Delhi ex-showroom, page seen 2026-12-22 (autox launch 2026-02-23: 21.05-23.88; carwale Mumbai Dec 2026: 21.05/23.60)",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1898 cc 4-cyl turbo diesel",
+  "power": "161 bhp",
+  "torque": "360 Nm",
+  "airbags_std": 2,
+  "airbags_max": 2,
+  "touchscreen_inch": 7,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5295,
+   1860,
+   1785,
+   3095
+  ],
+  "gc": 205,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "4x2 AT"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "4x2 AT"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "4x2 MT",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 21.5,
+    "seats": 5
+   },
+   {
+    "name": "4x2 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 23.6,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Silky White Pearl",
+   "Black Mica",
+   "Red Spinel Mica",
+   "Nautilus Blue",
+   "Galena Grey",
+   "Silver Metallic",
+   "Splash White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "isuzu-v-cross",
+   "mahindra-scorpio-n"
+  ],
+  "pros": [
+   "Cheapest way into the Isuzu lifestyle pickup",
+   "Automatic gearbox added in 2026",
+   "ESC and hill descent control standard"
+  ],
+  "cons": [
+   "Two-wheel drive only",
+   "Only two airbags",
+   "Rear camera and cruise only on the automatic"
+  ],
+  "sources": [
+   "https://www.cardekho.com/isuzu/hi-lander/specs",
+   "https://www.cardekho.com/isuzu/hi-lander/price-in-new-delhi",
+   "https://www.autox.com/news/car-news/2026-isuzu-d-max-hi-lander-launched-in-india-with-automatic-transmission-prices-begin-at-rs-2105-lakh-122974/",
+   "https://www.carwale.com/isuzu-cars/hi-lander/"
+  ]
+ },
+ {
+  "slug": "isuzu-mu-x",
+  "brand": "isuzu",
+  "brand_name": "Isuzu",
+  "name": "MU-X",
+  "status": "live",
+  "launched": "2022-05",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   34.53,
+   37.71
+  ],
+  "price_source": "cardekho New Delhi ex-showroom + carwale 'as of December 2026', 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Diesel": 12.31
+  },
+  "engine": "1898 cc 4-cyl turbo diesel",
+  "power": "161 bhp",
+  "torque": "360 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 9,
+  "ncap": null,
+  "boot": 878,
+  "dims": [
+   4825,
+   1860,
+   1860,
+   2845
+  ],
+  "gc": 230,
+  "features": {
+   "sunroof": {
+    "has": false,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": false,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": false,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": false,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": false,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "4x4 AT"
+   }
+  },
+  "variants": [
+   {
+    "name": "4x2 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 34.53,
+    "seats": 7
+   },
+   {
+    "name": "4x4 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 37.71,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Galena Grey",
+   "Nautilus Blue",
+   "Red Spinel Mica",
+   "Black Mica",
+   "Silver Metallic",
+   "Silky White Pearl"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-fortuner",
+   "jeep-meridian",
+   "mahindra-xuv700"
+  ],
+  "pros": [
+   "Six airbags standard",
+   "Body-on-frame with 4x4 option and 230 mm clearance",
+   "878-litre boot (CarDekho figure)"
+  ],
+  "cons": [
+   "No sunroof, ADAS or 360 camera at this price",
+   "Older 9-inch screen",
+   "Diesel automatic only"
+  ],
+  "sources": [
+   "https://www.cardekho.com/isuzu/mu-x/specs",
+   "https://www.cardekho.com/isuzu/mu-x/price-in-new-delhi",
+   "https://www.cardekho.com/isuzu/mu-x/colors",
+   "https://www.carwale.com/isuzu-cars/mu-x/"
+  ]
+ }
+]

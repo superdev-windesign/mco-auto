@@ -1,0 +1,133 @@
+{
+  "slug": "ev-battery-warranty-india-explained",
+  "section": "blog",
+  "title": "EV battery warranty in India: what 'lifetime' really means, brand by brand",
+  "date": "2026-12-23",
+  "cat": "EV guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "Lifetime usually means 15 years and only the first owner. We compare Tata, Mahindra, MG, Kia, Honda and VinFast terms.",
+  "cars": [
+    "tata-nexon-ev",
+    "mahindra-be-6",
+    "honda-alpha"
+  ],
+  "tags": [
+    "EV battery",
+    "warranty"
+  ],
+  "hero": {
+    "src": "articles/ev-battery-warranty-india-explained/hero.webp",
+    "alt": "EV battery warranty. What \"lifetime\" really means",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The battery is the most expensive part of an electric car, so its warranty matters more than any feature. Several brands now advertise a lifetime warranty. Read the small print, because it changes when the car is sold."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Brand or model",
+        "First owner",
+        "Second owner"
+      ],
+      "rows": [
+        [
+          "Tata Harrier EV, Curvv EV, Nexon EV 45",
+          "Lifetime, up to 15 years, no km limit",
+          "8 years or 1.6 lakh km"
+        ],
+        [
+          "Mahindra BE 6, XEV 9e",
+          "Lifetime",
+          "10 years or 2 lakh km"
+        ],
+        [
+          "MG Windsor Pro",
+          "Lifetime (reported for early buyers)",
+          "Standard terms, ask the dealer"
+        ],
+        [
+          "Honda Alpha",
+          "10 years or 2 lakh km",
+          "Same, it can be transferred"
+        ],
+        [
+          "VinFast",
+          "10 years or 2 lakh km",
+          "Ask the dealer"
+        ],
+        [
+          "Kia Carens Clavis EV",
+          "8 years or 1.6 lakh km",
+          "Ask the dealer"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Terms change, and offers can end. Ask for the warranty booklet of the exact variant before paying."
+    },
+    {
+      "type": "h2",
+      "text": "What the warranty covers"
+    },
+    {
+      "type": "p",
+      "text": "A battery slowly loses capacity, just like the one in your phone. This is called state of health. Tata sets a minimum of 70%, and Kia also uses 70%. If the battery falls below that level within the warranty period, the company must repair or replace parts to bring it back. A drop from 100% to 85% is normal and is not covered."
+    },
+    {
+      "type": "h2",
+      "text": "What can void it"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Commercial use, if the warranty is for private owners.",
+        "Service or repair outside the authorised network.",
+        "Accident or flood damage. That is a matter for insurance.",
+        "Changes to the electrical system."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How long do batteries last?"
+    },
+    {
+      "type": "p",
+      "text": "Estimates run from 8 to 15 years, depending on heat, charging habits and use. To help it last, charge to 80% for daily use if your car maker suggests it, avoid leaving the car at 0% or 100% for days, and keep fast charging for trips."
+    },
+    {
+      "type": "h2",
+      "text": "Buying a used EV?"
+    },
+    {
+      "type": "p",
+      "text": "Ask for a state-of-health report from the company workshop. Confirm in writing which warranty passes to you. A car with a transferable warranty, like the Honda, is worth more."
+    },
+    {
+      "type": "verdict",
+      "text": "For long-term owners, Tata and Mahindra offer the strongest first-owner cover. If you usually sell within five years, look closely at the second-owner terms, because your buyer will."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Spinny: battery warranties",
+      "url": "https://www.spinny.com/blog/ev-car-brands-longest-battery-warranty/"
+    },
+    {
+      "name": "CarToq: lifetime warranty EVs",
+      "url": "https://www.cartoq.com/car-news/evs-with-lifetime-battery-warranty-in-india/"
+    },
+    {
+      "name": "Times Drive: battery life",
+      "url": "https://www.timesdrive.in/features/how-long-do-electric-car-batteries-last-in-india-life-degradation-and-warranty-explained-article-156406366/amp"
+    },
+    {
+      "name": "Autocar India: Honda Alpha",
+      "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472"
+    }
+  ]
+}

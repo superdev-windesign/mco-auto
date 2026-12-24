@@ -1,0 +1,1090 @@
+[
+ {
+  "slug": "lexus-es-500e",
+  "brand": "lexus",
+  "brand_name": "Lexus",
+  "name": "ES 500e",
+  "status": "live",
+  "launched": "2026-03",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   91.2,
+   91.2
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 580
+  },
+  "engine": "74.68 kWh battery",
+  "power": "338 bhp",
+  "torque": "438 Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "touchscreen_inch": 14.0,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5145,
+   1920,
+   1575,
+   2950
+  ],
+  "gc": 158,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "500e",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 91.2,
+    "seats": 5,
+    "battery": 74.68,
+    "range": 580
+   }
+  ],
+  "colours": [
+   "White Nova",
+   "Sonic Titanium",
+   "Graphite Black",
+   "SOU",
+   "Sonic Copper"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "audi-q8",
+   "bmw-x5",
+   "volvo-xc90"
+  ],
+  "pros": [
+   "Claimed range of up to 580 km",
+   "Ventilated seats and a head-up display on offer",
+   "Up to 10 airbags"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/lexus/es-electric",
+   "https://www.cardekho.com/overview/Lexus_ES_Electric/Lexus_ES_Electric_500e.htm"
+  ]
+ },
+ {
+  "slug": "lexus-es-350h",
+  "brand": "lexus",
+  "brand_name": "Lexus",
+  "name": "ES 350h",
+  "status": "live",
+  "launched": "2026-07",
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "CVT"
+  ],
+  "price": [
+   66.1,
+   71.8
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Hybrid": 25.22
+  },
+  "engine": "2487 cc, 4-cyl",
+  "power": "186 bhp",
+  "torque": "237 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 14.0,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5145,
+   1920,
+   1575,
+   2950
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Luxury"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Luxury"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "Luxury"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Exquisite",
+    "fuel": "Hybrid",
+    "trans": "CVT",
+    "price": 66.1,
+    "seats": 5,
+    "mileage": 25.22
+   },
+   {
+    "name": "Luxury",
+    "fuel": "Hybrid",
+    "trans": "CVT",
+    "price": 71.8,
+    "seats": 5,
+    "mileage": 25.22
+   }
+  ],
+  "colours": [
+   "White Nova",
+   "Sonic Titanium",
+   "Graphite Black",
+   "SOU",
+   "Sonic Copper"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-camry",
+   "mg-motor-mg-cyberster",
+   "mercedes-benz-e-class",
+   "bmw-x3",
+   "kia-ev6"
+  ],
+  "pros": [
+   "Strong hybrid with a claimed 25.22 kmpl",
+   "Ventilated seats and a head-up display on offer",
+   "Large 14-inch touchscreen"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/lexus/es-350h",
+   "https://www.cardekho.com/overview/Lexus_ES_350h/Lexus_ES_350h_Exquisite.htm",
+   "https://www.cardekho.com/overview/Lexus_ES_350h/Lexus_ES_350h_Luxury.htm"
+  ]
+ },
+ {
+  "slug": "lexus-nx",
+  "brand": "lexus",
+  "brand_name": "Lexus",
+  "name": "NX",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "CVT"
+  ],
+  "price": [
+   67.59,
+   74.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "2487 cc, 4-cyl",
+  "power": "187.7 bhp",
+  "torque": "239 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 14.0,
+  "ncap": null,
+  "boot": 520,
+  "dims": [
+   4660,
+   1865,
+   1670,
+   2690
+  ],
+  "gc": 195,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "350h Luxury"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "350h Exquisite"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "350h Overtrail"
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "350h Exquisite",
+    "fuel": "Hybrid",
+    "trans": "CVT",
+    "price": 67.59,
+    "seats": 5
+   },
+   {
+    "name": "350h Overtrail",
+    "fuel": "Hybrid",
+    "trans": "CVT",
+    "price": 71.43,
+    "seats": 5
+   },
+   {
+    "name": "350h Luxury",
+    "fuel": "Hybrid",
+    "trans": "CVT",
+    "price": 72.33,
+    "seats": 5
+   },
+   {
+    "name": "350h F-sport",
+    "fuel": "Hybrid",
+    "trans": "CVT",
+    "price": 74.5,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Moon Desert",
+   "Blazing Carnelian",
+   "Heat Blue Contrast",
+   "Sonic Titanium",
+   "White Nova Glass Flake",
+   "Graphite Black Glass Flake",
+   "Sonic Quartz",
+   "Black",
+   "Madder Red",
+   "Celestial Blue",
+   "Sonic Chrome"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x1",
+   "mg-motor-mg-cyberster",
+   "mercedes-benz-e-class",
+   "bmw-x3",
+   "kia-ev6"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "Big 520-litre boot",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/lexus/nx",
+   "https://www.cardekho.com/overview/Lexus_NX/Lexus_NX_350h_Exquisite.htm",
+   "https://www.cardekho.com/overview/Lexus_NX/Lexus_NX_350h_Overtrail.htm",
+   "https://www.cardekho.com/overview/Lexus_NX/Lexus_NX_350h_Luxury.htm",
+   "https://www.cardekho.com/overview/Lexus_NX/Lexus_NX_350h_F-sport.htm"
+  ]
+ },
+ {
+  "slug": "lexus-lm",
+  "brand": "lexus",
+  "brand_name": "Lexus",
+  "name": "LM",
+  "status": "live",
+  "launched": "2024-03",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   219.69,
+   274.62
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4,
+   7
+  ],
+  "mileage": null,
+  "engine": "2487 cc, 4-cyl",
+  "power": "190.4 bhp",
+  "torque": "242 Nm",
+  "airbags_std": 14,
+  "airbags_max": 14,
+  "touchscreen_inch": 14.0,
+  "ncap": null,
+  "boot": 752,
+  "dims": [
+   5125,
+   1890,
+   1940,
+   3000
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "350h 7 Seater VIP",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 219.69,
+    "seats": 7
+   },
+   {
+    "name": "350h 4 Seater Ultra Luxury",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 274.62,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Sonic Agate",
+   "Sonic Titanium",
+   "Graphite Black Glass Flake",
+   "Sonic Quartz"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Seven seats for big families",
+   "Ventilated seats on offer",
+   "Big 752-litre boot"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/lexus/lm",
+   "https://www.cardekho.com/overview/Lexus_LM/Lexus_LM_350h_7_Seater_VIP.htm",
+   "https://www.cardekho.com/overview/Lexus_LM/Lexus_LM_350h_4_Seater_Ultra_Luxury.htm"
+  ]
+ },
+ {
+  "slug": "lexus-lx",
+  "brand": "lexus",
+  "brand_name": "Lexus",
+  "name": "LX",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   281.4,
+   292.66
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "3346 cc, 6-cyl",
+  "power": "304.4 bhp",
+  "torque": "700 Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "touchscreen_inch": 12.29,
+  "ncap": null,
+  "boot": 174,
+  "dims": [
+   5100,
+   1990,
+   1895,
+   3264
+  ],
+  "gc": 205,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "500d",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 281.4,
+    "seats": 5
+   },
+   {
+    "name": "500d Overtrail",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 292.66,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Moon Desert",
+   "Sonic Titanium",
+   "Graphite Black",
+   "Sonic Quartz"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-s-63"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "ADAS driver aids and a 360-degree camera",
+   "Up to 10 airbags"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Small 174-litre boot"
+  ],
+  "sources": [
+   "https://www.cardekho.com/lexus/lx",
+   "https://www.cardekho.com/overview/Lexus_LX/Lexus_LX_500d.htm",
+   "https://www.cardekho.com/overview/Lexus_LX/Lexus_LX_500d_Overtrail.htm"
+  ]
+ },
+ {
+  "slug": "lexus-rx",
+  "brand": "lexus",
+  "brand_name": "Lexus",
+  "name": "RX",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "CVT",
+   "Automatic"
+  ],
+  "price": [
+   89.99,
+   110.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "2487 cc, 4-cyl / 2393 cc, 4-cyl",
+  "power": "190.4-268 bhp",
+  "torque": "242-460 Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "touchscreen_inch": 14.0,
+  "ncap": null,
+  "boot": 505,
+  "dims": [
+   4890,
+   1920,
+   1695,
+   null
+  ],
+  "gc": 190,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "350h Luxury Lexus Premium System"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "500h F SPORT Lexus Premium System"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "350h Luxury Lexus Premium System",
+    "fuel": "Hybrid",
+    "trans": "CVT",
+    "price": 89.99,
+    "seats": 5
+   },
+   {
+    "name": "500h F SPORT Lexus Premium System",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 110.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Red",
+   "Silver",
+   "Gray",
+   "White",
+   "Pearl White",
+   "Olive Green",
+   "Lapis Blue",
+   "Machine Grey",
+   "Black",
+   "Orange",
+   "Denim Blue"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mercedes-benz-amg-glc-43",
+   "bmw-x5",
+   "volvo-xc90",
+   "audi-q8",
+   "bmw-i5"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "Big 505-litre boot",
+   "Up to 10 airbags"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/lexus/rx",
+   "https://www.cardekho.com/overview/Lexus_RX/Lexus_RX_350h_Luxury_Lexus_Premium_System.htm",
+   "https://www.cardekho.com/overview/Lexus_RX/Lexus_RX_500h_F_SPORT_Lexus_Premium_System.htm"
+  ]
+ }
+]

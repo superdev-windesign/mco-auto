@@ -1,14 +1,17 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { Button, CheckIcon, FeaturedIcon } from '@agenticuix/react'
 import type { CarModel, Fuel } from '../data/cars'
 import { stateByCode } from '../data/states'
 import { emi, onRoad } from '../lib/calc'
 import { inr, lakh } from '../lib/format'
 import { addLead, useDB, useUser, type LeadType } from '../lib/store'
-import { Modal } from './ui'
+import { Pill, RangeBox, SelectBox, TextArea, TextBox } from './form'
+import { Modal, TableCard } from './ui'
 
-// WhatsApp number shown across the site. Replace with the real business number.
-export const WA_NUMBER = '919000000000'
+// The business WhatsApp number, with 91 in front and digits only. Until it is set, the site shows no
+// WhatsApp buttons.
+export const WA_NUMBER: string = ''
 
 export function waLink(text: string) {
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`
@@ -29,10 +32,10 @@ export function OnRoadTable({ ex, fuel }: { ex: number; fuel: Fuel }) {
   if (o.local) rows.push([o.localLabel ?? 'Local charges', o.local])
   return (
     <div>
-      <table className="tbl">
+      <TableCard>
         <thead>
           <tr>
-            <th>Head</th>
+            <th>Charge</th>
             <th className="num">Amount</th>
           </tr>
         </thead>
@@ -41,18 +44,18 @@ export function OnRoadTable({ ex, fuel }: { ex: number; fuel: Fuel }) {
             <tr key={h}>
               <td>
                 {h}
-                {n && <span className="block text-xs text-muted">{n}</span>}
+                {n && <span className="mt-0.5 block text-xs text-fg-secondary">{n}</span>}
               </td>
               <td className="num">{inr(a)}</td>
             </tr>
           ))}
-          <tr>
-            <td className="font-bold">On-road price, {st.name}</td>
-            <td className="num text-lg font-extrabold text-brand">{inr(o.total)}</td>
+          <tr className="is-total">
+            <td>On-road price in {st.name}</td>
+            <td className="num text-lg">{inr(o.total)}</td>
           </tr>
         </tbody>
-      </table>
-      <p className="mt-2 text-xs text-muted">Estimate. Dealer handling, accessories and extended warranty are extra. Confirm with your dealer.</p>
+      </TableCard>
+      <p className="mt-3 text-sm text-fg-secondary">Estimate. Dealer handling, accessories and extended warranty are extra. Confirm with your dealer.</p>
     </div>
   )
 }
@@ -66,47 +69,37 @@ export function EmiCalc({ price, compact = false }: { price: number; compact?: b
   const interest = e * months - loan
   const pct = loan + interest > 0 ? (loan / (loan + interest)) * 100 : 100
   return (
-    <div className={`grid gap-5 ${compact ? '' : 'md:grid-cols-[1fr_300px]'}`}>
-      <div className="grid gap-4">
-        <label>
-          <span className="label flex justify-between">
-            Down payment <span className="tabular-nums">{inr(down)}</span>
-          </span>
-          <input type="range" min={0} max={Math.round(price * 0.9)} step={5000} value={Math.min(down, price)} onChange={(e) => setDown(+e.target.value)} />
-        </label>
-        <label>
-          <span className="label flex justify-between">
-            Interest rate <span className="tabular-nums">{rate.toFixed(2)}% p.a.</span>
-          </span>
-          <input type="range" min={6.5} max={16} step={0.05} value={rate} onChange={(e) => setRate(+e.target.value)} />
-        </label>
+    <div className={`grid gap-6 ${compact ? '' : 'md:grid-cols-[1fr_300px]'}`}>
+      <div className="grid content-start gap-6">
+        <RangeBox label="Down payment" min={0} max={Math.round(price * 0.9)} step={5000} value={Math.min(down, price)} onChange={setDown} format={inr} />
+        <RangeBox label="Interest rate" min={6.5} max={16} step={0.05} value={rate} onChange={setRate} format={(v) => `${v.toFixed(2)}% p.a.`} />
         <div>
-          <span className="label">Tenure</span>
+          <p className="label">Tenure</p>
           <div className="flex flex-wrap gap-2">
             {[36, 48, 60, 72, 84].map((m) => (
-              <button key={m} type="button" className={`chip ${months === m ? 'chip-on' : ''}`} onClick={() => setMonths(m)}>
-                {m / 12} yr
-              </button>
+              <Pill key={m} on={months === m} onClick={() => setMonths(m)}>
+                {m / 12} years
+              </Pill>
             ))}
-            <input type="number" min={6} max={96} className="input !min-h-9 !w-24 !py-0 text-sm" value={months} onChange={(e) => setMonths(Math.max(1, Math.min(96, +e.target.value || 1)))} aria-label="Custom tenure in months" />
           </div>
         </div>
       </div>
-      <div className="rounded-2xl bg-ink p-5 text-white">
-        <p className="text-sm text-white/70">Monthly EMI</p>
-        <p className="font-display text-4xl font-extrabold tabular-nums">{inr(e)}</p>
-        <p className="mt-1 text-sm text-white/70">for {months} months</p>
-        <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-white/20" aria-hidden>
-          <div className="h-full bg-brand" style={{ width: `${pct}%` }} />
+      <div className="rounded-tile border border-line bg-sunken p-5 text-fg">
+        <p className="text-sm text-fg-secondary">Monthly EMI</p>
+        <p className="mt-1 text-4xl font-semibold tabular-nums">{inr(e)}</p>
+        <p className="mt-1 text-sm text-fg-secondary">for {months} months</p>
+        <div className="mt-5 flex h-2.5 gap-0.5 overflow-hidden rounded-full" aria-hidden>
+          <div className="h-full bg-accent-600 transition-[width] duration-300" style={{ width: `${pct}%` }} />
+          <div className="h-full flex-1 bg-pop-orange" />
         </div>
-        <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
+        <dl className="mt-4 grid grid-cols-2 gap-3 text-sm">
           <div>
-            <dt className="text-white/60">Loan amount</dt>
-            <dd className="font-semibold tabular-nums">{inr(loan)}</dd>
+            <dt className="flex items-center gap-1.5 text-fg-secondary"><span className="size-2 rounded-full bg-accent-600" aria-hidden />Loan amount</dt>
+            <dd className="mt-0.5 font-semibold tabular-nums">{inr(loan)}</dd>
           </div>
           <div>
-            <dt className="text-white/60">Total interest</dt>
-            <dd className="font-semibold tabular-nums">{inr(interest)}</dd>
+            <dt className="flex items-center gap-1.5 text-fg-secondary"><span className="size-2 rounded-full bg-pop-orange" aria-hidden />Total interest</dt>
+            <dd className="mt-0.5 font-semibold tabular-nums">{inr(interest)}</dd>
           </div>
         </dl>
       </div>
@@ -127,6 +120,7 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
   const user = useUser()
   const [done, setDone] = useState(false)
   const [err, setErr] = useState('')
+  const [busy, setBusy] = useState(false)
   const [f, setF] = useState({ name: user?.name ?? '', phone: user?.phone ?? '', city: user?.city ?? '', date: '', slot: 'Morning', message: '' })
   const minDate = useMemo(() => new Date(Date.now() + 86400000).toISOString().slice(0, 10), [])
   const set = (k: keyof typeof f) => (e: { target: { value: string } }) => setF({ ...f, [k]: e.target.value })
@@ -135,23 +129,32 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
     setErr('')
     onClose()
   }
-  const submit = (e: React.FormEvent) => {
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (busy) return
     if (f.name.trim().length < 2) return setErr('Please enter your name.')
     if (!/^[6-9]\d{9}$/.test(f.phone.replace(/\D/g, '').slice(-10))) return setErr('Please enter a valid 10-digit mobile number.')
     if (type === 'test-drive' && !f.date) return setErr('Please pick a date.')
-    addLead({ type, name: f.name.trim(), phone: f.phone.trim(), city: f.city.trim(), car: car?.slug, variant, date: f.date || undefined, slot: type === 'test-drive' ? f.slot : undefined, message: f.message.trim() || undefined })
-    setDone(true)
+    setErr('')
+    setBusy(true)
+    try {
+      await addLead({ type, name: f.name.trim(), phone: f.phone.trim(), city: f.city.trim(), car: car?.slug, variant, date: f.date || undefined, slot: type === 'test-drive' ? f.slot : undefined, message: f.message.trim() || undefined })
+      setDone(true)
+    } catch (x) {
+      setErr((x as Error).message)
+    } finally {
+      setBusy(false)
+    }
   }
-  const waText = `Hi MCO Auto, I'm interested in the ${car ? car.name : 'a car'}${variant ? ' (' + variant + ')' : ''}. Name: ${f.name}. City: ${f.city}.`
+  const waText = `Hi Motor Cosmo, I'm interested in the ${car ? car.name : 'a car'}${variant ? ' (' + variant + ')' : ''}. Name: ${f.name}. City: ${f.city}.`
   return (
-    <Modal open={open} onClose={close} title={TITLES[type] + (car ? ` · ${car.name}` : '')}>
+    <Modal open={open} onClose={close} title={TITLES[type] + (car ? `: ${car.name}` : '')}>
       {done ? (
-        <div className="grid gap-3 text-center">
-          <p className="text-4xl">✓</p>
-          <p className="text-lg font-bold">Request received</p>
-          <p className="text-muted">
-            A dealer partner will call you on {f.phone}.
+        <div className="grid justify-items-center gap-3 text-center">
+          <FeaturedIcon icon={CheckIcon} color="success" size="lg" />
+          <p className="text-lg font-semibold">Request received</p>
+          <p className="text-fg-secondary">
+            We will call you on {f.phone}.
             {type === 'test-drive' && ` Your preferred slot is ${f.date}, ${f.slot.toLowerCase()}.`}
           </p>
           {type === 'whatsapp' && (
@@ -159,50 +162,30 @@ export function LeadModal({ open, onClose, type, car, variant }: { open: boolean
               Open WhatsApp chat
             </a>
           )}
-          {user ? <Link className="link" to="/account" onClick={close}>Track it in My Garage</Link> : <p className="text-sm text-muted"><Link className="link" to="/signup" onClick={close}>Create an account</Link> to track your requests.</p>}
-          <button className="btn-ghost" onClick={close}>Close</button>
+          {user ? <Link className="link" to="/account" onClick={close}>Track it in My Garage</Link> : <p className="text-sm text-fg-secondary"><Link className="link" to="/login" onClick={close}>Sign in with Google</Link> before your next request to track it in My Garage.</p>}
+          <Button variant="secondary" onPress={close}>Close</Button>
         </div>
       ) : (
-        <form onSubmit={submit} className="grid gap-3" noValidate>
-          <div className="grid gap-3 sm:grid-cols-2">
-            <label>
-              <span className="label">Full name</span>
-              <input className="input" value={f.name} onChange={set('name')} autoComplete="name" required />
-            </label>
-            <label>
-              <span className="label">Mobile number</span>
-              <input className="input" value={f.phone} onChange={set('phone')} inputMode="tel" autoComplete="tel" placeholder="10-digit mobile" required />
-            </label>
+        <form onSubmit={submit} className="grid gap-4" noValidate>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <TextBox label="Full name" value={f.name} onChange={set('name')} autoComplete="name" required />
+            <TextBox label="Mobile number" type="tel" value={f.phone} onChange={set('phone')} inputMode="tel" autoComplete="tel" placeholder="10-digit mobile" required />
           </div>
-          <label>
-            <span className="label">City</span>
-            <input className="input" value={f.city} onChange={set('city')} autoComplete="address-level2" />
-          </label>
+          <TextBox label="City" value={f.city} onChange={set('city')} autoComplete="address-level2" />
           {type === 'test-drive' && (
-            <div className="grid gap-3 sm:grid-cols-2">
-              <label>
-                <span className="label">Preferred date</span>
-                <input type="date" min={minDate} className="input" value={f.date} onChange={set('date')} />
-              </label>
-              <label>
-                <span className="label">Time slot</span>
-                <select className="input" value={f.slot} onChange={set('slot')}>
-                  <option>Morning</option>
-                  <option>Afternoon</option>
-                  <option>Evening</option>
-                </select>
-              </label>
+            <div className="grid gap-4 sm:grid-cols-2">
+              <TextBox label="Preferred date" type="date" min={minDate} value={f.date} onChange={set('date')} />
+              <SelectBox label="Time slot" value={f.slot} onChange={set('slot')}>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </SelectBox>
             </div>
           )}
-          {(type === 'contact' || type === 'loan' || type === 'quote') && (
-            <label>
-              <span className="label">{type === 'loan' ? 'Loan amount and tenure (optional)' : 'Message (optional)'}</span>
-              <textarea className="input min-h-24 py-2" value={f.message} onChange={set('message')} />
-            </label>
-          )}
-          {err && <p className="text-sm font-semibold text-brand" role="alert">{err}</p>}
-          <button className={type === 'whatsapp' ? 'btn-wa' : 'btn-primary'}>{type === 'whatsapp' ? 'Continue to WhatsApp' : 'Submit request'}</button>
-          <p className="text-xs text-muted">By submitting, you agree to be contacted by MCO Auto and its dealer partners about this enquiry.</p>
+          {(type === 'contact' || type === 'loan' || type === 'quote') && <TextArea label={type === 'loan' ? 'Loan amount and tenure (optional)' : 'Message (optional)'} value={f.message} onChange={set('message')} />}
+          {err && <p className="text-sm font-medium text-status-danger-text" role="alert">{err}</p>}
+          <button className={type === 'whatsapp' ? 'btn-wa' : 'btn-primary'} disabled={busy}>{busy ? 'Sending...' : type === 'whatsapp' ? 'Continue to WhatsApp' : 'Submit request'}</button>
+          <p className="text-sm text-fg-secondary">By submitting, you agree that Motor Cosmo, or a dealer for this car, may contact you about this enquiry.</p>
         </form>
       )}
     </Modal>

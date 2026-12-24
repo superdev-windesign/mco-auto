@@ -1,0 +1,135 @@
+{
+  "slug": "hsrp-number-plate-guide-india",
+  "section": "blog",
+  "title": "HSRP number plate: do you need one, what it costs and how to book safely",
+  "date": "2026-12-23",
+  "cat": "Rules & documents",
+  "author": "Motor Cosmo Desk",
+  "summary": "A high-security plate is required, and fines can reach ₹10,000. Book only on an authorised site. Here is how to spot a fake.",
+  "cars": [],
+  "tags": [
+    "HSRP",
+    "number plate"
+  ],
+  "hero": {
+    "src": "articles/hsrp-number-plate-guide-india/hero.webp",
+    "alt": "Blank number plate on the back of a car",
+    "credit": "Photo: tqs / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "HSRP stands for high-security registration plate. Cars sold since April 2019 come with one. If your car is older and still has a normal plate, you need to order one, and each state has set its own dates. Maharashtra's deadline, for example, ended on 30 June 2026."
+    },
+    {
+      "type": "h2",
+      "text": "How to recognise a real one"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A small shiny hologram of the Ashoka Chakra at the top left.",
+        "The letters IND in blue below it.",
+        "A laser-marked number on the plate, different from your registration number.",
+        "Snap locks that break if someone removes the plate.",
+        "A separate sticker with vehicle details on the windscreen."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/hsrp-number-plate-guide-india/photo.webp",
+      "alt": "Person fitting a number plate on a car",
+      "caption": "Photo: user33154880 / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Place",
+        "Reported price for a car"
+      ],
+      "rows": [
+        [
+          "Gujarat",
+          "About ₹460"
+        ],
+        [
+          "Rajasthan",
+          "About ₹695"
+        ],
+        [
+          "Maharashtra",
+          "About ₹745"
+        ],
+        [
+          "Delhi and Uttar Pradesh",
+          "₹600 to 1,100"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Home fitting costs extra. If a site asks for much more, stop and check."
+    },
+    {
+      "type": "h2",
+      "text": "How to book"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Start from your state transport department's website or your car maker's site. Follow the link from there.",
+        "Enter the registration number and the last digits of the chassis and engine numbers from your RC.",
+        "Choose a fitting centre or home service and a time slot.",
+        "Pay online and save the receipt. It can help if you are stopped before fitting."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Avoid fake sites"
+    },
+    {
+      "type": "p",
+      "text": "Fraud sites copy the official page and appear as advertisements in search results. Never share an OTP for anything other than the payment you started. Do not pay to a personal UPI ID. A plate from a roadside shop with an IND sticker is not a high-security plate."
+    },
+    {
+      "type": "h2",
+      "text": "Fines"
+    },
+    {
+      "type": "p",
+      "text": "Reported fines range from ₹5,000 to 10,000, depending on the state. Some states may also refuse other services, such as a pollution certificate, until the plate is fitted."
+    },
+    {
+      "type": "verdict",
+      "text": "If your car still has an ordinary plate, book this week. It costs less than a tank of petrol, and far less than the fine."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "I bought a used car. Who should order the plate?",
+          "a": "The registered owner. Complete the RC transfer first, so that the details match."
+        },
+        {
+          "q": "My plate broke. What now?",
+          "a": "Order a replacement on the same authorised site. A police report is usually needed if it was stolen."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Shriram General Insurance",
+      "url": "https://www.shriramgi.com/article/hsrp-number-plate-in-india-rules-benefits-fees-and-online-booking"
+    },
+    {
+      "name": "Bajaj Finserv",
+      "url": "https://www.bajajfinserv.in/insurance/high-security-registration-plate"
+    }
+  ]
+}

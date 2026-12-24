@@ -1,0 +1,30 @@
+# The Motor Cosmo API. Runs next to the static site, behind the same Traefik (network "coolify").
+services:
+  motorcosmo-api:
+    image: node:22-alpine
+    container_name: motorcosmo-api
+    command: node --disable-warning=ExperimentalWarning /app/index.mjs
+    user: node
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    mem_limit: 512m
+    environment:
+      HOST: 0.0.0.0
+      PORT: '8787'
+      DB_FILE: /data/motorcosmo.db
+    env_file: ./api.env # GOOGLE_CLIENT_ID and ADMIN_EMAILS; never in git
+    volumes:
+      - ./index.mjs:/app/index.mjs:ro
+      - ./backup.mjs:/app/backup.mjs:ro
+      - ./data:/data
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', 'http://127.0.0.1:8787/api/health']
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks: [coolify]
+networks:
+  coolify:
+    external: true

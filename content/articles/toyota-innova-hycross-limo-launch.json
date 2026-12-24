@@ -1,0 +1,118 @@
+{
+  "slug": "toyota-innova-hycross-limo-launch",
+  "section": "news",
+  "title": "Toyota Innova Hycross Limo launched at ₹19.99 lakh for taxi and fleet owners",
+  "date": "2026-12-23",
+  "cat": "Launch",
+  "author": "Motor Cosmo Desk",
+  "summary": "The fleet version keeps the strong hybrid engine and six airbags, but has an 80 km/h speed limiter. Private buyers should look elsewhere.",
+  "cars": [
+    "toyota-innova-hycross",
+    "toyota-innova-crysta"
+  ],
+  "tags": [
+    "Toyota",
+    "taxi",
+    "hybrid"
+  ],
+  "hero": {
+    "src": "articles/toyota-innova-hycross-limo-launch/hero.webp",
+    "alt": "Innova Hycross Limo. ₹19.99 lakh, for taxi owners. Standard car shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Toyota has launched a version of the Innova Hycross made for taxis and company fleets. It is called the Limo, costs ₹19.99 lakh ex-showroom, and the price is the same with seven or eight seats."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Innova Hycross Limo"
+      ],
+      "rows": [
+        [
+          "Based on",
+          "G hybrid variant"
+        ],
+        [
+          "Engine",
+          "2.0-litre petrol with strong hybrid system"
+        ],
+        [
+          "Combined power",
+          "About 197 hp"
+        ],
+        [
+          "Gearbox",
+          "e-CVT automatic"
+        ],
+        [
+          "Claimed mileage",
+          "22.58 kmpl on E20 petrol"
+        ],
+        [
+          "Safety",
+          "Six airbags, stability control, hill hold"
+        ],
+        [
+          "Speed limiter",
+          "80 km/h"
+        ],
+        [
+          "Warranty",
+          "3 years or 1 lakh km; hybrid battery 8 years or 1.6 lakh km"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why it is interesting for operators"
+    },
+    {
+      "type": "p",
+      "text": "The diesel Innova Crysta Limo costs almost the same, from ₹19.95 lakh. The Hycross gives operators an automatic gearbox and a hybrid system that saves the most in city traffic, where the engine can switch off often. It can also run on fuel with up to 85% ethanol, though Toyota has not shared the mileage on that blend."
+    },
+    {
+      "type": "h2",
+      "text": "What you give up"
+    },
+    {
+      "type": "list",
+      "items": [
+        "An 80 km/h limiter, which commercial rules require. This alone rules it out for most families.",
+        "Fog lamps and some exterior trim.",
+        "Toyota had not published a full feature list at launch."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "A strong choice for airport and corporate operators who do mostly city work. Families should pick the regular Hycross, which has no speed limiter."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "Can a private buyer purchase the Limo?",
+          "a": "It is meant for commercial use. The speed limiter makes it unsuitable as a family car anyway."
+        },
+        {
+          "q": "Is it a diesel?",
+          "a": "No. It is a petrol strong hybrid. The Innova Crysta is the diesel."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/news/general/toyota-innova-hycross-limo-launched-at-rs-1999-lakh-fleetoriented-variant-based-on-g-trim-37167.htm"
+    },
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/toyota-innova-hycross-limo-launched-at-rs-1999-lakh-for-commercial-segment-441649"
+    }
+  ]
+}

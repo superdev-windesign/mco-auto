@@ -1,0 +1,127 @@
+{
+  "slug": "no-claim-bonus-car-insurance-explained",
+  "section": "blog",
+  "title": "No-claim bonus: how to save up to 50% on car insurance and carry it to your next car",
+  "date": "2026-12-23",
+  "cat": "Finance & insurance",
+  "author": "Motor Cosmo Desk",
+  "summary": "Five years without a claim halves your own-damage premium. Learn when a small claim is a bad idea and how to transfer the bonus.",
+  "cars": [],
+  "tags": [
+    "insurance",
+    "NCB"
+  ],
+  "hero": {
+    "src": "articles/no-claim-bonus-car-insurance-explained/hero.webp",
+    "alt": "Smiling driver giving a thumbs up from the car",
+    "credit": "Photo: TriangleProd / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "If you do not make a claim during the year, your insurer rewards you at renewal. This is the no-claim bonus, or NCB. It belongs to you and not to the car, and many people lose it without knowing."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Claim-free years in a row",
+        "Discount on own-damage premium"
+      ],
+      "rows": [
+        [
+          "1",
+          "20%"
+        ],
+        [
+          "2",
+          "25%"
+        ],
+        [
+          "3",
+          "35%"
+        ],
+        [
+          "4",
+          "45%"
+        ],
+        [
+          "5 or more",
+          "50%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The discount applies only to the own-damage part. Third-party premium is fixed and does not change."
+    },
+    {
+      "type": "h2",
+      "text": "Should you claim for a small dent?"
+    },
+    {
+      "type": "p",
+      "text": "Suppose your own-damage premium is ₹12,000 before the discount, and you have a 45% bonus. You pay ₹6,600. If you claim, the bonus becomes zero and you pay ₹12,000 next year, and it takes years to climb back. A repair bill of ₹5,000 is cheaper to pay yourself."
+    },
+    {
+      "type": "p",
+      "text": "A useful rule: compare the repair bill with the bonus you would lose over the next two or three years, plus the compulsory amount you pay in every claim."
+    },
+    {
+      "type": "image",
+      "src": "articles/no-claim-bonus-car-insurance-explained/photo.webp",
+      "alt": "Driver holding a car key",
+      "caption": "Photo: hryshchyshen / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "Selling your car? Take the bonus with you"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tell your insurer about the sale and ask for an NCB certificate.",
+        "Give it to the insurer of your new car, with the sale papers.",
+        "The bonus is applied to the new car's own-damage premium, where it saves more because a new car costs more to insure."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ways people lose it"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Renewing more than 90 days after the policy ended.",
+        "Leaving the old policy with the buyer and not asking for the certificate.",
+        "Declaring a wrong bonus when changing insurer. The company checks, and a claim can be rejected."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Is NCB protection worth it?"
+    },
+    {
+      "type": "p",
+      "text": "This add-on lets you make one or two claims a year without losing the bonus. It makes sense once you have 35% or more, or if you park on the street in a busy area."
+    },
+    {
+      "type": "verdict",
+      "text": "Treat small dents as your own expense and save the claim for real damage. When you sell the car, get the certificate before you hand over the keys."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Zurich Kotak: how NCB is calculated",
+      "url": "https://www.zurichkotak.com/knowledge-center/car-insurance/no-claim-bonus-in-car-insurance"
+    },
+    {
+      "name": "Zurich Kotak: NCB rules",
+      "url": "https://www.zurichkotak.com/motor-insurance/car-insurance/no-claim-bonus"
+    },
+    {
+      "name": "Telangana Today: claims",
+      "url": "https://telanganatoday.com/how-to-file-a-car-insurance-claim-in-india-after-an-accident"
+    }
+  ]
+}

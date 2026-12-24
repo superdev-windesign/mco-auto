@@ -1,0 +1,148 @@
+{
+  "slug": "hyundai-creta-vs-kia-seltos-comparison",
+  "section": "blog",
+  "title": "Hyundai Creta vs Kia Seltos: same engines, so which one is the better buy?",
+  "date": "2026-12-23",
+  "cat": "Comparison",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Seltos is newer, longer and has a 5-star rating. The Creta costs a little less. We compare space, price and equipment.",
+  "cars": [
+    "kia-seltos",
+    "hyundai-creta"
+  ],
+  "tags": [
+    "Creta",
+    "Seltos",
+    "comparison"
+  ],
+  "hero": {
+    "src": "articles/hyundai-creta-vs-kia-seltos-comparison/hero.webp",
+    "alt": "Seltos or Creta? Same engines, different cars",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "These two share engines and many parts, and they fight for the same buyers. The difference is age. Kia launched a new-generation Seltos in January 2026, while the Creta is waiting for its replacement."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Hyundai Creta",
+        "Kia Seltos"
+      ],
+      "rows": [
+        [
+          "Starting price",
+          "₹10.96 lakh",
+          "₹11.25 lakh"
+        ],
+        [
+          "Length",
+          "4,330 mm",
+          "4,460 mm"
+        ],
+        [
+          "Wheelbase",
+          "2,610 mm",
+          "2,690 mm"
+        ],
+        [
+          "Boot",
+          "433 litres",
+          "447 litres"
+        ],
+        [
+          "Petrol manual, claimed",
+          "17.4 kmpl",
+          "16.5 kmpl"
+        ],
+        [
+          "Diesel manual, claimed",
+          "21.8 kmpl",
+          "19.4 kmpl"
+        ],
+        [
+          "Main screen",
+          "10.25 inch",
+          "12.3 inch"
+        ],
+        [
+          "Airbags",
+          "6 on all variants",
+          "6 on all variants"
+        ],
+        [
+          "Bharat NCAP",
+          "Not on the tested list",
+          "5 stars, 31.70 of 32 for adults"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/hyundai-creta-vs-kia-seltos-comparison/chart.webp",
+      "alt": "Kia Seltos wheelbase 2,690 mm, Hyundai Creta 2,610 mm",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Space and comfort"
+    },
+    {
+      "type": "p",
+      "text": "The Seltos is 130 mm longer, 40 mm wider and has 80 mm more between the wheels. That should give rear passengers more legroom. The boots are almost equal."
+    },
+    {
+      "type": "h2",
+      "text": "Engines"
+    },
+    {
+      "type": "p",
+      "text": "Both offer a 1.5-litre petrol, a 1.5-litre turbo-petrol of about 158 bhp and a 1.5-litre diesel. The Seltos offers the turbo from the HTK (O) at ₹16.62 lakh. In the Creta, you must buy the King at ₹19.91 lakh. If you want the fast engine, the Seltos is far cheaper."
+    },
+    {
+      "type": "h2",
+      "text": "Mileage and price"
+    },
+    {
+      "type": "p",
+      "text": "The Creta claims better mileage with both fuels, helped by its smaller size. Its automatic diesel starts at ₹16.23 lakh, while the Seltos diesel automatic starts lower, at ₹15.32 lakh."
+    },
+    {
+      "type": "h2",
+      "text": "Who should buy which"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Seltos: families, turbo-petrol fans and anyone who keeps a car for seven years or more.",
+        "Creta: buyers who want slightly lower running costs, or who get a strong year-end offer."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Seltos is the better car today. It is newer, roomier and has a top crash rating. Buy the Creta only if the discount is large enough to cover its age."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Hyundai Creta",
+      "url": "https://www.cardekho.com/hyundai/creta"
+    },
+    {
+      "name": "CarDekho: Kia Seltos",
+      "url": "https://www.cardekho.com/kia/seltos"
+    },
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    }
+  ]
+}
