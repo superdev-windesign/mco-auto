@@ -1,11 +1,11 @@
 {
   "slug": "mahindra-beacon-teaser-what-we-know",
   "section": "news",
-  "title": "Mahindra Beacon teased again before 11 January: what is confirmed and what is still a guess",
+  "title": "Mahindra Beacon teased again: bonnet lights, camera mirrors and every detail seen so far",
   "date": "2026-12-24",
   "cat": "Upcoming",
   "author": "Motor Cosmo Desk",
-  "summary": "New teasers show camera mirrors, C-shaped lamps and a glass roof. Most price estimates say ₹25 to 35 lakh. Here is what we know so far.",
+  "summary": "The new video shows green and white bonnet lights, camera mirrors and a glass roof. Seven seats and a 4.7 metre length are confirmed. Debut: 11 January.",
   "cars": [
     "mahindra-xev-9s",
     "mahindra-be-6",
@@ -25,7 +25,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Mahindra has released a second set of teasers for the Beacon, its next electric SUV. It is based on the BE.07 concept from 2022 and will be shown in full on 11 January 2027. It will sit above the XEV 9S as the brand's electric flagship."
+      "text": "Mahindra has released a second teaser for the Beacon, its new flagship electric SUV. The first one gave us the name on 18 December. This one goes closer and shows the lamps, wheels, handles and roof. The car itself will be unveiled on 11 January 2027. It is the production version of the BE.07 concept from 2022."
     },
     {
       "type": "table",
@@ -38,7 +38,7 @@
         [
           "Debut",
           "Confirmed",
-          "11 January 2027"
+          "11 January 2027, Udaipur"
         ],
         [
           "Length",
@@ -46,29 +46,29 @@
           "Over 4.7 metres"
         ],
         [
-          "Lamps and roof",
-          "Seen in teasers",
-          "C-shaped lamps, large glass roof, spoiler"
+          "Seats",
+          "Confirmed",
+          "Seven"
+        ],
+        [
+          "Platform",
+          "Confirmed",
+          "INGLO, shared with other Mahindra EVs"
         ],
         [
           "Camera mirrors",
-          "Unclear",
-          "One teaser shows cameras, another shows normal mirrors"
-        ],
-        [
-          "Seats",
-          "Reported",
-          "Three rows, up to seven people"
+          "Seen in the teaser",
+          "Not confirmed for the car on sale"
         ],
         [
           "Battery",
           "Expected",
-          "59, 70 or 79 kWh, reports differ"
+          "59, 70 or 79 kWh"
         ],
         [
           "All-wheel drive",
           "Not known",
-          "Rear-wheel drive is expected as standard"
+          "Rear-wheel drive is likely as standard"
         ],
         [
           "Price",
@@ -76,6 +76,38 @@
           "Most estimates run from ₹25 to 35 lakh, some start lower"
         ]
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Front: lights on the bonnet"
+    },
+    {
+      "type": "p",
+      "text": "The nose is tall and flat, with C-shaped daytime lamps and slim headlamps set high in a black panel. The Mahindra logo lights up. The surprise is on the bonnet: a black strip with small rectangular lights, white on the outside and green in the middle. Mahindra has not said what they do. The likely answers are a charging display or a welcome animation."
+    },
+    {
+      "type": "h2",
+      "text": "Side: flush handles and big wheels"
+    },
+    {
+      "type": "p",
+      "text": "The door handles sit flat in the body and come out when needed. The rear handles are at normal height, which children will find easier than the hidden ones on the BE 6 and XEV 9e. The wheels have a closed, airflow-friendly design, and thick black cladding runs over the wheel arches. A large glass roof covers the cabin."
+    },
+    {
+      "type": "h2",
+      "text": "Rear: made for seven"
+    },
+    {
+      "type": "p",
+      "text": "The roof stays flatter towards the back than on the BE 6, which should help headroom in the third row. There is a big spoiler, C-shaped tail lamps and the name BEACON spelled out on the tailgate."
+    },
+    {
+      "type": "h2",
+      "text": "Cabin: seen only in spy photos"
+    },
+    {
+      "type": "p",
+      "text": "The teaser does not show the inside. Earlier test cars had three screens, a floating centre console and ventilated front seats. Level 2 driver assistance and automatic parking are also expected. Treat these as likely, not confirmed."
     },
     {
       "type": "image",
@@ -89,7 +121,7 @@
     },
     {
       "type": "p",
-      "text": "Both are large electric SUVs from the same family, and the XEV 9S already offers seven seats from ₹20.65 lakh. The Beacon has a boxier, more upright shape. Expect to pay more for the design and equipment. Whether it also gives more space or range is the thing to check on the day."
+      "text": "Both are large electric SUVs from the same family, and the XEV 9S already offers seven seats from ₹20.65 lakh. The Beacon has a boxier, more upright shape. Expect to pay more for the design and equipment. The XEV 9S claims 679 km with its 79 kWh battery, so that is the figure the Beacon has to match."
     },
     {
       "type": "h2",
@@ -120,6 +152,18 @@
   ],
   "sources": [
     {
+      "name": "Mahindra press release",
+      "url": "https://www.mahindraelectricsuv.com/press-releases/Mahindra-names-its-all-new-flagship-electric-SUV-BEACON.html"
+    },
+    {
+      "name": "Team-BHP",
+      "url": "https://www.team-bhp.com/news/mahindra-beacon-teased-again-new-details-revealed"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/mahindra-beacon-teaser-led-lights-flush-handles/"
+    },
+    {
       "name": "Autocar India",
       "url": "https://www.autocarindia.com/car-news/new-mahindra-beacon-teaser-reveals-fresh-design-details-441657"
     },
@@ -131,5 +175,9 @@
       "name": "RushLane",
       "url": "https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html"
     }
-  ]
+  ],
+  "video": {
+    "url": "https://www.youtube.com/watch?v=FHlPpsaXXvo",
+    "title": "the official Beacon teaser by Mahindra"
+  }
 }
