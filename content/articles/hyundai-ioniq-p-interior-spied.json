@@ -1,0 +1,141 @@
+{
+  "slug": "hyundai-ioniq-p-interior-spied",
+  "section": "news",
+  "title": "Hyundai Ioniq P interior spotted: a big screen for a small electric SUV",
+  "date": "2026-12-25",
+  "cat": "Spy shots",
+  "author": "Motor Cosmo Desk",
+  "summary": "A test car shows a large touchscreen and a slim driver's display. The debut is reported for 16 January. Here is what to expect and how it compares.",
+  "cars": [
+    "hyundai-ioniq-p",
+    "tata-nexon-ev",
+    "tata-punch-ev",
+    "kia-syros-ev"
+  ],
+  "tags": [
+    "Hyundai Ioniq P",
+    "spy shots",
+    "electric SUV"
+  ],
+  "hero": {
+    "src": "articles/hyundai-ioniq-p-interior-spied/hero.webp",
+    "alt": "Hyundai Ioniq P: seen inside. Current Hyundai electric SUVs shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The cabin of Hyundai's next small electric SUV has been caught on camera. The test car was heavily covered, but two things are visible: a large touchscreen in the middle and a slim display for the driver, set high on the dashboard."
+    },
+    {
+      "type": "p",
+      "text": "Expected to be called the Ioniq P, it will be Hyundai's first compact electric SUV made for India. Its debut is reported for 16 January 2027."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "Status",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Infotainment",
+          "Confirmed",
+          "A new-generation system"
+        ],
+        [
+          "Driver assistance",
+          "Confirmed",
+          "Level 2 ADAS"
+        ],
+        [
+          "Debut",
+          "Widely reported",
+          "16 January 2027"
+        ],
+        [
+          "Length",
+          "Reported",
+          "Just under 4 metres"
+        ],
+        [
+          "Batteries",
+          "Reported",
+          "A pack of 30.5 to 35 kWh, and one of 42.2 kWh"
+        ],
+        [
+          "Bigger battery",
+          "Reported",
+          "58 to 61 kWh, about six months later"
+        ],
+        [
+          "Price",
+          "Not announced",
+          "Estimates start anywhere from ₹9.8 to 13 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the big screen could be"
+    },
+    {
+      "type": "p",
+      "text": "It looks like Pleos Connect, Hyundai's new software. In the Ioniq 3 sold in Europe it comes with a 12.9 or 14.6-inch screen. It can show two apps side by side, has a voice assistant called Gleo, and keeps real buttons for volume and climate. The video from India is blurry and Hyundai has not named the system, so treat this as likely."
+    },
+    {
+      "type": "h2",
+      "text": "How it compares with rivals"
+    },
+    {
+      "type": "image",
+      "src": "articles/hyundai-ioniq-p-interior-spied/chart.webp",
+      "alt": "Starting prices of the Tata Punch EV, Tata Nexon EV, Kia Syros EV and Mahindra XUV 3XO EV",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "p",
+      "text": "These are the cars it must beat. A starting price near ₹10 lakh would put it next to the Punch EV. Near ₹13 lakh, it would cost more than the base Nexon EV, and the cabin and range would have to justify that."
+    },
+    {
+      "type": "p",
+      "text": "CarDekho says Hyundai has spoken of a claimed range of up to 500 km. The figure for each battery is not known. The Nexon EV claims up to 489 km."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Wait if you want a small EV and can hold on until February or March. Prices may come only after the debut, possibly at the Bharat Mobility show in early February.",
+        "Do not wait if you need a car now. The Punch EV and Nexon EV are on sale and both have five-star safety ratings.",
+        "If long range matters most, remember that the biggest battery may arrive months after launch."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "A large screen is nice to have, but it should not decide your purchase. Wait for the price and the range of the smaller battery, because that is the version most people will look at first."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/hyundai-ioniq-p-interior-spied-with-pleos-connect-infotainment-system-441682"
+    },
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/news/spy-shots/hyundai-ioniq-p-spied-in-india-with-a-big-screen-could-debut-pleos-before-the-creta-37186.htm"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/hyundai-ioniq-p-ev-platform-battery-details/"
+    },
+    {
+      "name": "News24",
+      "url": "https://news24online.com/auto/hyundai-ioniq-p-electric-suv-to-debut-on-january-16-2027-will-take-on-tata-nexon-ev-and-kia-syros-ev/957713/amp"
+    }
+  ]
+}
