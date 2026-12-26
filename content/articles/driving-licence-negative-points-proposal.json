@@ -1,0 +1,128 @@
+{
+  "slug": "driving-licence-negative-points-proposal",
+  "section": "news",
+  "title": "Too many challans could cost you your licence: the new points plan explained",
+  "date": "2026-12-26",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "The Cabinet has approved a points system for traffic offences. It is not law yet. See what may change for licences, RCs and cars moved to another state.",
+  "cars": [],
+  "tags": [
+    "driving licence",
+    "challan",
+    "Motor Vehicles Act"
+  ],
+  "hero": {
+    "src": "articles/driving-licence-negative-points-proposal/hero.webp",
+    "alt": "Penalty points on your driving licence. Proposed, not law yet",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The Union Cabinet approved changes to the Motor Vehicles Act on 24 December. The biggest one for car owners is a points system: each traffic offence would add points to your driving record, and too many could get your licence suspended or cancelled."
+    },
+    {
+      "type": "p",
+      "text": "Nothing changes today. The bill still has to pass Parliament, where it is expected this coming week, and detailed rules would follow."
+    },
+    {
+      "type": "image",
+      "src": "articles/driving-licence-negative-points-proposal/chart.webp",
+      "alt": "Timeline: Cabinet approval on 24 December, Parliament next, rules after that",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "How the points would work"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Points would be added along with the challan. A more serious offence would carry more points.",
+        "The record would sit on the government's Sarathi and e-challan websites. Officers could not waive points on their own.",
+        "Media reports say suspension may start at around 24 points. The final number, and the points for each offence, are not out."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What else may change"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "Today",
+        "Proposed"
+      ],
+      "rows": [
+        [
+          "Car moved to another state",
+          "Register again within one year",
+          "Up to five years"
+        ],
+        [
+          "RC validity",
+          "15 years from issue",
+          "15 years from purchase"
+        ],
+        [
+          "Medical certificate for a licence",
+          "From age 40",
+          "From age 60"
+        ],
+        [
+          "Renewal with a bad record",
+          "No test if renewed in time",
+          "Driving test needed"
+        ],
+        [
+          "Age 75 and above",
+          "No special test",
+          "Driving test needed"
+        ],
+        [
+          "No insurance",
+          "Fine",
+          "Vehicle can also be held"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The five-year rule would help people who move for work. At present they must pay road tax in the new state after a year, or buy a car with a BH number if they qualify."
+    },
+    {
+      "type": "h2",
+      "text": "What you should do now"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check your pending challans on the official Parivahan website and clear them.",
+        "Contest a wrong challan. If points come in, a mistake could cost more than money.",
+        "Keep your mobile number updated on your licence and RC, so that you see every challan.",
+        "Check who drives your car. Challans are usually sent to the owner."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "This is a proposal, so do not worry about messages saying your licence is at risk today. Clear old challans and renew your insurance. Both already matter under the present law."
+    }
+  ],
+  "sources": [
+    {
+      "name": "India TV",
+      "url": "https://www.indiatvnews.com/business/news/repeat-offenders-may-lose-driving-license-as-govt-proposes-changes-to-motor-vehicles-act-2026-12-25-1062855"
+    },
+    {
+      "name": "Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/repeat-traffic-offenders-may-face-cancellation-of-driving-licences-under-revised-motor-vehicles-act/"
+    },
+    {
+      "name": "Team-BHP",
+      "url": "https://www.team-bhp.com/news/negative-points-could-get-dl-cancelled-under-revised-mv-act"
+    }
+  ]
+}

@@ -107,7 +107,7 @@
     },
     {
       "type": "p",
-      "text": "The teaser does not show the inside. Earlier test cars had three screens, a floating centre console and ventilated front seats. Level 2 driver assistance and automatic parking are also expected. Treat these as likely, not confirmed."
+      "text": "The teaser does not show the inside, but new photos of a test car do. RushLane counts five screens. Two of them sit on the doors and show the view from the camera mirrors. Test cars also had a floating centre console and ventilated front seats. Level 2 driver assistance, self-parking and a 16-speaker Harman Kardon system are expected, not confirmed."
     },
     {
       "type": "image",
@@ -174,10 +174,15 @@
     {
       "name": "RushLane",
       "url": "https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html"
+    },
+    {
+      "name": "RushLane: cabin photos",
+      "url": "https://www.rushlane.com/mahindra-beacon-spied-with-5-screens-digital-orvm-before-11th-jan-launch-12563967.html"
     }
   ],
   "video": {
     "url": "https://www.youtube.com/watch?v=FHlPpsaXXvo",
     "title": "the official Beacon teaser by Mahindra"
-  }
+  },
+  "updated": "2026-12-26"
 }

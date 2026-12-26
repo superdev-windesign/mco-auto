@@ -1,0 +1,129 @@
+{
+  "slug": "upcoming-renault-cars-2027-india",
+  "section": "news",
+  "title": "Renault in 2027: a seven-seat Duster relative, the small Bridger and more CNG",
+  "date": "2026-12-26",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "A seven-seat SUV is expected early in the year and the sub-4 metre Bridger near the end. Here are the reported prices, and who should wait.",
+  "cars": [
+    "renault-duster",
+    "renault-triber",
+    "renault-kiger"
+  ],
+  "tags": [
+    "Renault",
+    "upcoming",
+    "2027"
+  ],
+  "hero": {
+    "src": "articles/upcoming-renault-cars-2027-india/hero.webp",
+    "alt": "Renault's plan for 2027. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Renault's range in India is small: the Kwid, Triber, Kiger and Duster. Next year it is expected to grow at both ends, with a larger family SUV and a new small one. Most of what follows comes from media reports, not from Renault."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Model",
+        "What it is",
+        "Expected window",
+        "Expected price"
+      ],
+      "rows": [
+        [
+          "Boreal or Bigster (name not final)",
+          "Seven-seat SUV",
+          "January to March 2027",
+          "₹15 to 23 lakh"
+        ],
+        [
+          "Triber CNG, factory-fitted",
+          "Seven-seat family car",
+          "Early 2027",
+          "₹8.5 to 10 lakh"
+        ],
+        [
+          "Kiger CNG, factory-fitted",
+          "Small SUV",
+          "2027",
+          "₹8.5 to 11 lakh"
+        ],
+        [
+          "Bridger",
+          "SUV under 4 metres",
+          "October to December 2027",
+          "₹7 to 13 lakh"
+        ],
+        [
+          "Bridger Electric",
+          "Electric version",
+          "October to December 2027",
+          "₹13.25 to 16.25 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/upcoming-renault-cars-2027-india/chart.webp",
+      "alt": "Timeline of Renault launches expected in 2027",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "The seven-seater"
+    },
+    {
+      "type": "p",
+      "text": "It is about 23 cm longer than the Duster and should share its engines: a 1.3-litre turbo petrol and a 1.8-litre strong hybrid. The hybrid is the interesting part, because most seven-seat SUVs at this price are petrol or diesel. The Tata Safari and Mahindra XUV 7XO will be its main rivals."
+    },
+    {
+      "type": "h2",
+      "text": "The Bridger"
+    },
+    {
+      "type": "p",
+      "text": "This is a boxy SUV with the spare wheel on the tailgate, first shown as a concept in March 2026. A 1.2-litre turbo petrol of about 120 hp is expected, with CNG and hybrid versions later. Renault has confirmed that an electric version is coming. Battery sizes of 35 and 55 kWh are reported."
+    },
+    {
+      "type": "h2",
+      "text": "CNG without losing the boot"
+    },
+    {
+      "type": "p",
+      "text": "Today, CNG on the Triber and Kiger is a kit fitted at the dealer. The factory versions are expected to use two small cylinders under the floor, which would leave more room for luggage. They may also use the stronger turbo engine."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Wait if you want a hybrid with seven seats. It could be only a few months away.",
+        "Wait a little if you want a Triber CNG and need boot space.",
+        "Do not wait for the Bridger if you need a car in the first half of 2027.",
+        "Renault prices rise by up to 3.5% in January, so a delay on the current cars has a cost."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The seven-seater is the one to watch. For a small SUV today, compare the Kiger with its rivals and buy what suits you. The Bridger is about a year away."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/upcoming-renault-launches-and-debuts-in-2027-441673"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/new-renault-cars-launching-india-2027/"
+    }
+  ]
+}
