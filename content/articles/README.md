@@ -43,6 +43,7 @@ Direct requests to many of these sites are blocked, so use web search and web fe
 - Add one picture in the body too: a chart of the article's main numbers, or a second Freepik photo.
 - Freepik: `_tools/freepik.py` searches and downloads. Look at every photo before using it. Reject AI-made pictures (also those with a small star mark in a corner), foreign-language signs, and anything that shows what the article warns against. Prefer Indian roads and people. Credit is "Photo: <author> / Freepik". Add each photo to `_plans/photo-licences.md`.
 - If Freepik answers 401, the key is missing. Use a `poster` graphic for that run and tell Jitu.
+- New or teased cars: do not copy the maker's teaser pictures without permission. Put the maker's official YouTube video in `video`; it plays right after the summary. Check that the owner allows embedding.
 - Not allowed: photos from the news sites, brand press photos, and AI-generated images of real cars.
 - API keys never go into this repo. It is public.
 

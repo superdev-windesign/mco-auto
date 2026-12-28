@@ -1,0 +1,140 @@
+{
+  "slug": "connected-car-subscription-cost-india",
+  "section": "blog",
+  "title": "Connected car apps: free for three years, then what do you pay?",
+  "date": "2026-12-28",
+  "cat": "Technology",
+  "author": "Motor Cosmo Desk",
+  "summary": "Remote AC, live location and theft alerts need a paid plan later. See what Kia, Hyundai, Tata and Maruti charge, and who should renew.",
+  "cars": [
+    "kia-seltos",
+    "hyundai-creta",
+    "tata-nexon",
+    "maruti-brezza"
+  ],
+  "tags": [
+    "connected car",
+    "Kia Connect",
+    "Bluelink"
+  ],
+  "hero": {
+    "src": "articles/connected-car-subscription-cost-india/hero.webp",
+    "alt": "Connected car apps. What you pay after the free period",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The salesperson shows you how the AC starts from your phone. What often goes unsaid is that the app works through a SIM card in the car, and the free period ends. After that you pay every year or lose those features."
+    },
+    {
+      "type": "h2",
+      "text": "What it costs to continue"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Service",
+        "Free period",
+        "Renewal reported"
+      ],
+      "rows": [
+        [
+          "Kia Connect",
+          "3 years",
+          "₹1,890 to 4,690 for one year, ₹3,890 to 9,090 for three"
+        ],
+        [
+          "Hyundai Bluelink",
+          "3 years",
+          "₹2,000 to 5,000 a year, depends on model"
+        ],
+        [
+          "Tata iRA",
+          "1 to 3 years, reports differ",
+          "From ₹1,999 a year plus tax"
+        ],
+        [
+          "Maruti Suzuki Connect",
+          "3 years",
+          "₹3,399 for one year, ₹8,999 for three, paid by an owner in 2025"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/connected-car-subscription-cost-india/chart.webp",
+      "alt": "Bar chart of the lowest one-year renewal: Maruti ₹3,399, Hyundai ₹2,000, Tata ₹1,999 before tax, Kia ₹1,890",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "p",
+      "text": "Only the Kia prices are recent and came out with a company announcement, in April 2026. The others come from guides, owners and older reports, so confirm with your dealer before you decide."
+    },
+    {
+      "type": "h2",
+      "text": "What stops if you do not renew"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Starting the AC or engine from the phone.",
+        "Locking, unlocking and finding the car from the app.",
+        "Live location, theft tracking and geofence alerts.",
+        "Automatic crash alerts and the SOS button, on cars where they use the same service."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Android Auto and Apple CarPlay keep working, because they use your phone's internet. So do Bluetooth, the reverse camera and the touchscreen."
+    },
+    {
+      "type": "h2",
+      "text": "Most people do not renew"
+    },
+    {
+      "type": "p",
+      "text": "Kia says a little over 30% of its customers pay after the free years, and more than one lakh have done so. One research firm puts the figure for all brands at only 15 to 20%."
+    },
+    {
+      "type": "h2",
+      "text": "Before you buy a car for this feature"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ask how many free years you get, and whether they start on the invoice date.",
+        "Ask for the renewal price in writing.",
+        "Check which variants have it. It is often missing on lower trims.",
+        "Buying used? Ask the seller to remove the car from their account. If they do not, they may still see where it is."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Renew if you park on the street, share the car with a new driver or use remote AC every summer day. Otherwise let it lapse and use your phone for maps. Do not pay for a higher variant only to get the app."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Motoring Trends: Kia Connect",
+      "url": "https://motoring-trends.com/passenger-vehicles/kia-india-surpasses-100000-connected-car-subscription-renewals/"
+    },
+    {
+      "name": "Cars24: Hyundai Bluelink",
+      "url": "https://www.cars24.com/article/hyundai-bluelink-explained/"
+    },
+    {
+      "name": "CarWale: Tata iRA",
+      "url": "https://www.carwale.com/news/tata-cars-ira-connected-tech-subscription-now-more-affordable/"
+    },
+    {
+      "name": "Team-BHP: owners on renewal prices",
+      "url": "https://www.team-bhp.com/forum/indian-car-scene/283819-how-much-do-you-pay-your-connected-car-subscription-4.html"
+    },
+    {
+      "name": "Marqstats",
+      "url": "https://marqstats.com/insights/why-80-percent-indian-car-buyers-stop-paying-connectivity-year-three/"
+    }
+  ]
+}
