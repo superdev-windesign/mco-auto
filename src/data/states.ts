@@ -68,5 +68,7 @@ export const CITIES: { slug: string; name: string; state: string }[] = [
 
 export const stateByCode = (c: string) => STATES.find((s) => s.code === c) ?? STATES.find((s) => s.code === 'DL')!
 
-// Indicative fuel prices used by calculators (Delhi). Users can change them in each tool.
-export const FUEL_PRICE = { Petrol: 94.8, Diesel: 87.7, CNG: 76.1, Electric: 9, Hybrid: 94.8 }
+// Delhi pump prices used by every running-cost sum, and a typical home rate for electricity. Visitors can change them in the ownership cost tool.
+// Source: https://www.v3cars.com/fuel-price-in-india. Change FUEL_CHECKED together with the prices.
+export const FUEL_PRICE = { Petrol: 102.12, Diesel: 95.2, CNG: 86.98, Electric: 9, Hybrid: 102.12 }
+export const FUEL_CHECKED = '2026-12-28'

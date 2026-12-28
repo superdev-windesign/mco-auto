@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS } from '../../data/brands'
 import type { CarModel } from '../../data/cars'
-import { stateByCode } from '../../data/states'
+import { FUEL_CHECKED, FUEL_PRICE, stateByCode } from '../../data/states'
 import { Button, Chip, CloseButton, PlusIcon } from '@agenticuix/react'
 import { catLink } from '../../data/articles'
 import { Reads } from '../../components/Articles'
@@ -11,7 +11,7 @@ import { Pill, RangeBox, SelectBox, TextBox } from '../../components/form'
 import IconTile from '../../components/IconTile'
 import { Breadcrumb, StateSelect, TableCard } from '../../components/ui'
 import { defaultFuelPrice, onRoad, ownership, realMileage } from '../../lib/calc'
-import { inr, lakh } from '../../lib/format'
+import { fmtDate, inr, lakh } from '../../lib/format'
 import { findVariant, variants, useCars, useTitle } from '../../lib/hooks'
 import { useDB } from '../../lib/store'
 
@@ -127,7 +127,7 @@ export default function Ownership() {
             </SelectBox>
             <div className="mt-3 grid grid-cols-2 gap-3">
               <TextBox label={<>{d.variant.fuel === 'Electric' ? 'km per kWh' : d.variant.fuel === 'CNG' ? 'km per kg' : 'Real kmpl'}</>} type="number" step="0.1" value={d.mileage} onChange={(e) => setOpt(i, { mileage: +e.target.value || 0.1 })} />
-              <TextBox label={<>₹ per {d.variant.fuel === 'Electric' ? 'kWh' : d.variant.fuel === 'CNG' ? 'kg' : 'litre'}</>} type="number" step="0.1" value={d.fuelPrice} onChange={(e) => setOpt(i, { fuelPrice: +e.target.value || 0 })} />
+              <TextBox label={<>₹ per {d.variant.fuel === 'Electric' ? 'kWh' : d.variant.fuel === 'CNG' ? 'kg' : 'litre'}</>} type="number" step="0.01" value={d.fuelPrice} onChange={(e) => setOpt(i, { fuelPrice: +e.target.value || 0 })} />
             </div>
             <div className="mt-4 border-t border-line pt-3">
               <p className="text-sm text-fg-secondary">On-road in {st.name}: {inr(d.or.total)}</p>
@@ -192,7 +192,7 @@ export default function Ownership() {
             </TableCard>
           </div>
           {breakEven && <p className="mt-5 rounded-tile bg-status-success p-4 text-sm font-medium text-status-success-text">{breakEven}</p>}
-          <p className="mt-4 text-sm text-fg-secondary">Assumptions: service at about 0.8% of on-road price a year plus ₹5,000 (EVs about half), insurance starting at 3.5% and falling 15% a year, one tyre set after year 4, and resale of roughly 9% depreciation a year (11% for EVs). Change mileage and fuel price above to match your use.</p>
+          <p className="mt-4 text-sm text-fg-secondary">Assumptions: service at about 0.8% of on-road price a year plus ₹5,000 (EVs about half), insurance starting at 3.5% and falling 15% a year, one tyre set after year 4, and resale of roughly 9% depreciation a year (11% for EVs). Fuel starts at Delhi prices, checked on {fmtDate(FUEL_CHECKED)}: petrol ₹{FUEL_PRICE.Petrol.toFixed(2)}, diesel ₹{FUEL_PRICE.Diesel.toFixed(2)}, CNG ₹{FUEL_PRICE.CNG.toFixed(2)}. Change mileage and fuel price above to match your use.</p>
         </section>
       )}
       <p className="mt-6 text-sm">

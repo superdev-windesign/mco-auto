@@ -86,20 +86,20 @@ export const ARTICLE_GUIDES: ArticleGuide[] = [
     ],
   },
   {
-    slug: 'cng-vs-petrol-which-is-cheaper', title: 'CNG vs petrol: which is cheaper over 5 years?', blurb: 'How many km a month you must drive before a CNG car saves money over petrol, with a calculator for your own numbers.', group: 'Running costs', date: '2026-11-12',
+    slug: 'cng-vs-petrol-which-is-cheaper', title: 'CNG vs petrol: which is cheaper over 5 years?', blurb: 'How many km a month you must drive before a CNG car saves money over petrol, with a calculator for your own numbers.', group: 'Running costs', date: '2026-12-28',
     tool: ['Compare in Ownership cost tool', '/tools/ownership-cost'],
     sections: [
       { h: 'The upfront premium', p: ['Factory CNG adds roughly ₹80,000 to ₹1 lakh over the equivalent petrol variant. You also lose some boot space unless the car uses twin cylinders.'] },
-      { h: 'Running cost', p: ['At typical city prices, CNG costs about ₹2.5–3 per km in a small car, against ₹5.5–6.5 per km for petrol.'] },
-      { h: 'Break-even', p: ['At 1,000 km a month, the saving of about ₹3,000–3,500 a month repays the premium in roughly two years. Below 500 km a month, petrol may be the simpler choice.'] },
+      { h: 'Running cost', p: ['At Delhi prices in December 2026 and real-road mileage, CNG costs about ₹3–4.5 per km in a small car, against ₹5.5–7.5 per km for petrol.'] },
+      { h: 'Break-even', p: ['At 1,000 km a month, the saving of about ₹2,000–3,500 a month repays the premium in roughly two to four years. Below 500 km a month, petrol may be the simpler choice.'] },
     ],
   },
   {
-    slug: 'ev-vs-petrol-5-year-cost', title: 'EV vs petrol SUV: the 5-year cost', blurb: 'When an electric SUV pays back its higher price over petrol: purchase gap, running cost per km and who should buy one.', group: 'Running costs', date: '2026-10-15',
+    slug: 'ev-vs-petrol-5-year-cost', title: 'EV vs petrol SUV: the 5-year cost', blurb: 'When an electric SUV pays back its higher price over petrol: purchase gap, running cost per km and who should buy one.', group: 'Running costs', date: '2026-12-28',
     tool: ['Run your own numbers', '/tools/ownership-cost'],
     sections: [
       { h: 'The gap at purchase', p: ['A compact electric SUV typically costs ₹3–5 lakh more than a comparable petrol automatic. Lower road tax in many states narrows that gap on the on-road price.'] },
-      { h: 'Running cost', p: ['Home charging at about ₹8–9 per unit works out to roughly ₹1.2–1.5 per km, against ₹7–8 per km for a petrol SUV in city traffic.'] },
+      { h: 'Running cost', p: ['Home charging at about ₹8–9 per unit works out to roughly ₹1.2–1.5 per km, against ₹7–9 per km for a petrol SUV in city traffic, at Delhi prices in December 2026.'] },
       { h: 'Who should buy an EV', p: ['If you can charge at home and drive more than 1,000 km a month, an EV usually recovers its premium within 4 to 5 years. Without home charging, the maths gets much weaker.'] },
     ],
   },
