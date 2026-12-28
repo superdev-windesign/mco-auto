@@ -55,7 +55,7 @@
         [
           "Hyundai Ioniq P",
           "Around 16 January, not official",
-          "₹9.8 to 13 lakh",
+          "₹9.8 to 17 lakh, estimates differ",
           "City use, first EV"
         ]
       ]
@@ -92,7 +92,7 @@
     },
     {
       "type": "p",
-      "text": "It will sit below the Creta Electric and take on the Tata Nexon EV and Mahindra XUV 3XO EV. It will be built in Tamil Nadu, and Hyundai has confirmed Level 2 driver assistance. A 42 kWh battery is expected, with a larger one also reported. Prices may only come in February."
+      "text": "It will sit below the Creta Electric and take on the Tata Nexon EV and Mahindra XUV 3XO EV. It will be built in Tamil Nadu, and Hyundai has confirmed Level 2 driver assistance. A 42 kWh battery is expected, with a larger one also reported. Prices may only come in February. Autocar India now expects ₹12 to 17 lakh, more than its earlier estimate."
     },
     {
       "type": "h2",
@@ -102,7 +102,7 @@
       "type": "list",
       "items": [
         "Wait if you need seven seats and want an EV. You will have two new choices to compare within weeks.",
-        "Wait if your budget is ₹10 to 13 lakh and your driving is mostly in the city. Even if you do not buy the Ioniq P, it may push rivals to sharpen their offers.",
+        "Wait if your budget is ₹10 to 15 lakh and your driving is mostly in the city. Even if you do not buy the Ioniq P, it may push rivals to sharpen their offers.",
         "Do not wait if you need a car before February. Early deliveries of new models often take time."
       ]
     },
@@ -115,7 +115,7 @@
       "items": [
         {
           "q": "Which of the three will be the cheapest?",
-          "a": "The Hyundai Ioniq P, by a wide margin, if current estimates of about ₹9.8 lakh hold."
+          "a": "The Hyundai Ioniq P. Estimates for its starting price run from about ₹9.8 lakh to ₹13 lakh, far below the other two."
         },
         {
           "q": "Are these prices final?",
@@ -140,6 +140,11 @@
     {
       "name": "Autocar India",
       "url": "https://www.autocarindia.com/car-news/upcoming-hyundai-launches-and-debuts-in-2027-441632"
+    },
+    {
+      "name": "Autocar India: Ioniq P interior",
+      "url": "https://www.autocarindia.com/car-news/hyundai-ioniq-p-interior-spied-with-pleos-connect-infotainment-system-441682"
     }
-  ]
+  ],
+  "updated": "2026-12-28"
 }

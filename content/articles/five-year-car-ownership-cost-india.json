@@ -1,0 +1,160 @@
+{
+  "slug": "five-year-car-ownership-cost-india",
+  "section": "blog",
+  "title": "What a car really costs in five years: Swift and Venue worked out",
+  "date": "2026-12-28",
+  "cat": "Ownership",
+  "author": "Motor Cosmo Desk",
+  "summary": "A ₹6.68 lakh Swift costs about ₹7.5 lakh over five years, even after you sell it. See where the money goes and how to spend less.",
+  "cars": [
+    "maruti-swift",
+    "hyundai-venue"
+  ],
+  "tags": [
+    "ownership cost",
+    "running cost",
+    "resale"
+  ],
+  "hero": {
+    "src": "articles/five-year-car-ownership-cost-india/hero.webp",
+    "alt": "The real cost of a car. Five years, 50,000 km",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Most people compare cars by price and mileage. Yet the largest cost of a new car is one that no bill shows: the value it loses while you own it. We worked out five years for two popular petrol manuals, driven 10,000 km a year in Delhi."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cost over five years",
+        "Swift VXi",
+        "Venue HX 5"
+      ],
+      "rows": [
+        [
+          "Ex-showroom price",
+          "₹6.68 lakh",
+          "₹9.58 lakh"
+        ],
+        [
+          "Loss in value (50%)",
+          "₹3.34 lakh",
+          "₹4.79 lakh"
+        ],
+        [
+          "Petrol",
+          "₹2.59 lakh",
+          "₹3.68 lakh"
+        ],
+        [
+          "Insurance",
+          "₹63,000",
+          "₹80,000"
+        ],
+        [
+          "Road tax and registration",
+          "₹55,000",
+          "₹75,000"
+        ],
+        [
+          "Tyres and battery",
+          "₹24,000",
+          "₹28,000"
+        ],
+        [
+          "Regular service",
+          "₹17,000",
+          "₹22,500"
+        ],
+        [
+          "Total",
+          "About ₹7.5 lakh",
+          "About ₹10.5 lakh"
+        ],
+        [
+          "Per month",
+          "About ₹12,500",
+          "About ₹17,500"
+        ],
+        [
+          "Per km",
+          "About ₹15",
+          "About ₹21"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/five-year-car-ownership-cost-india/chart.webp",
+      "alt": "Bar chart of the five-year cost of a Maruti Swift VXi: loss in value ₹3.34 lakh, petrol ₹2.59 lakh, insurance ₹0.63 lakh, road tax ₹0.55 lakh, tyres and battery ₹0.24 lakh, service ₹0.17 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "How we got these numbers"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Loss in value: insurers cut a car's insured value by 50% by the fifth year, so we used that. A well-kept Swift may sell for more.",
+        "Petrol: ₹102.12 a litre, the Delhi price on 28 December. We took claimed mileage and cut it by 25%.",
+        "Service and insurance: middle of the ranges published by Spinny for the Swift and Cars24 for the Venue.",
+        "Road tax, tyres and battery: our own estimates."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Published service figures differ a lot. One guide puts the Swift at ₹80,000 to 1.1 lakh in five years, because it adds wear items such as brakes and tyres. Keep some money aside for these."
+    },
+    {
+      "type": "h2",
+      "text": "What is not in the table"
+    },
+    {
+      "type": "p",
+      "text": "Loan interest is the big one. A ₹5 lakh loan at 8.5% for five years adds about ₹1.15 lakh. Parking, tolls, cleaning, accident repairs and accessories are extra too."
+    },
+    {
+      "type": "h2",
+      "text": "Four ways to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Keep the car longer. The value falls fastest in the early years, so eight years costs less per year than five.",
+        "Buy the variant you need. Extra features add to the price, but used-car buyers pay little for them.",
+        "Compare insurance every year, and do not lose your no-claim bonus over a small dent.",
+        "If you drive over 1,000 km a month, look at CNG. Fuel is the second largest cost."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Service cost, which people worry about most, is the smallest part. Choose a car with good resale and good mileage, buy it at the right price and keep it for longer. Our ownership cost tool lets you try your own car and distance."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Spinny: Swift running cost",
+      "url": "https://www.spinny.com/blog/maruti-suzuki-swift-running-cost/"
+    },
+    {
+      "name": "Cars24: Venue running cost",
+      "url": "https://www.cars24.com/article/hyundai-venue-running-cost/"
+    },
+    {
+      "name": "Autofy: service cost of popular cars",
+      "url": "https://autofystore.com/blogs/featured-blogs/car-service-maintenance-cost-india-2026-wagon-r-swift-creta-nexon-punch"
+    },
+    {
+      "name": "VahanBazaar: insured value by age",
+      "url": "https://vahanbazaar.in/tips/depreciation-curves-segment-india-vahanbazaar"
+    },
+    {
+      "name": "V3Cars: fuel prices",
+      "url": "https://www.v3cars.com/fuel-price-in-india"
+    }
+  ]
+}

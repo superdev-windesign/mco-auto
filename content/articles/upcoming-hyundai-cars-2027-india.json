@@ -46,7 +46,7 @@
         [
           "Ioniq P electric SUV",
           "January to March 2027",
-          "₹9.8 to 13 lakh",
+          "₹9.8 to 17 lakh, estimates differ",
           "Product confirmed, name and price are not"
         ],
         [
@@ -101,7 +101,7 @@
       "type": "list",
       "items": [
         "Wait for the Bayon CNG if you drive a lot and want a midsize CNG SUV. It is only weeks away.",
-        "Wait for the Ioniq P if you want a city EV around ₹10 to 13 lakh.",
+        "Wait for the Ioniq P if you want a city EV around ₹10 to 15 lakh.",
         "Do not wait for the new Creta if you need a car in the next few months. A launch in mid-2027 can mean deliveries later in the year."
       ]
     },
@@ -118,6 +118,11 @@
     {
       "name": "CarDekho",
       "url": "https://www.cardekho.com/news/general/hyundais-2027-game-plan-new-creta-ioniq-p-genesis-and-more-37166.htm"
+    },
+    {
+      "name": "Autocar India: Ioniq P interior",
+      "url": "https://www.autocarindia.com/car-news/hyundai-ioniq-p-interior-spied-with-pleos-connect-infotainment-system-441682"
     }
-  ]
+  ],
+  "updated": "2026-12-28"
 }
