@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { PlayIcon } from '@agenticuix/react'
 import { posterOf, youtubeId } from '../../server/articles/lib.mjs'
+import { track } from '../lib/analytics'
 import type { Article } from '../data/articles'
 
 /** A YouTube video that plays inside the article. Until someone presses play only its preview picture loads, which keeps the page fast. */
@@ -32,6 +33,7 @@ export default function ArticleVideo({ video: { url, title } }: { video: NonNull
               if (e.metaKey || e.ctrlKey || e.shiftKey) return
               e.preventDefault()
               setPlaying(true)
+              track('video_start', { video_provider: 'youtube', video_title: title, video_url: url })
             }}
           >
             {/* The large picture is missing for some videos; YouTube then sends a tiny grey one. */}

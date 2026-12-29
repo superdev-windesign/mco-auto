@@ -10,6 +10,7 @@ import CarPic from '../../components/CarPic'
 import { Pill, RangeBox, SelectBox, TextBox } from '../../components/form'
 import IconTile from '../../components/IconTile'
 import { Breadcrumb, StateSelect, TableCard } from '../../components/ui'
+import { useCalculatorEvent } from '../../lib/analytics'
 import { defaultFuelPrice, onRoad, ownership, realMileage } from '../../lib/calc'
 import { fmtDate, inr, lakh } from '../../lib/format'
 import { findVariant, variants, useCars, useTitle } from '../../lib/hooks'
@@ -53,6 +54,7 @@ export default function Ownership() {
   const [km, setKm] = useState(12000)
   const [years, setYears] = useState(5)
   const st = stateByCode(code)
+  useCalculatorEvent('Ownership cost', [opts, km, years])
 
   type R = { o: Opt; car: CarModel; variant: ReturnType<typeof variants>[number]; or: ReturnType<typeof onRoad>; mileage: number; fuelPrice: number; r: ReturnType<typeof ownership> }
   const data = useMemo(

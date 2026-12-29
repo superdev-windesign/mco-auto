@@ -9,6 +9,7 @@ import { BrandLogo, Breadcrumb, CarCard, Empty } from '../components/ui'
 import { lakh } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
+import { track, useOnChange } from '../lib/analytics'
 import { matchesQuery, saveSearch, useUser } from '../lib/store'
 
 const FUELS: Fuel[] = ['Petrol', 'Diesel', 'CNG', 'Electric', 'Hybrid']
@@ -99,6 +100,14 @@ export default function Cars() {
     }
     return [...l].sort(sorters[sort] ?? sorters.popular)
   }, [cars, p, status, sort])
+
+  // Once the visitor has stopped changing filters for a moment, so a typed budget counts once.
+  const filters = ['brand', 'fuel', 'body', 'trans', 'seats', 'min', 'max', 'safety'].filter((k) => p.get(k)).map((k) => `${k}:${p.get(k)}`).join(' ')
+  useOnChange(() => {
+    if (!filters) return
+    const wait = setTimeout(() => track('filter_cars', { filters: filters.slice(0, 100), results: list.length }), 1500)
+    return () => clearTimeout(wait)
+  }, [filters])
 
   const activeCount = ['brand', 'fuel', 'body', 'trans', 'seats', 'min', 'max', 'safety', 'q'].filter((k) => p.get(k)).length
 

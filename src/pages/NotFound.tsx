@@ -1,9 +1,12 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import CarPic from '../components/CarPic'
+import { track } from '../lib/analytics'
 import { useCar, useTitle } from '../lib/hooks'
 
 export default function NotFound() {
   useTitle('Page not found')
+  useEffect(() => track('page_not_found'), [])
   const car = useCar('maruti-swift')
   return (
     <div className="wrap grid place-items-center py-16 text-center">

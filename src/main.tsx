@@ -3,7 +3,8 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import './index.css'
 import App from './App'
-import { loadAccount } from './lib/store'
+import { startAnalytics } from './lib/analytics'
+import { getDB, loadAccount } from './lib/store'
 
 void loadAccount()
 
@@ -15,6 +16,9 @@ const fromOldLink = () => {
 }
 fromOldLink()
 window.addEventListener('hashchange', fromOldLink)
+
+const { user, stateCode, lang } = getDB()
+startAnalytics({ signedIn: !!user, admin: user?.role === 'admin', state: stateCode, lang })
 
 // The server sends most pages ready to read (src/prerender.tsx). This takes over from that HTML and shows the visitor's own state, shortlist and language.
 createRoot(document.getElementById('root')!).render(

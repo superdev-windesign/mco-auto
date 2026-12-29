@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import { ArrowRightIcon, Button, CheckIcon, Chip, CopyIcon, Pagination, SearchField, Skeleton } from '@agenticuix/react'
 import { anchorOf, LISTS } from '../../server/articles/lib.mjs'
@@ -10,6 +10,7 @@ import { Pill } from '../components/form'
 import IconTile from '../components/IconTile'
 import { Breadcrumb, CarCard, Empty, SectionHead } from '../components/ui'
 import { BLOG_CATS, catLink, catsOf, linkTo, SECTIONS, type Article, type Cat, type Section } from '../data/articles'
+import { track } from '../lib/analytics'
 import { pick, useArticle, useArticles } from '../lib/articles'
 import { fmtDate } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
@@ -148,6 +149,7 @@ function ShareRow({ title }: { title: string }) {
         onPress={async () => {
           try {
             await navigator.clipboard.writeText(window.location.href)
+            track('share', { method: 'Copy link', content_type: 'article' })
             setCopied(true)
             setTimeout(() => setCopied(false), 1500)
           } catch {
@@ -157,7 +159,7 @@ function ShareRow({ title }: { title: string }) {
       >
         {copied ? 'Copied' : 'Copy link'}
       </Button>
-      <Button variant="secondary" size="sm" onPress={() => window.open(`https://wa.me/?text=${encodeURIComponent(`${title}\n${window.location.href}`)}`, '_blank', 'noopener')}>
+      <Button variant="secondary" size="sm" onPress={() => (track('share', { method: 'WhatsApp', content_type: 'article' }), window.open(`https://wa.me/?text=${encodeURIComponent(`${title}\n${window.location.href}`)}`, '_blank', 'noopener'))}>
         Share on WhatsApp
       </Button>
     </div>
@@ -170,7 +172,10 @@ export function ArticlePage({ section }: { section: Section }) {
   const { list } = useArticles()
   const cars = useCars()
   const ready = a && a !== 'failed' ? a : undefined
-  useTitle(ready ? ready.title : a === null ? 'Article not found' : SECTIONS[section].title, ready?.summary)
+  useTitle(ready ? ready.title : a === null ? 'Article not found' : (list.find((x) => x.slug === slug)?.title ?? SECTIONS[section].title), ready?.summary)
+  useEffect(() => {
+    if (ready) track('article_view', { article: ready.slug, article_topic: ready.cat })
+  }, [ready?.slug]) // eslint-disable-line react-hooks/exhaustive-deps
   if (a === null) return <NotFound />
   if (a === 'failed') return <div className="wrap py-16"><ArticlesFailed retry={retry} /></div>
   if (!a)

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Button, CheckIcon, ClipboardCheckIcon, DownloadIcon, FeaturedIcon, PiggyBankIcon, RupeeCircleIcon, Skeleton } from '@agenticuix/react'
 import type { Pick } from '../lib/compare'
+import { track } from '../lib/analytics'
 import { addComparison, useUser } from '../lib/store'
 import GoogleButton from './GoogleButton'
 import IconTile, { type Hue, type IconType } from './IconTile'
@@ -21,6 +22,11 @@ export default function ReportModal({ open, onClose, items, stateCode }: { open:
   const link = useRef<HTMLAnchorElement>(null)
   const key = items.map((i) => i.variant.id).join(',') + stateCode
   const ready = open && !!user
+  const cars = items.map((i) => i.car.slug).sort().join(' vs ')
+
+  useEffect(() => {
+    if (open) track('report_open', { cars, signed_in: !!user })
+  }, [open]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!ready) return
@@ -35,6 +41,7 @@ export default function ReportModal({ open, onClose, items, stateCode }: { open:
         if (!on) return
         url = URL.createObjectURL(blob)
         setFile({ url, name })
+        track('report_download', { cars })
         // The report is already made; if keeping it in My Garage fails, the visitor still gets the file.
         addComparison(items.map((i) => i.variant.id), stateCode).catch(() => {})
       } catch {

@@ -8,6 +8,7 @@ import CarPic from '../../components/CarPic'
 import { Pill, RangeBox, Segments, SelectBox, TextBox } from '../../components/form'
 import { Breadcrumb, StateSelect, TableCard } from '../../components/ui'
 import { LeadModal } from '../../components/widgets'
+import { useCalculatorEvent } from '../../lib/analytics'
 import { emi, onRoad } from '../../lib/calc'
 import { inr, lakh } from '../../lib/format'
 import { variants, useCars, useTitle } from '../../lib/hooks'
@@ -31,6 +32,7 @@ export default function EmiTool() {
   const [income, setIncome] = useState(80000)
   const [existing, setExisting] = useState(0)
   const [lead, setLead] = useState(false)
+  useCalculatorEvent('EMI', [mode, slug, vid, custom, downPct, rate, years, income, existing])
 
   const down = Math.round((price * downPct) / 100)
   const loan = price - down

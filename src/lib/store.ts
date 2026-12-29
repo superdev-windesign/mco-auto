@@ -1,5 +1,6 @@
 // A tiny reactive store. Preferences live in this browser (localStorage). The account, the shortlist,
 // enquiries, mileage reports and comparison reports live on our server; see lib/api.ts and server/.
+import { carItems, setVisitor, track } from './analytics'
 import { api } from './api'
 import { seatsOf, variantsOf } from './calc'
 import { useSyncExternalStore } from 'react'
@@ -268,6 +269,8 @@ export async function loadAccount() {
 export async function signInWithGoogle(credential: string) {
   const g = await api<Garage & { user: User; isNew: boolean }>('POST', '/auth/google', { credential })
   setGarage(g)
+  setVisitor({ signed_in: 'yes' })
+  track(g.isNew ? 'sign_up' : 'login', { method: 'Google' })
   if (g.isNew)
     update((d) => void d.notices.push({ id: uid(), userId: g.user.id, text: `Welcome to Motor Cosmo, ${g.user.name.split(' ')[0]}! Shortlist cars to get price-drop alerts here.`, link: '/account', date: now(), read: false }))
   return g.user
@@ -275,6 +278,7 @@ export async function signInWithGoogle(credential: string) {
 
 export async function signOut() {
   setGarage({ user: null })
+  setVisitor({ signed_in: 'no' })
   try {
     await api('POST', '/auth/logout', {})
   } catch {
@@ -312,10 +316,12 @@ export function changeGarage(fn: (u: User) => void) {
 
 // ---------- Wishlist / saved searches ----------
 export function toggleWish(slug: string) {
+  if (db.user && !db.user.wishlist.includes(slug)) track('add_to_wishlist', carItems({ slug }))
   changeGarage((u) => void (u.wishlist = u.wishlist.includes(slug) ? u.wishlist.filter((s) => s !== slug) : [slug, ...u.wishlist]))
 }
 
 export function saveSearch(label: string, query: string, maxPrice?: number) {
+  track('save_search')
   changeGarage((u) => void u.saved.unshift({ id: uid(), label, query, maxPrice, alerts: true, created: now() }))
 }
 
@@ -371,6 +377,7 @@ export function matchesQuery(c: CarModel, query: string) {
 // ---------- Leads ----------
 export async function addLead(l: Omit<Lead, 'id' | 'status' | 'created'>) {
   const { lead } = await api<{ lead: Lead }>('POST', '/leads', l)
+  track('generate_lead', { lead_type: l.type, ...carItems({ slug: l.car, variant: l.variant }) })
   update((d) => {
     if (!d.user) return
     d.leads.unshift(lead)
@@ -380,6 +387,7 @@ export async function addLead(l: Omit<Lead, 'id' | 'status' | 'created'>) {
 
 export async function addReport(r: Omit<MileageReport, 'id' | 'status' | 'created'>) {
   const { report } = await api<{ report: MileageReport }>('POST', '/mileage', r)
+  track('mileage_report', { car: r.car })
   update((d) => void d.reports.unshift(report))
 }
 
@@ -397,10 +405,13 @@ export function viewed(slug: string) {
 }
 
 export function setStateCode(code: string) {
+  setVisitor({ home_state: code })
+  track('select_state', { state: code })
   update((d) => void (d.stateCode = code))
 }
 
 export function toggleCompare(variantId: string) {
+  if (!db.compare.includes(variantId)) track('add_to_compare', { car: variantId.split('--')[0] })
   update((d) => {
     if (d.compare.includes(variantId)) d.compare = d.compare.filter((v) => v !== variantId)
     else d.compare = [...d.compare, variantId].slice(-4)

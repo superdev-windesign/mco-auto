@@ -9,6 +9,7 @@ import CarPic from '../components/CarPic'
 import { SelectBox } from '../components/form'
 import { Breadcrumb, StateSelect, TableCard } from '../components/ui'
 import { EmiCalc, OnRoadTable } from '../components/widgets'
+import { useCalculatorEvent } from '../lib/analytics'
 import { onRoad } from '../lib/calc'
 import { inr, lakh } from '../lib/format'
 import { variants, useCars, useTitle } from '../lib/hooks'
@@ -27,6 +28,7 @@ export default function OnRoadPrice() {
   const vs = useMemo(() => (car ? variants(car) : []), [car])
   const v = vs.find((x) => x.id === sp.get('v')) ?? vs[0]
   const st = stateByCode(code)
+  useCalculatorEvent('On-road price', [brand, car?.slug, v?.id, code])
   const set = (k: string, val: string) => {
     const n = new URLSearchParams(sp)
     n.set(k, val)

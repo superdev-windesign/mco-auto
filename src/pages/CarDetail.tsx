@@ -13,6 +13,7 @@ import CityLinks from '../components/CityLinks'
 import { Pill, SelectBox, TextBox, Tick } from '../components/form'
 import { BrandLogo, Breadcrumb, CarCard, Check, Faq, NcapChip, StateSelect, StatusBadge, TableCard, WishButton } from '../components/ui'
 import { EmiCalc, LeadModal, OnRoadTable, WA_NUMBER, waLink } from '../components/widgets'
+import { carItems, track } from '../lib/analytics'
 import { pick, useArticles } from '../lib/articles'
 import { onRoad, ownership, realMileage, roadFigure, defaultFuelPrice, type Variant, seatLabel } from '../lib/calc'
 import { inr, lakh, monthLabel, priceRange } from '../lib/format'
@@ -198,7 +199,9 @@ export default function CarDetail() {
   const b = car ? brandBySlug(car.brand) : undefined
   useTitle(car ? `${b?.name} ${car.name} price, variants, on-road price & mileage` : 'Car not found')
   useEffect(() => {
-    if (car) viewed(car.slug)
+    if (!car) return
+    viewed(car.slug)
+    track('view_item', carItems({ slug: car.slug }))
   }, [car?.slug]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const vs = useMemo(() => (car ? variants(car) : []), [car])
@@ -260,6 +263,7 @@ export default function CarDetail() {
                   onClick={async () => {
                     try {
                       await navigator.clipboard.writeText(window.location.href)
+                      track('share', { method: 'Copy link', content_type: 'car' })
                       setCopied(true)
                       setTimeout(() => setCopied(false), 1800)
                     } catch {

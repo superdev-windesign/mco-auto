@@ -1,3 +1,4 @@
+import { setVisitor, track } from './analytics'
 import { useDB, update } from './store'
 
 const HI: Record<string, string> = {
@@ -59,4 +60,8 @@ export function useT() {
 }
 
 export const useLang = () => useDB((d) => d.lang)
-export const setLang = (l: 'en' | 'hi') => update((d) => void (d.lang = l))
+export const setLang = (l: 'en' | 'hi') => {
+  setVisitor({ site_language: l })
+  track('select_language', { language: l })
+  update((d) => void (d.lang = l))
+}

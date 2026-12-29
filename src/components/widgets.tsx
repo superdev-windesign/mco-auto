@@ -1,8 +1,9 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Button, CheckIcon, FeaturedIcon } from '@agenticuix/react'
 import type { CarModel, Fuel } from '../data/cars'
 import { stateByCode } from '../data/states'
+import { carItems, track, useCalculatorEvent } from '../lib/analytics'
 import { emi, onRoad } from '../lib/calc'
 import { inr, lakh } from '../lib/format'
 import { addLead, useDB, useUser, type LeadType } from '../lib/store'
@@ -64,6 +65,7 @@ export function EmiCalc({ price, compact = false }: { price: number; compact?: b
   const [down, setDown] = useState(Math.round(price * 0.2))
   const [rate, setRate] = useState(9)
   const [months, setMonths] = useState(60)
+  useCalculatorEvent('EMI', [down, rate, months])
   const loan = Math.max(0, price - down)
   const e = emi(loan, rate, months)
   const interest = e * months - loan
@@ -119,6 +121,9 @@ const TITLES: Record<LeadType, string> = {
 export function LeadModal({ open, onClose, type, car, variant }: { open: boolean; onClose: () => void; type: LeadType; car?: CarModel; variant?: string }) {
   const user = useUser()
   const [done, setDone] = useState(false)
+  useEffect(() => {
+    if (open) track('lead_form_open', { lead_type: type, ...carItems({ slug: car?.slug, variant }) })
+  }, [open]) // eslint-disable-line react-hooks/exhaustive-deps
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
   const [f, setF] = useState({ name: user?.name ?? '', phone: user?.phone ?? '', city: user?.city ?? '', date: '', slot: 'Morning', message: '' })

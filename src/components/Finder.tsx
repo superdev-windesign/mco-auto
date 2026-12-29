@@ -36,6 +36,7 @@ import {
 import { Checkbox as AriaCheckbox, CheckboxGroup } from 'react-aria-components'
 import { BRANDS } from '../data/brands'
 import { BODY_LABEL, type Body, type CarModel, type FeatureKey, type Fuel } from '../data/cars'
+import { track, useOnChange } from '../lib/analytics'
 import { lakh } from '../lib/format'
 import { useCars } from '../lib/hooks'
 import { mcoScore } from '../lib/score'
@@ -182,6 +183,9 @@ export function Quiz({ a, onChange, onDone }: { a: Answers; onChange: (a: Answer
   const set = <K extends keyof Answers>(k: K, v: Answers[K]) => onChange({ ...a, [k]: v })
   const live = useMemo(() => matchCars(cars, a).length, [cars, a])
   const last = step === STEPS.length - 1
+  useOnChange(() => {
+    if (step > 0) track('quiz_step', { quiz: 'Home finder', step })
+  }, [step])
 
   let body: ReactNode
   if (step === 0)
@@ -590,6 +594,7 @@ export function Results({ a, onChange, onRestart }: { a: Answers; onChange: (a: 
 export default function Finder({ draft, onDraft }: { draft: Answers; onDraft: (a: Answers) => void }) {
   const [done, setDone] = useState(false)
   const [quizKey, setQuizKey] = useState(0)
+  const cars = useCars()
   return done ? (
     <div id="finder-results" className="scroll-mt-24">
       <Results a={draft} onChange={onDraft} onRestart={() => (setDone(false), onDraft(EMPTY_ANSWERS), setQuizKey((k) => k + 1))} />
@@ -601,6 +606,8 @@ export default function Finder({ draft, onDraft }: { draft: Answers; onDraft: (a
       onChange={onDraft}
       onDone={() => {
         setDone(true)
+        const found = matchCars(cars, draft)
+        track('quiz_complete', { quiz: 'Home finder', results: found.length, top_car: found[0]?.car.slug, budget: draft.budget[1] })
         requestAnimationFrame(() => document.getElementById('finder-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' }))
       }}
     />

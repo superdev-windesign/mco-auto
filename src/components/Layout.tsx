@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import {
   BellIcon,
@@ -33,6 +33,7 @@ import {
   TrendDownIcon,
 } from '@agenticuix/react'
 import { BRANDS } from '../data/brands'
+import { pageView, trackSearch } from '../lib/analytics'
 import { useCars, findVariant } from '../lib/hooks'
 import { setLang, useLang, useT } from '../lib/i18n'
 import { lakh } from '../lib/format'
@@ -103,6 +104,7 @@ function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void })
     return [...out.slice(0, reads.length ? 5 : 7), ...reads].slice(0, 7)
   }, [q, cars, articles])
   const go = (to: string) => {
+    trackSearch(q, to)
     nav(to)
     setQ('')
     setHi(0)
@@ -375,6 +377,8 @@ function Footer() {
 export default function Layout({ children }: { children: ReactNode }) {
   const loc = useLocation()
   const first = useRef(true)
+  // Before the effects of the page itself, so its events come after its page view.
+  useLayoutEffect(() => pageView(loc.pathname), [loc.pathname])
   useEffect(() => {
     if (loc.hash) document.getElementById(loc.hash.slice(1))?.scrollIntoView()
     else if (!first.current) window.scrollTo(0, 0)

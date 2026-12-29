@@ -22,6 +22,7 @@ import ReportModal from '../components/ReportModal'
 import IconTile from '../components/IconTile'
 import { Breadcrumb, Check, StateSelect } from '../components/ui'
 import type { Variant } from '../lib/calc'
+import { track } from '../lib/analytics'
 import { cellText, compareCars, isBest, same, winnerText } from '../lib/compare'
 import { lakh } from '../lib/format'
 import { compareAnswer } from '../lib/seo'
@@ -89,6 +90,12 @@ export default function Compare() {
     if (!pair && ids.length) update((d) => void (d.compare = ids))
   }, [ids.join(','), pair]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  // Named in a fixed order, so A vs B and B vs A count as one comparison.
+  const compared = items.length >= 2 ? items.map((i) => i.car.slug).sort().join(' vs ') : ''
+  useEffect(() => {
+    if (compared) track('compare_view', { cars: compared })
+  }, [compared])
+
   const setIds = (next: string[]) => {
     nav(`/compare?v=${next.join(',')}`, { replace: !!sp.get('v') })
   }
@@ -113,6 +120,7 @@ export default function Compare() {
                 try {
                   const url = `${window.location.origin}/compare?v=${items.map((i) => i.variant.id).join(',')}`
                   await navigator.clipboard.writeText(url)
+                  track('share', { method: 'Copy link', content_type: 'comparison' })
                   setCopied(true)
                   setTimeout(() => setCopied(false), 1800)
                 } catch {

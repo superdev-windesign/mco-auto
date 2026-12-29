@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { seatsOf, type Variant } from '../../lib/calc'
 import { Link } from 'react-router-dom'
 import { brandBySlug } from '../../data/brands'
@@ -10,6 +10,7 @@ import IconTile, { type Hue, type IconType } from '../../components/IconTile'
 import { Pill, RangeBox } from '../../components/form'
 import { Breadcrumb, WishButton } from '../../components/ui'
 import { LeadModal } from '../../components/widgets'
+import { track, useOnChange } from '../../lib/analytics'
 import { lakh, priceRange } from '../../lib/format'
 import { variants, useCars, useTitle } from '../../lib/hooks'
 import { effScore, safetyScore, spaceScore } from '../../lib/score'
@@ -125,6 +126,13 @@ export default function CarMatch() {
     const top = scored[0]?.s ?? 1
     return scored.slice(0, 5).map((r) => ({ ...r, pct: Math.round(70 + (r.s / top) * 28) }))
   }, [done, cars, a])
+
+  useOnChange(() => {
+    if (step > 0 && !done) track('quiz_step', { quiz: 'Car Match', step })
+  }, [step])
+  useEffect(() => {
+    if (done) track('quiz_complete', { quiz: 'Car Match', results: results.length, top_car: results[0]?.c.slug, budget: a.budget })
+  }, [done]) // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div className="wrap py-8">

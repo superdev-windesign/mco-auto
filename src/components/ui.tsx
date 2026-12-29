@@ -22,6 +22,7 @@ import { brandBySlug } from '../data/brands'
 import { BODY_LABEL, FUEL_UNIT, type CarModel } from '../data/cars'
 import { STATES } from '../data/states'
 import { jsonForScript, lakh } from '../lib/format'
+import { track } from '../lib/analytics'
 import { setStateCode, toggleWish, useDB, useUser } from '../lib/store'
 import { NO_LOGO } from './BrandMark'
 import CarPic from './CarPic'
@@ -97,6 +98,7 @@ export function WishButton({ slug, className = '' }: { slug: string; className?:
           e.preventDefault()
           e.stopPropagation()
           if (!user) {
+            track('sign_in_prompt', { reason: 'shortlist' })
             setHint(true)
             setTimeout(() => setHint(false), 2200)
             return
