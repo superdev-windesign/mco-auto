@@ -109,7 +109,8 @@ function carSchema(c: CarModel) {
   const known = (n: number, unitCode: string) => (n ? { '@type': 'QuantitativeValue', value: n, unitCode } : undefined)
   return {
     '@context': 'https://schema.org',
-    '@type': ['Product', 'Car'],
+    // Google rejects a Product without an offer, so a car that is not on sale yet is only a Car.
+    '@type': onSale(c) ? ['Product', 'Car'] : 'Car',
     '@id': `${url(`/car/${c.slug}`)}#car`,
     name: fullName(c),
     url: url(`/car/${c.slug}`),
