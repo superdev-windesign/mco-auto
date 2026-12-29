@@ -36,3 +36,4 @@ About each visitor: `signed_in`, `home_state`, `site_language`.
 4. Data retention: 14 months.
 5. Data filter "Internal Traffic": active. Visits by signed-in admins are marked `internal`.
 6. Link Search Console (needs the same Google account to own both).
+7. Tag Manager container GTM-W3NKTB9Q (Google makes one for every new tag): its own "Google Analytics G-9ZKP3FM2E9" tag ignores the settings in our code. It must keep `send_page_view`, `allow_google_signals` and `allow_ad_personalization_signals` at `false`, or the first page of every visit counts twice.
