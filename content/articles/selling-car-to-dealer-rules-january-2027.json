@@ -1,0 +1,99 @@
+{
+  "slug": "selling-car-to-dealer-rules-january-2027",
+  "section": "news",
+  "title": "Selling your car to a dealer? From 1 January, pending challans can stop the deal",
+  "date": "2026-12-29",
+  "cat": "Tips",
+  "author": "Motor Cosmo Desk",
+  "summary": "New rules start on 1 January 2027. Clear challans, tolls and your loan first, and file one online form that protects you after handover.",
+  "cars": [],
+  "tags": [
+    "used car",
+    "challan",
+    "RC transfer"
+  ],
+  "hero": {
+    "src": "articles/selling-car-to-dealer-rules-january-2027/hero.webp",
+    "alt": "New rules for selling your car. From 1 January 2027",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Many people sell their old car to a dealer and hope the papers get transferred some day. Until then, challans keep coming to the old owner. The road transport ministry has notified new rules, in force from 1 January 2027, that should close this gap. They cover sales through authorised dealers."
+    },
+    {
+      "type": "h2",
+      "text": "What must be clear before you sell"
+    },
+    {
+      "type": "list",
+      "items": [
+        "All pending challans, road tax and toll dues.",
+        "A valid RC, insurance and PUC certificate.",
+        "The car loan. It must be closed and the bank's name removed from the RC.",
+        "No criminal or accident case linked to the car."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How the sale will work"
+    },
+    {
+      "type": "image",
+      "src": "articles/selling-car-to-dealer-rules-january-2027/chart.webp",
+      "alt": "Timeline: Form 29C on day 0, ten days to take the car back, six months for the dealer to complete the sale",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "list",
+      "items": [
+        "You file Form 29C online on the Vahan portal when you hand over the car. There is no government fee.",
+        "From then on the dealer is treated as the owner and is responsible for the car, including new challans.",
+        "You have 10 days to take the car back. The dealer cannot sell it in that time.",
+        "The car can move between dealers twice at most, and you get an electronic alert each time.",
+        "The dealer completes the sale with Form 30. If that does not happen in six months, the car is registered in the dealer's name."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What you should do now"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Check your challans on the Parivahan website. A disputed one can take weeks to close.",
+        "If your loan is over, check that the RC no longer shows the bank. Closing the loan does not remove it by itself.",
+        "Ask the dealer for their authorisation certificate. This process is only for authorised dealers.",
+        "Save the acknowledgement number of Form 29C. It is your proof of the date you gave up the car."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Selling to a person you know?"
+    },
+    {
+      "type": "p",
+      "text": "The reports we read describe dealer sales only. For a private sale, file the transfer together on the day of sale, as before. Pending challans can block that transfer too."
+    },
+    {
+      "type": "verdict",
+      "text": "This is good news for sellers, because your responsibility ends on a recorded date. Clear challans and loan papers first, and do not hand over the keys until Form 29C is filed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/industry/auto/no-transfer-of-vehicles-with-pending-dues-legal-issues-to-dealers-from-jan-126121601141_1.html"
+    },
+    {
+      "name": "Goodreturns",
+      "url": "https://www.goodreturns.in/news/selling-your-old-car-in-2027-govt-introduces-new-rules-for-used-vehicle-sales-from-january-1-check-1554407.html"
+    },
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/news/general/selling-your-car-to-a-dealer-from-january-1-pending-challans-can-stop-the-sale-37204.htm"
+    }
+  ]
+}

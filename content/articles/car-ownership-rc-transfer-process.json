@@ -113,6 +113,10 @@
       ]
     },
     {
+      "type": "p",
+      "text": "Selling through an authorised dealer changes on 1 January 2027. You file Form 29C online at handover, and from then on the dealer is responsible for the car. Pending challans, toll dues or an open loan will stop the sale."
+    },
+    {
       "type": "h2",
       "text": "For buyers"
     },
@@ -137,6 +141,11 @@
     {
       "name": "Spinny",
       "url": "https://www.spinny.com/blog/rc-transfer-of-vehicle-ownership/"
+    },
+    {
+      "name": "Business Standard: dealer rules",
+      "url": "https://www.business-standard.com/industry/auto/no-transfer-of-vehicles-with-pending-dues-legal-issues-to-dealers-from-jan-126121601141_1.html"
     }
-  ]
+  ],
+  "updated": "2026-12-29"
 }

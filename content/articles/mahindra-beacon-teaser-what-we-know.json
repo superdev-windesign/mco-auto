@@ -1,7 +1,7 @@
 {
   "slug": "mahindra-beacon-teaser-what-we-know",
   "section": "news",
-  "title": "Mahindra Beacon teased again: bonnet lights, camera mirrors and every detail seen so far",
+  "title": "Mahindra Beacon: soft-close doors, camera mirrors and every detail seen so far",
   "date": "2026-12-24",
   "cat": "Upcoming",
   "author": "Motor Cosmo Desk",
@@ -25,7 +25,7 @@
   "body": [
     {
       "type": "p",
-      "text": "Mahindra has released a second teaser for the Beacon, its new flagship electric SUV. The first one gave us the name on 18 December. This one goes closer and shows the lamps, wheels, handles and roof. The car itself will be unveiled on 11 January 2027. It is the production version of the BE.07 concept from 2022."
+      "text": "Mahindra has released a second teaser for the Beacon, its new flagship electric SUV. The first one gave us the name on 18 December. This one goes closer and shows the lamps, wheels, handles and roof. A third teaser on 28 December added the doors. The car itself will be unveiled on 11 January 2027. It is the production version of the BE.07 concept from 2022."
     },
     {
       "type": "table",
@@ -73,7 +73,7 @@
         [
           "Price",
           "Not announced",
-          "Most estimates run from ₹25 to 35 lakh, some start lower"
+          "Estimates run from ₹20 to 35 lakh"
         ]
       ]
     },
@@ -87,11 +87,11 @@
     },
     {
       "type": "h2",
-      "text": "Side: flush handles and big wheels"
+      "text": "Side: soft-close doors and flush handles"
     },
     {
       "type": "p",
-      "text": "The door handles sit flat in the body and come out when needed. The rear handles are at normal height, which children will find easier than the hidden ones on the BE 6 and XEV 9e. The wheels have a closed, airflow-friendly design, and thick black cladding runs over the wheel arches. A large glass roof covers the cabin."
+      "text": "The newest teaser confirms two features usually seen on luxury cars. The windows have no frames, and the doors are soft-close: push the door lightly and a motor pulls it shut. Mahindra has not said if every variant gets them. The door handles sit flat in the body and come out when needed. The rear handles are at normal height, which children will find easier than the hidden ones on the BE 6 and XEV 9e. The wheels have a closed, airflow-friendly design, and thick black cladding runs over the wheel arches. A large glass roof covers the cabin."
     },
     {
       "type": "h2",
@@ -129,7 +129,7 @@
     },
     {
       "type": "p",
-      "text": "Cameras cut wind noise and can help at night, but the picture appears on a screen inside, and that takes time to get used to. They also cost more to repair after a scrape. If a normal-mirror version is offered, try both."
+      "text": "Mahindra has teased both cameras and normal mirrors, so the cameras may come only on costlier variants. Cameras cut wind noise and can help at night, but the picture appears on a screen inside, and that takes time to get used to. They also cost more to repair after a scrape. If a normal-mirror version is offered, try both."
     },
     {
       "type": "h2",
@@ -147,7 +147,7 @@
     },
     {
       "type": "verdict",
-      "text": "If you want a seven-seat EV above ₹25 lakh, wait the three weeks. It costs you nothing. If your limit is near ₹23 lakh, the XEV 9S is on sale now and the Beacon is unlikely to fit your budget."
+      "text": "If you want a seven-seat EV above ₹25 lakh, wait for 11 January. It costs you nothing. If your limit is near ₹23 lakh, the XEV 9S is on sale now and the Beacon is unlikely to fit your budget."
     }
   ],
   "sources": [
@@ -178,11 +178,19 @@
     {
       "name": "RushLane: cabin photos",
       "url": "https://www.rushlane.com/mahindra-beacon-spied-with-5-screens-digital-orvm-before-11th-jan-launch-12563967.html"
+    },
+    {
+      "name": "RushLane: soft-close doors",
+      "url": "https://www.rushlane.com/mahindra-beacon-gets-soft-close-doors-frameless-windows-12564075.html"
+    },
+    {
+      "name": "Autocar India: camera mirrors",
+      "url": "https://www.autocarindia.com/car-news/mahindra-beacon-spied-with-camera-based-orvms-441696"
     }
   ],
   "video": {
     "url": "https://www.youtube.com/watch?v=FHlPpsaXXvo",
     "title": "the official Beacon teaser by Mahindra"
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-29"
 }
