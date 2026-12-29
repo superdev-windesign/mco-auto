@@ -5,7 +5,7 @@ import { brandBySlug } from '../data/brands'
 import { SEED_CARS } from '../data/cars'
 
 /** The "Measurement ID" of the web stream in Google Analytics (G-...). It is public. While it is empty nothing loads. */
-export const GA_ID: string = ''
+export const GA_ID: string = 'G-9ZKP3FM2E9'
 
 /** Only the real site counts, so the test link and local work never mix into the numbers. */
 const HOSTS = ['motorcosmo.in', 'www.motorcosmo.in']
