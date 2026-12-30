@@ -1,0 +1,101 @@
+{
+  "slug": "hyundai-7-seater-hybrid-suv-ni1i-spied",
+  "section": "news",
+  "title": "Hyundai is testing a big 7-seat hybrid SUV to take on the Fortuner",
+  "date": "2026-12-30",
+  "cat": "Spy shots",
+  "author": "Motor Cosmo Desk",
+  "summary": "Called Ni1i for now, it will sit above the Alcazar. Here is what the test cars reveal, when it may arrive and whether to wait.",
+  "cars": [
+    "hyundai-alcazar",
+    "toyota-fortuner",
+    "jeep-meridian",
+    "skoda-kodiaq"
+  ],
+  "tags": [
+    "Hyundai Ni1i",
+    "hybrid",
+    "7-seater"
+  ],
+  "hero": {
+    "src": "articles/hyundai-7-seater-hybrid-suv-ni1i-spied/hero.webp",
+    "alt": "Hyundai's big 7-seater. Being tested in India. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Hyundai's largest SUV in India today is the Alcazar. A bigger one is on the way. A test car with three rows, known inside the company as Ni1i, has been photographed on Indian roads. Hyundai has not announced it."
+    },
+    {
+      "type": "h2",
+      "text": "What the test car tells us"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A tall, boxy shape, closer to the new Tucson than to the Alcazar.",
+        "Three rows of seats.",
+        "An HEV badge and an orange high-voltage cable. Both point to a strong hybrid.",
+        "A panoramic sunroof and Hyundai's new Pleos Connect screen are expected."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which engine?"
+    },
+    {
+      "type": "p",
+      "text": "Reports differ. One option is the 1.6-litre turbo petrol hybrid from the Tucson sold abroad, with about 245 hp. Another is a 1.5-litre hybrid that Hyundai is developing for the next Creta. A diesel has been mentioned too, with no proof so far."
+    },
+    {
+      "type": "h2",
+      "text": "Where it would fit"
+    },
+    {
+      "type": "image",
+      "src": "articles/hyundai-7-seater-hybrid-suv-ni1i-spied/chart.webp",
+      "alt": "Starting prices: Skoda Kodiaq ₹36.99 lakh, Toyota Fortuner ₹35.11 lakh, Jeep Meridian ₹23.33 lakh, Hyundai Alcazar ₹14.53 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "p",
+      "text": "There is a wide gap between the Alcazar and SUVs such as the Fortuner and Kodiaq. A hybrid seven-seater in that gap would have few direct rivals. If it is built like a car and not on a ladder frame, as RushLane believes, it should ride better than a Fortuner but will not be as tough off-road."
+    },
+    {
+      "type": "h2",
+      "text": "When will it come?"
+    },
+    {
+      "type": "p",
+      "text": "Autocar India expects a debut in late 2027, and it could slip to early 2028. Bookings and deliveries would come after that."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "No, if you need a seven-seater in 2027. A year is a long time, and the date is not official.",
+        "Alcazar buyers should not wait. The new SUV will cost much more.",
+        "Yes, if you are happy with your present car and want a large hybrid instead of a diesel."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "An interesting car, but far away. For a large family SUV in the next six months, compare what is already in showrooms."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/hyundai-ni1i-three-row-suv-spied-in-india-for-the-first-time-441711"
+    },
+    {
+      "name": "RushLane",
+      "url": "https://www.rushlane.com/hyundai-7-seater-suv-fortuner-rival-spied-again-diesel-hybrid-likely-12564083.html"
+    }
+  ]
+}
