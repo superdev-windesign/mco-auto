@@ -58,7 +58,7 @@
     },
     {
       "type": "p",
-      "text": "Readers on an overhead frame scan your FASTag, and cameras photograph the number plate. The two are matched with government vehicle records. More highways with four or more lanes will get the system in stages."
+      "text": "Readers on an overhead frame scan your FASTag, and cameras photograph the number plate. The two are matched with government vehicle records. The transport minister says all national highways should have it within six months."
     },
     {
       "type": "h2",
@@ -113,6 +113,11 @@
     {
       "name": "Business Today: double toll rule",
       "url": "https://www.businesstoday.in/latest/economy/story/unpaid-tolls-to-cost-double-as-govt-brings-in-e-notice-system-521267-2026-03-18"
+    },
+    {
+      "name": "Team-BHP: nationwide plan",
+      "url": "https://www.team-bhp.com/news/barrier-free-tolling-nationwide-within-6-months-transport-minister"
     }
-  ]
+  ],
+  "updated": "2026-12-31"
 }

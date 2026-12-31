@@ -1,0 +1,132 @@
+{
+  "slug": "renault-triber-turbo-cng-january-2027",
+  "section": "news",
+  "title": "Renault Triber Turbo CNG is due in January: seven seats, CNG and a stronger engine",
+  "date": "2026-12-31",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "It would be Renault's first factory-fitted CNG car. Expected price, boot space and how it compares with the Ertiga CNG.",
+  "cars": [
+    "renault-triber",
+    "maruti-ertiga",
+    "nissan-gravite"
+  ],
+  "tags": [
+    "Renault Triber",
+    "CNG",
+    "7-seater"
+  ],
+  "hero": {
+    "src": "articles/renault-triber-turbo-cng-january-2027/hero.webp",
+    "alt": "Triber Turbo CNG. Expected in January. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Cheap seven-seaters with CNG usually have one weakness: a small engine that struggles with a full car. Renault may have an answer. Several reports say a Triber with a turbo engine and factory-fitted CNG will arrive in January 2027. Renault has not announced the date."
+    },
+    {
+      "type": "h2",
+      "text": "What is expected"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "Reported",
+        "How sure?"
+      ],
+      "rows": [
+        [
+          "Launch",
+          "January, possibly the 21st or 22nd",
+          "Not official"
+        ],
+        [
+          "Engine",
+          "1.0-litre turbo, 100 PS and 180 Nm on petrol",
+          "Already sold in the petrol Triber"
+        ],
+        [
+          "Power on CNG",
+          "A little lower",
+          "Figure not known"
+        ],
+        [
+          "Gearbox",
+          "5-speed manual",
+          "Likely"
+        ],
+        [
+          "CNG tanks",
+          "Two smaller cylinders",
+          "Position not confirmed"
+        ],
+        [
+          "Price",
+          "₹80,000 to 1 lakh above the petrol Turbo",
+          "Estimate"
+        ],
+        [
+          "Mileage",
+          "Not known",
+          "Wait for the official figure"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it may cost"
+    },
+    {
+      "type": "p",
+      "text": "The petrol Triber Turbo starts at ₹7.85 lakh. The estimates would put the CNG version at about ₹8.65 to 8.85 lakh to begin with. Renault prices also go up in January, so it could be a little more."
+    },
+    {
+      "type": "image",
+      "src": "articles/renault-triber-turbo-cng-january-2027/chart.webp",
+      "alt": "Starting prices of seven-seat CNG cars: Kia Carens ₹12.12 lakh, Toyota Rumion ₹11.69 lakh, Maruti Ertiga ₹10.97 lakh, Triber Turbo estimated ₹8.65 lakh, Nissan Gravite ₹6.59 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "The boot question"
+    },
+    {
+      "type": "p",
+      "text": "Reports disagree on where the tanks go. One says under the floor, which would leave the luggage area free. Another expects two tanks stacked in the boot, as in the Nissan Gravite. With all seven seats in use the Triber has very little luggage space, so this detail matters more than power."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Wait if you want a seven-seater under ₹10 lakh and drive over 1,000 km a month.",
+        "Do not wait if you carry adults in the third row often. The Ertiga is a bigger car, and its CNG version is proven.",
+        "If you already own a Triber, a dealer-fitted CNG kit costs about ₹75,000. Ask how it affects your warranty."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The launch is only a few weeks away, so there is little to lose by waiting. Look at the boot with the tanks fitted, and drive it on CNG with four people inside before you decide."
+    }
+  ],
+  "sources": [
+    {
+      "name": "RushLane",
+      "url": "https://www.rushlane.com/renault-triber-turbo-cng-launch-in-january-2027-details-12564166.html"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/renault-triber-cng-underbody-tank-launch-january-2027/"
+    },
+    {
+      "name": "Motoroids",
+      "url": "https://www.motoroids.com/news/renault-triber-turbo-cng-launch-in-january-2027-twin-cng-tanks-100-ps-turbo-engine-expected/"
+    }
+  ]
+}
