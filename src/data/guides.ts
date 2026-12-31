@@ -64,11 +64,11 @@ export const ARTICLE_GUIDES: ArticleGuide[] = [
     sections: [{ h: 'Why do a PDI', p: ['A pre-delivery inspection is your last chance to catch transit damage, an old stock car or missing accessories before the car is registered in your name. Ask the dealer for 30 minutes with the car in daylight, before you make the final payment.'] }],
   },
   {
-    slug: 'how-on-road-price-is-calculated', title: 'How on-road price is calculated in India', blurb: 'Ex-showroom, road tax, registration, insurance, TCS and FASTag, explained.', group: 'Delivery & buying', date: '2026-10-28',
+    slug: 'how-on-road-price-is-calculated', title: 'How on-road price is calculated in India', blurb: 'Ex-showroom, road tax, registration, insurance, TCS and FASTag, explained.', group: 'Delivery & buying', date: '2026-12-31',
     tool: ['Check on-road price', '/on-road-price'],
     sections: [
       { h: 'Ex-showroom price', p: ['This is the price the dealer charges for the car, including GST and compensation cess. Brands publish it, and it is the same across a state in most cases.'] },
-      { h: 'Road tax (RTO)', p: ['Each state charges a one-time road tax as a percentage of the ex-showroom price. Rates vary from about 3% in some north-eastern states to over 18% in Karnataka and Telangana for expensive cars. Diesel cars attract extra tax in a few states, and most states waive or reduce road tax for EVs.'] },
+      { h: 'Road tax (RTO)', p: ['Each state charges a one-time road tax as a percentage of the ex-showroom price. Rates vary from about 3% in some north-eastern states to over 18% in Karnataka and Telangana for expensive cars. Diesel cars attract extra tax in a few states, and most states waive or reduce road tax for EVs. Karnataka and Kerala now charge it on electric cars too.'] },
       { h: 'Registration and number plate', p: ['A fixed fee for registration, the smart-card RC and the high-security number plate (HSRP). Expect ₹2,500 to ₹4,000.'] },
       { h: 'Insurance', p: ['New cars must carry 3 years of third-party cover plus at least 1 year of own-damage cover. Dealers bundle a policy, but you can buy your own and save.'] },
       { h: 'TCS and FASTag', p: ['Tax collected at source is 1% on cars above ₹10 lakh ex-showroom. You can claim it back when you file your income tax return. FASTag is mandatory and costs about ₹500.'] },
@@ -95,10 +95,10 @@ export const ARTICLE_GUIDES: ArticleGuide[] = [
     ],
   },
   {
-    slug: 'ev-vs-petrol-5-year-cost', title: 'EV vs petrol SUV: the 5-year cost', blurb: 'When an electric SUV pays back its higher price over petrol: purchase gap, running cost per km and who should buy one.', group: 'Running costs', date: '2026-12-28',
+    slug: 'ev-vs-petrol-5-year-cost', title: 'EV vs petrol SUV: the 5-year cost', blurb: 'When an electric SUV pays back its higher price over petrol: purchase gap, running cost per km and who should buy one.', group: 'Running costs', date: '2026-12-31',
     tool: ['Run your own numbers', '/tools/ownership-cost'],
     sections: [
-      { h: 'The gap at purchase', p: ['A compact electric SUV typically costs ₹3–5 lakh more than a comparable petrol automatic. Lower road tax in many states narrows that gap on the on-road price.'] },
+      { h: 'The gap at purchase', p: ['A compact electric SUV typically costs ₹3–5 lakh more than a comparable petrol automatic. No road tax in many states narrows that gap on the on-road price. Karnataka, Kerala and a few others now charge EVs too, so check your state first.'] },
       { h: 'Running cost', p: ['Home charging at about ₹8–9 per unit works out to roughly ₹1.2–1.5 per km, against ₹7–9 per km for a petrol SUV in city traffic, at Delhi prices in December 2026.'] },
       { h: 'Who should buy an EV', p: ['If you can charge at home and drive more than 1,000 km a month, an EV usually recovers its premium within 4 to 5 years. Without home charging, the maths gets much weaker.'] },
     ],

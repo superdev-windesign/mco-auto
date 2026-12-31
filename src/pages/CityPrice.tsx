@@ -5,7 +5,7 @@ import { ArrowRightIcon } from '@agenticuix/react'
 import CarPic from '../components/CarPic'
 import CityLinks from '../components/CityLinks'
 import { Breadcrumb, Faq, TableCard } from '../components/ui'
-import { onRoad } from '../lib/calc'
+import { evTax, onRoad } from '../lib/calc'
 import { inr, lakh } from '../lib/format'
 import { variants, useCar, useTitle } from '../lib/hooks'
 import NotFound from './NotFound'
@@ -21,6 +21,10 @@ export default function CityPrice() {
   const rows = variants(car).map((v) => ({ v, o: onRoad(v.price, v.fuel, c.state) }))
   const lo = rows.reduce((a, r) => (r.o.total < a.o.total ? r : a), rows[0])
   const hi = rows.reduce((a, r) => (r.o.total > a.o.total ? r : a), rows[0])
+  const ev = rows.some((r) => r.v.fuel === 'Electric') ? evTax(st) : null
+  const slabs = `${st.slabs.join('% / ')}% by price slab${st.dieselAdd ? `, +${st.dieselAdd}% for diesel` : ''}`
+  const evRule = ev?.rule && `for electric cars: ${ev.rule}${ev.until ? `, until ${ev.until}` : ''}`
+  const rule = !evRule ? slabs : rows.every((r) => r.v.fuel === 'Electric') ? evRule : `${slabs}; ${evRule}`
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], [b.name, `/brand/${b.slug}`], [car.name, `/car/${car.slug}`], [`Price in ${c.name}`]]} />
@@ -68,7 +72,7 @@ export default function CityPrice() {
         </tbody>
       </TableCard>
       <p className="mt-3 max-w-3xl text-sm text-fg-secondary">
-        How we calculate: ex-showroom price plus {st.name} road tax ({st.slabs.join('% / ')}% by price slab{st.dieselAdd ? `, +${st.dieselAdd}% for diesel` : ''}{st.evRate === 0 ? ', EVs exempt' : ''}), registration and HSRP, a first-year insurance estimate, TCS above ₹10 lakh and FASTag. These are estimates: confirm with your dealer.
+        How we calculate: ex-showroom price plus {st.name} road tax ({rule}), registration and HSRP, a first-year insurance estimate, TCS above ₹10 lakh and FASTag. {ev?.ask && `${ev.ask} `}These are estimates: confirm with your dealer.
       </p>
 
       <section className="mt-12">

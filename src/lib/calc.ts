@@ -1,5 +1,6 @@
 import type { CarModel, Fuel, Trans } from '../data/cars'
-import { stateByCode, FUEL_PRICE } from '../data/states'
+import { EV_TAX, FUEL_PRICE, stateByCode, type EvTax, type StateTax } from '../data/states'
+import { fmtDate, monthLabel } from './format'
 
 export interface Variant {
   id: string
@@ -66,18 +67,44 @@ export interface OnRoad {
   total: number
 }
 
+const slabRate = (st: StateTax, L: number) => st.slabs[L <= 5 ? 0 : L <= 10 ? 1 : L <= 20 ? 2 : 3]
+
+/** True once the last day of an EV concession has passed, in India. */
+const isOver = (t: EvTax) => !!t.until && new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, t.until.length) > t.until
+
+function evRate(st: StateTax, L: number) {
+  const rule = EV_TAX[st.code]
+  if (!rule || isOver(rule)) return slabRate(st, L)
+  const charge = rule.bands.find(([upTo]) => L <= upTo)![1]
+  return typeof charge === 'number' ? charge : slabRate(st, L) * charge.share
+}
+
+/** The EV road tax of a state in words. No `rule` means that electric cars pay the petrol rate. */
+export function evTax(st: StateTax): { rates: string; rule?: string; until?: string; over: boolean; ask?: string } {
+  const all = [4, 8, 15, 22, 28, 35, 50].map((L) => evRate(st, L))
+  const [lo, hi] = [Math.min(...all), Math.max(...all)]
+  const rates = lo === hi ? `${lo}%` : `${lo}–${hi}%`
+  const t = EV_TAX[st.code]
+  if (!t) return { rates, over: false }
+  const over = isOver(t)
+  const say = (c: EvTax['bands'][number][1]) =>
+    c === 0 ? 'no road tax' : typeof c === 'number' ? `${c}%` : c.share === 1 ? 'the petrol rate' : c.share === 0.5 ? 'half the petrol rate' : `${c.share * 100}% of the petrol rate`
+  const rule = t.bands
+    .map(([upTo, c], i) => (t.bands.length === 1 ? say(c) : upTo === Infinity ? `${say(c)} above` : `${say(c)} ${i ? 'to' : 'up to'} ₹${upTo} lakh`))
+    .join(', ')
+  return { rates, rule: over ? undefined : rule, until: t.until && (t.until.length > 7 ? fmtDate(t.until) : monthLabel(t.until)), over, ask: t.ask }
+}
+
 export function onRoad(exLakh: number, fuel: Fuel, stateCode: string): OnRoad {
   const st = stateByCode(stateCode)
   const ex = Math.round(exLakh * 100000)
   const L = ex / 100000
-  let rate = L <= 5 ? st.slabs[0] : L <= 10 ? st.slabs[1] : L <= 20 ? st.slabs[2] : st.slabs[3]
-  if (fuel === 'Diesel') rate += st.dieselAdd
-  if (fuel === 'Electric') rate = st.evRate
+  const rate = fuel === 'Electric' ? evRate(st, L) : slabRate(st, L) + (fuel === 'Diesel' ? st.dieselAdd : 0)
   const roadTax = Math.round((ex * rate) / 100)
   const insurance = Math.round(ex * (L < 10 ? 0.045 : L < 25 ? 0.04 : L < 60 ? 0.035 : 0.03))
   const tcs = ex > 1000000 ? Math.round(ex * 0.01) : 0
   const fastag = 500
-  const local = st.local?.amount ?? 0
+  const local = (st.local?.amount ?? 0) + Math.round((roadTax * (st.local?.taxShare ?? 0)) / 100)
   const total = ex + roadTax + st.reg + insurance + tcs + fastag + local
   return { ex, roadTax, taxRate: rate, reg: st.reg, insurance, tcs, fastag, local, localLabel: st.local?.label, total }
 }

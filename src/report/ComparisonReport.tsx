@@ -5,7 +5,7 @@ import { Document, Font, Image, Page, Path, StyleSheet, Svg, Text, View, pdf } f
 import logo from '../../public/brand/motorcosmo-logo.svg?raw'
 import { heroImage } from '../components/CarPic'
 import { brandBySlug } from '../data/brands'
-import { emi, onRoad } from '../lib/calc'
+import { emi, evTax, onRoad } from '../lib/calc'
 import { cellText, compareCars, isBest, winnerText, type Comparison, type Pick, type Section } from '../lib/compare'
 import { inr, lakh } from '../lib/format'
 import regular from './fonts/Inter-Regular.ttf?url'
@@ -131,6 +131,7 @@ function Report({ cmp, pics, name, date }: { cmp: Comparison; pics: Pics; name: 
   const names = data.map((d) => d.car.name).join(' vs ')
   const wins = data.map((d) => quick.filter(([, , , w]) => w === d).map(([k]) => k))
   const roads = data.map((d) => onRoad(d.variant.price, d.variant.fuel, state.code))
+  const evAsk = data.some((d) => d.variant.fuel === 'Electric') ? evTax(state).ask : undefined
   const local = roads[0].local ? roads[0].localLabel ?? 'Local charges' : ''
   const maxTotal = Math.max(...data.map((d) => d.own.total))
   const years = [3, 5, 7]
@@ -195,6 +196,7 @@ function Report({ cmp, pics, name, date }: { cmp: Comparison; pics: Pics; name: 
         <Line n={n} label="FASTag" cells={roads.map((o) => inr(o.fastag))} />
         {local ? <Line n={n} label={local} cells={roads.map((o) => inr(o.local))} /> : null}
         <Line n={n} strong label="On-road price" cells={roads.map((o) => inr(o.total))} best={data.map((d) => quick[0][3] === d)} />
+        {evAsk && <Text style={[s.soft, { marginTop: 6 }]}>EV road tax in {state.name}: {evAsk} Ask the dealer for a quote that shows this line.</Text>}
 
         <Text style={[s.h2, { marginTop: 24 }]}>Monthly EMI</Text>
         <Text style={[s.soft, { marginTop: 3, marginBottom: 10 }]}>With 20% of the on-road price paid upfront and 9% interest a year.</Text>

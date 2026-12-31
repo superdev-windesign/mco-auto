@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { BRANDS, brandBySlug } from '../data/brands'
-import { CITIES, STATES, stateByCode } from '../data/states'
+import { CITIES, EV_CHECKED, STATES, stateByCode } from '../data/states'
 import { ChevronRightIcon } from '@agenticuix/react'
 import { catLink } from '../data/articles'
 import { Reads } from '../components/Articles'
@@ -10,10 +10,13 @@ import { SelectBox } from '../components/form'
 import { Breadcrumb, StateSelect, TableCard } from '../components/ui'
 import { EmiCalc, OnRoadTable } from '../components/widgets'
 import { useCalculatorEvent } from '../lib/analytics'
-import { onRoad } from '../lib/calc'
-import { inr, lakh } from '../lib/format'
+import { evTax, onRoad } from '../lib/calc'
+import { fmtDate, inr, lakh } from '../lib/format'
 import { variants, useCars, useTitle } from '../lib/hooks'
 import { useDB } from '../lib/store'
+
+const EV_RULES = STATES.map((s) => ({ name: s.name, ...evTax(s) }))
+const NO_RULE = EV_RULES.filter((s) => !s.rule && !s.ask).map((s) => s.name)
 
 const POPULAR = ['maruti-baleno', 'tata-nexon', 'tata-punch', 'maruti-swift', 'hyundai-creta', 'mahindra-scorpio-n', 'mahindra-thar-roxx', 'kia-seltos', 'maruti-brezza', 'toyota-innova-hycross', 'maruti-dzire', 'hyundai-venue']
 
@@ -98,13 +101,41 @@ export default function OnRoadPrice() {
                   <td className="font-semibold">{s.name}</td>
                   {s.slabs.map((r, i) => <td key={i} className="num">{r}%</td>)}
                   <td className="num">{s.dieselAdd ? `+${s.dieselAdd}%` : '—'}</td>
-                  <td className="num">{s.evRate ? `${s.evRate}%` : 'Exempt'}</td>
+                  <td className="num">{evTax(s).rates}</td>
                   {v && <td className="num font-semibold">{inr(onRoad(v.price, v.fuel, s.code).total)}</td>}
                 </tr>
               ))}
             </tbody>
         </TableCard>
         <p className="mt-3 text-sm text-fg-secondary">Simplified slabs for estimates. Actual rates depend on engine size, fuel, ownership type and local cess. Confirm with your RTO or dealer.</p>
+      </section>
+
+      <section className="mt-12">
+        <h2 className="h-sec">Road tax on electric cars</h2>
+        <p className="mt-1 max-w-3xl text-fg-secondary">Several states now charge EVs, and most waivers have an end date. The date you register the car counts, not the date you book it.</p>
+        <TableCard className="mt-5" minWidth={820}>
+          <thead>
+            <tr>
+              <th>State / UT</th>
+              <th>Private electric car pays</th>
+              <th>Until</th>
+              <th>Good to know</th>
+            </tr>
+          </thead>
+          <tbody>
+            {EV_RULES.filter((s) => s.rule || s.ask).map((s) => (
+              <tr key={s.name}>
+                <td className="font-semibold">{s.name}</td>
+                <td className="first-letter:uppercase">{s.rule ?? 'the petrol rate'}</td>
+                <td className="whitespace-nowrap">{s.over ? `Ended: ${s.until}` : s.until ?? 'Not stated'}</td>
+                <td className="text-fg-secondary">{s.ask ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </TableCard>
+        <p className="mt-3 max-w-3xl text-sm text-fg-secondary">
+          Checked on {fmtDate(EV_CHECKED)} from state bills, press reports and car price sites. We found no EV concession in {NO_RULE.slice(0, -1).join(', ')} and {NO_RULE.at(-1)}, so we use the petrol rate there. <Link to="/news/ev-road-tax-by-state-2027" className="font-medium text-accent-700 underline">Read what changed for EVs</Link>.
+        </p>
       </section>
 
       <section className="mt-12">

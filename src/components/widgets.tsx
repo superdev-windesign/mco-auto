@@ -4,7 +4,7 @@ import { Button, CheckIcon, FeaturedIcon } from '@agenticuix/react'
 import type { CarModel, Fuel } from '../data/cars'
 import { stateByCode } from '../data/states'
 import { carItems, track, useCalculatorEvent } from '../lib/analytics'
-import { emi, onRoad } from '../lib/calc'
+import { emi, evTax, onRoad } from '../lib/calc'
 import { inr, lakh } from '../lib/format'
 import { addLead, useDB, useUser, type LeadType } from '../lib/store'
 import { Pill, RangeBox, SelectBox, TextArea, TextBox } from './form'
@@ -22,9 +22,11 @@ export function OnRoadTable({ ex, fuel }: { ex: number; fuel: Fuel }) {
   const code = useDB((d) => d.stateCode)
   const st = stateByCode(code)
   const o = onRoad(ex, fuel, code)
+  const ev = fuel === 'Electric' ? evTax(st) : null
+  const evNote = !ev ? '' : ev.over ? `. The EV concession ended: ${ev.until}` : ev.rule ? `. For EVs: ${ev.rule}${ev.until ? `, until ${ev.until}` : ''}` : ''
   const rows: [string, number, string?][] = [
     ['Ex-showroom price', o.ex, 'Includes GST'],
-    [`Road tax (RTO)`, o.roadTax, `${o.taxRate}% in ${st.name}${fuel === 'Electric' && o.taxRate === 0 ? ', EV waiver' : ''}`],
+    [`Road tax (RTO)`, o.roadTax, `${o.taxRate}% in ${st.name}${evNote}`],
     ['Registration, HSRP & smart card', o.reg],
     ['Insurance (1 yr OD + 3 yr TP)', o.insurance, 'Estimate'],
   ]
@@ -56,6 +58,7 @@ export function OnRoadTable({ ex, fuel }: { ex: number; fuel: Fuel }) {
           </tr>
         </tbody>
       </TableCard>
+      {ev?.ask && <p className="mt-3 text-sm"><b className="font-semibold">EV road tax in {st.name}:</b> {ev.ask} Ask the dealer for a quote that shows this line.</p>}
       <p className="mt-3 text-sm text-fg-secondary">Estimate. Dealer handling, accessories and extended warranty are extra. Confirm with your dealer.</p>
     </div>
   )
