@@ -45,7 +45,7 @@
         [
           "Triber CNG, factory-fitted",
           "Seven-seat family car",
-          "Early 2027",
+          "January 2027",
           "₹8.5 to 10 lakh"
         ],
         [
@@ -96,7 +96,7 @@
     },
     {
       "type": "p",
-      "text": "Today, CNG on the Triber and Kiger is a kit fitted at the dealer. The factory versions are expected to use two small cylinders under the floor, which would leave more room for luggage. They may also use the stronger turbo engine."
+      "text": "Today, CNG on the Triber and Kiger is a kit fitted at the dealer. The factory versions are expected to use two small cylinders instead of one big one. If they go under the floor, there will be more room for luggage, but reports differ on this. They may also use the stronger turbo engine."
     },
     {
       "type": "h2",
@@ -124,6 +124,11 @@
     {
       "name": "CarToq",
       "url": "https://www.cartoq.com/car-news/new-renault-cars-launching-india-2027/"
+    },
+    {
+      "name": "RushLane: Triber Turbo CNG",
+      "url": "https://www.rushlane.com/renault-triber-turbo-cng-launch-in-january-2027-details-12564166.html"
     }
-  ]
+  ],
+  "updated": "2026-12-31"
 }
