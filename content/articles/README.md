@@ -13,7 +13,7 @@ Two engines, one set of rules. **News** covers launches, prices, sales and upcom
 1. **Scan** what the sites covered in the last 7 days, and what people are asking about cars.
 2. **Plan.** Write `_plans/<date>.md`: topics suggested with a reason, and the ones picked. Pick from the categories with the fewest articles first. Skip topics already covered here or in `src/data/guides.ts`.
 3. **Write 3 articles.**
-4. **Refresh.** Correct old articles whose prices, offers or dates have changed. Offers expire at month end, and most brands raise prices in January. Check Delhi fuel prices too. The site's calculators use petrol ₹102.12, diesel ₹95.20 and CNG ₹86.98 (28 December 2026). If one moves by more than ₹1, tell the website thread.
+4. **Refresh.** Correct old articles whose prices, offers or dates have changed. Offers expire at month end, and most brands raise prices in January. Check Delhi fuel prices too. The site's calculators use petrol ₹102.12, diesel ₹95.20 and CNG ₹86.98 (28 December 2026). If one moves by more than ₹1, tell the website thread. Do the same when a state changes its road tax on electric cars. Due next: Odisha (31 December 2026), Himachal Pradesh (January 2027), Punjab (20 February 2027), Gujarat (31 March 2027). Then update `ev-road-tax-by-state-2027` and never change its address, because the on-road price page links to it.
 5. **Report** to Jitu in simple Hinglish: links to the new articles, corrections and topic ideas.
 
 ## Where facts come from
