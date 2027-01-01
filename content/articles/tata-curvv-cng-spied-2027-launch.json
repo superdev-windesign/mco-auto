@@ -1,0 +1,126 @@
+{
+  "slug": "tata-curvv-cng-spied-2027-launch",
+  "section": "news",
+  "title": "Tata Curvv CNG spied again: expected price, boot space and launch",
+  "date": "2027-01-01",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "The test car was seen during emission checks, often a late step before launch. What to expect, and how it compares with other CNG SUVs.",
+  "cars": [
+    "tata-curvv",
+    "tata-nexon",
+    "maruti-victoris"
+  ],
+  "tags": [
+    "Tata Curvv",
+    "CNG",
+    "spy shots"
+  ],
+  "hero": {
+    "src": "articles/tata-curvv-cng-spied-2027-launch/hero.webp",
+    "alt": "Tata Curvv CNG spied. Expected in 2027. Current model shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Tata already sells CNG versions of the Punch, Altroz and Nexon. The Curvv could be next. RushLane has published photos of a Curvv CNG test car seen during emission testing, and expects a launch in 2027, possibly early in the year."
+    },
+    {
+      "type": "p",
+      "text": "Tata has not confirmed the car. The Curvv CNG has been reported since 2025 and has not arrived yet, so treat any date with care."
+    },
+    {
+      "type": "h2",
+      "text": "What is expected"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "Expected",
+        "How sure?"
+      ],
+      "rows": [
+        [
+          "Engine",
+          "1.2-litre turbo-petrol, tuned for CNG",
+          "Likely"
+        ],
+        [
+          "Power on CNG",
+          "Close to the Nexon CNG, which makes 100 PS and 170 Nm",
+          "Estimate from 2025"
+        ],
+        [
+          "CNG tanks",
+          "Two smaller cylinders under the boot floor",
+          "Likely, as on other Tata CNG cars"
+        ],
+        [
+          "Price",
+          "About ₹1 lakh above the same petrol variant",
+          "Estimate from 2025"
+        ],
+        [
+          "Launch",
+          "2027, possibly early",
+          "Not announced"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it may cost"
+    },
+    {
+      "type": "p",
+      "text": "The petrol Curvv starts at ₹10 lakh, so a CNG version could begin near ₹11 lakh. Tata's January price increase of up to ₹35,000 may push that a little higher."
+    },
+    {
+      "type": "image",
+      "src": "articles/tata-curvv-cng-spied-2027-launch/chart.webp",
+      "alt": "Starting prices of CNG SUVs: Toyota Hyryder ₹13.71 lakh, Maruti Grand Vitara ₹13.05 lakh, Maruti Victoris ₹11.65 lakh, Tata Curvv estimated ₹11 lakh, Tata Nexon ₹8.4 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Why the boot matters"
+    },
+    {
+      "type": "p",
+      "text": "A single large CNG cylinder takes up most of the luggage space. Tata uses two smaller ones under a raised floor, which leaves room for bags. The petrol Curvv has a 500-litre boot, one of the larger ones in this class. Expect the CNG car to have less, but still a usable amount."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Wait if you drive more than about 1,000 km a month, want CNG and like the Curvv's shape.",
+        "Do not wait if you need a car now. The Nexon CNG has the same kind of turbo engine and costs less.",
+        "Want a roomier back seat? Try the Victoris CNG too, as the Curvv's sloping roof cuts rear headroom."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Curvv CNG makes sense on paper, but there is no official date or price. If you can wait a few months, do. Otherwise the Nexon CNG and Victoris CNG are ready to drive today."
+    }
+  ],
+  "sources": [
+    {
+      "name": "RushLane: December 2026",
+      "url": "https://www.rushlane.com/upcoming-tata-curvv-i-cng-spied-before-2027-launch-details-12564214.html"
+    },
+    {
+      "name": "Auto Punditz: July 2026",
+      "url": "https://www.autopunditz.com/post/tata-curvv-spied-testing-again-cng-or-e85-flex-fuel-variant-under-development"
+    },
+    {
+      "name": "RushLane: 2025 sighting",
+      "url": "https://www.rushlane.com/tata-curvv-cng-spied-ahead-of-launch-dual-cylinder-tech-12521078.html"
+    }
+  ]
+}

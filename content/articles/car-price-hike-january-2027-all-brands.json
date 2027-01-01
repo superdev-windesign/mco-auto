@@ -1,10 +1,10 @@
 {
   "slug": "car-price-hike-january-2027-all-brands",
-  "title": "Car prices go up in January 2027: 15 brands, and what it means for your budget",
+  "title": "Car prices went up in January 2027: 16 brands, and what it means for your budget",
   "date": "2026-12-21",
   "cat": "Price update",
   "author": "Motor Cosmo Desk",
-  "summary": "Tata, Maruti, Hyundai, Mahindra, Kia and ten others have announced increases. Here is each brand's figure, what it does to your EMI, and who should hurry.",
+  "summary": "Tata, Maruti, Hyundai, Mahindra, Kia and eleven others have announced increases. Here is each brand's figure, what it does to your EMI, and who should hurry.",
   "cars": [
     "maruti-swift",
     "tata-nexon",
@@ -25,7 +25,7 @@
   "body": [
     {
       "type": "p",
-      "text": "If you plan to buy a new car in the next few weeks, the calendar matters. Fifteen carmaker announcements for January 2027 are in, and most take effect on 1 January."
+      "text": "If you are buying a new car now, ask for a fresh quote. Sixteen carmakers announced increases for January 2027, and most took effect on 1 January."
     },
     {
       "type": "p",
@@ -106,8 +106,8 @@
         ],
         [
           "BYD",
-          "5%",
-          "Sealion 7 Dynamic only"
+          "₹1 lakh",
+          "Sealion 7 Dynamic only, now ₹42.90 lakh. Other variants unchanged"
         ],
         [
           "BMW and Mini",
@@ -123,6 +123,11 @@
           "Audi",
           "2%",
           "Effective 1 January"
+        ],
+        [
+          "Nissan",
+          "1 to 3%",
+          "Exact date not clear"
         ]
       ]
     },
@@ -148,19 +153,19 @@
     },
     {
       "type": "h2",
-      "text": "Buy now or wait?"
+      "text": "What to do now"
     },
     {
       "type": "list",
       "items": [
-        "Buy now if you have already chosen the car, the dealer has your variant in stock, and it can be invoiced before 31 December.",
+        "If you have chosen your car, ask for the new price of your exact variant. It may have gone up by far less than the maximum.",
         "Take your time if you are still comparing two cars. A hike of ₹20,000 to ₹30,000 costs less than living with the wrong car for seven years.",
-        "Wait if a new model you want arrives in early 2027, or if you want a 2027-registered car for resale."
+        "Ask about unsold 2026 stock. A dealer may still give a discount on it, but the car will count as a year older when you sell."
       ]
     },
     {
       "type": "verdict",
-      "text": "Do not let the hike rush you into a car you have not driven. If you have decided, ask the dealer to confirm in writing which price applies if delivery slips into January."
+      "text": "Do not let the hike rush you into a car you have not driven. If you booked in December and delivery is in January, ask the dealer to confirm in writing which price applies."
     },
     {
       "type": "faq",
@@ -192,7 +197,15 @@
     {
       "name": "Autocar India: Honda",
       "url": "https://www.autocarindia.com/car-news/honda-to-hike-car-prices-by-up-to-rs-29000-in-january-2027-441678"
+    },
+    {
+      "name": "Autocar India: BYD",
+      "url": "https://www.autocarindia.com/car-news/byd-sealion-7-base-price-rises-by-rs-1-lakh-from-january-1-441731"
+    },
+    {
+      "name": "News Karnataka",
+      "url": "https://newskarnataka.com/automobile/16-car-brands-announce-price-hikes-from-january-2027/31122026/"
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2027-01-01"
 }
