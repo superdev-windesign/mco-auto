@@ -1,0 +1,174 @@
+[
+ {
+  "slug": "pravaig-defy",
+  "brand": "pravaig",
+  "brand_name": "Pravaig",
+  "name": "Defy",
+  "status": "unsure",
+  "launched": "2022-11",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   39.5,
+   39.5
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   4
+  ],
+  "mileage": {
+   "Electric": 500
+  },
+  "engine": "90.9 kWh battery",
+  "power": "402 bhp",
+  "torque": "620 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 680,
+  "dims": [
+   4940,
+   1940,
+   1650,
+   2750
+  ],
+  "gc": 234,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": false,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Hacker Edition",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 39.5,
+    "seats": 4
+   }
+  ],
+  "colours": [
+   "Anti Flash White",
+   "Bordeaux",
+   "Haldi Yellow",
+   "Siachen Blue",
+   "Lithium",
+   "Moon Grey",
+   "556 Green",
+   "Emperor Purple",
+   "Shani Black"
+  ],
+  "warranty": null,
+  "rivals": [
+   "byd-seal",
+   "hyundai-ioniq-5"
+  ],
+  "pros": [
+   "402 bhp AWD, 500 km claimed range",
+   "234 mm ground clearance"
+  ],
+  "cons": [
+   "Small startup, delivery record unclear"
+  ],
+  "sources": [
+   "https://www.cardekho.com/pravaig/defy"
+  ],
+  "unsure_reason": "Launched Nov 2022 with deliveries promised for 2023; no 2026 source confirms deliveries, only price listings (ZigWheels Aug 2026)."
+ }
+]

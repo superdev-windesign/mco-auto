@@ -1,2 +1,9 @@
 node_modules
 dist
+.prerender
+
+server/api.env
+server/data/
+*.db
+*.db-wal
+*.db-shm

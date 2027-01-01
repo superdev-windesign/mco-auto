@@ -1,0 +1,170 @@
+{
+  "slug": "car-insurance-idv-third-party-premium-guide",
+  "section": "blog",
+  "title": "Car insurance basics: IDV, third-party cover and the premium you must pay",
+  "date": "2026-12-23",
+  "cat": "Finance & insurance",
+  "author": "Motor Cosmo Desk",
+  "summary": "Third-party cover for a new 1.0 to 1.5-litre car costs ₹10,640 plus GST for three years. Here is what the rest of your premium buys.",
+  "cars": [],
+  "tags": [
+    "insurance",
+    "IDV",
+    "third-party"
+  ],
+  "hero": {
+    "src": "articles/car-insurance-idv-third-party-premium-guide/hero.webp",
+    "alt": "Signing car papers with a car key on the table",
+    "credit": "Photo: armmypicca / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "A car policy has two halves. Third-party cover pays for harm you cause to others, and the law requires it. Own-damage cover pays for your car. When you know which is which, a quote is easy to read."
+    },
+    {
+      "type": "h2",
+      "text": "Third-party premium"
+    },
+    {
+      "type": "p",
+      "text": "These rates are fixed, so every insurer charges the same. New cars must buy three years at once."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Petrol or diesel engine",
+        "One year",
+        "Three years (new car)"
+      ],
+      "rows": [
+        [
+          "Up to 1,000 cc",
+          "₹2,094",
+          "₹6,521"
+        ],
+        [
+          "1,000 to 1,500 cc",
+          "₹3,416",
+          "₹10,640"
+        ],
+        [
+          "Over 1,500 cc",
+          "₹7,897",
+          "₹24,596"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Electric car motor",
+        "One year",
+        "Three years (new car)"
+      ],
+      "rows": [
+        [
+          "Up to 30 kW",
+          "₹1,780",
+          "₹5,543"
+        ],
+        [
+          "30 to 65 kW",
+          "₹2,904",
+          "₹9,044"
+        ],
+        [
+          "Over 65 kW",
+          "₹6,712",
+          "₹20,907"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These figures do not include GST. Rates can be revised, so check your quote."
+    },
+    {
+      "type": "image",
+      "src": "articles/car-insurance-idv-third-party-premium-guide/photo.webp",
+      "alt": "Pen, form and a small red toy car",
+      "caption": "Photo: jofreepik / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "IDV: the most important number"
+    },
+    {
+      "type": "p",
+      "text": "IDV means insured declared value. It is the most you can get if the car is stolen or damaged beyond repair. It starts from the maker's selling price and falls with age."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Age of car",
+        "Reduction in value"
+      ],
+      "rows": [
+        [
+          "Under 6 months",
+          "5%"
+        ],
+        [
+          "6 months to 1 year",
+          "15%"
+        ],
+        [
+          "1 to 2 years",
+          "20%"
+        ],
+        [
+          "2 to 3 years",
+          "30%"
+        ],
+        [
+          "3 to 4 years",
+          "40%"
+        ],
+        [
+          "4 to 5 years",
+          "50%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A low quote often hides a low IDV. When you compare insurers, set the same IDV for all of them first."
+    },
+    {
+      "type": "h2",
+      "text": "Tips for a new car"
+    },
+    {
+      "type": "list",
+      "items": [
+        "You do not have to buy the dealer's policy. Get two quotes online and ask the dealer to match them.",
+        "Add zero depreciation in the first years, and engine protection if your area floods.",
+        "Do not let the policy lapse. Driving without insurance can cost ₹2,000 the first time and ₹4,000 after that, and you would pay for any accident yourself."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Fix the IDV first, then the add-ons, and only then compare prices. The cheapest quote with a low IDV is not a saving."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Zurich Kotak: third-party price list",
+      "url": "https://www.zurichkotak.com/knowledge-center/car-insurance/safeguarding-your-ride-understanding-third-party-car-insurance-price-list"
+    },
+    {
+      "name": "Policybazaar: IDV",
+      "url": "https://www.policybazaar.com/motor-insurance/car-insurance/idv-calculator"
+    },
+    {
+      "name": "Spinny: traffic fines",
+      "url": "https://www.spinny.com/blog/traffic-fines-in-india/"
+    }
+  ]
+}

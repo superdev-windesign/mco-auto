@@ -1,0 +1,112 @@
+{
+  "slug": "byd-seal-u-sealion-8-india-2027",
+  "section": "news",
+  "title": "BYD's next cars for India: Seal U plug-in hybrid first, Sealion 8 later in 2027",
+  "date": "2026-12-23",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "BYD is preparing its first plug-in hybrid for India and a fast three-row electric flagship. Expected prices start around ₹60 lakh.",
+  "cars": [
+    "byd-atto-3",
+    "byd-sealion-7"
+  ],
+  "tags": [
+    "BYD",
+    "plug-in hybrid",
+    "2027"
+  ],
+  "hero": {
+    "src": "articles/byd-seal-u-sealion-8-india-2027/hero.webp",
+    "alt": "BYD's plan for India. Plug-in hybrid first, then a flagship",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "BYD sells only electric cars in India today. That is set to change with the Seal U, a family SUV that has both a petrol engine and a battery you can charge at home. BYD India showed it in June 2026 and planned to launch it by the end of the year. The launch is now expected in the first quarter of 2027."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "Seal U",
+        "Sealion 8"
+      ],
+      "rows": [
+        [
+          "Type",
+          "Plug-in hybrid SUV",
+          "Electric SUV"
+        ],
+        [
+          "Expected timing",
+          "January to March 2027",
+          "2027, month not known"
+        ],
+        [
+          "Expected price",
+          "About ₹60 lakh",
+          "About ₹70 lakh"
+        ],
+        [
+          "Length",
+          "4,775 mm",
+          "5,115 mm"
+        ],
+        [
+          "Battery",
+          "18.3 kWh (26.6 kWh also sold overseas)",
+          "115 kWh"
+        ],
+        [
+          "Power (overseas model)",
+          "Up to 323 or 336 hp, sources differ",
+          "643 hp"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why the Seal U matters"
+    },
+    {
+      "type": "p",
+      "text": "Reports differ on how far it can go on electricity alone. CarWale says up to 70 km with the 18.3 kWh battery, Autocar India says up to 126 km, and Daily Jagran gives 140 km for the larger 26.6 kWh battery. With petrol added, the total is reported as 1,000 to 1,200 km. Wait for the Indian test figure. The idea is simple: electric for the daily commute, petrol for the highway trip."
+    },
+    {
+      "type": "p",
+      "text": "It will not be alone. The JSW Combat, also a plug-in hybrid, has been launched at ₹40.99 lakh, which makes BYD's expected ₹60 lakh look high."
+    },
+    {
+      "type": "h2",
+      "text": "Sealion 8"
+    },
+    {
+      "type": "p",
+      "text": "This is a large, very quick electric SUV that would sit above the Sealion 7. BYD claims 0 to 100 km/h in 3.4 seconds and extremely fast charging, but that needs special chargers that India does not have yet. Only Autocar India has reported this plan so far, so treat it as less certain than the Seal U."
+    },
+    {
+      "type": "verdict",
+      "text": "The Seal U is officially coming, but its price and launch date are not announced. If you like the idea of a plug-in hybrid, look at the JSW Combat first and wait for BYD's real price before deciding."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/upcoming-byd-launches-and-debuts-in-india-in-2027-441646"
+    },
+    {
+      "name": "Autocar India: JSW Combat",
+      "url": "https://www.autocarindia.com/car-news/jsw-combat-launched-at-rs-4099-lakh-441491"
+    },
+    {
+      "name": "CarWale: Seal U",
+      "url": "https://www.carwale.com/news/byd-seal-u-introduced-in-india-with-plug-in-hybrid-powertrain/"
+    },
+    {
+      "name": "Daily Jagran: Seal U",
+      "url": "https://www.thedailyjagran.com/auto/news/byd-seal-u-phev-launch-in-2027-check-expected-range-features-and-specs-10338744"
+    }
+  ]
+}

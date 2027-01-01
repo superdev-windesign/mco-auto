@@ -1,0 +1,123 @@
+{
+  "slug": "honda-alpha-ev-price-range-variants",
+  "section": "news",
+  "title": "Honda Alpha EV: which variant makes sense at ₹18.99 to 20.99 lakh?",
+  "date": "2026-12-23",
+  "cat": "Launch",
+  "author": "Motor Cosmo Desk",
+  "summary": "Honda's first electric car in India has one battery, a 502 km claimed range and three variants. We look at what each step adds.",
+  "cars": [
+    "honda-alpha",
+    "hyundai-creta-electric",
+    "tata-sierra-ev"
+  ],
+  "tags": [
+    "Honda",
+    "EV",
+    "variants"
+  ],
+  "hero": {
+    "src": "articles/honda-alpha-ev-price-range-variants/hero.webp",
+    "alt": "Honda Alpha: which variant? ₹18.99 to 20.99 lakh, 502 km claimed",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Honda launched the Alpha on 2 December, and deliveries begin in January 2027. All three variants use the same 51.3 kWh battery and 165 hp motor, so you choose on equipment alone. Each step costs ₹1 lakh."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Variant",
+        "Price",
+        "With battery rental",
+        "Main additions"
+      ],
+      "rows": [
+        [
+          "Core",
+          "₹18.99 lakh",
+          "₹10.89 lakh",
+          "Large screen, driver assistance, six airbags, 17-inch alloys"
+        ],
+        [
+          "Pro",
+          "₹19.99 lakh",
+          "₹11.89 lakh",
+          "360-degree camera, blind-spot alert, front sensors, 6 speakers"
+        ],
+        [
+          "Ultra",
+          "₹20.99 lakh",
+          "₹12.89 lakh",
+          "Ventilated front seats, powered tailgate, wireless charger, power outlet"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "With battery rental you also pay ₹3.89 for every km. At 1,000 km a month that is ₹3,890, before the cost of charging."
+    },
+    {
+      "type": "image",
+      "src": "articles/honda-alpha-ev-price-range-variants/chart.webp",
+      "alt": "Honda Alpha prices: Core ₹18.99 lakh, Pro ₹19.99 lakh, Ultra ₹20.99 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "What we like on paper"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Driver assistance and six airbags are standard on the cheapest variant.",
+        "The battery warranty is 10 years or 2 lakh km, and it passes to the next owner. That is good for resale.",
+        "The boot is 548 litres, one of the largest among EVs at this price.",
+        "A 90 kW fast charger can take it from 15% to 80% in about 32 minutes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is missing"
+    },
+    {
+      "type": "list",
+      "items": [
+        "No sunroof and no powered front seats on any variant.",
+        "Reviewers found the rear seat short on under-thigh support for tall passengers.",
+        "Only one battery size, while the Creta Electric and Sierra EV offer two.",
+        "No crash-test rating yet."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Pro is the one to buy. The 360-degree camera and blind-spot alert are worth ₹1 lakh in city traffic. Choose the Ultra only if ventilated seats matter to you, and look at the Sierra EV if you want more range."
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is the real range?",
+          "a": "502 km is the certified figure. Real driving is usually lower, especially at highway speed. Plan long trips with a margin."
+        },
+        {
+          "q": "Is battery rental cheaper?",
+          "a": "It cuts the purchase price by ₹8.1 lakh, but at ₹3.89 per km you would pay that much after about 2.08 lakh km, before finance costs."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472"
+    },
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/news/general/2026-honda-alpha-ev-pros-and-cons-6-things-to-know-before-buying-37172.htm"
+    }
+  ]
+}

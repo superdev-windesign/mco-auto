@@ -1,0 +1,130 @@
+{
+  "slug": "upcoming-7-seater-cars-2027-india",
+  "section": "news",
+  "title": "New 7-seaters expected in 2027: Safari EV, Ertiga facelift, Fortuner and more",
+  "date": "2026-12-23",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "Ten three-row cars are reported for next year. We pick the ones that matter, with timing and expected prices.",
+  "cars": [
+    "tata-safari",
+    "maruti-ertiga",
+    "toyota-fortuner"
+  ],
+  "tags": [
+    "7-seater",
+    "upcoming",
+    "2027"
+  ],
+  "hero": {
+    "src": "articles/upcoming-7-seater-cars-2027-india/hero.webp",
+    "alt": "New 7-seaters in 2027. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Families who need a third row should have far more choice next year. These are the most important seven-seaters reported for 2027. None of the prices is official."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Fuel",
+        "Reported timing",
+        "Expected price"
+      ],
+      "rows": [
+        [
+          "Tata Safari EV",
+          "Electric",
+          "January",
+          "₹20 to 32 lakh"
+        ],
+        [
+          "Maruti Ertiga facelift",
+          "Petrol, CNG",
+          "February",
+          "Not known"
+        ],
+        [
+          "Toyota Rumion facelift",
+          "Petrol, CNG",
+          "March",
+          "Not known"
+        ],
+        [
+          "Renault Boreal",
+          "Petrol, hybrid",
+          "Early 2027",
+          "From about ₹15 lakh"
+        ],
+        [
+          "Maruti electric MPV",
+          "Electric",
+          "2027, month unclear",
+          "₹18 to 25 lakh"
+        ],
+        [
+          "Mahindra BE.07",
+          "Electric",
+          "Debut in January",
+          "About ₹20 to 30 lakh"
+        ],
+        [
+          "New Toyota Fortuner",
+          "Diesel mild hybrid",
+          "2027",
+          "Not known"
+        ],
+        [
+          "Nissan Tekton 7-seater",
+          "Turbo-petrol",
+          "Not known",
+          "Not known"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/upcoming-7-seater-cars-2027-india/chart.webp",
+      "alt": "Timeline of 7-seat cars expected in 2027",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Three to watch"
+    },
+    {
+      "type": "p",
+      "text": "Ertiga: it is India's most popular family MPV, and the update is reported to bring a larger screen and ventilated front seats with the same 1.5-litre engine. If you are about to buy the current car, ask for a real discount."
+    },
+    {
+      "type": "p",
+      "text": "Renault Boreal: this is the seven-seat relative of the Duster, with a strong hybrid option. A hybrid seven-seater near ₹15 to 20 lakh would have few direct rivals."
+    },
+    {
+      "type": "p",
+      "text": "Fortuner: a new generation is expected with the familiar 2.8-litre diesel. The present car will probably see discounts before the change."
+    },
+    {
+      "type": "verdict",
+      "text": "Ertiga and Fortuner buyers should ask about the update before paying full price. If you need seven seats this month, the current Ertiga and Carens Clavis are still sound choices."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/upcoming-7-seater-cars-india-2027/"
+    },
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
+    },
+    {
+      "name": "Auto Punditz",
+      "url": "https://www.autopunditz.com/post/upcoming-cars-and-bikes-in-india-in-2027-quarter-wise-launch-calendar"
+    }
+  ]
+}

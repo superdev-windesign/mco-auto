@@ -1,0 +1,123 @@
+{
+  "slug": "barrier-free-toll-plazas-india-list",
+  "section": "news",
+  "title": "Barrier-free tolls are live at 9 plazas: what happens if your FASTag fails",
+  "date": "2026-12-29",
+  "cat": "Tips",
+  "author": "Motor Cosmo Desk",
+  "summary": "Cameras and sensors now take toll without stopping you. See the nine plazas and how to avoid paying double after an e-notice.",
+  "cars": [],
+  "tags": [
+    "FASTag",
+    "toll",
+    "highway"
+  ],
+  "hero": {
+    "src": "articles/barrier-free-toll-plazas-india-list/hero.webp",
+    "alt": "Tolls without barriers. Now live at 9 highway plazas",
+    "credit": "Graphic: Motor Cosmo",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Nine toll plazas on national highways now work without barriers. After trials between May and November 2026, the government says all nine are fully running. You drive through at normal speed, and the toll is taken from your FASTag."
+    },
+    {
+      "type": "table",
+      "head": [
+        "State",
+        "Plazas"
+      ],
+      "rows": [
+        [
+          "Rajasthan",
+          "Daulatpura, Manoharpur, Shahjahanpur"
+        ],
+        [
+          "Tamil Nadu",
+          "Paranur, Nemili, Chennasamudram"
+        ],
+        [
+          "Gujarat",
+          "Choryasi, near Surat"
+        ],
+        [
+          "Haryana",
+          "Gharaunda"
+        ],
+        [
+          "Delhi",
+          "Mundka"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How it works"
+    },
+    {
+      "type": "p",
+      "text": "Readers on an overhead frame scan your FASTag, and cameras photograph the number plate. The two are matched with government vehicle records. The transport minister says all national highways should have it within six months."
+    },
+    {
+      "type": "h2",
+      "text": "When the FASTag does not work"
+    },
+    {
+      "type": "p",
+      "text": "At a normal plaza, a bad tag means an argument at the window. Here nobody stops you, so you may not know that the payment failed. An electronic notice follows."
+    },
+    {
+      "type": "image",
+      "src": "articles/barrier-free-toll-plazas-india-list/chart.webp",
+      "alt": "Timeline: e-notice on day 0, normal toll within 72 hours, double toll after that",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Check these before your next trip"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Balance: keep enough for the return journey as well.",
+        "Tag: it must be active, fixed on the windscreen and linked to this car's number.",
+        "Mobile number: the notice comes electronically, so your number in the vehicle records must be current.",
+        "Number plate: a dirty, broken or fancy plate can cause a wrong reading.",
+        "Sold a car recently? Close its FASTag."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Do not open payment links from unknown numbers. Fake toll messages are common. Type the official website address yourself."
+    },
+    {
+      "type": "verdict",
+      "text": "If your FASTag is in order, you only save time. If you often forget to recharge, turn on auto top-up now, because a missed toll can cost you double after three days."
+    }
+  ],
+  "sources": [
+    {
+      "name": "V3Cars",
+      "url": "https://www.v3cars.com/car-guide/barrier-free-fastag-tolling-live-at-9-toll-plazas-how-it-works"
+    },
+    {
+      "name": "Team-BHP",
+      "url": "https://www.team-bhp.com/news/barrier-free-tolls-go-live-nine-highway-plazas-across-india"
+    },
+    {
+      "name": "Fleetable: e-notice rules",
+      "url": "https://blog.fleetable.tech/mlff-e-notice-fleet-owners/"
+    },
+    {
+      "name": "Business Today: double toll rule",
+      "url": "https://www.businesstoday.in/latest/economy/story/unpaid-tolls-to-cost-double-as-govt-brings-in-e-notice-system-521267-2026-03-18"
+    },
+    {
+      "name": "Team-BHP: nationwide plan",
+      "url": "https://www.team-bhp.com/news/barrier-free-tolling-nationwide-within-6-months-transport-minister"
+    }
+  ],
+  "updated": "2026-12-31"
+}

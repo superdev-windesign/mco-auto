@@ -1,0 +1,151 @@
+{
+  "slug": "amt-cvt-dct-torque-converter-which-automatic",
+  "section": "blog",
+  "title": "AMT, CVT, DCT or torque converter: which automatic is right for your drive?",
+  "date": "2026-12-23",
+  "cat": "Technology",
+  "author": "Motor Cosmo Desk",
+  "summary": "Four gearboxes, four characters. We explain them without jargon and match each to city, highway or family use.",
+  "cars": [
+    "honda-amaze",
+    "skoda-kylaq",
+    "kia-seltos"
+  ],
+  "tags": [
+    "automatic",
+    "gearbox"
+  ],
+  "hero": {
+    "src": "articles/amt-cvt-dct-torque-converter-which-automatic/hero.webp",
+    "alt": "AMT, CVT, DCT or AT? Which automatic suits your drive",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The word automatic on a brochure covers four very different machines. Two cars with the same price can feel completely different in traffic. Know which one you are buying."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type",
+        "Feel",
+        "Best for",
+        "Weak point"
+      ],
+      "rows": [
+        [
+          "AMT",
+          "A manual that shifts itself, with a small pause",
+          "Tight budget, good mileage",
+          "Jerky when you hurry"
+        ],
+        [
+          "CVT (also iVT)",
+          "No steps, very smooth",
+          "City and relaxed driving",
+          "Engine gets loud when pushed"
+        ],
+        [
+          "Torque converter",
+          "Smooth and strong",
+          "SUVs, diesels, long life",
+          "A little more fuel, higher price"
+        ],
+        [
+          "DCT (also DSG, DCA)",
+          "Very quick shifts",
+          "Highways and keen drivers",
+          "Can heat up and jerk in heavy traffic"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How they work, in one line each"
+    },
+    {
+      "type": "list",
+      "items": [
+        "AMT: a robot presses the clutch of a normal manual gearbox.",
+        "CVT: a belt runs between two pulleys that change size, so there are no fixed gears.",
+        "Torque converter: fluid passes power from the engine to the gears.",
+        "DCT: two clutches, one for odd and one for even gears, so the next gear is always ready."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Examples and prices"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Gearbox",
+        "Price from"
+      ],
+      "rows": [
+        [
+          "Maruti Dzire",
+          "AMT",
+          "₹7.75 lakh"
+        ],
+        [
+          "Honda Amaze",
+          "CVT",
+          "₹8.7 lakh"
+        ],
+        [
+          "Skoda Kylaq",
+          "Torque converter",
+          "₹9.29 lakh"
+        ],
+        [
+          "Tata Nexon",
+          "DCT",
+          "₹11.47 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "h2",
+      "text": "Wet or dry clutch?"
+    },
+    {
+      "type": "p",
+      "text": "In a DCT, a wet clutch is cooled by oil and handles traffic better. A dry clutch is lighter but can overheat when you crawl uphill for a long time. If you are considering a DCT for a busy city, ask which type it is."
+    },
+    {
+      "type": "h2",
+      "text": "Care tips"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Do not hold the car on a slope with the accelerator. Use the brake.",
+        "Stop fully before moving between D and R.",
+        "At long signals, use the brake with auto hold, or shift to N.",
+        "Ask when the gearbox oil must be changed. Some are not really sealed for life."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Daily traffic: CVT. Mixed family use: torque converter. Highway fun: DCT. Lowest price: AMT. Drive your choice for 20 minutes in traffic before you book."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/auto-features/different-types-of-automatic-gearboxes-explained-440531"
+    },
+    {
+      "name": "Auto Punditz",
+      "url": "https://www.autopunditz.com/post/amt-vs-cvt-vs-dct-dsg-torque-converter-best-automatic-gearbox-india"
+    }
+  ]
+}

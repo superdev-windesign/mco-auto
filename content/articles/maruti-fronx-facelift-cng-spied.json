@@ -1,0 +1,108 @@
+{
+  "slug": "maruti-fronx-facelift-cng-spied",
+  "section": "news",
+  "title": "Maruti Fronx facelift CNG spotted: could mileage rise from 28 to over 33 km/kg?",
+  "date": "2026-12-23",
+  "cat": "Spy shots",
+  "author": "Motor Cosmo Desk",
+  "summary": "A covered CNG test car hints at new wheels and tail lamps. The bigger story is the newer engine it may borrow from the Baleno.",
+  "cars": [
+    "maruti-fronx",
+    "maruti-baleno",
+    "toyota-taisor"
+  ],
+  "tags": [
+    "Maruti",
+    "CNG",
+    "spy shots"
+  ],
+  "hero": {
+    "src": "articles/maruti-fronx-facelift-cng-spied/hero.webp",
+    "alt": "Fronx CNG facelift spotted. More mileage on the way? Current cars shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "A camouflaged Maruti Fronx with a CNG sticker has been photographed on a truck near Delhi. It has new black five-spoke wheels and what look like sharper tail lamps. The cabin was not visible."
+    },
+    {
+      "type": "image",
+      "src": "articles/maruti-fronx-facelift-cng-spied/chart.webp",
+      "alt": "Bar chart comparing claimed CNG mileage of Baleno and Fronx",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "What we know and what is a guess"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Item",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Facelift is being tested",
+          "Seen on the road"
+        ],
+        [
+          "New alloy wheels and tail lamps",
+          "Visible on the test car"
+        ],
+        [
+          "1.2-litre three-cylinder engine from the new Baleno",
+          "Expected, not confirmed"
+        ],
+        [
+          "CNG with AMT automatic",
+          "Possible"
+        ],
+        [
+          "Level 2 driver assistance",
+          "Expected on higher petrol variants"
+        ],
+        [
+          "Launch",
+          "2027. Some reports say July to September"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why the engine matters"
+    },
+    {
+      "type": "p",
+      "text": "Today's Fronx CNG is rated at 28.51 km/kg and comes only with a manual gearbox. The new Baleno CNG is rated at 33.61 km/kg as a manual and 34.47 km/kg as an AMT. If the Fronx gets the same engine, it could close much of that gap, although it is a slightly different shape and may not match the Baleno exactly."
+    },
+    {
+      "type": "p",
+      "text": "At the Delhi CNG price of ₹86.98 per kg, moving from 28.5 to 33.6 km/kg would save about ₹46 for every 100 km, on claimed figures."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "p",
+      "text": "The present Fronx CNG starts at ₹7.99 lakh. If you need a car in the next few months, the new Baleno CNG already has the efficient engine and starts at ₹7.92 lakh. Wait only if you specifically want the Fronx shape."
+    },
+    {
+      "type": "verdict",
+      "text": "Interesting for high-mileage CNG users, but it is still a test car. Until Maruti confirms the engine, the Baleno CNG is the safer way to get that mileage."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/news/spy-shots/maruti-fronx-facelift-cng-spied-with-new-alloys-could-get-balenos-more-efficient-engine-37176.htm"
+    },
+    {
+      "name": "Auto Punditz: 2027 launch calendar",
+      "url": "https://www.autopunditz.com/post/upcoming-cars-and-bikes-in-india-in-2027-quarter-wise-launch-calendar"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "turbo-petrol-vs-normal-petrol-engine",
+  "section": "blog",
+  "title": "Turbo petrol or normal petrol: which engine should you choose?",
+  "date": "2026-12-28",
+  "cat": "Technology",
+  "author": "Motor Cosmo Desk",
+  "summary": "A small turbo pulls harder on the highway. A normal petrol is simpler and cheaper to buy. We compare them in the Venue, Kiger and Fronx.",
+  "cars": [
+    "hyundai-venue",
+    "renault-kiger",
+    "maruti-fronx",
+    "skoda-kylaq"
+  ],
+  "tags": [
+    "turbo petrol",
+    "engine",
+    "buying advice"
+  ],
+  "hero": {
+    "src": "articles/turbo-petrol-vs-normal-petrol-engine/hero.webp",
+    "alt": "Turbo or normal petrol?. Which engine suits your driving",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Many small SUVs now come with two petrol engines. The normal one, called naturally aspirated, breathes on its own. The turbo uses exhaust gas to push in more air, so a smaller engine makes more power. The names on the brochure do not tell you which one you will enjoy."
+    },
+    {
+      "type": "image",
+      "src": "articles/turbo-petrol-vs-normal-petrol-engine/chart.webp",
+      "alt": "Bar chart of torque: Venue turbo 172 Nm against 114.7, Kiger turbo 160 against 96, Fronx turbo 147.6 against 113",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "How they feel"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Normal petrol: smooth and predictable. For a quick overtake or a steep hill you must change down and rev it.",
+        "Turbo petrol: strong pull from low speed, which helps with a full car and on highways. Some engines have a short delay before the push arrives."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What about mileage?"
+    },
+    {
+      "type": "p",
+      "text": "Claimed figures are close, but turbo engines usually lose more in real driving, because they burn extra fuel when you press hard. If you drive gently the gap is small. For the Venue, Autocar India puts real mileage at about 12.8 kmpl for the 1.2 and 12.5 for the turbo."
+    },
+    {
+      "type": "h2",
+      "text": "What the turbo costs extra"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Normal petrol, manual",
+        "Turbo petrol, manual"
+      ],
+      "rows": [
+        [
+          "Renault Kiger Techno",
+          "₹7.60 lakh",
+          "₹8.50 lakh"
+        ],
+        [
+          "Hyundai Venue HX 2",
+          "₹8 lakh",
+          "₹8.96 lakh"
+        ],
+        [
+          "Maruti Fronx Delta Plus",
+          "₹8.20 lakh",
+          "₹9.02 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That is ₹82,000 to 96,000 more for the same trim. In the Skoda Kylaq and Tata Nexon there is no choice to make, because every petrol version is a turbo."
+    },
+    {
+      "type": "h2",
+      "text": "Will a turbo last?"
+    },
+    {
+      "type": "p",
+      "text": "Yes, if you look after it. It has more parts and runs hotter, so an old turbo can cost more to repair. Autocar India still suggests the normal engine to someone who plans to keep a Brezza for more than ten years."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Change the oil on time, with the exact grade in the manual.",
+        "Do not stretch the interval if you mostly do short trips in traffic.",
+        "Consider an extended warranty if you will keep the car beyond the standard cover."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which one is for you?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Your driving",
+        "Better choice"
+      ],
+      "rows": [
+        [
+          "Mostly city, relaxed",
+          "Normal petrol"
+        ],
+        [
+          "Highway every week, or hills",
+          "Turbo petrol"
+        ],
+        [
+          "Often four or five people and luggage",
+          "Turbo petrol"
+        ],
+        [
+          "Keeping the car over ten years",
+          "Normal petrol"
+        ],
+        [
+          "Tight budget",
+          "Normal petrol, and a higher trim"
+        ]
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "For city use, take the normal engine and spend the difference on safety and features. If you often drive on highways with family, the turbo is worth the money. Drive both on the same road before you book."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Times Drive",
+      "url": "https://www.timesdrive.in/features/turbo-petrol-vs-naturally-aspirated-engines-what-is-the-difference-article-156302287"
+    },
+    {
+      "name": "Autocar India: Venue turbo or normal",
+      "url": "https://www.autocarindia.com/advice/should-i-buy-hyundai-venue-turbo-or-na-petrol-503906"
+    },
+    {
+      "name": "Autocar India: long-term reliability",
+      "url": "https://www.autocarindia.com/advice/which-engine-is-more-reliable-for-long-term-ownership-1-5-na-vs-1-0-turbo-502442"
+    },
+    {
+      "name": "Autocar India: turbo efficiency",
+      "url": "https://www.autocarindia.com/auto-features/truth-behind-the-turbo-petrol8217s-efficiency-419850"
+    }
+  ]
+}

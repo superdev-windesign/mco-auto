@@ -1,0 +1,129 @@
+{
+  "slug": "fastag-annual-pass-worth-it",
+  "section": "blog",
+  "title": "FASTag annual pass at ₹3,075: work out if it saves you money",
+  "date": "2026-12-23",
+  "cat": "Rules & documents",
+  "author": "Motor Cosmo Desk",
+  "summary": "One year or 200 crossings on national highways, about ₹15 each. Great for regulars, but useless on many state expressways.",
+  "cars": [],
+  "tags": [
+    "FASTag",
+    "toll"
+  ],
+  "hero": {
+    "src": "articles/fastag-annual-pass-worth-it/hero.webp",
+    "alt": "Row of toll lanes on a highway",
+    "credit": "Photo: proxima13 / Freepik",
+    "kind": "photo"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The annual pass for private cars costs ₹3,075 for the financial year 2026-27, up from ₹3,000. It lasts one year or 200 crossings, whichever ends first. Used fully, that is just over ₹15 a crossing, when many plazas charge ₹60 to 150."
+    },
+    {
+      "type": "h2",
+      "text": "Quick calculation"
+    },
+    {
+      "type": "p",
+      "text": "Divide ₹3,075 by the toll you usually pay. That is the number of crossings needed to break even."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Your usual toll",
+        "Crossings to break even"
+      ],
+      "rows": [
+        [
+          "₹60",
+          "52"
+        ],
+        [
+          "₹85",
+          "37"
+        ],
+        [
+          "₹110",
+          "28"
+        ],
+        [
+          "₹150",
+          "21"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A return trip through one plaza counts as two crossings. So a person who drives home every weekend through one ₹85 plaza recovers the cost in about 19 weekends."
+    },
+    {
+      "type": "image",
+      "src": "articles/fastag-annual-pass-worth-it/photo.webp",
+      "alt": "Highway toll plaza seen from above",
+      "caption": "Photo: valtron84 / Freepik"
+    },
+    {
+      "type": "h2",
+      "text": "Where it works and where it does not"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Works: about 1,150 plazas on national highways and national expressways.",
+        "Does not work: state highways and expressways run by state governments or local bodies. There, normal toll is taken from your FASTag balance.",
+        "Does not work: parking."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is the point that catches people out. List the plazas on your route and check who runs them before you buy."
+    },
+    {
+      "type": "h2",
+      "text": "Rules to know"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Only for private cars, jeeps and vans.",
+        "It is linked to one vehicle and cannot be transferred or refunded.",
+        "The FASTag must be active, fixed on the windscreen and linked to the full registration number.",
+        "On expressways where you pay by distance, one entry and exit count as one trip.",
+        "After 200 trips or one year, the tag works as a normal FASTag. You can buy the pass again."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to buy"
+    },
+    {
+      "type": "p",
+      "text": "Use the Rajmarg Yatra app or the NHAI website. Your present FASTag is upgraded, usually within two hours. Do not buy from links sent by message, because fake pass sites exist."
+    },
+    {
+      "type": "verdict",
+      "text": "Buy it if you cross national highway plazas more than about 40 times a year. If you make two holiday trips a year, keep the normal FASTag."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tribune India",
+      "url": "https://www.tribuneindia.com/news/india/nhai-to-revise-fastag-annual-pass-fee-from-1st-april-2026-to-rs-3075-for-fy26-27/"
+    },
+    {
+      "name": "Outlook Money",
+      "url": "https://www.outlookmoney.com/amp/story/news/fastag-annual-pass-rate-increased-how-toll-plan-works-eligibility-and-validity"
+    },
+    {
+      "name": "Bajaj General Insurance",
+      "url": "https://www.bajajgeneralinsurance.com/blog/motor-insurance-articles/fastag-annual-pass.html"
+    },
+    {
+      "name": "Acko Drive",
+      "url": "https://ackodrive.com/news/fas-tag-annual-pass-price-increased-what-highway-commuters-need-to-know/"
+    }
+  ]
+}

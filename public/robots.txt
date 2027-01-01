@@ -1,0 +1,8 @@
+# Search engines and AI assistants (ChatGPT, Claude, Perplexity, Gemini, Copilot) are all welcome to read and quote this site.
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api/
+
+Sitemap: https://motorcosmo.in/sitemap.xml

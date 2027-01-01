@@ -1,0 +1,495 @@
+[
+ {
+  "slug": "tesla-model-y",
+  "brand": "tesla",
+  "brand_name": "Tesla",
+  "name": "Model Y",
+  "status": "live",
+  "launched": "2025-07",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   50.89,
+   50.89
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 500
+  },
+  "engine": "60 kWh battery",
+  "power": null,
+  "torque": null,
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 16.0,
+  "ncap": null,
+  "boot": 822,
+  "dims": [
+   4790,
+   2129,
+   1624,
+   2890
+  ],
+  "gc": 167,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Premium RWD",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 50.89,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Diamond Black",
+   "Pearl White Multi Coat",
+   "Ultra Red",
+   "Stealth Grey",
+   "Glacier Blue",
+   "Quicksilver"
+  ],
+  "warranty": null,
+  "rivals": [
+   "byd-sealion-7",
+   "hyundai-ioniq-5",
+   "kia-ev6",
+   "bmw-ix1"
+  ],
+  "pros": [
+   "500 km claimed range",
+   "ADAS and 360 view as standard",
+   "9 airbags, 822 L boot (CarDekho figure)"
+  ],
+  "cons": [
+   "Sold only in a few cities",
+   "No HUD, few physical controls"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tesla/model-y"
+  ]
+ },
+ {
+  "slug": "tesla-model-y-l",
+  "brand": "tesla",
+  "brand_name": "Tesla",
+  "name": "Model Y L",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   61.99,
+   61.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   6
+  ],
+  "mileage": {
+   "Electric": 681
+  },
+  "engine": "82 kWh battery",
+  "power": null,
+  "torque": null,
+  "airbags_std": 9,
+  "airbags_max": 9,
+  "touchscreen_inch": 16.0,
+  "ncap": null,
+  "boot": 420,
+  "dims": [
+   4969,
+   2129,
+   1668,
+   3040
+  ],
+  "gc": 169,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Model Y L (6-seater)",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 61.99,
+    "seats": 6
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "mg-m9",
+   "byd-emax-7",
+   "kia-carnival"
+  ],
+  "pros": [
+   "Three rows, 6 seats",
+   "681 km WLTP range",
+   "AWD"
+  ],
+  "cons": [
+   "Only one version",
+   "Pricey"
+  ],
+  "sources": [
+   "https://www.cardekho.com/tesla/model-y-l",
+   "https://www.tesla.com/en_in/event/modelyl-cfg"
+  ],
+  "note": "Tesla India lists Model Y L at Rs 61,99,000 with deliveries from June 2026."
+ },
+ {
+  "slug": "tesla-roadster",
+  "brand": "tesla",
+  "brand_name": "Tesla",
+  "name": "Roadster",
+  "status": "unsure",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": null,
+  "price": [
+   50.06,
+   250.25
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": null,
+  "mileage": {},
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Performance",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 50.06,
+    "seats": null
+   },
+   {
+    "name": "Thrust",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 250.25,
+    "seats": null
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/tesla/roadster"
+  ],
+  "unsure_reason": "CarDekho lists it as on sale (and also as upcoming) with implausible prices; Tesla has not started Roadster production or India sales as far as found. Very likely not on sale."
+ }
+]

@@ -10,7 +10,7 @@ export interface Brand {
   about: string
 }
 
-// Brand badges are drawn as MCO Auto monograms, not the makers' logos.
+// Maker logos live in public/brands/<slug>.webp and belong to their owners.
 export const BRANDS: Brand[] = [
   { slug: 'maruti-suzuki', name: 'Maruti Suzuki', short: 'MS', color: '#1d4fa3', country: 'India / Japan', tier: 'mass', about: 'India\'s largest carmaker, known for frugal petrol and CNG cars and the widest service network in the country.' },
   { slug: 'tata', name: 'Tata', short: 'TA', color: '#244a8f', country: 'India', tier: 'mass', about: 'Home-grown maker with strong crash-test ratings and the broadest electric range in the mass market.' },
@@ -34,6 +34,21 @@ export const BRANDS: Brand[] = [
   { slug: 'land-rover', name: 'Land Rover', short: 'LR', color: '#005a2b', country: 'UK', tier: 'luxury', about: 'Luxury off-roaders, from Defender to Range Rover.' },
   { slug: 'porsche', name: 'Porsche', short: 'PO', color: '#8a6d1f', country: 'Germany', tier: 'super', about: 'Sports cars and performance SUVs.' },
   { slug: 'lamborghini', name: 'Lamborghini', short: 'LB', color: '#b38f00', country: 'Italy', tier: 'super', about: 'V8 and V12 hybrid supercars and the Urus super-SUV.' },
+  { slug: 'vinfast', name: 'VinFast', short: 'VF', color: '#1464f4', country: 'Vietnam', tier: 'mass', about: 'Electric-only maker with family SUVs and seven-seaters built in Tamil Nadu.' },
+  { slug: 'force', name: 'Force', short: 'FO', color: '#c8102e', country: 'India', tier: 'mass', about: 'Pune maker of the Gurkha off-roader and the Urbania people mover.' },
+  { slug: 'isuzu', name: 'Isuzu', short: 'IS', color: '#c8102e', country: 'Japan', tier: 'premium', about: 'Diesel pick-ups and SUVs built for hard use.' },
+  { slug: 'jsw', name: 'JSW', short: 'JS', color: '#12357a', country: 'India', tier: 'premium', about: 'The JSW group\'s own car brand, selling new-energy SUVs.' },
+  { slug: 'tesla', name: 'Tesla', short: 'TE', color: '#cc0000', country: 'USA', tier: 'luxury', about: 'Imported electric cars sold online and through its own showrooms.' },
+  { slug: 'lexus', name: 'Lexus', short: 'LX', color: '#1a1a1a', country: 'Japan', tier: 'luxury', about: 'Toyota\'s luxury arm: quiet hybrids with a careful finish.' },
+  { slug: 'mini', name: 'Mini', short: 'MI', color: '#1c1c1c', country: 'UK', tier: 'luxury', about: 'Small premium cars with go-kart handling.' },
+  { slug: 'denza', name: 'Denza', short: 'DZ', color: '#20302f', country: 'China', tier: 'luxury', about: 'BYD\'s premium electric brand.' },
+  { slug: 'bentley', name: 'Bentley', short: 'BE', color: '#1f3d2b', country: 'UK', tier: 'super', about: 'Hand-finished grand tourers and SUVs.' },
+  { slug: 'rolls-royce', name: 'Rolls-Royce', short: 'RR', color: '#3a2a5c', country: 'UK', tier: 'super', about: 'The quietest and most bespoke cars on sale.' },
+  { slug: 'ferrari', name: 'Ferrari', short: 'FE', color: '#d40000', country: 'Italy', tier: 'super', about: 'Mid-engined and V12 sports cars from Maranello.' },
+  { slug: 'aston-martin', name: 'Aston Martin', short: 'AM', color: '#00594f', country: 'UK', tier: 'super', about: 'British grand tourers and the DBX SUV.' },
+  { slug: 'maserati', name: 'Maserati', short: 'MA', color: '#0c2340', country: 'Italy', tier: 'super', about: 'Italian grand tourers and SUVs with a sporting edge.' },
+  { slug: 'mclaren', name: 'McLaren', short: 'MC', color: '#ff8000', country: 'UK', tier: 'super', about: 'Light, mid-engined supercars from a Formula 1 name.' },
+  { slug: 'lotus', name: 'Lotus', short: 'LO', color: '#0f5c3a', country: 'UK', tier: 'super', about: 'From the light Emira to fast electric SUVs.' },
 ]
 
 export const brandBySlug = (slug: string) => BRANDS.find((b) => b.slug === slug)

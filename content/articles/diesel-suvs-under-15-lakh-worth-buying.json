@@ -1,0 +1,139 @@
+{
+  "slug": "diesel-suvs-under-15-lakh-worth-buying",
+  "section": "blog",
+  "title": "Diesel SUVs under ₹15 lakh: who should still buy one in 2027?",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "Diesel prices start at ₹8.57 lakh in Mahindra's Bolero. We cover the best choices, the monthly distance that justifies diesel, and NCR rules.",
+  "cars": [
+    "tata-nexon",
+    "kia-sonet",
+    "mahindra-xuv-3xo"
+  ],
+  "tags": [
+    "diesel",
+    "SUV"
+  ],
+  "hero": {
+    "src": "articles/diesel-suvs-under-15-lakh-worth-buying/hero.webp",
+    "alt": "Diesel SUVs under ₹15 lakh. Who should still buy one?",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Many brands have dropped small diesel engines, but the ones that remain are very good. They pull strongly, cruise quietly and go a long way on a tank. The question is whether you drive enough."
+    },
+    {
+      "type": "table",
+      "head": [
+        "SUV",
+        "Diesel from",
+        "Claimed mileage",
+        "Crash rating"
+      ],
+      "rows": [
+        [
+          "Kia Sonet",
+          "₹9.29 lakh",
+          "24.1 kmpl",
+          "Not confirmed"
+        ],
+        [
+          "Tata Nexon",
+          "₹9.32 lakh",
+          "24.08 kmpl",
+          "5 stars"
+        ],
+        [
+          "Mahindra XUV 3XO",
+          "₹9.36 lakh",
+          "21.2 kmpl",
+          "5 stars"
+        ],
+        [
+          "Hyundai Venue",
+          "₹10 lakh",
+          "20.99 kmpl",
+          "5 stars"
+        ],
+        [
+          "Hyundai Creta",
+          "₹12.69 lakh",
+          "21.8 kmpl",
+          "Not confirmed"
+        ],
+        [
+          "Kia Seltos",
+          "₹12.94 lakh",
+          "19.4 kmpl",
+          "5 stars"
+        ],
+        [
+          "Tata Sierra",
+          "₹13.09 lakh",
+          "Not confirmed",
+          "5 stars"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/diesel-suvs-under-15-lakh-worth-buying/chart.webp",
+      "alt": "Bar chart of diesel SUV starting prices",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "The distance test"
+    },
+    {
+      "type": "p",
+      "text": "Take the Nexon. The Smart Plus costs ₹8.27 lakh in petrol and ₹9.32 lakh in diesel, a gap of ₹1.05 lakh. On claimed mileage and Delhi fuel prices, petrol costs about ₹5.86 per km and diesel ₹3.95. The saving of ₹1.91 per km recovers the gap in roughly 55,000 km."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Under 1,000 km a month: petrol is usually the better buy.",
+        "1,000 to 1,500 km: it depends on how long you keep the car.",
+        "Over 1,500 km, mostly highway: diesel makes sense."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Two warnings"
+    },
+    {
+      "type": "p",
+      "text": "Delhi-NCR restricts diesel vehicles older than 10 years, against 15 years for petrol. That affects resale in the region. Also, modern diesels have a filter that needs regular highway runs to clean itself. If you only drive short city trips, choose petrol or a hybrid."
+    },
+    {
+      "type": "verdict",
+      "text": "The Nexon diesel is the best all-round choice, with a five-star rating and an AMT option. Highway users with a bigger budget should drive the Seltos and Sierra diesels as well."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho: Kia Seltos",
+      "url": "https://www.cardekho.com/kia/seltos"
+    },
+    {
+      "name": "CarDekho: Tata Nexon",
+      "url": "https://www.cardekho.com/tata/nexon"
+    },
+    {
+      "name": "Business Today: end-of-life vehicle rules",
+      "url": "https://www.businesstoday.in/auto/story/is-your-car-about-to-get-scrapped-what-you-should-do-before-your-vehicle-gets-tagged-as-elv-533613-2026-05-27"
+    },
+    {
+      "name": "V3Cars: fuel prices",
+      "url": "https://www.v3cars.com/fuel-price-in-india"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Puts new articles on the site by itself: GitHub branch "articles" → html/live. It has no address of its own.
+services:
+  motorcosmo-articles:
+    image: node:22-alpine
+    container_name: motorcosmo-articles
+    command: node /app/sync.mjs
+    user: node
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    mem_limit: 256m
+    environment:
+      ARTICLES_REPO: superdev-windesign/mco-auto
+      ARTICLES_BRANCH: articles
+      LIVE_DIR: /live
+      CACHE_DIR: /cache
+      SITE_SHELL: /site/index.html
+    volumes:
+      - ./sync.mjs:/app/sync.mjs:ro
+      - ./lib.mjs:/app/lib.mjs:ro
+      - ./cache:/cache
+      - /srv/sites/motorcosmo/html:/site:ro
+      - /srv/sites/motorcosmo/html/live:/live

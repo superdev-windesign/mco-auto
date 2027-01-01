@@ -1,0 +1,146 @@
+{
+  "slug": "5-star-suvs-under-10-lakh",
+  "section": "blog",
+  "title": "SUVs under ₹10 lakh with a 5-star crash rating: 8 options compared",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "Safety no longer needs a big budget. These small SUVs have five stars and six airbags as standard, starting at ₹5.69 lakh.",
+  "cars": [
+    "tata-punch",
+    "skoda-kylaq",
+    "tata-nexon"
+  ],
+  "tags": [
+    "safety",
+    "SUV",
+    "under 10 lakh"
+  ],
+  "hero": {
+    "src": "articles/5-star-suvs-under-10-lakh/hero.webp",
+    "alt": "5-star SUVs under ₹10 lakh. 8 safe options, compared",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Five years ago, a five-star car under ₹10 lakh was unusual. Today you have eight small SUVs to choose from, and every one has six airbags on all variants. That lets you choose on space, engine and price."
+    },
+    {
+      "type": "table",
+      "head": [
+        "SUV",
+        "Starts at",
+        "Adult score (of 32)",
+        "Child score (of 49)",
+        "Boot"
+      ],
+      "rows": [
+        [
+          "Tata Punch",
+          "₹5.8 lakh",
+          "30.58",
+          "45",
+          "366 litres"
+        ],
+        [
+          "Tata Nexon",
+          "₹7.45 lakh",
+          "29.41",
+          "43.83",
+          "382 litres"
+        ],
+        [
+          "Maruti Brezza",
+          "₹7.55 lakh",
+          "30.41",
+          "43",
+          "328 litres"
+        ],
+        [
+          "Skoda Kylaq",
+          "₹7.59 lakh",
+          "30.88",
+          "45",
+          "446 litres"
+        ],
+        [
+          "Mahindra XUV 3XO",
+          "₹7.79 lakh",
+          "29.36 (2024 test)",
+          "45",
+          "364 litres"
+        ],
+        [
+          "Hyundai Venue",
+          "₹8 lakh",
+          "31.15",
+          "44.46",
+          "375 litres"
+        ],
+        [
+          "Kia Syros",
+          "₹8.42 lakh",
+          "30.21",
+          "44.42",
+          "465 litres"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These scores are from Bharat NCAP. The eighth, the Nissan Magnite, starts at ₹5.69 lakh and has five stars from Global NCAP, a different programme, so its points should not be compared with this table. Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/5-star-suvs-under-10-lakh/chart.webp",
+      "alt": "Bar chart of starting prices of 5-star rated small SUVs",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "How to choose"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Lowest price: Tata Punch. It also has a CNG version.",
+        "Most fuel choices: Tata Nexon, with petrol, diesel and CNG.",
+        "Best boot and highway manners on paper: Skoda Kylaq, with a 114 bhp turbo engine and 446 litres.",
+        "Widest service network and resale: Maruti Brezza.",
+        "Most rear-seat comfort: Kia Syros, which is designed around the back seat."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What a star rating does not tell you"
+    },
+    {
+      "type": "p",
+      "text": "The test shows how well a car protects people in set crashes. It does not cover braking, tyres or the driver. All five-star cars still depend on everyone wearing a seat belt, including in the back."
+    },
+    {
+      "type": "verdict",
+      "text": "The Kylaq is our pick if you can spend about ₹9 lakh. For a tighter budget, the Punch gives you the same star rating for much less."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India: Bharat NCAP ratings",
+      "url": "https://www.autocarindia.com/auto-features/every-car-tested-by-bharat-ncap-so-far-431936"
+    },
+    {
+      "name": "CarDekho: Tata Punch",
+      "url": "https://www.cardekho.com/tata/punch"
+    },
+    {
+      "name": "CarDekho: Maruti Brezza",
+      "url": "https://www.cardekho.com/maruti/brezza"
+    },
+    {
+      "name": "MotorBeam: Magnite Global NCAP",
+      "url": "https://www.motorbeam.com/?p=322457"
+    }
+  ]
+}

@@ -1,0 +1,2294 @@
+[
+ {
+  "slug": "audi-q7",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "Q7",
+  "status": "live",
+  "launched": "2024-11",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   87.17,
+   96.15
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": null,
+  "engine": "2995 cc, 6-cyl",
+  "power": "335 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 10.09,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5072,
+   1970,
+   1705,
+   3000
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Premium Plus",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 87.17,
+    "seats": 7
+   },
+   {
+    "name": "Technology",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 96.15,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Mythos Black Metallic",
+   "Samurai-Gray-Metallic",
+   "Waitomo Blue Metallic",
+   "Sakhir Gold Metallic",
+   "Glacier White Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x5",
+   "volvo-xc90",
+   "audi-q8",
+   "audi-q5",
+   "mg-motor-mg-cyberster"
+  ],
+  "pros": [
+   "Seven seats for big families",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/q7",
+   "https://www.cardekho.com/overview/Audi_Q7/Audi_Q7_Premium_Plus.htm",
+   "https://www.cardekho.com/overview/Audi_Q7/Audi_Q7_Technology.htm"
+  ]
+ },
+ {
+  "slug": "audi-q3",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "Q3",
+  "status": "new",
+  "launched": "2026-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "DCT"
+  ],
+  "price": [
+   51.99,
+   55.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1984 cc, 4-cyl",
+  "power": "201.2 bhp",
+  "torque": "320 Nm",
+  "airbags_std": 7,
+  "airbags_max": 9,
+  "touchscreen_inch": 12.8,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4531,
+   1859,
+   1601,
+   2681
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "Zenith"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Nova",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 51.99,
+    "seats": 5
+   },
+   {
+    "name": "Zenith",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 55.99,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Navarra Blue",
+   "Glacier White",
+   "Mythos Black",
+   "Sage Green",
+   "Tambora Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x1",
+   "bmw-x1-lwb",
+   "audi-q5",
+   "bmw-x3",
+   "mercedes-benz-gla"
+  ],
+  "pros": [
+   "Up to 9 airbags",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/q3",
+   "https://www.cardekho.com/overview/Audi_Q3/Audi_Q3_Nova.htm",
+   "https://www.cardekho.com/overview/Audi_Q3/Audi_Q3_Zenith.htm"
+  ]
+ },
+ {
+  "slug": "audi-a4",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "A4",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   46.88,
+   55.83
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 15
+  },
+  "engine": "1984 cc, 4-cyl",
+  "power": "207 bhp",
+  "torque": "320 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 460,
+  "dims": [
+   4762,
+   1847,
+   1433,
+   null
+  ],
+  "gc": 160,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Premium",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 46.88,
+    "seats": 5,
+    "mileage": 15.0
+   },
+   {
+    "name": "Premium Plus",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 51.85,
+    "seats": 5
+   },
+   {
+    "name": "40 TFSI Technology",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 55.83,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Progressive-Red-Metallic",
+   "Manhattan Grey Metallic",
+   "Navvara Blue Metallic",
+   "Mythos Black Metallic",
+   "Glacier White Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-3-series",
+   "skoda-octavia-rs",
+   "toyota-camry",
+   "audi-a6",
+   "jsw-combat"
+  ],
+  "pros": [
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/a4",
+   "https://www.cardekho.com/overview/Audi_A4/Audi_A4_Premium.htm",
+   "https://www.cardekho.com/overview/Audi_A4/Audi_A4_Premium_Plus.htm",
+   "https://www.cardekho.com/overview/Audi_A4/Audi_A4_40_TFSI_Technology.htm"
+  ]
+ },
+ {
+  "slug": "audi-a6",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "A6",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "sedan",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   64.81,
+   71.66
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 14.11
+  },
+  "engine": "1984 cc, 4-cyl",
+  "power": "241.3 bhp",
+  "torque": "370 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 530,
+  "dims": [
+   4939,
+   2110,
+   1470,
+   null
+  ],
+  "gc": 165,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "45 TFSI Premium Plus"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "45 TFSI Technology"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "45 TFSI Premium Plus"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "45 TFSI Technology"
+   },
+   "esc": {
+    "has": true,
+    "from": "45 TFSI Premium Plus"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "45 TFSI Premium Plus",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 64.81,
+    "seats": 5,
+    "mileage": 14.11
+   },
+   {
+    "name": "45 TFSI Technology",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 71.66,
+    "seats": 5,
+    "mileage": 14.11
+   }
+  ],
+  "colours": [
+   "Firmament Blue Metallic",
+   "Manhattan Grey Metallic",
+   "Mythos Black Metallic",
+   "Chronos Grey Metallic",
+   "Glacier White Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-camry",
+   "bmw-5-series",
+   "bmw-m340i",
+   "audi-a4",
+   "bmw-x3"
+  ],
+  "pros": [
+   "Ventilated seats and a head-up display on offer",
+   "Big 530-litre boot",
+   "Premium branded sound system"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/carmodels/Audi/Audi_A6",
+   "https://www.cardekho.com/overview/Audi_A6/Audi_A6_45_TFSI_Premium_Plus.htm",
+   "https://www.cardekho.com/overview/Audi_A6/Audi_A6_45_TFSI_Technology.htm"
+  ]
+ },
+ {
+  "slug": "audi-q5",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "Q5",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   65.55,
+   70.73
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 13.47
+  },
+  "engine": "1984 cc, 4-cyl",
+  "power": "245.6 bhp",
+  "torque": "370 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 10.0,
+  "ncap": null,
+  "boot": 520,
+  "dims": [
+   4682,
+   1893,
+   1655,
+   2827
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Technology"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Premium Plus",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 65.55,
+    "seats": 5,
+    "mileage": 13.47
+   },
+   {
+    "name": "Technology",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 70.73,
+    "seats": 5,
+    "mileage": 13.47
+   }
+  ],
+  "colours": [
+   "Manhattan Grey Metallic",
+   "Mythos Black Metallic",
+   "Glacier White Metallic",
+   "District Green Metallic",
+   "Navarra Blue Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-x3",
+   "bmw-ix1",
+   "mercedes-benz-glc",
+   "audi-q3",
+   "land-rover-range-rover-evoque"
+  ],
+  "pros": [
+   "Big 520-litre boot",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/q5",
+   "https://www.cardekho.com/overview/Audi_Q5/Audi_Q5_Premium_Plus.htm",
+   "https://www.cardekho.com/overview/Audi_Q5/Audi_Q5_Technology.htm"
+  ]
+ },
+ {
+  "slug": "audi-q8",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "Q8",
+  "status": "live",
+  "launched": "2024-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   113.1,
+   113.1
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "2995 cc, 6-cyl",
+  "power": "335 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": 605,
+  "dims": [
+   4995,
+   1995,
+   1705,
+   2995
+  ],
+  "gc": 254,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Quattro",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 113.1,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Vicuna Beige Metallic",
+   "Mythos Black Metallic",
+   "Samurai-Gray-Metallic",
+   "Waitomo Blue Metallic",
+   "Sakhir Gold Metallic",
+   "Glacier White Metallic",
+   "Satellite Silver Metallic",
+   "Tamarind Brown Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "land-rover-range-rover-velar",
+   "bmw-x7",
+   "mercedes-benz-gle",
+   "audi-q7",
+   "toyota-vellfire"
+  ],
+  "pros": [
+   "Big 605-litre boot",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/q8",
+   "https://www.cardekho.com/overview/Audi_Q8/Audi_Q8_Quattro.htm"
+  ]
+ },
+ {
+  "slug": "audi-rs-q8",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "RS Q8",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   233.83,
+   233.83
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 9
+  },
+  "engine": "3998 cc, 8-cyl",
+  "power": "632 bhp",
+  "torque": "850 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5020,
+   2005,
+   1700,
+   2995
+  ],
+  "gc": 254,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Performance",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 233.83,
+    "seats": 5,
+    "mileage": 9.0
+   }
+  ],
+  "colours": [
+   "Daytona Grey Pearl Effect",
+   "Mythos Black Metallic",
+   "Waitomo Blue Metallic",
+   "Ascari Blue Metallic",
+   "Sakhir Gold Metallic",
+   "Chilli Red Mettalic",
+   "Glacier White Metallic",
+   "Satellite Silver Metallic"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 632 bhp",
+   "Ventilated seats on offer",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "Very expensive, above Rs 2 crore ex-showroom",
+   "Only one version on sale, so little choice",
+   "Thirsty: about 9 kmpl claimed"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/rs-q8",
+   "https://www.cardekho.com/overview/Audi_RS_Q8/Audi_RS_Q8_Performance.htm"
+  ]
+ },
+ {
+  "slug": "audi-q3-sportback",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "Q3 Sportback",
+  "status": "unsure",
+  "unsure_reason": "CarDekho still lists the old-generation Q3 Sportback after the new Q3 launched in Oct 2026; no 2026 source confirms it is still sold.",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   54.25,
+   54.25
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "1984 cc, 4-cyl",
+  "power": "187.7 bhp",
+  "torque": "320 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.0,
+  "ncap": null,
+  "boot": 380,
+  "dims": [
+   4518,
+   2022,
+   1558,
+   null
+  ],
+  "gc": 200,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "40TFSI Quattro",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 54.25,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Daytona Grey Pearl Effect",
+   "Mythos Black Metallic",
+   "Glacier White Metallic",
+   "Navarra Blue Metallic",
+   "Progressive Red Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "honda-zr-v",
+   "bmw-x1-lwb",
+   "volvo-ex40",
+   "bmw-2-series-gran-coupe",
+   "toyota-fortuner-legender"
+  ],
+  "pros": [
+   "All-wheel drive",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/q3-sportback",
+   "https://www.cardekho.com/overview/Audi_Q3_Sportback/Audi_Q3_Sportback_40TFSI_Quattro.htm"
+  ]
+ },
+ {
+  "slug": "audi-s5-sportback",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "S5 Sportback",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "coupe",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   73.57,
+   73.57
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 8.8
+  },
+  "engine": "2994 cc, 6-cyl",
+  "power": "348.7 bhp",
+  "torque": "500 Nm",
+  "airbags_std": 10,
+  "airbags_max": 10,
+  "touchscreen_inch": 10.11,
+  "ncap": null,
+  "boot": 480,
+  "dims": [
+   4765,
+   1845,
+   1390,
+   null
+  ],
+  "gc": 117,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "3.0L TFSI",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 73.57,
+    "seats": 5,
+    "mileage": 8.8
+   }
+  ],
+  "colours": [
+   "Progressive-Red-Metallic",
+   "Ascari Blue Metallic",
+   "Chronos Grey Metallic",
+   "Glacier White Metallic",
+   "Myth Black Metallic",
+   "District Green Metallic",
+   "Navarra Blue Metallic"
+  ],
+  "warranty": null,
+  "rivals": [
+   "bmw-z4",
+   "mercedes-benz-amg-a-45-s",
+   "mercedes-benz-amg-c43",
+   "lexus-es-500e",
+   "denza-d9"
+  ],
+  "pros": [
+   "Up to 10 airbags",
+   "Strong brand image and premium cabin materials"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "Low 117 mm ground clearance needs care over speed breakers",
+   "Thirsty: about 8.8 kmpl claimed"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/s5-sportback",
+   "https://www.cardekho.com/overview/Audi_S5_Sportback/Audi_S5_Sportback_3.0L_TFSI.htm"
+  ]
+ },
+ {
+  "slug": "audi-sq8",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "SQ8",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   181.23,
+   181.23
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": null,
+  "engine": "3996 cc, 8-cyl",
+  "power": "500 bhp",
+  "torque": "770 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   5005,
+   2190,
+   1695,
+   3000
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "V8 TFSI",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 181.23,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Daytona Grey Pearl Effect",
+   "Mythos Black Metallic",
+   "Waitomo Blue Metallic",
+   "Ascari Blue Metallic",
+   "Sakhir Gold Metallic",
+   "Chilli Red Mettalic",
+   "Glacier White Metallic",
+   "Satellite Silver Metallic"
+  ],
+  "warranty": null,
+  "rivals": [],
+  "pros": [
+   "Serious performance, up to 500 bhp",
+   "ADAS driver aids and a 360-degree camera",
+   "All-wheel drive"
+  ],
+  "cons": [
+   "Only one version on sale, so little choice",
+   "High running and service costs, as with most luxury cars"
+  ],
+  "sources": [
+   "https://www.cardekho.com/audi/sq8",
+   "https://www.cardekho.com/overview/Audi_SQ8/Audi_SQ8_V8_TFSI.htm"
+  ]
+ },
+ {
+  "slug": "audi-a6-new-gen",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "A6 (new generation)",
+  "status": "upcoming",
+  "expected": "2027-01",
+  "expected_note": "CarDekho estimate (Jan 25, 2027), expected price about Rs 70 Lakh; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": "1984 cc",
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/carmodels/Audi/Audi_A6_2026"
+  ]
+ },
+ {
+  "slug": "audi-a5",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "A5",
+  "status": "upcoming",
+  "expected": "2027-02",
+  "expected_note": "CarDekho estimate (Feb 15, 2027), expected price about Rs 50 Lakh; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": "1998 cc",
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/audi/a5"
+  ]
+ },
+ {
+  "slug": "audi-q9",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "Q9",
+  "status": "upcoming",
+  "expected": "2027-05",
+  "expected_note": "CarDekho estimate (May 15, 2027), expected price about Rs 1.30 Cr; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": "2898 cc",
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/audi/q9"
+  ]
+ },
+ {
+  "slug": "audi-sq9",
+  "brand": "audi",
+  "brand_name": "Audi",
+  "name": "SQ9",
+  "status": "upcoming",
+  "expected": "2027-08",
+  "expected_note": "CarDekho estimate (Aug 15, 2027), expected price about Rs 1.80 Cr; not an official launch date",
+  "launched": null,
+  "body": null,
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": null,
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/audi/sq9"
+  ]
+ }
+]

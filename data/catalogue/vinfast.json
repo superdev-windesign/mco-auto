@@ -1,0 +1,876 @@
+[
+ {
+  "slug": "vinfast-vf6",
+  "brand": "vinfast",
+  "brand_name": "VinFast",
+  "name": "VF6",
+  "status": "live",
+  "launched": "2025-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   18.19,
+   20.09
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 468
+  },
+  "engine": "59.6 kWh battery",
+  "power": "174.3 bhp / 201.2 bhp",
+  "torque": "250 Nm / 310 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.89,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 423,
+  "dims": [
+   4241,
+   1834,
+   1615,
+   2730
+  ],
+  "gc": 190,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Wind Infinity"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Wind Infinity"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Wind"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "Wind"
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Wind Infinity"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Earth",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 18.19,
+    "seats": 5
+   },
+   {
+    "name": "Wind",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 19.59,
+    "seats": 5
+   },
+   {
+    "name": "Wind Infinity",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.09,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Solar Ruby",
+   "Moonlight Ocean",
+   "Zenith Grey",
+   "Ivy Green",
+   "Jet Black",
+   "Desat Silver",
+   "Infinity Blanc"
+  ],
+  "warranty": null,
+  "rivals": [
+   "tata-nexon-ev",
+   "mahindra-be-6",
+   "hyundai-creta-electric",
+   "mg-windsor-ev"
+  ],
+  "pros": [
+   "ADAS and 360 camera from base",
+   "5-star Bharat NCAP",
+   "7 airbags"
+  ],
+  "cons": [
+   "New brand with a small dealer network"
+  ],
+  "sources": [
+   "https://www.cardekho.com/vinfast/vf6"
+  ]
+ },
+ {
+  "slug": "vinfast-vf7",
+  "brand": "vinfast",
+  "brand_name": "VinFast",
+  "name": "VF7",
+  "status": "live",
+  "launched": "2025-09",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   22.99,
+   28.09
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Electric": 532
+  },
+  "engine": "59.6 kWh battery / 70 kWh battery",
+  "power": "174.3 bhp / 201.2 bhp / 348.7 bhp",
+  "torque": "250 Nm / 310 Nm / 500 Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "touchscreen_inch": 12.9,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 537,
+  "dims": [
+   4550,
+   1893,
+   1596,
+   2840
+  ],
+  "gc": 190,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Wind Infinity"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Wind Infinity"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Wind"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": false,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Wind Infinity"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Sky"
+   }
+  },
+  "variants": [
+   {
+    "name": "Earth",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.99,
+    "seats": 5,
+    "battery": 59.6,
+    "range": 438
+   },
+   {
+    "name": "Wind",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 25.89,
+    "seats": 5,
+    "battery": 70.0,
+    "range": 532
+   },
+   {
+    "name": "Wind Infinity",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 26.39,
+    "seats": 5,
+    "battery": 70.0,
+    "range": 532
+   },
+   {
+    "name": "Sky",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 27.49,
+    "seats": 5,
+    "battery": 70.0,
+    "range": 510
+   },
+   {
+    "name": "Sky Infinity",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 28.09,
+    "seats": 5,
+    "battery": 70.0,
+    "range": 510
+   }
+  ],
+  "colours": [
+   "Solar Ruby",
+   "Moonlight Ocean",
+   "Zenith Grey",
+   "Ivy Green",
+   "Jet Black",
+   "Desat Silver",
+   "Infinity Blanc"
+  ],
+  "warranty": null,
+  "rivals": [
+   "mahindra-xev-9e",
+   "tata-harrier-ev",
+   "byd-atto-3"
+  ],
+  "pros": [
+   "AWD option with 348 bhp",
+   "HUD and ADAS on all",
+   "5-star Bharat NCAP"
+  ],
+  "cons": [
+   "Digital cluster replaced by HUD",
+   "Young dealer network"
+  ],
+  "sources": [
+   "https://www.cardekho.com/vinfast/vf7"
+  ]
+ },
+ {
+  "slug": "vinfast-vf-mpv-7",
+  "brand": "vinfast",
+  "brand_name": "VinFast",
+  "name": "VF MPV 7",
+  "status": "live",
+  "launched": "2026-04",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   20.39,
+   20.39
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Electric": 517
+  },
+  "engine": "60.13 kWh battery",
+  "power": "201.2 bhp",
+  "torque": "280 Nm",
+  "airbags_std": 4,
+  "airbags_max": 4,
+  "touchscreen_inch": 10.1,
+  "ncap": null,
+  "boot": 126,
+  "dims": [
+   4740,
+   1872,
+   1734,
+   2840
+  ],
+  "gc": 185,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "VF MPV 7",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 20.39,
+    "seats": 7
+   }
+  ],
+  "colours": null,
+  "warranty": null,
+  "rivals": [
+   "byd-emax-7",
+   "kia-carens",
+   "toyota-innova-hycross"
+  ],
+  "pros": [
+   "7-seat EV at Rs 20.39 lakh after a Rs 4.1 lakh price cut",
+   "517 km claimed range"
+  ],
+  "cons": [
+   "Only 4 airbags",
+   "Very small boot with all rows up"
+  ],
+  "sources": [
+   "https://www.cardekho.com/vinfast/vf-mpv-7",
+   "https://www.businesstoday.in/latest/corporate/story/vinfast-vf-mpv-7-launched-at-rs-2549-lakh-taxi-version-limo-green-on-the-way-525862-2026-04-15"
+  ],
+  "note": "Launched Apr 2026; price cut to Rs 20.39 lakh on 4 Nov 2026. Single version; colours not listed on CarDekho."
+ },
+ {
+  "slug": "vinfast-limo-green",
+  "brand": "vinfast",
+  "brand_name": "VinFast",
+  "name": "Limo Green",
+  "status": "live",
+  "launched": null,
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   22.99,
+   22.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Electric": 512
+  },
+  "engine": "60.13 kWh battery",
+  "power": "201.2 bhp",
+  "torque": "280 Nm",
+  "airbags_std": 4,
+  "airbags_max": 4,
+  "touchscreen_inch": 10.1,
+  "ncap": null,
+  "boot": 126,
+  "dims": [
+   4740,
+   1872,
+   1729,
+   2840
+  ],
+  "gc": 180,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Electric",
+    "fuel": "Electric",
+    "trans": "Automatic",
+    "price": 22.99,
+    "seats": 7
+   }
+  ],
+  "colours": [
+   "Solar Ruby",
+   "Desat-Silver",
+   "Jet Black",
+   "Infinity Blanc"
+  ],
+  "warranty": null,
+  "rivals": [
+   "vinfast-vf-mpv-7",
+   "byd-emax-7"
+  ],
+  "pros": [
+   "7 seats, 512 km claimed range"
+  ],
+  "cons": [
+   "Fleet-focused; only 4 airbags",
+   "Costs more than the VF MPV 7 after its price cut"
+  ],
+  "sources": [
+   "https://www.cardekho.com/vinfast/limo-green",
+   "https://cleantechnica.com/2026/04/24/vinfast-launches-the-limo-green-in-india-renames-it-the-mpv7/"
+  ],
+  "note": "Fleet/taxi-focused version of the VF MPV 7 per CleanTechnica (Apr 2026); CarDekho lists it as on sale with Oct 2026 sales of 1,114. Kept because the coordinator listed it; check whether it is sold to private buyers."
+ },
+ {
+  "slug": "vinfast-vf5",
+  "brand": "vinfast",
+  "brand_name": "VinFast",
+  "name": "VF5",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027",
+  "body": "compact-suv",
+  "fuels": [
+   "Electric"
+  ],
+  "trans": null,
+  "price": null,
+  "price_source": null,
+  "seats": null,
+  "mileage": {},
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "touchscreen_inch": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": [],
+  "cons": [],
+  "sources": [
+   "https://www.cardekho.com/vinfast/vf5"
+  ],
+  "note": "CarDekho (2 Dec 2026): VinFast is testing the VF5 in India for a 2027 launch. Not an official date."
+ }
+]

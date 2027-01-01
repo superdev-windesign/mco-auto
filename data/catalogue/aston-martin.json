@@ -1,0 +1,742 @@
+[
+  {
+    "slug": "aston-martin-vantage",
+    "brand": "aston-martin",
+    "brand_name": "Aston Martin",
+    "name": "Vantage",
+    "status": "live",
+    "launched": "2024-08",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      315.0,
+      335.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": {
+      "Petrol": 7.0
+    },
+    "engine": "3982 cc 8-cyl / 3998 cc",
+    "power": "670 bhp",
+    "torque": "800 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": 200,
+    "dims": [
+      4495,
+      1980,
+      1275,
+      2705
+    ],
+    "gc": 94,
+    "touchscreen_inch": 10.25,
+    "features": {
+      "sunroof": {
+        "has": false,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 315.0,
+        "seats": 2,
+        "mileage": 7.0
+      },
+      {
+        "name": "S Roadster",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 335.0,
+        "seats": 2,
+        "mileage": 7.0
+      }
+    ],
+    "colours": [
+      "Ultramarine Black",
+      "Satin Ion Blue",
+      "Satin Digital Violet",
+      "Satin Iridescent Sapphire",
+      "Jet Black",
+      "Titanium Grey",
+      "Volans Black",
+      "Apex Grey",
+      "Satin Epsilon",
+      "Satin Cetus Blue"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "porsche-911",
+      "ferrari-amalfi",
+      "mclaren-gts"
+    ],
+    "pros": [
+      "665 PS twin-turbo V8",
+      "Coupe and Roadster"
+    ],
+    "cons": [
+      "Two seats only",
+      "Autocar India lists a much higher price"
+    ],
+    "sources": [
+      "https://www.cardekho.com/aston-martin/vantage",
+      "https://www.carwale.com/aston-martin-cars/vantage/",
+      "https://www.autocarindia.com/cars/aston-martin/vantage"
+    ]
+  },
+  {
+    "slug": "aston-martin-db12",
+    "brand": "aston-martin",
+    "brand_name": "Aston Martin",
+    "name": "DB12",
+    "status": "live",
+    "launched": "2023-09",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      410.0,
+      435.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": {
+      "Petrol": 10.0
+    },
+    "engine": "3982 cc / 5198 cc 8-cyl",
+    "power": "670 bhp",
+    "torque": "800 Nm",
+    "airbags_std": 2,
+    "airbags_max": 2,
+    "ncap": null,
+    "boot": 262,
+    "dims": [
+      4725,
+      2145,
+      1295,
+      2805
+    ],
+    "gc": 120,
+    "touchscreen_inch": 10.25,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": true,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 410.0,
+        "seats": 4,
+        "mileage": 10.0
+      },
+      {
+        "name": "S Volante",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 435.0,
+        "seats": 4,
+        "mileage": 10.0
+      }
+    ],
+    "colours": [
+      "Plasma Blue",
+      "Aston Martin Racing Green",
+      "Satin Iridescent",
+      "Satin Lime Essence",
+      "Silver Birch Provenance",
+      "Volans Black",
+      "Ghillies Green",
+      "Satin Cetus Blue",
+      "Satin Ion Blue",
+      "China Grey",
+      "Satin Digital Violet",
+      "Satin Sprint Green",
+      "Bronze Flare",
+      "Jet Black",
+      "Ultra Yellow",
+      "Titanium Grey",
+      "Satin Epsilon"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "bentley-continental",
+      "ferrari-12cilindri",
+      "maserati-granturismo"
+    ],
+    "pros": [
+      "2+2 GT with a strong V8",
+      "Coupe and Volante convertible"
+    ],
+    "cons": [
+      "Rear seats are tiny",
+      "Autocar India lists a higher price"
+    ],
+    "sources": [
+      "https://www.cardekho.com/aston-martin/db12",
+      "https://www.carwale.com/aston-martin-cars/db12/",
+      "https://www.autocarindia.com/cars/aston-martin/db12"
+    ]
+  },
+  {
+    "slug": "aston-martin-dbx",
+    "brand": "aston-martin",
+    "brand_name": "Aston Martin",
+    "name": "DBX 707",
+    "status": "live",
+    "launched": "2022-11",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      415.0,
+      415.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 8.0
+    },
+    "engine": "3982 cc 8-cyl",
+    "power": "697 bhp",
+    "torque": "900 Nm",
+    "airbags_std": 10,
+    "airbags_max": 10,
+    "ncap": null,
+    "boot": 632,
+    "dims": [
+      5039,
+      2050,
+      1680,
+      3060
+    ],
+    "gc": 235,
+    "touchscreen_inch": 10.25,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": false,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": false,
+        "from": null
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 415.0,
+        "seats": 5,
+        "mileage": 8.0
+      }
+    ],
+    "colours": [
+      "Casino Royale",
+      "Sprint Green",
+      "Satin Lime Essence",
+      "Seychelles Blue",
+      "Neutron White",
+      "Volans Black",
+      "Ghillies Green",
+      "Satin Cetus Blue",
+      "Caribbean Blue Pearl",
+      "Satin Digital Violet",
+      "Jet Black",
+      "Ultra Yellow",
+      "Titanium Grey",
+      "Supernova Red",
+      "Apex Grey"
+    ],
+    "warranty": "3 Year / Unlimited",
+    "rivals": [
+      "lamborghini-urus",
+      "ferrari-purosangue",
+      "porsche-cayenne"
+    ],
+    "pros": [
+      "707 PS V8 SUV",
+      "Five seats and a big boot"
+    ],
+    "cons": [
+      "Single variant",
+      "Autocar India lists a higher price"
+    ],
+    "sources": [
+      "https://www.cardekho.com/aston-martin/dbx",
+      "https://www.carwale.com/aston-martin-cars/dbx/",
+      "https://www.autocarindia.com/cars/aston-martin/dbx"
+    ]
+  },
+  {
+    "slug": "aston-martin-vanquish",
+    "brand": "aston-martin",
+    "brand_name": "Aston Martin",
+    "name": "Vanquish",
+    "status": "live",
+    "launched": "2026-11",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      640.0,
+      690.0
+    ],
+    "price_source": "cardekho, 2026-12",
+    "seats": [
+      2
+    ],
+    "mileage": null,
+    "engine": "5203 cc 12-cyl",
+    "power": "835 bhp",
+    "torque": "1000 Nm",
+    "airbags_std": 4,
+    "airbags_max": 4,
+    "ncap": null,
+    "boot": 248,
+    "dims": [
+      4850,
+      2044,
+      1290,
+      2885
+    ],
+    "gc": 120,
+    "touchscreen_inch": 10.25,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": null,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "Coupe",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 640.0,
+        "seats": 2
+      },
+      {
+        "name": "Volante",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 690.0,
+        "seats": 2
+      }
+    ],
+    "colours": [
+      "Plasma Blue",
+      "Casino Royale",
+      "Satin Ion Blue",
+      "Satin Iridescent",
+      "Jet Black",
+      "Concours Blue",
+      "Satin Digital",
+      "Titanium Grey",
+      "Volans Black",
+      "Apex Grey",
+      "Satin Cetus Blue"
+    ],
+    "warranty": null,
+    "rivals": [
+      "ferrari-12cilindri",
+      "rolls-royce-spectre"
+    ],
+    "pros": [
+      "Twin-turbo V12 flagship",
+      "Coupe and Volante"
+    ],
+    "cons": [
+      "Two seats",
+      "Autocar India lists a much higher price"
+    ],
+    "sources": [
+      "https://www.cardekho.com/aston-martin/vanquish",
+      "https://www.carwale.com/aston-martin-cars/vanquish/",
+      "https://www.autocarindia.com/cars/aston-martin/vanquish"
+    ]
+  }
+]

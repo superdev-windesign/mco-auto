@@ -1,10 +1,16 @@
 import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { BRANDS, brandBySlug, type BrandTier } from '../data/brands'
-import { BODY_LABEL, FUEL_UNIT, type Fuel } from '../data/cars'
-import { BrandBadge, Breadcrumb, CarCard, Empty, Faq } from '../components/ui'
+import { BODY_LABEL, type Fuel } from '../data/cars'
+import { Reads } from '../components/Articles'
+import CarPic from '../components/CarPic'
+import { claimedSpan } from '../lib/specs'
+import { Pill, SelectBox } from '../components/form'
+import { BrandLogo, Breadcrumb, CarCard, Empty, Faq, TableCard } from '../components/ui'
 import { lakh, priceRange } from '../lib/format'
 import { useCars, useTitle } from '../lib/hooks'
+import { mcoScore } from '../lib/score'
+import { brandAnswer } from '../lib/seo'
 import NotFound from './NotFound'
 
 const TIERS: [BrandTier, string][] = [
@@ -20,24 +26,22 @@ export function BrandsPage() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Brands']]} />
-      <h1 className="text-3xl font-black sm:text-4xl">All car brands in India</h1>
-      <p className="mt-1 text-muted">{BRANDS.length} brands, {cars.length} models. Starting prices are indicative ex-showroom.</p>
+      <h1 className="text-3xl font-semibold sm:text-4xl">All car brands in India</h1>
+      <p className="mt-2 text-fg-secondary">{BRANDS.length} brands, {cars.length} models. Starting prices are indicative ex-showroom.</p>
       {TIERS.map(([tier, label]) => (
-        <section key={tier} className="mt-8">
-          <h2 className="mb-3 text-xl font-extrabold">{label}</h2>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <section key={tier} className="mt-10">
+          <h2 className="mb-4 text-2xl font-semibold">{label}</h2>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {BRANDS.filter((b) => b.tier === tier).map((b) => {
               const list = cars.filter((c) => c.brand === b.slug)
               const liveList = list.filter((c) => c.status !== 'upcoming')
               return (
-                <Link key={b.slug} to={`/brand/${b.slug}`} className="card flex gap-4 p-4 transition hover:border-ink">
-                  <BrandBadge slug={b.slug} size={52} />
+                <Link key={b.slug} to={`/brand/${b.slug}`} className="card-link group flex items-center gap-4 p-4">
+                  <BrandLogo slug={b.slug} size={76} />
                   <div className="min-w-0">
-                    <p className="text-lg font-bold">{b.name}</p>
-                    <p className="text-sm text-muted">
-                      {list.length} models · {liveList.length ? `from ${lakh(Math.min(...liveList.map((c) => c.price[0])))}` : 'coming soon'}
-                    </p>
-                    <p className="mt-1 line-clamp-2 text-sm text-ink-2">{b.about}</p>
+                    <p className="truncate text-lg font-semibold transition-colors duration-200 group-hover:text-accent-700">{b.name}</p>
+                    <p className="text-sm font-medium text-fg tabular-nums">{liveList.length ? `From ${lakh(Math.min(...liveList.map((c) => c.price[0])))}` : 'Coming soon'}</p>
+                    <p className="text-sm text-fg-secondary">{list.length} {list.length === 1 ? 'model' : 'models'}</p>
                   </div>
                 </Link>
               )
@@ -62,7 +66,7 @@ export function BrandPage() {
     l = [...l].sort((x, y) => {
       if (x.status === 'upcoming' && y.status !== 'upcoming') return 1
       if (y.status === 'upcoming' && x.status !== 'upcoming') return -1
-      return sort === 'price' ? x.price[0] - y.price[0] : sort === 'new' ? y.launched.localeCompare(x.launched) : (y.owner?.reports ?? 0) - (x.owner?.reports ?? 0)
+      return sort === 'price' ? x.price[0] - y.price[0] : sort === 'new' ? y.launched.localeCompare(x.launched) : mcoScore(y) - mcoScore(x)
     })
     return l
   }, [all, fuel, sort])
@@ -74,42 +78,46 @@ export function BrandPage() {
   return (
     <div className="wrap py-8">
       <Breadcrumb items={[['Home', '/'], ['Brands', '/brands'], [b.name]]} />
-      <div className="flex flex-wrap items-center gap-4">
-        <BrandBadge slug={b.slug} size={64} />
+      <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+        <BrandLogo slug={b.slug} size={88} />
         <div className="min-w-0 flex-1">
-          <h1 className="text-3xl font-black sm:text-4xl">{b.name} cars</h1>
-          <p className="mt-1 max-w-3xl text-muted">{b.about}</p>
+          <h1 className="text-3xl font-semibold sm:text-4xl">{b.name} cars</h1>
+          <p className="mt-1 max-w-3xl text-fg-secondary">{b.about} {brandAnswer(b, all)}</p>
         </div>
       </div>
-      <dl className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+      <dl className="card mt-6 grid grid-cols-2 md:grid-cols-4 md:divide-x md:divide-line">
         {[
           ['Models', String(all.length)],
           ['Price range', liveList.length ? `${lakh(cheapest.price[0])} – ${lakh(priciest.price[1]).replace('₹', '')}` : 'TBA'],
           ['Fuel options', fuels.join(', ')],
           ['Origin', b.country],
         ].map(([k, v]) => (
-          <div key={k} className="card p-4">
-            <dt className="text-sm text-muted">{k}</dt>
-            <dd className="mt-1 font-bold">{v}</dd>
+          <div key={k} className="p-5">
+            <dt className="text-sm text-fg-secondary">{k}</dt>
+            <dd className="mt-1 text-lg font-semibold">{v}</dd>
           </div>
         ))}
       </dl>
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-2xl font-extrabold">{list.length} models, onwards prices</h2>
-        <div className="flex flex-wrap gap-2">
-          <button className={`chip ${!fuel ? 'chip-on' : ''}`} onClick={() => setFuel('')}>All</button>
-          {fuels.map((f) => (
-            <button key={f} className={`chip ${fuel === f ? 'chip-on' : ''}`} onClick={() => setFuel(f)}>{f}</button>
-          ))}
-          <select className="input !min-h-9 !w-auto text-sm" value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort models">
+        <h2 className="text-2xl font-semibold">{list.length} {list.length === 1 ? 'model' : 'models'}</h2>
+        <div className="flex flex-wrap items-center gap-2">
+          {fuels.length > 1 && (
+            <>
+              <Pill on={!fuel} onClick={() => setFuel('')}>All fuels</Pill>
+              {fuels.map((f) => (
+                <Pill key={f} on={fuel === f} onClick={() => setFuel(f)}>{f}</Pill>
+              ))}
+            </>
+          )}
+          <SelectBox size="sm" className="!w-48" value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort models">
             <option value="price">Price: low to high</option>
-            <option value="popular">Most popular</option>
-            <option value="new">Newest</option>
-          </select>
+            <option value="popular">Highest score</option>
+            <option value="new">Newest first</option>
+          </SelectBox>
         </div>
       </div>
-      <p className="mt-2 text-sm text-muted">Prices are indicative ex-showroom, Delhi. "Onwards" means the base variant. NEW marks launches in the last few weeks.</p>
+      <p className="mt-2 text-sm text-fg-secondary">Prices are indicative ex-showroom, Delhi, for the base variant.</p>
       <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {list.map((c) => (
           <CarCard key={c.slug} car={c} />
@@ -118,38 +126,45 @@ export function BrandPage() {
       {!list.length && <Empty title="No models with this fuel" />}
 
       {liveList.length > 0 && (
-        <section className="mt-10">
-          <h2 className="mb-3 text-2xl font-extrabold">{b.name} price list</h2>
-          <div className="overflow-x-auto rounded-2xl border border-line">
-            <table className="tbl">
-              <thead>
-                <tr>
-                  <th>Model</th>
-                  <th>Body</th>
-                  <th>Fuel</th>
-                  <th className="num">Claimed mileage</th>
-                  <th className="num">Ex-showroom</th>
+        <section className="mt-12">
+          <h2 className="mb-4 text-2xl font-semibold">{b.name} price list</h2>
+          <TableCard minWidth={760}>
+            <thead>
+              <tr>
+                <th className="w-[34%]">Model</th>
+                <th>Body type</th>
+                <th>Fuel</th>
+                <th className="num">Claimed mileage</th>
+                <th className="num">Ex-showroom price</th>
+              </tr>
+            </thead>
+            <tbody>
+              {liveList.map((c) => (
+                <tr key={c.slug}>
+                  <td>
+                    <Link to={`/car/${c.slug}`} className="group flex items-center gap-3">
+                      <CarPic car={c} className="h-14 w-[88px] shrink-0" sizes="96px" />
+                      <span className="font-semibold transition-colors duration-200 group-hover:text-accent-700">{c.name}</span>
+                    </Link>
+                  </td>
+                  <td>{BODY_LABEL[c.body]}</td>
+                  <td>{c.fuels.join(', ')}</td>
+                  <td className="num">
+                    {c.fuels.map((f) => (
+                      <span key={f} className="block">{claimedSpan(c, f)}</span>
+                    ))}
+                  </td>
+                  <td className="num font-semibold">{priceRange(c.price)}</td>
                 </tr>
-              </thead>
-              <tbody>
-                {liveList.map((c) => (
-                  <tr key={c.slug}>
-                    <td><Link to={`/car/${c.slug}`} className="link">{b.name} {c.name}</Link></td>
-                    <td>{BODY_LABEL[c.body]}</td>
-                    <td>{c.fuels.join(', ')}</td>
-                    <td className="num">{c.fuels.map((f) => `${c.mileage[f]} ${FUEL_UNIT[f]}`).join(' / ')}</td>
-                    <td className="num font-semibold">{priceRange(c.price)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+              ))}
+            </tbody>
+          </TableCard>
         </section>
       )}
 
       {liveList.length > 0 && (
-        <section className="mt-10">
-          <h2 className="mb-3 text-2xl font-extrabold">{b.name} FAQs</h2>
+        <section className="mt-12">
+          <h2 className="mb-4 text-2xl font-semibold">{b.name} FAQs</h2>
           <Faq
             items={[
               [`Which is the cheapest ${b.name} car?`, `The ${b.name} ${cheapest.name} is the most affordable, starting at ${lakh(cheapest.price[0])} ex-showroom.`],
@@ -160,6 +175,7 @@ export function BrandPage() {
           />
         </section>
       )}
+      <Reads title={`${b.name} news and guides`} want={{ brand: b.slug }} />
     </div>
   )
 }

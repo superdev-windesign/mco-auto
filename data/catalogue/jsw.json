@@ -1,0 +1,180 @@
+[
+ {
+  "slug": "jsw-combat",
+  "brand": "jsw",
+  "brand_name": "JSW",
+  "name": "Combat",
+  "status": "new",
+  "launched": "2026-12",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Hybrid"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   40.99,
+   42.99
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {},
+  "engine": "1499 cc 4 cyl / 18.4 kWh battery",
+  "power": "354 bhp",
+  "torque": "590 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 15.6,
+  "ncap": null,
+  "boot": 580,
+  "dims": [
+   4785,
+   2006,
+   1875,
+   2800
+  ],
+  "gc": 205,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "JX7"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "JX7"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": false,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "JX7"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "JX5",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 40.99,
+    "seats": 5
+   },
+   {
+    "name": "JX7",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 42.99,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Nilgiri Green",
+   "Tawang White",
+   "Arakan Black",
+   "Kinnaur Silver",
+   "Nubra Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-fortuner",
+   "skoda-kodiaq",
+   "mg-majestor",
+   "mg-hector-tomahawk-phev"
+  ],
+  "pros": [
+   "354 bhp combined plug-in hybrid",
+   "Locally made, dual-motor PHEV",
+   "ADAS and ventilated seats standard"
+  ],
+  "cons": [
+   "New brand, deliveries only from Jan 2027",
+   "No 360 camera listed"
+  ],
+  "sources": [
+   "https://www.cardekho.com/jsw/combat",
+   "https://www.autocarindia.com/car-news/jsw-combat-launched-at-rs-4099-lakh-441491"
+  ],
+  "note": "Plug-in hybrid (PHEV), listed under \"Hybrid\". JSW Motors brand (separate from JSW MG). Launched 3 Dec 2026, introductory prices; about 89 km electric range reported."
+ }
+]

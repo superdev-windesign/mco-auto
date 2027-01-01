@@ -1,0 +1,948 @@
+[
+ {
+  "slug": "jeep-compass",
+  "brand": "jeep",
+  "brand_name": "Jeep",
+  "name": "Compass",
+  "status": "live",
+  "launched": "2021-01",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   18.29,
+   30.95
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Diesel": 17.1
+  },
+  "engine": "1956 cc 4 cyl",
+  "power": "168 bhp",
+  "torque": "350 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.1,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": null
+  },
+  "boot": 438,
+  "dims": [
+   4405,
+   1818,
+   1640,
+   2636
+  ],
+  "gc": 178,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "2.0 Longitude Opt"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "2.0 Longitude Opt"
+   },
+   "adas": {
+    "has": false,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "2.0 Model S Opt"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "2.0 Model S Opt"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "2.0 Limited Opt"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "2.0 Longitude Opt"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "2.0 Longitude Opt"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "2.0 Longitude Opt"
+   },
+   "cruise": {
+    "has": true,
+    "from": "2.0 Sport AT"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "2.0 Longitude Opt"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "2.0 Model S Opt"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "2.0 Sport"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "2.0 Sport"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "2.0 Model S Opt 4x4 AT"
+   }
+  },
+  "variants": [
+   {
+    "name": "2.0 Sport",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 18.29,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "2.0 Sport AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 21.99,
+    "seats": 5
+   },
+   {
+    "name": "2.0 Longitude Opt",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 23.63,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "Trail Edition",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 23.66,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "2.0 Limited Opt",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 24.83,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "Trail Edition AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 25.52,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "2.0 Longitude Opt AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 25.7,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "2.0 Model S Opt",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.7,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "85th Anniversary Edition",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.7,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "2.0 Limited Opt FWD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 26.9,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "Track Edition",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.95,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "2.0 Model S Opt FWD AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 28.76,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "Track Edition AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 29.01,
+    "seats": 5,
+    "mileage": 17.1
+   },
+   {
+    "name": "2.0 Model S Opt 4x4 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 30.7,
+    "seats": 5,
+    "mileage": 14.9
+   },
+   {
+    "name": "Track Edition AT 4X4",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 30.95,
+    "seats": 5,
+    "mileage": 14.9
+   }
+  ],
+  "colours": [
+   "Grigio Magnesio",
+   "Galaxy Blue",
+   "Pearl White",
+   "Brilliant Black",
+   "Grigo Magnesio Grey",
+   "Exotica Red",
+   "Techno Metallic Green",
+   "Silvery Moon"
+  ],
+  "warranty": null,
+  "rivals": [
+   "hyundai-tucson",
+   "tata-harrier",
+   "mahindra-xuv700",
+   "citroen-c5-aircross"
+  ],
+  "pros": [
+   "4x4 option",
+   "Strong 2.0 diesel",
+   "Solid build"
+  ],
+  "cons": [
+   "Diesel only",
+   "No ADAS"
+  ],
+  "sources": [
+   "https://www.cardekho.com/jeep/compass"
+  ]
+ },
+ {
+  "slug": "jeep-meridian",
+  "brand": "jeep",
+  "brand_name": "Jeep",
+  "name": "Meridian",
+  "status": "live",
+  "launched": "2024-10",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Diesel"
+  ],
+  "trans": [
+   "Automatic",
+   "Manual"
+  ],
+  "price": [
+   23.33,
+   38.26
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5,
+   7
+  ],
+  "mileage": {
+   "Diesel": 14.1
+  },
+  "engine": "1956 cc 4 cyl",
+  "power": "168 bhp / 172.4 bhp",
+  "torque": "350 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 10.1,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": null
+  },
+  "boot": null,
+  "dims": [
+   4769,
+   1859,
+   1698,
+   2782
+  ],
+  "gc": 203,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Longitude Plus 4x2"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Longitude Plus 4x2"
+   },
+   "adas": {
+    "has": true,
+    "from": "Overland 4x2 AT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Trail Edition"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Trail Edition"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Trail Edition"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Longitude Plus 4x2"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Longitude 4x2 AT"
+   },
+   "hud": {
+    "has": false,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Trail Edition"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "Overland 4x4 AT"
+   }
+  },
+  "variants": [
+   {
+    "name": "Longitude 4x2",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 23.33,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Longitude Plus 4x2",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 26.3,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Longitude 4x2 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 27.53,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Longitude Plus 4x2 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 29.39,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Trail Edition",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 30.39,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 14.1
+   },
+   {
+    "name": "Limited Opt 4x2",
+    "fuel": "Diesel",
+    "trans": "Manual",
+    "price": 30.45,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Trail Edition AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 32.86,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Limited Opt 4x2 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 34.19,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Limited Opt 4x4 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 36.05,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Overland 4x2 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 36.05,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Track Edition AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 36.39,
+    "seats": [
+     5,
+     7
+    ],
+    "mileage": 14.1
+   },
+   {
+    "name": "Overland 4x4 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 37.92,
+    "seats": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Track Edition 4x4 AT",
+    "fuel": "Diesel",
+    "trans": "Automatic",
+    "price": 38.26,
+    "seats": [
+     5,
+     7
+    ]
+   }
+  ],
+  "colours": [
+   "Galaxy Blue",
+   "Pearl White",
+   "Brilliant Black",
+   "Minimal Grey",
+   "Techno Metallic Green",
+   "Velvet Red",
+   "Silvery Moon",
+   "Magnesio Grey"
+  ],
+  "warranty": null,
+  "rivals": [
+   "toyota-fortuner",
+   "skoda-kodiaq",
+   "mg-majestor"
+  ],
+  "pros": [
+   "ADAS on Overland",
+   "4x4 option",
+   "5 or 7 seats"
+  ],
+  "cons": [
+   "Third row is cramped",
+   "Diesel only"
+  ],
+  "sources": [
+   "https://www.cardekho.com/jeep/meridian"
+  ]
+ },
+ {
+  "slug": "jeep-wrangler",
+  "brand": "jeep",
+  "brand_name": "Jeep",
+  "name": "Wrangler",
+  "status": "live",
+  "launched": "2024-04",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   67.7,
+   73.55
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 11.4
+  },
+  "engine": "1995 cc 4 cyl",
+  "power": "268.2 bhp",
+  "torque": "400 Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "touchscreen_inch": 12.3,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4867,
+   1894,
+   1853,
+   3007
+  ],
+  "gc": 223,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "Rubicon"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Unlimited",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 67.7,
+    "seats": 5,
+    "mileage": 11.4
+   },
+   {
+    "name": "Rubicon",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 72.3,
+    "seats": 5,
+    "mileage": 10.6
+   },
+   {
+    "name": "Whitecap Edition",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 73.55,
+    "seats": 5,
+    "mileage": 10.6
+   }
+  ],
+  "colours": [
+   "Anvil Clear Coat",
+   "Back On Coloriser Olive",
+   "Fire Cracker Red",
+   "Black",
+   "Bright White",
+   "Billet"
+  ],
+  "warranty": null,
+  "rivals": [
+   "land-rover-defender",
+   "toyota-land-cruiser-fj"
+  ],
+  "pros": [
+   "Serious 4x4 hardware",
+   "ADAS standard"
+  ],
+  "cons": [
+   "Petrol only, 11.4 kmpl",
+   "Pricey"
+  ],
+  "sources": [
+   "https://www.cardekho.com/jeep/wrangler"
+  ]
+ },
+ {
+  "slug": "jeep-grand-cherokee",
+  "brand": "jeep",
+  "brand_name": "Jeep",
+  "name": "Grand Cherokee",
+  "status": "live",
+  "launched": "2022-11",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Automatic"
+  ],
+  "price": [
+   63.0,
+   63.0
+  ],
+  "price_source": "cardekho, 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {},
+  "engine": "1995 cc 4 cyl",
+  "power": "268.3 bhp",
+  "torque": "400 Nm",
+  "airbags_std": 8,
+  "airbags_max": 8,
+  "touchscreen_inch": 10.1,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   4914,
+   1979,
+   1792,
+   2964
+  ],
+  "gc": 215,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": true,
+    "from": "all"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "all"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "all"
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": true,
+    "from": "all"
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "all"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "all"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": true,
+    "from": "all"
+   }
+  },
+  "variants": [
+   {
+    "name": "Limited Opt",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 63.0,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Rocky Mountain",
+   "Diamond Black Crystal",
+   "Velvet Red",
+   "Bright White"
+  ],
+  "warranty": null,
+  "rivals": [
+   "volkswagen-tayron",
+   "skoda-kodiaq-rs"
+  ],
+  "pros": [
+   "Fully loaded single trim with HUD and ADAS",
+   "8 airbags"
+  ],
+  "cons": [
+   "One variant only",
+   "Petrol only"
+  ],
+  "sources": [
+   "https://www.cardekho.com/jeep/grand-cherokee"
+  ]
+ }
+]

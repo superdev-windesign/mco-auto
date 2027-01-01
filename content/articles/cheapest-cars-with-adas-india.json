@@ -1,0 +1,131 @@
+{
+  "slug": "cheapest-cars-with-adas-india",
+  "section": "blog",
+  "title": "Cheapest cars with ADAS in India: what you get from ₹9.39 lakh",
+  "date": "2026-12-23",
+  "cat": "Buying guide",
+  "author": "Motor Cosmo Desk",
+  "summary": "Automatic braking and lane assist are now on small cars. See the lowest-priced variant with ADAS, and if it is worth the extra money.",
+  "cars": [
+    "honda-amaze",
+    "maruti-baleno",
+    "mahindra-xuv-3xo"
+  ],
+  "tags": [
+    "ADAS",
+    "safety"
+  ],
+  "hero": {
+    "src": "articles/cheapest-cars-with-adas-india/hero.webp",
+    "alt": "Cheapest cars with ADAS. Starting at ₹9.39 lakh",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "ADAS stands for advanced driver assistance systems. A camera, and sometimes a radar, watches the road and warns you or acts if you do not. Not long ago it needed a ₹20 lakh budget. Now it is available below ₹10 lakh."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Variant",
+        "Price",
+        "Gearbox"
+      ],
+      "rows": [
+        [
+          "Honda Amaze",
+          "ZX",
+          "₹9.39 lakh",
+          "Manual"
+        ],
+        [
+          "Maruti Baleno",
+          "Alpha (O)",
+          "₹9.5 lakh",
+          "Manual"
+        ],
+        [
+          "Toyota Glanza",
+          "V (O)",
+          "₹10.49 lakh",
+          "Manual"
+        ],
+        [
+          "Mahindra XUV 3XO",
+          "AX5 L Turbo",
+          "₹12.03 lakh",
+          "Manual"
+        ],
+        [
+          "Kia Sonet",
+          "GTX Plus Turbo",
+          "₹13.75 lakh",
+          "Automatic"
+        ],
+        [
+          "Tata Nexon",
+          "Fearless Plus A PS",
+          "₹13.82 lakh",
+          "Automatic"
+        ],
+        [
+          "Hyundai Venue",
+          "HX 10 Turbo",
+          "₹14.7 lakh",
+          "Automatic"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prices are ex-showroom Delhi, checked in December 2026. Several brands raise prices in January 2027, so ask the dealer for the current figure."
+    },
+    {
+      "type": "image",
+      "src": "articles/cheapest-cars-with-adas-india/chart.webp",
+      "alt": "Bar chart of the cheapest variants with ADAS from ₹9.39 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Level 1 and Level 2 are not the same"
+    },
+    {
+      "type": "p",
+      "text": "With Level 1, the car helps with either steering or speed at one time. The Amaze and Sonet are in this group. Level 2 can manage both together, for example holding the lane and the gap to the car in front. The XUV 3XO offers Level 2. In both cases you are driving and must keep your hands on the wheel."
+    },
+    {
+      "type": "h2",
+      "text": "Is it worth paying for?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Yes, if you drive on highways every week. Automatic emergency braking can help when attention slips.",
+        "Less so in dense city traffic. Bikes that cut in can cause frequent warnings.",
+        "Six airbags, stability control and a good crash rating come first. Do not trade them for ADAS."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "The Amaze ZX is the cheapest way in, and the XUV 3XO AX5 L is the better highway car. If the top variant breaks your budget, a safe mid variant without ADAS is still a good choice."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India: ADAS levels",
+      "url": "https://www.autocarindia.com/auto-features/different-levels-of-adas-explained-441364"
+    },
+    {
+      "name": "CarDekho: Honda Amaze",
+      "url": "https://www.cardekho.com/honda/amaze"
+    },
+    {
+      "name": "CarDekho: Tata Nexon",
+      "url": "https://www.cardekho.com/tata/nexon"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "tata-nexon-2027-interior-spied",
+  "section": "news",
+  "title": "2027 Tata Nexon interior spotted: bigger screens, and maybe no diesel. Should you wait?",
+  "date": "2026-12-24",
+  "cat": "Spy shots",
+  "author": "Motor Cosmo Desk",
+  "summary": "A test car shows a large touchscreen and a new dashboard. Launch is expected around mid-2027, and the diesel engine's future is unclear.",
+  "cars": [
+    "tata-nexon",
+    "tata-nexon-ev"
+  ],
+  "tags": [
+    "Tata Nexon",
+    "spy shots",
+    "2027"
+  ],
+  "hero": {
+    "src": "articles/tata-nexon-2027-interior-spied/hero.webp",
+    "alt": "New Nexon spotted inside. Expected in mid-2027. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The cabin of the next Tata Nexon has been photographed on a test car. This will be the first full generation change since the SUV arrived in 2017, and not another facelift. Tata has not announced anything, so everything below comes from test cars and media reports."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What",
+        "Nexon on sale today",
+        "New Nexon, reported"
+      ],
+      "rows": [
+        [
+          "Touchscreen",
+          "Up to 12.3 inches",
+          "Large, possibly bigger than the Harrier EV's 14.53 inches"
+        ],
+        [
+          "Driver's display",
+          "10.25 inches",
+          "Expected to be larger"
+        ],
+        [
+          "Turbo petrol and CNG",
+          "Yes",
+          "Likely to continue"
+        ],
+        [
+          "Diesel",
+          "Yes",
+          "Reports differ"
+        ],
+        [
+          "Starting price",
+          "₹7.45 lakh",
+          "Expected to be higher"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/tata-nexon-2027-interior-spied/chart.webp",
+      "alt": "Timeline: first Nexon in 2017, facelift in 2023, second generation expected in mid-2027",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "What else is expected inside"
+    },
+    {
+      "type": "p",
+      "text": "Reports mention a powered driver's seat, a head-up display and Level 2 driver assistance. The panoramic sunroof, ventilated front seats and 360-degree camera should stay. Outside, the test cars have a more upright nose, split headlamps and new 17-inch wheels. Rear disc brakes are possible."
+    },
+    {
+      "type": "h2",
+      "text": "The diesel question"
+    },
+    {
+      "type": "p",
+      "text": "This matters most if you drive long distances. Autocar India says the 1.5-litre diesel could be dropped, because demand is falling and stricter emission rules would make it costly. V3Cars expected in November that the diesel would continue. Nobody outside Tata knows yet."
+    },
+    {
+      "type": "h2",
+      "text": "And the electric Nexon?"
+    },
+    {
+      "type": "p",
+      "text": "The next Nexon EV is expected to keep its 30 and 45 kWh batteries, with claimed ranges of 275 and 489 km. Today's Nexon EV starts at ₹12.49 lakh."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Buy now if you want the diesel. It is on sale today and may not return.",
+        "Buy now if you need a car in the next six months. A mid-2027 launch can slip, and early deliveries take time.",
+        "Wait if you change cars rarely and want the newest design and screens.",
+        "If you buy the present model, ask for a good discount. Its resale value may fall faster once the new one arrives."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Six months is a long wait for a car that has no official date. Diesel buyers should not wait. Others can use the news to bargain harder on the current Nexon."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/2027-tata-nexon-interior-spied-with-bigger-touchscreen-441659"
+    },
+    {
+      "name": "V3Cars",
+      "url": "https://www.v3cars.com/news/tata-nexon-spied-curvv-alloy-wheels-new-front-design"
+    }
+  ]
+}

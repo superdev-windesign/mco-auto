@@ -1,0 +1,140 @@
+{
+  "slug": "tata-safari-ev-spied-without-camouflage",
+  "section": "news",
+  "title": "Tata Safari EV seen without any cover: what changes from the diesel Safari",
+  "date": "2026-12-30",
+  "cat": "Spy shots",
+  "author": "Motor Cosmo Desk",
+  "summary": "The seven-seat electric Safari was caught during an ad shoot. Launch is reported for 13 January. See the expected price, battery and rivals.",
+  "cars": [
+    "tata-safari",
+    "tata-harrier-ev",
+    "mahindra-xev-9s"
+  ],
+  "tags": [
+    "Tata Safari EV",
+    "electric SUV",
+    "7-seater"
+  ],
+  "hero": {
+    "src": "articles/tata-safari-ev-spied-without-camouflage/hero.webp",
+    "alt": "Tata Safari EV: seen uncovered. Launch expected in January. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Tata's next electric SUV has been photographed in full, with no camouflage, while an advertisement was being filmed. It is the Safari EV, a three-row version of the idea that began with the Harrier EV. Several reports say Tata will launch it on 13 January 2027, but the company has not confirmed the date."
+    },
+    {
+      "type": "h2",
+      "text": "What the photos show"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The shape is the same as the diesel and petrol Safari.",
+        "The bumpers look close to the present car. The front grille is expected to be closed, as on other EVs.",
+        "New two-tone alloy wheels, black roof rails and tail lamps joined by a light bar.",
+        "A green shade that the Safari does not have today."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Known and not known"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "Status",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Three rows of seats",
+          "Expected",
+          "Like the present Safari"
+        ],
+        [
+          "Batteries",
+          "Expected",
+          "65 and 75 kWh, as in the Harrier EV"
+        ],
+        [
+          "Drive",
+          "Expected",
+          "Rear-wheel, with all-wheel on costlier trims"
+        ],
+        [
+          "Range",
+          "Not announced",
+          "Harrier EV claims up to 627 km"
+        ],
+        [
+          "Cabin",
+          "Expected",
+          "Three screens, digital inside mirror, Level 2 ADAS"
+        ],
+        [
+          "Price",
+          "Not announced",
+          "Estimates run from about ₹22 to 32 lakh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Do not assume the Harrier EV's range. The Safari is longer and carries a third row, so with the same battery it may go a little less far."
+    },
+    {
+      "type": "h2",
+      "text": "How the price could compare"
+    },
+    {
+      "type": "image",
+      "src": "articles/tata-safari-ev-spied-without-camouflage/chart.webp",
+      "alt": "Starting prices of seven-seat electric cars: BYD eMax 7 ₹27.9 lakh, Safari EV estimated ₹22 lakh, Mahindra XEV 9S ₹20.65 lakh, VinFast VF MPV 7 ₹20.39 lakh, Kia Carens Clavis EV ₹18.04 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "p",
+      "text": "The Harrier EV starts at ₹21.89 lakh. If the Safari EV costs about ₹1 lakh more, it will sit just above the XEV 9S, which claims up to 679 km and is on sale now."
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Wait if you want seven seats and an EV. The Safari EV and Mahindra Beacon should both be out by mid-January.",
+        "Buy the Harrier EV if five seats are enough. You gain nothing by waiting.",
+        "Keep the diesel Safari in mind if you drive long distances where fast chargers are rare."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Two weeks is a short wait for a car this expensive. Sit in the third row, check the boot with all seats up, and compare it with the XEV 9S before you book."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarWale",
+      "url": "https://www.carwale.com/news/tata-safari-ev-spied-undisguised-ahead-of-launch/"
+    },
+    {
+      "name": "RushLane",
+      "url": "https://www.rushlane.com/tata-safari-ev-spied-during-tvc-shoot-without-camouflage-12564134.html"
+    },
+    {
+      "name": "India Car News",
+      "url": "https://www.indiacarnews.com/news/tata-safari-ev-fully-revealed-ahead-jan-13-launch-bigger-battery-triple-screens-69564/"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/tata-safari-ev-tvc-shoot-launch/"
+    }
+  ]
+}

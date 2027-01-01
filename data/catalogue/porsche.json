@@ -1,0 +1,1503 @@
+[
+  {
+    "slug": "porsche-911",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "911",
+    "status": "live",
+    "launched": "2023-10",
+    "expected": null,
+    "body": "coupe",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      211.29,
+      382.49
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      2,
+      4
+    ],
+    "mileage": {
+      "Petrol": 10.64
+    },
+    "engine": "2981 cc 6-cyl / 3591 cc 6-cyl / 3745 cc / 3996 cc 6-cyl",
+    "power": "380-632 bhp",
+    "torque": "450-800 Nm",
+    "airbags_std": 6,
+    "airbags_max": 6,
+    "ncap": null,
+    "boot": 132,
+    "dims": [
+      4542,
+      1852,
+      1302,
+      2450
+    ],
+    "gc": 109,
+    "touchscreen_inch": 10.9,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": null
+      },
+      "camera_360": {
+        "has": true,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "GT3"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": false,
+        "from": null
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "Carrera 4 GTS"
+      }
+    },
+    "variants": [
+      {
+        "name": "Carrera",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 211.29,
+        "seats": 4
+      },
+      {
+        "name": "Carrera 4 GTS",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 282.14,
+        "seats": 4
+      },
+      {
+        "name": "GT3",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 332.6,
+        "seats": 2
+      },
+      {
+        "name": "Turbo S",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 382.49,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Jet Black Metallic",
+      "Carmine Red",
+      "White",
+      "Provence",
+      "Guards Red",
+      "Gt Silver Metallic",
+      "Cartagena Yellow Metallic",
+      "Black",
+      "Ice Grey Metallic",
+      "Vanadium Grey Metallic",
+      "Lugano Blue",
+      "Gentian Blue Metallic"
+    ],
+    "warranty": "3 Year / 60,000 Km",
+    "rivals": [
+      "aston-martin-vantage",
+      "mclaren-artura",
+      "ferrari-296-gtb"
+    ],
+    "pros": [
+      "Range runs from Carrera to GT3 and Turbo S",
+      "Usable 2+2 layout for a sports car"
+    ],
+    "cons": [
+      "Options push prices far above the base figure",
+      "Rear seats only for small children"
+    ],
+    "sources": [
+      "https://www.cardekho.com/carmodels/Porsche/Porsche_911",
+      "https://www.carwale.com/porsche-cars/911/",
+      "https://www.autocarindia.com/cars/porsche/911"
+    ]
+  },
+  {
+    "slug": "porsche-cayenne",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "Cayenne",
+    "status": "live",
+    "launched": "2023-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      151.18,
+      211.26
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 10.8
+    },
+    "engine": "2894 cc / 2995 cc 6-cyl / 3993 cc",
+    "power": "348 bhp",
+    "torque": "500 Nm",
+    "airbags_std": 9,
+    "airbags_max": 9,
+    "ncap": null,
+    "boot": 645,
+    "dims": [
+      4930,
+      1983,
+      1698,
+      2895
+    ],
+    "gc": 192,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "3.0 V6 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 151.18,
+        "seats": 5
+      },
+      {
+        "name": "Black Edition 3.0 V6 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 183.03,
+        "seats": 5
+      },
+      {
+        "name": "GTS 4.0 V8 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 211.26,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Carmine Red",
+      "White",
+      "Quartz Grey Metallic",
+      "Cashmere Beige Metallic",
+      "Dolomite Silver Metallic",
+      "Carrara White Metallic",
+      "Arctic Grey",
+      "Montego Blue Metallic",
+      "Chromite Black Metallic",
+      "Crayon",
+      "Algarve Blue Metallic"
+    ],
+    "warranty": "5 Year / Unlimited",
+    "rivals": [
+      "land-rover-range-rover-sport",
+      "bmw-x5",
+      "mercedes-benz-gle"
+    ],
+    "pros": [
+      "V6 and V8 GTS choices",
+      "Air suspension and AWD as standard"
+    ],
+    "cons": [
+      "Many features are paid options",
+      "Pricier than German rivals"
+    ],
+    "sources": [
+      "https://www.cardekho.com/porsche/cayenne",
+      "https://www.carwale.com/porsche-cars/cayenne/",
+      "https://www.autocarindia.com/cars/porsche/cayenne"
+    ]
+  },
+  {
+    "slug": "porsche-cayenne-coupe",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "Cayenne Coupe",
+    "status": "live",
+    "launched": "2023-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      157.37,
+      212.61
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": {
+      "Petrol": 8.0
+    },
+    "engine": "2894 cc / 2995 cc 6-cyl / 3996 cc 8-cyl",
+    "power": "348-493 bhp",
+    "torque": "500-660 Nm",
+    "airbags_std": 10,
+    "airbags_max": 10,
+    "ncap": null,
+    "boot": 625,
+    "dims": [
+      4930,
+      1983,
+      1678,
+      2895
+    ],
+    "gc": 192,
+    "touchscreen_inch": 12.6,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "GTS 4.0 V8 Petrol"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "3.0 Turbo Petrol V6",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 157.37,
+        "seats": 4
+      },
+      {
+        "name": "GTS 4.0 V8 Petrol",
+        "fuel": "Petrol",
+        "trans": "Automatic",
+        "price": 212.61,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Chromite Black",
+      "Carmine Red",
+      "White",
+      "Cashmere Beige Metallic",
+      "Dolomite Silver Metallic",
+      "Carrara White Metallic",
+      "Arctic Grey",
+      "Montego Blue Metallic",
+      "Quartz Grey",
+      "Crayon",
+      "Algarve Blue Metallic"
+    ],
+    "warranty": "3 Year / 60,000 Km",
+    "rivals": [
+      "bmw-x6",
+      "mercedes-benz-gle-coupe",
+      "audi-q8"
+    ],
+    "pros": [
+      "Sloping roof look with Cayenne mechanicals",
+      "V8 GTS on offer"
+    ],
+    "cons": [
+      "Less rear headroom and boot than the Cayenne",
+      "Costs more than the regular Cayenne"
+    ],
+    "sources": [
+      "https://www.cardekho.com/porsche/cayenne-coupe",
+      "https://www.carwale.com/porsche-cars/cayenne-coupe/",
+      "https://www.autocarindia.com/cars/porsche/cayenne-coupe"
+    ]
+  },
+  {
+    "slug": "porsche-cayenne-electric",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "Cayenne Electric",
+    "status": "live",
+    "launched": "2025-11",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      177.27,
+      227.51
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 623.0
+    },
+    "engine": "113 kWh battery",
+    "power": "436 bhp",
+    "torque": "835-1500 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 781,
+    "dims": [
+      4985,
+      1980,
+      1674,
+      3023
+    ],
+    "gc": null,
+    "touchscreen_inch": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "EV",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 177.27,
+        "seats": 5
+      },
+      {
+        "name": "Turbo",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 227.51,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Monteverde Metallic",
+      "Madeira Gold Metallic",
+      "White",
+      "Dolomite Silver Metallic",
+      "Carrara White Metallic",
+      "Vanadium Grey Metallic",
+      "Chromite Black Metallic",
+      "Slate Grey Neo",
+      "Mystic Green Metallic",
+      "Algarve Blue Metallic"
+    ],
+    "warranty": "5 Year / Unlimited",
+    "rivals": [
+      "mercedes-benz-eqs-suv",
+      "bmw-ix",
+      "audi-q8-e-tron"
+    ],
+    "pros": [
+      "Long claimed range",
+      "Very powerful Turbo version"
+    ],
+    "cons": [
+      "Few variants",
+      "Expensive next to the petrol Cayenne"
+    ],
+    "sources": [
+      "https://www.cardekho.com/porsche/cayenne-electric",
+      "https://www.carwale.com/porsche-cars/cayenne-electric/",
+      "https://www.autocarindia.com/cars/porsche/cayenne-electric"
+    ]
+  },
+  {
+    "slug": "porsche-taycan",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "Taycan",
+    "status": "live",
+    "launched": "2023-10",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      200.7,
+      274.27
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 683.0
+    },
+    "engine": "79.2 kWh battery / 93.4 kWh battery",
+    "power": "872 bhp",
+    "torque": "640-850 Nm",
+    "airbags_std": 10,
+    "airbags_max": 10,
+    "ncap": null,
+    "boot": 407,
+    "dims": [
+      4963,
+      2144,
+      1379,
+      2900
+    ],
+    "gc": 127,
+    "touchscreen_inch": 10.9,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "EV 4S",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 200.7,
+        "seats": 5
+      },
+      {
+        "name": "EV 4S Black Edition",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 209.45,
+        "seats": 5
+      },
+      {
+        "name": "EV Turbo",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 274.27,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Frozen Berry Metallic",
+      "Oak Green Metallic Neo",
+      "Provence",
+      "Ice Grey Metallic",
+      "Gentian Blue Metallic",
+      "Crayon",
+      "Volcano Grey Metallic",
+      "Shade Green Metallic",
+      "Jet Black Metallic",
+      "Frozen Blue Metallic",
+      "Carmine Red",
+      "Dolomite Silver Metallic",
+      "Neptune Blue"
+    ],
+    "warranty": null,
+    "rivals": [
+      "lotus-emeya",
+      "mercedes-benz-eqs",
+      "bmw-i7"
+    ],
+    "pros": [
+      "Sports-car handling in an electric sedan",
+      "Fast DC charging"
+    ],
+    "cons": [
+      "Tight rear seat",
+      "Turbo version costs much more"
+    ],
+    "sources": [
+      "https://www.cardekho.com/porsche/taycan",
+      "https://www.carwale.com/porsche-cars/taycan/",
+      "https://www.autocarindia.com/cars/porsche/taycan"
+    ]
+  },
+  {
+    "slug": "porsche-macan",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "Macan",
+    "status": "live",
+    "launched": "2023-10",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      91.09,
+      91.09
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Petrol": 6.1
+    },
+    "engine": "1984 cc 4-cyl",
+    "power": "241 bhp",
+    "torque": "370 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 458,
+    "dims": [
+      4726,
+      1922,
+      1621,
+      2807
+    ],
+    "gc": 202,
+    "touchscreen_inch": 10.9,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Petrol",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 91.09,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Silver",
+      "White",
+      "Blue",
+      "Burgundy Red Metallic",
+      "Black Stone",
+      "Ruby Red",
+      "Light Grey Satin",
+      "Machine Grey",
+      "Pure White",
+      "Dark Blue",
+      "Black",
+      "Orange"
+    ],
+    "warranty": "3 Year / 60,000 Km",
+    "rivals": [
+      "land-rover-range-rover-velar",
+      "mercedes-benz-glc",
+      "bmw-x3"
+    ],
+    "pros": [
+      "Cheapest Porsche in India",
+      "Sharp handling for an SUV"
+    ],
+    "cons": [
+      "Single 2.0 turbo petrol version",
+      "Rear seat and boot are small"
+    ],
+    "sources": [
+      "https://www.cardekho.com/carmodels/Porsche/Porsche_Macan",
+      "https://www.carwale.com/porsche-cars/macan/",
+      "https://www.autocarindia.com/cars/porsche/macan"
+    ]
+  },
+  {
+    "slug": "porsche-macan-ev",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "Macan Electric",
+    "status": "live",
+    "launched": "2024-02",
+    "expected": null,
+    "body": "suv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      121.62,
+      174.53
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 624.0
+    },
+    "engine": "100 kWh battery",
+    "power": "608 bhp",
+    "torque": "650-1130 Nm",
+    "airbags_std": 8,
+    "airbags_max": 8,
+    "ncap": null,
+    "boot": 540,
+    "dims": [
+      4784,
+      1938,
+      1621,
+      2893
+    ],
+    "gc": null,
+    "touchscreen_inch": 10.9,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": false,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": null,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": false,
+        "from": null
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "RWD",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 121.62,
+        "seats": 5
+      },
+      {
+        "name": "4S",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 159.71,
+        "seats": 5
+      },
+      {
+        "name": "Turbo",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 174.53,
+        "seats": 5
+      }
+    ],
+    "colours": [
+      "Copper Ruby Metallic",
+      "Aventurine Green Metallic",
+      "Oak Green Metallic Neo",
+      "Provence",
+      "Black",
+      "Ice Grey Metallic",
+      "Gentian Blue Metallic",
+      "Volcano Grey Metallic",
+      "Jet Black Metallic",
+      "Frozen Blue Metallic",
+      "White",
+      "Dolomite Silver Metallic",
+      "Papaya Metallic"
+    ],
+    "warranty": "3 Year / 60,000 Km",
+    "rivals": [
+      "bmw-ix",
+      "mercedes-benz-eqe-suv",
+      "audi-q6-e-tron"
+    ],
+    "pros": [
+      "100 kWh battery on every version",
+      "Three power levels from RWD to Turbo"
+    ],
+    "cons": [
+      "Costs much more than the petrol Macan",
+      "Tight rear seat"
+    ],
+    "sources": [
+      "https://www.cardekho.com/porsche/macan-ev",
+      "https://www.carwale.com/porsche-cars/macan-electric/",
+      "https://www.autocarindia.com/cars/porsche/macan-ev"
+    ]
+  },
+  {
+    "slug": "porsche-panamera",
+    "brand": "porsche",
+    "brand_name": "Porsche",
+    "name": "Panamera",
+    "status": "live",
+    "launched": "2023-11",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Petrol"
+    ],
+    "trans": [
+      "DCT"
+    ],
+    "price": [
+      179.12,
+      179.12
+    ],
+    "price_source": "autocarindia, 2026-12",
+    "seats": [
+      4
+    ],
+    "mileage": {
+      "Petrol": 20.0
+    },
+    "engine": "2894 cc 6-cyl / 3996 cc",
+    "power": "349 bhp",
+    "torque": "500 Nm",
+    "airbags_std": 10,
+    "airbags_max": 10,
+    "ncap": null,
+    "boot": 495,
+    "dims": [
+      5049,
+      1937,
+      1423,
+      2950
+    ],
+    "gc": 128,
+    "touchscreen_inch": 12.3,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": null,
+        "from": null
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": true,
+        "from": "all"
+      },
+      "ventilated_seats": {
+        "has": false,
+        "from": null
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": false,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": null
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": null,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": null,
+        "from": null
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "2.9 Petrol V6",
+        "fuel": "Petrol",
+        "trans": "DCT",
+        "price": 179.12,
+        "seats": 4
+      }
+    ],
+    "colours": [
+      "Aventurine Green Metallic",
+      "Oak Green Metallic Neo",
+      "Provence",
+      "Carrara White Metallic",
+      "Black",
+      "Gentian Blue Metallic",
+      "Crayon",
+      "Jet Black Metallic",
+      "Frozen Blue Metallic",
+      "Carmine Red",
+      "White",
+      "Dolomite Silver Metallic",
+      "Grey Metallic"
+    ],
+    "warranty": "2 Year / Unlimited",
+    "rivals": [
+      "mercedes-benz-s-class",
+      "bmw-7-series",
+      "maserati-quattroporte"
+    ],
+    "pros": [
+      "Four-door car that drives like a sports car",
+      "Big hatch boot"
+    ],
+    "cons": [
+      "Few versions on offer in India",
+      "Options add a lot to the price"
+    ],
+    "sources": [
+      "https://www.cardekho.com/porsche/panamera",
+      "https://www.carwale.com/porsche-cars/panamera/",
+      "https://www.autocarindia.com/cars/porsche/panamera"
+    ]
+  }
+]

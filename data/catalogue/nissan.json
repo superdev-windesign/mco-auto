@@ -1,0 +1,1257 @@
+[
+ {
+  "slug": "nissan-magnite",
+  "brand": "nissan",
+  "brand_name": "Nissan",
+  "name": "Magnite",
+  "status": "live",
+  "launched": "2024-10",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "CVT",
+   "Automatic"
+  ],
+  "price": [
+   5.69,
+   10.99
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.9,
+   "CNG": 24
+  },
+  "engine": "999 cc 3-cyl petrol / 999 cc 3-cyl cng / 999 cc 3-cyl petrol turbo",
+  "power": "71bhp / 99bhp",
+  "torque": "96Nm / 160Nm / 152Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 5,
+   "child": 3
+  },
+  "boot": 336,
+  "dims": [
+   3994,
+   1758,
+   1572,
+   2500
+  ],
+  "gc": 205,
+  "touchscreen_inch": 9.0,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Tekna"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Visia Plus"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": false,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": false,
+    "from": null
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Acenta"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "N Connecta"
+   },
+   "push_start": {
+    "has": true,
+    "from": "N Connecta"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Tekna"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Tekna Turbo"
+   },
+   "branded_audio": {
+    "has": true,
+    "from": "N Connecta"
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "KURO Edition"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "N Connecta"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Visia",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.69,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Visia Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.26,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Visia AMT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 6.3,
+    "seats": 5,
+    "mileage": 19.7
+   },
+   {
+    "name": "Visia CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 6.43,
+    "seats": 5,
+    "mileage": 24.0
+   },
+   {
+    "name": "Acenta",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.87,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Visia Plus CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 6.97,
+    "seats": 5,
+    "mileage": 24.0
+   },
+   {
+    "name": "Acenta AMT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 7.42,
+    "seats": 5,
+    "mileage": 19.7
+   },
+   {
+    "name": "N Connecta",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.5,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Acenta CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.58,
+    "seats": 5,
+    "mileage": 24.0
+   },
+   {
+    "name": "KURO Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.85,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "N Connecta AMT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 8.05,
+    "seats": 5,
+    "mileage": 19.7
+   },
+   {
+    "name": "N Connecta CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.21,
+    "seats": 5,
+    "mileage": 24.0
+   },
+   {
+    "name": "KURO Edition AMT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 8.4,
+    "seats": 5,
+    "mileage": 19.7
+   },
+   {
+    "name": "Tekna",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.43,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Tekna Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.76,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "N Connecta Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.81,
+    "seats": 5,
+    "mileage": 19.9
+   },
+   {
+    "name": "Tekna AMT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 8.98,
+    "seats": 5,
+    "mileage": 19.7
+   },
+   {
+    "name": "Tekna CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.14,
+    "seats": 5,
+    "mileage": 24.0
+   },
+   {
+    "name": "KURO Edition Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.16,
+    "seats": 5,
+    "mileage": 19.9
+   },
+   {
+    "name": "Acenta Turbo CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 9.3,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "Tekna Plus AMT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 9.31,
+    "seats": 5,
+    "mileage": 19.7
+   },
+   {
+    "name": "Tekna Plus CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.47,
+    "seats": 5,
+    "mileage": 24.0
+   },
+   {
+    "name": "Tekna Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.61,
+    "seats": 5,
+    "mileage": 19.9
+   },
+   {
+    "name": "N Connecta Turbo CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 9.74,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "Tekna Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.95,
+    "seats": 5,
+    "mileage": 19.9
+   },
+   {
+    "name": "KURO Edition Turbo CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 9.99,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "Tekna Turbo CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.69,
+    "seats": 5,
+    "mileage": 17.9
+   },
+   {
+    "name": "Tekna Plus Turbo CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.99,
+    "seats": 5,
+    "mileage": 17.9
+   }
+  ],
+  "colours": [
+   "Pearl White",
+   "Sunrise Copper Orange",
+   "Metallic Grey",
+   "Onyx Black",
+   "Flare Garnet Red",
+   "Blade Silver",
+   "Sunrise Copper Orange With Onyx Black",
+   "Pearl White With Onyx Black",
+   "Flare Garnet Red With Onyx Black Roof",
+   "Storm White",
+   "Olive Bronze",
+   "Blade Silver With Onyx Black Roof"
+  ],
+  "warranty": "3 yr / 100,000 km (Nissan standard)",
+  "rivals": [
+   "tata-punch",
+   "renault-kiger",
+   "maruti-fronx",
+   "maruti-brezza",
+   "maruti-swift"
+  ],
+  "pros": [
+   "Low price for a compact SUV",
+   "Turbo petrol with CVT",
+   "Global NCAP 5-star rating"
+  ],
+  "cons": [
+   "Small Nissan dealer network",
+   "Cabin quality is basic"
+  ],
+  "sources": [
+   "https://www.cardekho.com/nissan/magnite",
+   "https://www.cardekho.com/nissan/magnite/specs"
+  ]
+ },
+ {
+  "slug": "nissan-gravite",
+  "brand": "nissan",
+  "brand_name": "Nissan",
+  "name": "Gravite",
+  "status": "live",
+  "launched": "2026-02",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   5.73,
+   9.38
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Petrol": 19.6,
+   "CNG": 19.3
+  },
+  "engine": "999 cc 3-cyl petrol / 999 cc 3-cyl cng",
+  "power": "71.01bhp / 71bhp",
+  "torque": "96Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 625,
+  "dims": [
+   3987,
+   1734,
+   1643,
+   2636
+  ],
+  "gc": 182,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "N-Connecta"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Acenta"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Tekna"
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Acenta"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Tekna"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Tekna"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Tekna"
+   },
+   "alloy_wheels": {
+    "has": false,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Visia",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.73,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "Visia CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 6.59,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "Acenta",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.68,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "N-Connecta",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.38,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "Acenta CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 7.54,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "N-Connecta EZ Shift",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.95,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "Tekna",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.08,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "N-Connecta CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.24,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "Tekna Launch Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.53,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "Tekna EZ Shift",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.64,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "Tekna CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 8.94,
+    "seats": 7,
+    "mileage": 19.3
+   },
+   {
+    "name": "Tekna Launch Edition EZ Shift",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 9.09,
+    "seats": 7,
+    "mileage": 19.6
+   },
+   {
+    "name": "Tekna CNG Launch Edition",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 9.38,
+    "seats": 7,
+    "mileage": 19.3
+   }
+  ],
+  "colours": [
+   "Forest Green",
+   "Metallic Grey",
+   "Onyx Black",
+   "Blade Silver",
+   "Storm White"
+  ],
+  "warranty": "3 yr / 100,000 km (Nissan standard)",
+  "rivals": [
+   "renault-triber",
+   "maruti-ertiga",
+   "nissan-magnite",
+   "tata-punch",
+   "toyota-rumion"
+  ],
+  "pros": [
+   "Seven seats at a very low price",
+   "Six airbags and ESC standard"
+  ],
+  "cons": [
+   "Only a 72 PS 1.0 petrol",
+   "Third row is cramped"
+  ],
+  "sources": [
+   "https://www.cardekho.com/nissan/gravite",
+   "https://www.cardekho.com/nissan/gravite/specs"
+  ]
+ },
+ {
+  "slug": "nissan-tekton",
+  "brand": "nissan",
+  "brand_name": "Nissan",
+  "name": "Tekton",
+  "status": "live",
+  "launched": "2026-07",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   10.49,
+   18.59
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.4
+  },
+  "engine": "999 cc 3-cyl petrol turbo / 1333 cc 4-cyl petrol turbo",
+  "power": "98.63bhp / 160.77bhp",
+  "torque": "166Nm / 280Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 518,
+  "dims": [
+   4349,
+   1815,
+   1674,
+   2657
+  ],
+  "gc": 212,
+  "touchscreen_inch": 10.1,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "N-Connecta T160 1-litre MT"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "N-Connecta T160 1-litre MT"
+   },
+   "adas": {
+    "has": true,
+    "from": "Tekna T160 1-litre MT"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Tekna Plus T160 1-litre MT"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Acenta T160 1-litre MT"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Tekna T160 1-litre MT"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Tekna T160 1-litre MT"
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Acenta T160 1-litre MT"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "N-Connecta T280 1.3-litre DCT"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "N-Connecta T160 1-litre MT"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Acenta T160 1-litre MT"
+   },
+   "cruise": {
+    "has": true,
+    "from": "N-Connecta T160 1-litre MT"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Tekna T160 1-litre MT"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "N-Connecta T160 1-litre MT"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Visia T160 1-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.49,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Visia Plus T160 1-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.14,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Acenta T160 1-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.79,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "N-Connecta T160 1-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.69,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Acenta T280 1.3-litre DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 14.99,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "N-Connecta T280 1.3-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 14.99,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "Tekna T160 1-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.39,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Tekna T280 1.3-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.39,
+    "seats": 5,
+    "mileage": 17.8
+   },
+   {
+    "name": "N-Connecta T280 1.3-litre DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 16.49,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "Tekna Plus T160 1-litre MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.49,
+    "seats": 5,
+    "mileage": 19.4
+   },
+   {
+    "name": "Tekna T280 1.3-litre DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 17.79,
+    "seats": 5,
+    "mileage": 18.5
+   },
+   {
+    "name": "Tekna Plus T280 1.3-litre DCT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 18.59,
+    "seats": 5,
+    "mileage": 18.5
+   }
+  ],
+  "colours": [
+   "Indigo Blue",
+   "Pearl-White And Onyx Black",
+   "Pearl White",
+   "Indigo-Blue And Onyx-Black",
+   "Onyx Black",
+   "Flare Garnet Red",
+   "Blade Silver",
+   "Blade-Silver And Onyx Black",
+   "Flare-Garnet Red And Onyx Black",
+   "Moonbow-And Onyx Black",
+   "Moonbow-Gray"
+  ],
+  "warranty": "3 yr / 100,000 km (Nissan standard)",
+  "rivals": [
+   "renault-duster",
+   "kia-sonet",
+   "hyundai-creta",
+   "maruti-brezza",
+   "kia-seltos"
+  ],
+  "pros": [
+   "5-star Bharat NCAP rating",
+   "1.0 and 1.3 turbo petrol choices",
+   "Competitive starting price for a midsize SUV"
+  ],
+  "cons": [
+   "No diesel or strong hybrid",
+   "Small dealer network"
+  ],
+  "sources": [
+   "https://www.cardekho.com/nissan/tekton",
+   "https://www.cardekho.com/nissan/tekton/specs"
+  ]
+ },
+ {
+  "slug": "nissan-x-trail",
+  "brand": "nissan",
+  "brand_name": "Nissan",
+  "name": "X-Trail",
+  "status": "live",
+  "launched": "2024-08",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "CVT"
+  ],
+  "price": [
+   48.2,
+   48.2
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Petrol": 10
+  },
+  "engine": "1498 cc 3-cyl petrol turbo",
+  "power": "161bhp",
+  "torque": "300Nm",
+  "airbags_std": 7,
+  "airbags_max": 7,
+  "ncap": null,
+  "boot": 177,
+  "dims": [
+   4680,
+   1840,
+   1725,
+   2705
+  ],
+  "gc": 210,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "all"
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "all"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": false,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "all"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "all"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "all"
+   },
+   "cruise": {
+    "has": true,
+    "from": "all"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "all"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "STD",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 48.2,
+    "seats": 7,
+    "mileage": 10.0
+   }
+  ],
+  "colours": [
+   "Diamond Black",
+   "Pearl White",
+   "CHAMPAGNE SILVER"
+  ],
+  "warranty": "3 yr / 100,000 km (Nissan standard)",
+  "rivals": [
+   "skoda-kodiaq",
+   "toyota-fortuner",
+   "jsw-combat",
+   "toyota-camry"
+  ],
+  "pros": [
+   "Seven seats with a 161 bhp 1.5 variable-compression turbo petrol",
+   "210 mm ground clearance"
+  ],
+  "cons": [
+   "Imported, so expensive for what it offers",
+   "Single front-wheel-drive variant"
+  ],
+  "sources": [
+   "https://www.cardekho.com/nissan/x-trail",
+   "https://www.cardekho.com/nissan/x-trail/specs"
+  ]
+ },
+ {
+  "slug": "nissan-7-seater-suv",
+  "brand": "nissan",
+  "brand_name": "Nissan",
+  "name": "7-Seater SUV (name not announced)",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027 H1",
+  "body": "suv",
+  "fuels": [],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": [],
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "touchscreen_inch": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": null,
+  "cons": null,
+  "sources": [
+   "https://www.autocarindia.com/car-news/upcoming-nissan-7-seater-suv-spied-testing-440887",
+   "https://www.cardekho.com/nissan/b-suv-7-seater"
+  ]
+ }
+]

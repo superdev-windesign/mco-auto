@@ -1,0 +1,97 @@
+{
+  "slug": "volkswagen-virtus-2-star-ncap-south-africa",
+  "section": "news",
+  "title": "Made-in-India Virtus gets 2 stars in a South Africa crash test. Should Indian owners worry?",
+  "date": "2026-12-23",
+  "cat": "Tips",
+  "author": "Motor Cosmo Desk",
+  "summary": "The tested car had only two airbags. The Indian Virtus has six as standard and scored five stars in 2023. Here is why the results differ.",
+  "cars": [
+    "volkswagen-virtus"
+  ],
+  "tags": [
+    "safety",
+    "crash test",
+    "Volkswagen"
+  ],
+  "hero": {
+    "src": "articles/volkswagen-virtus-2-star-ncap-south-africa/hero.webp",
+    "alt": "Virtus: 2 stars or 5? Same car, different safety kit",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "A headline about a Volkswagen Virtus with a two-star safety rating will worry anyone who owns one. The car tested by Global NCAP was built in India, but it was the South African version, sold there as the Polo Sedan. The rating does not apply to the Virtus sold in India."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Detail",
+        "South Africa version",
+        "India version"
+      ],
+      "rows": [
+        [
+          "Airbags as standard",
+          "2",
+          "6"
+        ],
+        [
+          "Adult rating",
+          "2 stars (28.99 of 34 points)",
+          "5 stars in 2023 (29.71 of 34 points)"
+        ],
+        [
+          "Child rating",
+          "4 stars (37.34 of 49)",
+          "See the 2023 report"
+        ],
+        [
+          "Side curtain airbags",
+          "Not on the tested car",
+          "Standard"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why such a gap with similar points?"
+    },
+    {
+      "type": "p",
+      "text": "Look at the adult scores: 28.99 and 29.71 are close. The body shell of the tested car was rated stable. What cost it stars was the lack of side curtain airbags. Without them, the car could not be put through the side pole test, and stars are capped even if the points are high."
+    },
+    {
+      "type": "h2",
+      "text": "What this tells every car buyer"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Star ratings belong to a specific version of a car, not to a badge.",
+        "Curtain airbags and stability control matter. In Bharat NCAP too, a car cannot get five stars without them.",
+        "When you compare cars, check what is standard on the variant you will actually buy."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Global NCAP says production of the two-airbag car has ended, and it expects any replacement in South Africa from 2027 to have six airbags. The updated Indian Virtus has not yet been tested by Bharat NCAP."
+    },
+    {
+      "type": "verdict",
+      "text": "Indian Virtus owners do not need to worry about this result. Use it as a reminder to check airbags and stability control on any car, on the exact variant you want."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/news/general/madeinindia-volkswagen-virtus-polo-sedan-with-2-airbags-gets-2-stars-at-global-ncap-crash-test-for-south-africa-37168.htm"
+    },
+    {
+      "name": "Bharat NCAP explained: Spinny",
+      "url": "https://www.spinny.com/blog/bharat-ncap-india-car-crash-safety-test/"
+    }
+  ]
+}

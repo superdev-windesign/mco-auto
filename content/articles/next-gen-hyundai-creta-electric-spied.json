@@ -1,0 +1,126 @@
+{
+  "slug": "next-gen-hyundai-creta-electric-spied",
+  "section": "news",
+  "title": "New Hyundai Creta Electric spied: what has changed, and should you wait?",
+  "date": "2027-01-01",
+  "cat": "Spy shots",
+  "author": "Motor Cosmo Desk",
+  "summary": "A camouflaged prototype was seen in South Korea. Hyundai has given no date, and the battery is still unknown. Here is what it means for buyers.",
+  "cars": [
+    "hyundai-creta-electric",
+    "tata-sierra-ev",
+    "mahindra-be-6"
+  ],
+  "tags": [
+    "Hyundai Creta Electric",
+    "spy shots",
+    "electric SUV"
+  ],
+  "hero": {
+    "src": "articles/next-gen-hyundai-creta-electric-spied/hero.webp",
+    "alt": "New Creta Electric spied. Testing in South Korea. Current model shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The next Hyundai Creta Electric has been photographed for the first time. The test car was in South Korea under heavy camouflage, with a label reading \"SX3 EV PROTO\". SX3 is the reported code for the next Creta, so this looks like its electric version."
+    },
+    {
+      "type": "p",
+      "text": "Hyundai has not commented. Everything about the battery, range and launch is still open."
+    },
+    {
+      "type": "h2",
+      "text": "What the photos show"
+    },
+    {
+      "type": "list",
+      "items": [
+        "A boxier, more upright shape, close to the next petrol Creta that is already being tested in India.",
+        "Its own alloy wheels, reported as 18-inch with fairly narrow 215-section tyres.",
+        "Black door trims and seats with silver-finish air vents. The dashboard was not visible."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Known and not known"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "What is reported",
+        "How sure?"
+      ],
+      "rows": [
+        [
+          "Shape",
+          "Shared with the next petrol Creta",
+          "Seen in photos"
+        ],
+        [
+          "Platform",
+          "K3, as on the Kia Seltos, or a separate EV base",
+          "Reports are unsure"
+        ],
+        [
+          "Battery",
+          "Today's 42 and 51.4 kWh packs, or larger",
+          "Guess"
+        ],
+        [
+          "Cabin",
+          "New dashboard and large Pleos touchscreen",
+          "Seen on the petrol test car only"
+        ],
+        [
+          "Launch",
+          "No date. The petrol Creta is expected in the second half of 2027",
+          "Not announced"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How the current car compares"
+    },
+    {
+      "type": "p",
+      "text": "Today's Creta Electric has a claimed range of 420 km with the smaller battery and 510 km with the larger one. It starts at ₹18.03 lakh. Autocar India notes that it has not sold strongly, and that Hyundai's plan for a second version is uncertain."
+    },
+    {
+      "type": "image",
+      "src": "articles/next-gen-hyundai-creta-electric-spied/chart.webp",
+      "alt": "Starting prices of electric SUVs: Mahindra BE 6 ₹19.45 lakh, Tata Sierra EV ₹18.89 lakh, VinFast VF 6 ₹18.19 lakh, Hyundai Creta Electric ₹18.03 lakh, Tata Curvv EV ₹17.29 lakh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Should you wait?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Need an electric SUV this year? Do not wait. There is no launch date, and the petrol Creta is likely to come first.",
+        "Like the current Creta Electric? Ask for a discount and compare it with the newer Sierra EV before you sign.",
+        "Keep cars for only three or four years? Remember that a new version can lower the resale value of the old one."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "This is an early sighting, not a launch. Choose from the cars on sale today, and look at the new Creta Electric again when Hyundai shows it or testing starts in India."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India",
+      "url": "https://www.autocarindia.com/car-news/next-gen-hyundai-creta-electric-spied-for-the-first-time-441730"
+    },
+    {
+      "name": "RushLane",
+      "url": "https://www.rushlane.com/next-gen-hyundai-creta-electric-spied-for-the-first-time-details-12564189.html"
+    }
+  ]
+}

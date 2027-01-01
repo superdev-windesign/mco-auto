@@ -1,6 +1,6 @@
 import type { CarModel } from './cars'
 
-// Demo sales figures generated for the MCO Auto prototype. Replace with real
+// Demo sales figures generated for the Motor Cosmo prototype. Replace with real
 // VAHAN / dispatch data from the Admin panel or an import before going live.
 
 export const SALES_MONTHS = ['2026-10', '2026-09', '2026-08']
@@ -17,7 +17,7 @@ const BOOST: Record<string, number> = {
   'maruti-baleno': 1.9, 'maruti-fronx': 1.8, 'hyundai-creta': 1.85, 'tata-punch': 1.8, 'tata-nexon': 1.85,
   'mahindra-scorpio-n': 1.6, 'mahindra-thar-roxx': 1.2, 'toyota-innova-hycross': 1.1, 'kia-sonet': 1.05,
   'hyundai-venue': 1.2, 'mahindra-xuv-3xo': 1.0, 'kia-seltos': 1.0, 'maruti-grand-vitara': 1.25, 'mahindra-bolero': 1.1,
-  'tata-tiago': 0.9, 'kia-carens': 0.95, 'toyota-hyryder': 0.85, 'mahindra-xuv700': 0.95,
+  'tata-tiago': 0.9, 'kia-carens-clavis': 0.95, 'toyota-hyryder': 0.85, 'mahindra-xuv700': 0.95,
 }
 
 export interface SalesRow {

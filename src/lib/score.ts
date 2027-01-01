@@ -14,7 +14,10 @@ export function safetyScore(c: CarModel) {
 }
 
 export function spaceScore(c: CarModel) {
-  return Math.min(1, ((c.dims[3] - 2000) / 1000) * 0.5 + (Math.min(c.boot, 600) / 600) * 0.3 + (Math.min(c.seats, 7) / 7) * 0.2)
+  // A size we could not confirm (0) counts as typical, so it neither helps nor hurts the car.
+  const wheelbase = c.dims[3] || c.dims[0] * 0.6 || 2650
+  const boot = c.boot || 400
+  return Math.min(1, ((wheelbase - 2000) / 1000) * 0.5 + (Math.min(boot, 600) / 600) * 0.3 + (Math.min(c.seats, 7) / 7) * 0.2)
 }
 
 function valueScore(c: CarModel) {
@@ -22,13 +25,9 @@ function valueScore(c: CarModel) {
   return Math.max(0, Math.min(1, ((spaceScore(c) + safetyScore(c)) / 2) * 1.4 - Math.log10(c.price[0]) * 0.35))
 }
 
-export function ownerScore(c: CarModel) {
-  return c.owner ? Math.min(1, c.owner.reports / 300) : 0
-}
-
-/** MCO score out of 10 for ranking lists. */
+/** Cosmo score out of 10 for ranking lists. */
 export function mcoScore(c: CarModel) {
-  const s = safetyScore(c) * 0.32 + effScore(c) * 0.22 + spaceScore(c) * 0.18 + valueScore(c) * 0.18 + ownerScore(c) * 0.1
+  const s = safetyScore(c) * 0.36 + effScore(c) * 0.24 + spaceScore(c) * 0.2 + valueScore(c) * 0.2
   return Math.round((5 + s * 5) * 10) / 10
 }
 

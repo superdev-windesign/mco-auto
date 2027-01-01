@@ -1,0 +1,133 @@
+{
+  "slug": "mild-strong-plug-in-hybrid-difference",
+  "section": "blog",
+  "title": "Mild, strong or plug-in hybrid? The badge that saves fuel and the one that barely does",
+  "date": "2026-12-23",
+  "cat": "Technology",
+  "author": "Motor Cosmo Desk",
+  "summary": "Three kinds of hybrid, one word on the boot. See how far each can go on electricity and who should pay extra.",
+  "cars": [
+    "maruti-grand-vitara",
+    "renault-duster",
+    "mg-hector-tomahawk-phev"
+  ],
+  "tags": [
+    "hybrid",
+    "technology"
+  ],
+  "hero": {
+    "src": "articles/mild-strong-plug-in-hybrid-difference/hero.webp",
+    "alt": "Mild, strong or plug-in? Three hybrids, three results",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Almost every brand uses the word hybrid, but the difference in fuel saving is huge. The simple test is this: can the car move on electricity alone, and can you plug it in?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "Mild hybrid",
+        "Strong hybrid",
+        "Plug-in hybrid"
+      ],
+      "rows": [
+        [
+          "Moves on electricity alone",
+          "No",
+          "Yes, short distances at low speed",
+          "Yes, for a full daily commute"
+        ],
+        [
+          "Needs charging",
+          "No",
+          "No",
+          "Yes, to get the benefit"
+        ],
+        [
+          "Fuel saving",
+          "Small",
+          "Large in city traffic",
+          "Very large if charged daily"
+        ],
+        [
+          "Examples",
+          "Maruti Ertiga, XL6",
+          "Grand Vitara, Hyryder, Victoris, Duster, City",
+          "MG Hector Tomahawk PHEV, JSW Combat"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/mild-strong-plug-in-hybrid-difference/chart.webp",
+      "alt": "Battery size: plug-in hybrids about 20 kWh, strong hybrid 1.4 kWh",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "Mild hybrid"
+    },
+    {
+      "type": "p",
+      "text": "A small motor helps the engine when you accelerate and restarts it smoothly at signals. You will hardly notice it. Do not pay much extra for this badge."
+    },
+    {
+      "type": "h2",
+      "text": "Strong hybrid"
+    },
+    {
+      "type": "p",
+      "text": "The car starts on electricity and switches between motor and engine by itself. It charges when you brake, so you never plug it in. The best use is slow city traffic, where the engine stays off for much of the time."
+    },
+    {
+      "type": "h2",
+      "text": "Plug-in hybrid"
+    },
+    {
+      "type": "p",
+      "text": "This is an electric car for weekdays and a petrol car for trips. The MG claims up to 115 km on a charge and the JSW is certified for 89 km. If you do not charge it, you carry a heavy battery for nothing."
+    },
+    {
+      "type": "h2",
+      "text": "Is the extra cost worth it?"
+    },
+    {
+      "type": "p",
+      "text": "Say a strong hybrid costs ₹2 lakh more and saves ₹2 for every km. You need 1 lakh km to recover it. A person who drives 2,000 km a month gets there in about four years. At 700 km a month it takes 12."
+    },
+    {
+      "type": "h2",
+      "text": "Questions for the dealer"
+    },
+    {
+      "type": "list",
+      "items": [
+        "How long is the hybrid battery warranty, and is it for the second owner too?",
+        "How much boot space does the battery take?",
+        "Which engine and gearbox come with the hybrid?"
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "City drivers with high mileage should choose a strong hybrid. With a charger at home and trips every month, look at a plug-in. Ignore the mild hybrid badge when you compare prices."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Times Drive",
+      "url": "https://www.timesdrive.in/features/strong-hybrid-vs-mild-hybrid-cars-what-is-the-difference-article-156301783/amp"
+    },
+    {
+      "name": "CarToq",
+      "url": "https://www.cartoq.com/car-news/strong-hybrid-vs-plug-in-hybrid-differences/"
+    },
+    {
+      "name": "Autocar India: JSW Combat",
+      "url": "https://www.autocarindia.com/car-news/jsw-combat-launched-at-rs-4099-lakh-441491"
+    }
+  ]
+}

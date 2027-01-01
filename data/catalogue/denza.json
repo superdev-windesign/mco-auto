@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "denza-d9",
+    "brand": "denza",
+    "brand_name": "Denza",
+    "name": "D9",
+    "status": "new",
+    "launched": "2026-11",
+    "expected": null,
+    "body": "muv",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      90.0,
+      90.0
+    ],
+    "price_source": "cardekho, 2026-12-22",
+    "seats": [
+      7
+    ],
+    "mileage": {
+      "Electric": 730
+    },
+    "engine": "115.07 kWh battery",
+    "power": "455.9 bhp",
+    "torque": "365 Nm",
+    "airbags_std": 9,
+    "airbags_max": 9,
+    "touchscreen_inch": 15.6,
+    "ncap": null,
+    "boot": 689,
+    "dims": [
+      5250,
+      1960,
+      1900,
+      3110
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "panoramic_sunroof": {
+        "has": true,
+        "from": "all"
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": false,
+        "from": null
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": true,
+        "from": "all"
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_ac_vents": {
+        "has": true,
+        "from": "all"
+      },
+      "push_start": {
+        "has": true,
+        "from": "all"
+      },
+      "cruise": {
+        "has": true,
+        "from": "all"
+      },
+      "hud": {
+        "has": false,
+        "from": null
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": true,
+        "from": "all"
+      },
+      "branded_audio": {
+        "has": true,
+        "from": "all"
+      },
+      "esc": {
+        "has": true,
+        "from": "all"
+      },
+      "tpms": {
+        "has": true,
+        "from": "all"
+      },
+      "isofix": {
+        "has": true,
+        "from": "all"
+      },
+      "led_headlamps": {
+        "has": true,
+        "from": "all"
+      },
+      "alloy_wheels": {
+        "has": true,
+        "from": "all"
+      },
+      "awd_4x4": {
+        "has": false,
+        "from": null
+      }
+    },
+    "variants": [
+      {
+        "name": "D9",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 90.0,
+        "seats": 7
+      }
+    ],
+    "colours": null,
+    "warranty": null,
+    "rivals": [
+      "mg-m9",
+      "toyota-vellfire",
+      "kia-carnival"
+    ],
+    "pros": [
+      "730 km claimed range from a 115 kWh Blade battery",
+      "Single fully loaded trim"
+    ],
+    "cons": [
+      "Fully imported, six cities only"
+    ],
+    "sources": [
+      "https://www.cardekho.com/denza/d9",
+      "https://www.autocarindia.com/car-news/denza-d9-launched-in-india-at-rs-90-lakh-441320"
+    ],
+    "note": "BYD's premium brand, launched 13 Nov 2026 with the Z9 GT."
+  },
+  {
+    "slug": "denza-z9-gt",
+    "brand": "denza",
+    "brand_name": "Denza",
+    "name": "Z9 GT",
+    "status": "new",
+    "launched": "2026-11",
+    "expected": null,
+    "body": "sedan",
+    "fuels": [
+      "Electric"
+    ],
+    "trans": [
+      "Automatic"
+    ],
+    "price": [
+      156.8,
+      156.8
+    ],
+    "price_source": "autocarindia, 2026-11-13; ackodrive",
+    "seats": [
+      5
+    ],
+    "mileage": {
+      "Electric": 670
+    },
+    "engine": "122.5 kWh battery, three motors",
+    "power": "1140 bhp",
+    "torque": "1210 Nm",
+    "airbags_std": 9,
+    "airbags_max": 9,
+    "touchscreen_inch": 17.3,
+    "ncap": null,
+    "boot": null,
+    "dims": [
+      5180,
+      1990,
+      1490,
+      3125
+    ],
+    "gc": null,
+    "features": {
+      "sunroof": {
+        "has": null,
+        "from": null
+      },
+      "panoramic_sunroof": {
+        "has": null,
+        "from": null
+      },
+      "adas": {
+        "has": true,
+        "from": "all"
+      },
+      "camera_360": {
+        "has": true,
+        "from": "all"
+      },
+      "rear_camera": {
+        "has": null,
+        "from": null
+      },
+      "ventilated_seats": {
+        "has": true,
+        "from": "all"
+      },
+      "powered_driver_seat": {
+        "has": null,
+        "from": null
+      },
+      "wireless_aa_cp": {
+        "has": null,
+        "from": null
+      },
+      "wireless_charger": {
+        "has": true,
+        "from": "all"
+      },
+      "auto_climate": {
+        "has": null,
+        "from": null
+      },
+      "rear_ac_vents": {
+        "has": null,
+        "from": null
+      },
+      "push_start": {
+        "has": null,
+        "from": null
+      },
+      "cruise": {
+        "has": null,
+        "from": null
+      },
+      "hud": {
+        "has": true,
+        "from": "all"
+      },
+      "digital_cluster": {
+        "has": true,
+        "from": "all"
+      },
+      "connected_car": {
+        "has": null,
+        "from": null
+      },
+      "branded_audio": {
+        "has": true,
+        "from": "all"
+      },
+      "esc": {
+        "has": null,
+        "from": null
+      },
+      "tpms": {
+        "has": null,
+        "from": null
+      },
+      "isofix": {
+        "has": null,
+        "from": null
+      },
+      "led_headlamps": {
+        "has": null,
+        "from": null
+      },
+      "alloy_wheels": {
+        "has": null,
+        "from": null
+      },
+      "awd_4x4": {
+        "has": true,
+        "from": "all"
+      }
+    },
+    "variants": [
+      {
+        "name": "Z9 GT AWD",
+        "fuel": "Electric",
+        "trans": "Automatic",
+        "price": 156.8,
+        "seats": 5,
+        "range": 670,
+        "battery": 122.5
+      }
+    ],
+    "colours": [
+      "Fjord Green",
+      "Rime Gold",
+      "Obsidian Black"
+    ],
+    "warranty": "6 years or 1,50,000 km",
+    "rivals": [
+      "porsche-taycan",
+      "bmw-i7",
+      "mercedes-benz-eqs"
+    ],
+    "pros": [
+      "0 to 100 km/h in a claimed 2.7 seconds",
+      "670 km claimed range (NEDC cycle)",
+      "Rear wheels steer up to 15 degrees"
+    ],
+    "cons": [
+      "Showrooms planned in six cities only"
+    ],
+    "sources": [
+      "https://www.autocarindia.com/auto-features-amp/denza-z9-gt-all-you-need-to-know-441306",
+      "https://www.drivespark.com/four-wheelers/2026/denza-z9-gt-launched-at-rs-1-57-crore-1156hp-670km-range-088533.html",
+      "https://ackodrive.com/news/denza-z9-gt-launched-in-india-at-1-56-crore/"
+    ],
+    "note": "Launched with the D9 on 13 Nov 2026."
+  }
+]

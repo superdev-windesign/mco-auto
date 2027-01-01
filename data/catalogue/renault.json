@@ -1,0 +1,1425 @@
+[
+ {
+  "slug": "renault-kwid",
+  "brand": "renault",
+  "brand_name": "Renault",
+  "name": "Kwid",
+  "status": "live",
+  "launched": "2026-07",
+  "expected": null,
+  "body": "hatchback",
+  "fuels": [
+   "Petrol",
+   "CNG"
+  ],
+  "trans": [
+   "Manual",
+   "AMT"
+  ],
+  "price": [
+   4.53,
+   5.85
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 22.3
+  },
+  "engine": "999 cc 3-cyl petrol / 999 cc 3-cyl cng",
+  "power": "68bhp",
+  "torque": "92.5Nm",
+  "airbags_std": 2,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 1,
+   "child": 1
+  },
+  "boot": 279,
+  "dims": [
+   3731,
+   1579,
+   1474,
+   2422
+  ],
+  "gc": 184,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Climber"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": false,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": false,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Evolution",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 4.53,
+    "seats": 5,
+    "mileage": 21.46
+   },
+   {
+    "name": "Evolution AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 4.9,
+    "seats": 5,
+    "mileage": 21.46
+   },
+   {
+    "name": "Climber",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.15,
+    "seats": 5,
+    "mileage": 21.46
+   },
+   {
+    "name": "Evolution CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 5.23,
+    "seats": 5
+   },
+   {
+    "name": "Climber AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 5.61,
+    "seats": 5,
+    "mileage": 22.3
+   },
+   {
+    "name": "Climber CNG",
+    "fuel": "CNG",
+    "trans": "Manual",
+    "price": 5.85,
+    "seats": 5
+   }
+  ],
+  "colours": [
+   "Fiery Red",
+   "Ice Cool White",
+   "Fiery Red With Mystery Black Roof",
+   "Moonlight Silver With Mystery Black Roof",
+   "Ice Cool White-With-Mystery Black Roof",
+   "Moonlight Silver",
+   "Zanskar Blue",
+   "Zanskar Blue With Mystery Black Roof",
+   "Outback Bronze"
+  ],
+  "warranty": "3 yr / 100,000 km (Renault standard)",
+  "rivals": [
+   "maruti-alto-k10",
+   "maruti-celerio",
+   "tata-tiago",
+   "maruti-s-presso",
+   "renault-kiger"
+  ],
+  "pros": [
+   "One of the cheapest cars on sale",
+   "High ground clearance for an entry hatchback",
+   "Six airbags on Climber variants"
+  ],
+  "cons": [
+   "Small 1.0 engine with modest power",
+   "Old Global NCAP 1-star result (pre-facelift)"
+  ],
+  "sources": [
+   "https://www.cardekho.com/renault/kwid",
+   "https://www.cardekho.com/renault/kwid/specs",
+   "https://www.autocarindia.com/car-news/renault-kiger-triber-kwid-get-3-year1-lakh-km-warranty-as-standard-434017"
+  ]
+ },
+ {
+  "slug": "renault-triber",
+  "brand": "renault",
+  "brand_name": "Renault",
+  "name": "Triber",
+  "status": "live",
+  "launched": "2025-07",
+  "expected": null,
+  "body": "muv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "Automatic"
+  ],
+  "price": [
+   5.81,
+   9.21
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   7
+  ],
+  "mileage": {
+   "Petrol": 21
+  },
+  "engine": "999 cc 3-cyl petrol / 999 cc 3-cyl petrol turbo",
+  "power": "71.01bhp / 98.63bhp",
+  "torque": "96Nm / 180Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": null,
+  "boot": 84,
+  "dims": [
+   3985,
+   1734,
+   1643,
+   2636
+  ],
+  "gc": 182,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Evolution"
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Evolution"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "Authentic"
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "alloy_wheels": {
+    "has": false,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Authentic",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.81,
+    "seats": 7,
+    "mileage": 20.0
+   },
+   {
+    "name": "Evolution",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.74,
+    "seats": 7,
+    "mileage": 20.0
+   },
+   {
+    "name": "Techno",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.44,
+    "seats": 7,
+    "mileage": 20.0
+   },
+   {
+    "name": "Evolution Turbo MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.85,
+    "seats": 7,
+    "mileage": 21.0
+   },
+   {
+    "name": "Emotion",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.05,
+    "seats": 7,
+    "mileage": 20.0
+   },
+   {
+    "name": "Emotion Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.26,
+    "seats": 7,
+    "mileage": 20.0
+   },
+   {
+    "name": "Emotion AMT",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 8.53,
+    "seats": 7,
+    "mileage": 17.0
+   },
+   {
+    "name": "Techno Turbo MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.54,
+    "seats": 7,
+    "mileage": 21.0
+   },
+   {
+    "name": "Emotion AMT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Automatic",
+    "price": 8.74,
+    "seats": 7,
+    "mileage": 17.0
+   },
+   {
+    "name": "Emotion Turbo MT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.0,
+    "seats": 7,
+    "mileage": 21.0
+   },
+   {
+    "name": "Emotion Turbo MT Dual Tone",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.21,
+    "seats": 7,
+    "mileage": 21.0
+   }
+  ],
+  "colours": [
+   "Ice Cool White",
+   "Ice Cool White-With-Mystery Black Roof",
+   "Stealth Black",
+   "Moonlight Silver",
+   "Zanskar Blue",
+   "Shadow Grey",
+   "Shadow Grey With Mystery Black Roof",
+   "Amber Terracotta With Mystery Black Roof",
+   "Amber-Terracotta"
+  ],
+  "warranty": "3 yr / 100,000 km (Renault standard)",
+  "rivals": [
+   "nissan-gravite",
+   "maruti-ertiga",
+   "renault-kiger",
+   "maruti-baleno",
+   "maruti-eeco"
+  ],
+  "pros": [
+   "Seven seats in a sub-4-metre body",
+   "Removable third-row seats add flexibility",
+   "New turbo petrol option"
+  ],
+  "cons": [
+   "Third row is for children",
+   "Base engine is underpowered with a full load"
+  ],
+  "sources": [
+   "https://www.cardekho.com/renault/triber",
+   "https://www.cardekho.com/renault/triber/specs",
+   "https://www.autocarindia.com/car-news/renault-kiger-triber-kwid-get-3-year1-lakh-km-warranty-as-standard-434017"
+  ]
+ },
+ {
+  "slug": "renault-kiger",
+  "brand": "renault",
+  "brand_name": "Renault",
+  "name": "Kiger",
+  "status": "live",
+  "launched": "2025-08",
+  "expected": null,
+  "body": "compact-suv",
+  "fuels": [
+   "Petrol"
+  ],
+  "trans": [
+   "Manual",
+   "AMT",
+   "CVT"
+  ],
+  "price": [
+   5.81,
+   10.4
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 20.38
+  },
+  "engine": "999 cc 3-cyl petrol / 999 cc 3-cyl petrol turbo",
+  "power": "71bhp / 98.63bhp",
+  "torque": "96Nm / 160Nm / 152Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Global NCAP",
+   "adult": 4,
+   "child": 3
+  },
+  "boot": 405,
+  "dims": [
+   3990,
+   1912,
+   1605,
+   2500
+  ],
+  "gc": 205,
+  "touchscreen_inch": 8.0,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Evolution"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": true,
+    "from": "Evolution Plus"
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Evolution Plus"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "Evolution"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Evolution Plus"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Emotion Turbo"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "Techno"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Emotion"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Authentic",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 5.81,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Evolution",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 6.59,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Evolution AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.03,
+    "seats": 5,
+    "mileage": 19.83
+   },
+   {
+    "name": "Evolution Plus",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.03,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Evolution Plus AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 7.49,
+    "seats": 5,
+    "mileage": 19.83
+   },
+   {
+    "name": "Techno",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.6,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Techno DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.6,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Evolution Plus Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 7.93,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Techno AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.1,
+    "seats": 5,
+    "mileage": 19.83
+   },
+   {
+    "name": "Techno DT AMT",
+    "fuel": "Petrol",
+    "trans": "AMT",
+    "price": 8.1,
+    "seats": 5,
+    "mileage": 19.83
+   },
+   {
+    "name": "Emotion",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.5,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Emotion DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.5,
+    "seats": 5,
+    "mileage": 19.71
+   },
+   {
+    "name": "Techno Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 8.5,
+    "seats": 5,
+    "mileage": 17.63
+   },
+   {
+    "name": "Emotion Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.4,
+    "seats": 5,
+    "mileage": 20.38
+   },
+   {
+    "name": "Emotion Turbo DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 9.4,
+    "seats": 5,
+    "mileage": 20.38
+   },
+   {
+    "name": "Techno Turbo CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 9.4,
+    "seats": 5,
+    "mileage": 17.63
+   },
+   {
+    "name": "Techno Turbo DT CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 9.4,
+    "seats": 5,
+    "mileage": 17.63
+   },
+   {
+    "name": "Emotion Turbo CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.4,
+    "seats": 5,
+    "mileage": 17.63
+   },
+   {
+    "name": "Emotion Turbo DT CVT",
+    "fuel": "Petrol",
+    "trans": "CVT",
+    "price": 10.4,
+    "seats": 5,
+    "mileage": 17.63
+   }
+  ],
+  "colours": [
+   "Oasis Yellow",
+   "Ice Cool White",
+   "Stealth Black",
+   "Moonlight Silver",
+   "Shadow Grey",
+   "Shadow Grey With Mystery Black Roof",
+   "Oasis Yellow With Mystery Black",
+   "Caspian Blue",
+   "Ice Cool White With Mystery Black",
+   "Radiant Red With Mystery Black"
+  ],
+  "warranty": "3 yr / 100,000 km (Renault standard)",
+  "rivals": [
+   "nissan-magnite",
+   "tata-punch",
+   "maruti-fronx",
+   "renault-triber",
+   "maruti-baleno"
+  ],
+  "pros": [
+   "Low starting price for a compact SUV",
+   "Turbo petrol with CVT option",
+   "205 mm ground clearance"
+  ],
+  "cons": [
+   "No diesel or hybrid",
+   "Cabin quality behind costlier rivals"
+  ],
+  "sources": [
+   "https://www.cardekho.com/renault/kiger",
+   "https://www.cardekho.com/renault/kiger/specs",
+   "https://www.autocarindia.com/car-news/renault-kiger-triber-kwid-get-3-year1-lakh-km-warranty-as-standard-434017"
+  ]
+ },
+ {
+  "slug": "renault-duster",
+  "brand": "renault",
+  "brand_name": "Renault",
+  "name": "Duster",
+  "status": "live",
+  "launched": "2026-03",
+  "expected": null,
+  "body": "suv",
+  "fuels": [
+   "Petrol",
+   "Hybrid"
+  ],
+  "trans": [
+   "Manual",
+   "DCT",
+   "Automatic"
+  ],
+  "price": [
+   10.49,
+   19.49
+  ],
+  "price_source": "cardekho.com variant list, ex-showroom Delhi, fetched 2026-12-22",
+  "seats": [
+   5
+  ],
+  "mileage": {
+   "Petrol": 19.41,
+   "Hybrid": 29
+  },
+  "engine": "999 cc 3-cyl petrol turbo / 1333 cc 4-cyl petrol turbo / 1789 cc 4-cyl hybrid",
+  "power": "99bhp / 161bhp / 157.81bhp",
+  "torque": "166Nm / 280Nm / 208Nm",
+  "airbags_std": 6,
+  "airbags_max": 6,
+  "ncap": {
+   "agency": "Bharat NCAP",
+   "adult": 5,
+   "child": 5
+  },
+  "boot": 518,
+  "dims": [
+   4346,
+   1815,
+   1701,
+   2657
+  ],
+  "gc": 212,
+  "touchscreen_inch": 10.1,
+  "features": {
+   "sunroof": {
+    "has": true,
+    "from": "Adventure 1.0 Turbo"
+   },
+   "panoramic_sunroof": {
+    "has": true,
+    "from": "Adventure 1.0 Turbo"
+   },
+   "adas": {
+    "has": true,
+    "from": "Iconic 1.3 Turbo"
+   },
+   "camera_360": {
+    "has": true,
+    "from": "Iconic 1.3 Turbo"
+   },
+   "rear_camera": {
+    "has": true,
+    "from": "Evolution 1.0 Turbo"
+   },
+   "ventilated_seats": {
+    "has": true,
+    "from": "Iconic 1.3 Turbo"
+   },
+   "powered_driver_seat": {
+    "has": true,
+    "from": "Iconic 1.3 Turbo"
+   },
+   "wireless_aa_cp": {
+    "has": false,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": true,
+    "from": "Evolution 1.0 Turbo"
+   },
+   "auto_climate": {
+    "has": true,
+    "from": "Adventure 1.0 Turbo"
+   },
+   "rear_ac_vents": {
+    "has": true,
+    "from": "all"
+   },
+   "push_start": {
+    "has": true,
+    "from": "Adventure 1.3 Turbo"
+   },
+   "cruise": {
+    "has": true,
+    "from": "Evolution 1.0 Turbo"
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": true,
+    "from": "all"
+   },
+   "connected_car": {
+    "has": true,
+    "from": "Adventure 1.0 Turbo"
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": true,
+    "from": "all"
+   },
+   "tpms": {
+    "has": true,
+    "from": "all"
+   },
+   "isofix": {
+    "has": true,
+    "from": "all"
+   },
+   "led_headlamps": {
+    "has": true,
+    "from": "all"
+   },
+   "alloy_wheels": {
+    "has": true,
+    "from": "Evolution 1.0 Turbo"
+   },
+   "awd_4x4": {
+    "has": false,
+    "from": null
+   }
+  },
+  "variants": [
+   {
+    "name": "Authentic 1.0 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 10.49,
+    "seats": 5,
+    "mileage": 19.41
+   },
+   {
+    "name": "Evolution 1.0 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 11.69,
+    "seats": 5,
+    "mileage": 19.41
+   },
+   {
+    "name": "Adventure 1.0 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.99,
+    "seats": 5,
+    "mileage": 19.41
+   },
+   {
+    "name": "Evolution 1.3 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 12.99,
+    "seats": 5,
+    "mileage": 17.75
+   },
+   {
+    "name": "Adventure 1.3 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 13.99,
+    "seats": 5,
+    "mileage": 17.75
+   },
+   {
+    "name": "Evolution 1.3 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 14.49,
+    "seats": 5,
+    "mileage": 18.45
+   },
+   {
+    "name": "Techno Plus 1.3 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.29,
+    "seats": 5,
+    "mileage": 17.75
+   },
+   {
+    "name": "Adventure 1.3 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 15.39,
+    "seats": 5,
+    "mileage": 18.45
+   },
+   {
+    "name": "Techno Plus 1.3 Turbo DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 15.49,
+    "seats": 5,
+    "mileage": 17.75
+   },
+   {
+    "name": "Techno Plus 1.3 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 16.69,
+    "seats": 5,
+    "mileage": 18.45
+   },
+   {
+    "name": "Techno Plus 1.3 Turbo DT DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 16.89,
+    "seats": 5,
+    "mileage": 18.45
+   },
+   {
+    "name": "Evolution 1.8 Hybrid",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 16.99,
+    "seats": 5,
+    "mileage": 29.0
+   },
+   {
+    "name": "Iconic 1.3 Turbo",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 16.99,
+    "seats": 5,
+    "mileage": 17.75
+   },
+   {
+    "name": "Iconic 1.3 Turbo DT",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.19,
+    "seats": 5,
+    "mileage": 17.75
+   },
+   {
+    "name": "Iconic Launch Edition",
+    "fuel": "Petrol",
+    "trans": "Manual",
+    "price": 17.19,
+    "seats": 5,
+    "mileage": 17.75
+   },
+   {
+    "name": "Iconic 1.3 Turbo DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.49,
+    "seats": 5,
+    "mileage": 18.45
+   },
+   {
+    "name": "Iconic 1.3 Turbo DT DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.69,
+    "seats": 5,
+    "mileage": 18.45
+   },
+   {
+    "name": "Iconic Launch Edition DCT",
+    "fuel": "Petrol",
+    "trans": "DCT",
+    "price": 18.69,
+    "seats": 5,
+    "mileage": 18.45
+   },
+   {
+    "name": "Techno 1.8 Hybrid",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 18.99,
+    "seats": 5,
+    "mileage": 29.0
+   },
+   {
+    "name": "Emotion 1.8 Hybrid",
+    "fuel": "Hybrid",
+    "trans": "Automatic",
+    "price": 19.49,
+    "seats": 5,
+    "mileage": 29.0
+   }
+  ],
+  "colours": [
+   "Pearl White With Black Roof",
+   "Mountain Jade Green With Black Roof",
+   "Pearl White",
+   "Stealth Black",
+   "Mountain Jade Green",
+   "Sunset Red With Black Roof",
+   "River Blue With Black Roof",
+   "Moonlight Silver",
+   "Sunset Red",
+   "River Blue"
+  ],
+  "warranty": "3 yr / 100,000 km (Renault standard)",
+  "rivals": [
+   "maruti-e-vitara",
+   "nissan-tekton",
+   "hyundai-creta",
+   "tata-sierra",
+   "kia-seltos"
+  ],
+  "pros": [
+   "Strong hybrid option with 29 kmpl claimed",
+   "5-star Bharat NCAP rating",
+   "212 mm ground clearance"
+  ],
+  "cons": [
+   "No diesel",
+   "Sales are slow, so dealer support may vary"
+  ],
+  "sources": [
+   "https://www.cardekho.com/renault/duster",
+   "https://www.cardekho.com/renault/duster/specs",
+   "https://www.autocarindia.com/car-news/renault-kiger-triber-kwid-get-3-year1-lakh-km-warranty-as-standard-434017"
+  ]
+ },
+ {
+  "slug": "renault-bigster",
+  "brand": "renault",
+  "brand_name": "Renault",
+  "name": "Bigster",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027 H1",
+  "body": "suv",
+  "fuels": [],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": [],
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "touchscreen_inch": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": null,
+  "cons": null,
+  "sources": [
+   "https://www.cardekho.com/renault/bigster",
+   "https://www.autocarindia.com/car-news/india-bound-dacia-bigster-hybrid-showcased-at-paris-motor-show-441007"
+  ]
+ },
+ {
+  "slug": "renault-bridger",
+  "brand": "renault",
+  "brand_name": "Renault",
+  "name": "Bridger",
+  "status": "upcoming",
+  "launched": null,
+  "expected": "2027 H2",
+  "body": "compact-suv",
+  "fuels": [],
+  "trans": [],
+  "price": null,
+  "price_source": null,
+  "seats": [],
+  "mileage": null,
+  "engine": null,
+  "power": null,
+  "torque": null,
+  "airbags_std": null,
+  "airbags_max": null,
+  "ncap": null,
+  "boot": null,
+  "dims": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "gc": null,
+  "touchscreen_inch": null,
+  "features": {
+   "sunroof": {
+    "has": null,
+    "from": null
+   },
+   "panoramic_sunroof": {
+    "has": null,
+    "from": null
+   },
+   "adas": {
+    "has": null,
+    "from": null
+   },
+   "camera_360": {
+    "has": null,
+    "from": null
+   },
+   "rear_camera": {
+    "has": null,
+    "from": null
+   },
+   "ventilated_seats": {
+    "has": null,
+    "from": null
+   },
+   "powered_driver_seat": {
+    "has": null,
+    "from": null
+   },
+   "wireless_aa_cp": {
+    "has": null,
+    "from": null
+   },
+   "wireless_charger": {
+    "has": null,
+    "from": null
+   },
+   "auto_climate": {
+    "has": null,
+    "from": null
+   },
+   "rear_ac_vents": {
+    "has": null,
+    "from": null
+   },
+   "push_start": {
+    "has": null,
+    "from": null
+   },
+   "cruise": {
+    "has": null,
+    "from": null
+   },
+   "hud": {
+    "has": null,
+    "from": null
+   },
+   "digital_cluster": {
+    "has": null,
+    "from": null
+   },
+   "connected_car": {
+    "has": null,
+    "from": null
+   },
+   "branded_audio": {
+    "has": null,
+    "from": null
+   },
+   "esc": {
+    "has": null,
+    "from": null
+   },
+   "tpms": {
+    "has": null,
+    "from": null
+   },
+   "isofix": {
+    "has": null,
+    "from": null
+   },
+   "led_headlamps": {
+    "has": null,
+    "from": null
+   },
+   "alloy_wheels": {
+    "has": null,
+    "from": null
+   },
+   "awd_4x4": {
+    "has": null,
+    "from": null
+   }
+  },
+  "variants": [],
+  "colours": null,
+  "warranty": null,
+  "rivals": [],
+  "pros": null,
+  "cons": null,
+  "sources": [
+   "https://www.autocarindia.com/car-news/upcoming-renault-compact-suv-could-carry-bridger-name-into-production-439197",
+   "https://www.cardekho.com/renault/bridger"
+  ]
+ }
+]
