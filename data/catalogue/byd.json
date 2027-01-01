@@ -402,10 +402,10 @@
    "Automatic"
   ],
   "price": [
-   41.9,
+   42.9,
    55.9
   ],
-  "price_source": "cardekho, 2026-12-22",
+  "price_source": "cardekho, 2026-12-22; Dynamic: autocarindia, 2027-01-01",
   "seats": [
    5
   ],
@@ -530,7 +530,7 @@
     "name": "Dynamic",
     "fuel": "Electric",
     "trans": "Automatic",
-    "price": 41.9,
+    "price": 42.9,
     "seats": 5,
     "battery": 71.8,
     "range": 520
@@ -581,11 +581,11 @@
    "HUD from Premium"
   ],
   "cons": [
-   "Dynamic price rises up to 5% from 1 Jan 2027",
    "Expensive"
   ],
   "sources": [
-   "https://www.cardekho.com/byd/sealion-7"
+   "https://www.cardekho.com/byd/sealion-7",
+   "https://www.autocarindia.com/car-news/byd-sealion-7-base-price-rises-by-rs-1-lakh-from-january-1-441731"
   ]
  },
  {
