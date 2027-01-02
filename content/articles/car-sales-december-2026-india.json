@@ -1,0 +1,198 @@
+{
+  "slug": "car-sales-december-2026-india",
+  "section": "news",
+  "title": "December 2026 car sales: a factory fire hits Maruti, Mahindra takes second place",
+  "date": "2027-01-02",
+  "cat": "Sales",
+  "author": "Motor Cosmo Desk",
+  "summary": "Maruti sent out 28% fewer cars after a fire at a parts supplier, and some waits are longer. See every brand's numbers and what they mean for you.",
+  "cars": [
+    "maruti-brezza",
+    "mahindra-scorpio-n",
+    "tata-punch"
+  ],
+  "tags": [
+    "sales",
+    "December 2026",
+    "Maruti waiting period"
+  ],
+  "hero": {
+    "src": "articles/car-sales-december-2026-india/hero.webp",
+    "alt": "December 2026 car sales. Maruti falls, Mahindra moves to second",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "December was a good month for most carmakers and a bad one for the biggest. A fire at a parts supplier left Maruti Suzuki with 28% fewer cars to send to dealers than a year earlier. That pulled the whole market slightly down, to an estimated 3.9 lakh units from 4.04 lakh."
+    },
+    {
+      "type": "p",
+      "text": "Mahindra moved into second place, ahead of Tata and Hyundai."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Brand",
+        "Dec 2026",
+        "Change vs Nov 2026",
+        "Change vs Dec 2025"
+      ],
+      "rows": [
+        [
+          "Maruti Suzuki",
+          "1,31,304",
+          "-31.6%",
+          "-27.9%"
+        ],
+        [
+          "Mahindra",
+          "62,612",
+          "+11.0%",
+          "+22.9%"
+        ],
+        [
+          "Tata Motors",
+          "58,689",
+          "-2.8%",
+          "+17.3%"
+        ],
+        [
+          "Hyundai",
+          "46,084",
+          "-11.1%",
+          "+8.6%"
+        ],
+        [
+          "Toyota",
+          "34,967",
+          "+38.3%",
+          "+2.4%"
+        ],
+        [
+          "Kia",
+          "16,970",
+          "-38.1%",
+          "-9.1%"
+        ],
+        [
+          "MG",
+          "10,028",
+          "+15.2%",
+          "+54%"
+        ],
+        [
+          "Skoda",
+          "7,486",
+          "Not compared",
+          "+34.5%"
+        ],
+        [
+          "Honda",
+          "6,296",
+          "Not compared",
+          "+8.4%"
+        ],
+        [
+          "Renault",
+          "4,279",
+          "+5.1%",
+          "+11.3%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These are dispatches to dealers, not registrations. Maruti's figure includes its small Super Carry goods vehicle."
+    },
+    {
+      "type": "image",
+      "src": "articles/car-sales-december-2026-india/chart.webp",
+      "alt": "Bar chart of December 2026 dispatches: Maruti Suzuki 1,31,304, Mahindra 62,612, Tata 58,689, Hyundai 46,084, Toyota 34,967 and Kia 16,970",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "What happened at Maruti"
+    },
+    {
+      "type": "p",
+      "text": "On 12 December a fire broke out at Krishna Maruti's plant in Manesar, which makes dashboard parts, interior trims and moulded panels. Maruti's three Haryana factories depend on it. The Gujarat factory is not affected."
+    },
+    {
+      "type": "p",
+      "text": "The company expects to lose up to about 35,000 cars in the financial year ending March 2027. It has given no date for normal supply."
+    },
+    {
+      "type": "h2",
+      "text": "Is your Maruti delayed?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The Brezza is the clearest case. Gurugram dealers said the wait could go from 30 to 50 days up to 60 to 70 days.",
+        "The Swift and Dzire are also built in Haryana. We found no confirmed waiting time for them.",
+        "Already booked? Ask the dealer for a new delivery date in writing, and which price will apply, as Maruti has raised some prices from January."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "2026 was a record year"
+    },
+    {
+      "type": "p",
+      "text": "About 53.5 lakh cars were sent to dealers in 2026, nearly 18% more than in 2025. It is the first time the market has crossed 50 lakh. Maruti crossed 20 lakh in India for the first time. The Tata Nexon and Punch each passed 2.3 lakh units."
+    },
+    {
+      "type": "p",
+      "text": "Electric cars grew fastest. Registrations rose about 89% to 3.7 lakh, which is 6.9% of all cars. At Tata, 15,764 of the cars sold in December were electric, including exports."
+    },
+    {
+      "type": "verdict",
+      "text": "Want a Brezza soon? Check the wait at two or three dealers, and compare the Nexon and XUV 3XO while you are there. Where supply is short, do not expect a big discount. Kia dispatches fell too, so it is worth asking what offer a Kia dealer can make."
+    }
+  ],
+  "sources": [
+    {
+      "name": "RushLane: Maruti",
+      "url": "https://www.rushlane.com/maruti-sales-dec-2026-down-27-after-supplier-fire-12564251.html"
+    },
+    {
+      "name": "RushLane: Tata",
+      "url": "https://www.rushlane.com/tata-car-sales-dec-2026-up-17-nexon-punch-cross-2-3-lakh-each-in-2026-12564258.html"
+    },
+    {
+      "name": "RushLane: Mahindra",
+      "url": "https://www.rushlane.com/mahindra-sales-dec-2026-suvs-up-23-to-62612-units-12564241.html"
+    },
+    {
+      "name": "RushLane: Kia",
+      "url": "https://www.rushlane.com/kia-india-2026-annual-sales-hit-record-3-31-lakh-units-up-18-12564225.html"
+    },
+    {
+      "name": "Toyota",
+      "url": "https://www.toyotabharat.com/news/2027/tkm-registers-391308-units-sales-in-cy-2026.html"
+    },
+    {
+      "name": "The Hans India",
+      "url": "https://www.thehansindia.com/business/passenger-vehicles-end-2026-in-top-gear-1158561"
+    },
+    {
+      "name": "Auto India Daily: Honda, Skoda, MG",
+      "url": "https://autoindiadaily.in/auto-news/december-2026-auto-sales-live-updates/"
+    },
+    {
+      "name": "Carlelo: Renault",
+      "url": "https://www.carlelo.com/news/car-sales-report-december-2026"
+    },
+    {
+      "name": "Bhaskar Live: supplier fire",
+      "url": "https://bhaskarlive.in/others/maruti-suzuki-car-output-to-dip-by-35000-units-in-fy27-due-to-fire-at-suppliers-factory-2182053"
+    },
+    {
+      "name": "ETV Bharat: registrations",
+      "url": "https://www.etvbharat.com/en/technology/indias-passenger-vehicle-sales-cross-50-lakh-for-first-time-in-2026-ev-demand-jumps-89-percent-enn27010102376"
+    }
+  ]
+}

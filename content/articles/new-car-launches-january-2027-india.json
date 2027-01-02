@@ -1,0 +1,158 @@
+{
+  "slug": "new-car-launches-january-2027-india",
+  "section": "news",
+  "title": "New cars in January 2027: all eight launches, with dates and expected prices",
+  "date": "2027-01-02",
+  "cat": "Upcoming",
+  "author": "Motor Cosmo Desk",
+  "summary": "From the Triber CNG to the Mahindra Beacon and two Mercedes SUVs. See which dates are official and which cars are worth waiting for.",
+  "cars": [
+    "hyundai-bayon",
+    "volkswagen-virtus",
+    "renault-triber"
+  ],
+  "tags": [
+    "January 2027",
+    "car launches",
+    "upcoming cars"
+  ],
+  "hero": {
+    "src": "articles/new-car-launches-january-2027-india/hero.webp",
+    "alt": "New cars in January 2027. Eight launches. Current models shown",
+    "credit": "Design: Motor Cosmo. Car pictures belong to their makers",
+    "kind": "graphic"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Eight new or updated cars are expected in India this month. They range from a CNG seven-seater that may cost under ₹9 lakh to a Mercedes at well over ₹1 crore. Here they are in one list, with a note on how sure each date is."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Car",
+        "Date",
+        "Expected price",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Mercedes-Benz GLE facelift",
+          "7 January",
+          "About ₹1.05 crore",
+          "Date widely reported"
+        ],
+        [
+          "Mercedes-Benz GLS facelift",
+          "7 January",
+          "₹1.4 to 1.6 crore",
+          "Date widely reported"
+        ],
+        [
+          "Mahindra Beacon",
+          "11 January",
+          "₹20 to 35 lakh",
+          "Debut confirmed, price may come later"
+        ],
+        [
+          "Tata Safari EV",
+          "Mid-January",
+          "₹20 to 32 lakh",
+          "Not official"
+        ],
+        [
+          "Hyundai Ioniq P",
+          "16 January",
+          "₹9.8 to 17 lakh",
+          "Debut reported"
+        ],
+        [
+          "Hyundai Bayon CNG",
+          "Mid-January",
+          "More than the petrol car",
+          "January confirmed by Hyundai"
+        ],
+        [
+          "Volkswagen Virtus facelift",
+          "January",
+          "Slightly above ₹10.71 lakh",
+          "Already shown, bookings open"
+        ],
+        [
+          "Renault Triber Turbo CNG",
+          "January",
+          "About ₹8.65 lakh onwards",
+          "Not official"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "articles/new-car-launches-january-2027-india/chart.webp",
+      "alt": "January 2027 launch calendar: Mahindra Beacon on 11 January, Tata Safari EV mid-January, Hyundai Ioniq P on 16 January",
+      "caption": "Chart: Motor Cosmo"
+    },
+    {
+      "type": "h2",
+      "text": "For a small budget: two CNG cars"
+    },
+    {
+      "type": "p",
+      "text": "The Triber Turbo CNG should bring seven seats and a 100 PS turbo engine, with slightly less power on gas. The Bayon CNG is expected with a 1.5-litre engine and a manual gearbox only. Look at the boot of both before you book, because the position of the CNG tank decides how much luggage fits."
+    },
+    {
+      "type": "h2",
+      "text": "For sedan buyers: the new Virtus"
+    },
+    {
+      "type": "p",
+      "text": "Volkswagen has already shown this car and takes bookings at ₹11,000, with deliveries promised from January. The 1.0-litre version gets a new 8-speed automatic with a claimed 19.93 km/l. There is also a larger driver's display, a 360-degree camera and Level 2 driver assistance, but the assistance features come only on the top variant."
+    },
+    {
+      "type": "h2",
+      "text": "For EV buyers: three in a week"
+    },
+    {
+      "type": "p",
+      "text": "The Beacon and Safari EV are for families who need three rows. The Ioniq P is a smaller SUV for the city, and could be Hyundai's cheapest electric car. None of them has an official price yet."
+    },
+    {
+      "type": "h2",
+      "text": "Debut and launch are not the same"
+    },
+    {
+      "type": "list",
+      "items": [
+        "At a debut you see the car. The price, bookings and deliveries can come weeks later.",
+        "At a launch you get the price. Deliveries may still take time, mostly on popular variants.",
+        "Test drives usually start after the launch, so do not pay a booking amount that cannot be refunded before you have driven the car."
+      ]
+    },
+    {
+      "type": "verdict",
+      "text": "Worth waiting for: the Virtus facelift if you want an automatic sedan, the Bayon CNG or Triber CNG if you drive a lot, and the two big EVs if you need three rows. If you need a car this month, buy from what is already in the showroom."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Autocar India: January launches",
+      "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-january-2027-441719"
+    },
+    {
+      "name": "Autocar India: Mercedes GLE and GLS",
+      "url": "https://www.autocarindia.com/car-news/mercedes-benz-gle-gls-facelifts-india-launch-on-january-7-441655"
+    },
+    {
+      "name": "Autocar India: Virtus",
+      "url": "https://www.autocarindia.com/car-news/volkswagen-virtus-facelift-revealed-in-full-bookings-commence-441555"
+    },
+    {
+      "name": "CarToq: Bayon CNG and Ioniq P",
+      "url": "https://www.cartoq.com/car-news/hyundai-bayon-cng-ioniq-p-january-2027-launch/"
+    },
+    {
+      "name": "RushLane: Triber Turbo CNG",
+      "url": "https://www.rushlane.com/renault-triber-turbo-cng-launch-in-january-2027-details-12564166.html"
+    }
+  ]
+}
